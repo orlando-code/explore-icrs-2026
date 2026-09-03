@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-08-24T11:38:21+00:00",
+    "generated_at": "2026-09-03T01:48:47+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -11,10 +11,10 @@ export const SITE_DATA = {
     },
     "stats": {
       "location_count": 627,
-      "mapped_speakers": 1652,
-      "missing_speakers": 91,
-      "mapped_talks": 1955,
-      "missing_talks": 104,
+      "mapped_speakers": 1661,
+      "missing_speakers": 82,
+      "mapped_talks": 1964,
+      "missing_talks": 95,
       "total_speakers": 1743,
       "total_talks": 2059,
       "non_speaker_location_count": 115,
@@ -148,7 +148,7 @@ export const SITE_DATA = {
               "talk_id": "a946966f-b20c-481b-926c-a7ad522ef1c8"
             }
           ],
-          "person_key": "icrs-p-02190",
+          "person_key": "icrs-p-02189",
           "attended": false
         },
         {
@@ -2069,7 +2069,7 @@ export const SITE_DATA = {
               "talk_id": "5cab1965-906f-478f-ba3e-8fb47f3dab97"
             }
           ],
-          "person_key": "icrs-p-02123",
+          "person_key": "icrs-p-02122",
           "attended": false
         },
         {
@@ -2355,7 +2355,7 @@ export const SITE_DATA = {
               "talk_id": "cbb45dde-c506-49f1-b66f-fd7ba3955c52"
             }
           ],
-          "person_key": "icrs-p-02194",
+          "person_key": "icrs-p-02193",
           "attended": false
         }
       ],
@@ -3513,7 +3513,7 @@ export const SITE_DATA = {
               "talk_id": "f1ad708c-b53c-45ff-a919-59e7950e7d7e"
             }
           ],
-          "person_key": "icrs-p-02080",
+          "person_key": "icrs-p-02079",
           "attended": false
         }
       ],
@@ -3806,7 +3806,7 @@ export const SITE_DATA = {
               "talk_id": "84ae07c7-a797-4784-b23a-a228d2e81947"
             }
           ],
-          "person_key": "icrs-p-02020",
+          "person_key": "icrs-p-02019",
           "attended": false
         },
         {
@@ -3819,7 +3819,7 @@ export const SITE_DATA = {
               "talk_id": "84ae07c7-a797-4784-b23a-a228d2e81947"
             }
           ],
-          "person_key": "icrs-p-02173",
+          "person_key": "icrs-p-02172",
           "attended": false
         }
       ],
@@ -5938,7 +5938,7 @@ export const SITE_DATA = {
               "talk_id": "43ae0a58-f49c-411f-bf7a-61df5b276dcd"
             }
           ],
-          "person_key": "icrs-p-02110",
+          "person_key": "icrs-p-02109",
           "attended": false
         }
       ],
@@ -6959,7 +6959,7 @@ export const SITE_DATA = {
               "talk_id": "252530ba-afeb-4f1a-9e13-2bcccc66facd"
             }
           ],
-          "person_key": "icrs-p-01999",
+          "person_key": "icrs-p-01998",
           "attended": false
         }
       ],
@@ -7134,7 +7134,7 @@ export const SITE_DATA = {
               "talk_id": "f6900aac-4cf8-4189-894e-413c15feea79"
             }
           ],
-          "person_key": "icrs-p-02091",
+          "person_key": "icrs-p-02090",
           "attended": false
         }
       ],
@@ -7910,7 +7910,7 @@ export const SITE_DATA = {
               "talk_id": "17778932-c239-43ee-8d27-096ebef6fa14"
             }
           ],
-          "person_key": "icrs-p-02145",
+          "person_key": "icrs-p-02144",
           "attended": false
         }
       ],
@@ -8789,7 +8789,7 @@ export const SITE_DATA = {
               "talk_id": "e2adcef4-3584-41fb-9d7f-d54a36ef02c4"
             }
           ],
-          "person_key": "icrs-p-02144",
+          "person_key": "icrs-p-02143",
           "attended": false
         },
         {
@@ -9346,7 +9346,7 @@ export const SITE_DATA = {
               "talk_id": "c35c06c7-190c-4695-8265-e143d315c5ad"
             }
           ],
-          "person_key": "icrs-p-02041",
+          "person_key": "icrs-p-02040",
           "attended": false
         },
         {
@@ -9711,7 +9711,7 @@ export const SITE_DATA = {
               "talk_id": "93728c42-c64c-4894-a7be-281fe34509fc"
             }
           ],
-          "person_key": "icrs-p-02022",
+          "person_key": "icrs-p-02021",
           "attended": false
         },
         {
@@ -10957,7 +10957,7 @@ export const SITE_DATA = {
               "talk_id": "c2b10586-f4f3-4147-81ba-e2035a62b5b3"
             }
           ],
-          "person_key": "icrs-p-02171",
+          "person_key": "icrs-p-02170",
           "attended": false
         },
         {
@@ -10975,7 +10975,7 @@ export const SITE_DATA = {
               "talk_id": "4615db3f-0cef-474e-8409-fac2db2af95d"
             }
           ],
-          "person_key": "icrs-p-02187",
+          "person_key": "icrs-p-02186",
           "attended": false
         },
         {
@@ -11699,7 +11699,7 @@ export const SITE_DATA = {
               "talk_id": "045b6a2d-d67b-464b-8a6c-bd60433569e5"
             }
           ],
-          "person_key": "icrs-p-02202",
+          "person_key": "icrs-p-02201",
           "attended": false
         }
       ],
@@ -12298,7 +12298,7 @@ export const SITE_DATA = {
               "talk_id": "867c314f-9ad4-472a-bbfa-07df61f24a8d"
             }
           ],
-          "person_key": "icrs-p-02206",
+          "person_key": "icrs-p-02205",
           "attended": false
         }
       ],
@@ -13004,7 +13004,7 @@ export const SITE_DATA = {
               "talk_id": "4f1d6e2a-24d0-4536-8462-3790b96bddc6"
             }
           ],
-          "person_key": "icrs-p-02076",
+          "person_key": "icrs-p-02075",
           "attended": false
         }
       ],
@@ -14628,7 +14628,7 @@ export const SITE_DATA = {
               "talk_id": "71833c94-d1fa-484c-a31e-90f629f5401f"
             }
           ],
-          "person_key": "icrs-p-01978",
+          "person_key": "icrs-p-01977",
           "attended": false
         },
         {
@@ -16300,7 +16300,7 @@ export const SITE_DATA = {
               "talk_id": "cea17fda-e2cf-40a2-b46d-9cc7d0a9be07"
             }
           ],
-          "person_key": "icrs-p-02203",
+          "person_key": "icrs-p-02202",
           "attended": false
         }
       ],
@@ -16441,7 +16441,7 @@ export const SITE_DATA = {
               "talk_id": "ebff1bdd-cf25-48d7-9f82-a3d9dbba5a56"
             }
           ],
-          "person_key": "icrs-p-02083",
+          "person_key": "icrs-p-02082",
           "attended": false
         },
         {
@@ -16867,7 +16867,7 @@ export const SITE_DATA = {
               "talk_id": "d06b4a7a-29d3-4b86-8832-2aa37757ffe2"
             }
           ],
-          "person_key": "icrs-p-02148",
+          "person_key": "icrs-p-02147",
           "attended": false
         }
       ],
@@ -17005,7 +17005,7 @@ export const SITE_DATA = {
               "talk_id": "a1b1052a-f1f5-4ec3-82be-144c1cd94871"
             }
           ],
-          "person_key": "icrs-p-01996",
+          "person_key": "icrs-p-01995",
           "attended": false
         },
         {
@@ -17806,7 +17806,7 @@ export const SITE_DATA = {
               "talk_id": "d57c945f-e317-4d2d-a398-6f59f8be8968"
             }
           ],
-          "person_key": "icrs-p-02065",
+          "person_key": "icrs-p-02064",
           "attended": false
         },
         {
@@ -17854,7 +17854,7 @@ export const SITE_DATA = {
               "talk_id": "c42d3544-b784-4a17-81f4-5c62f7bba7dc"
             }
           ],
-          "person_key": "icrs-p-02096",
+          "person_key": "icrs-p-02095",
           "attended": false
         },
         {
@@ -18322,7 +18322,7 @@ export const SITE_DATA = {
               "talk_id": "37d2c719-9ad7-4475-9f01-2668084dc1ab"
             }
           ],
-          "person_key": "icrs-p-02151",
+          "person_key": "icrs-p-02150",
           "attended": false
         }
       ],
@@ -18759,7 +18759,7 @@ export const SITE_DATA = {
               "talk_id": "3cd3df26-9c6f-45e5-93a8-2a36baba792b"
             }
           ],
-          "person_key": "icrs-p-01970",
+          "person_key": "icrs-p-01969",
           "attended": false
         }
       ],
@@ -20498,7 +20498,7 @@ export const SITE_DATA = {
               "talk_id": "20cb7bb2-c608-45af-b2b5-827b9b7c308c"
             }
           ],
-          "person_key": "icrs-p-02086",
+          "person_key": "icrs-p-02085",
           "attended": false
         }
       ],
@@ -20583,7 +20583,7 @@ export const SITE_DATA = {
               "talk_id": "dac3a179-a80a-4524-b956-4e854a648861"
             }
           ],
-          "person_key": "icrs-p-02060",
+          "person_key": "icrs-p-02059",
           "attended": false
         }
       ],
@@ -21843,7 +21843,7 @@ export const SITE_DATA = {
               "talk_id": "aa9aa718-79b6-46c1-8b69-93dd096039e6"
             }
           ],
-          "person_key": "icrs-p-02092",
+          "person_key": "icrs-p-02091",
           "attended": false
         }
       ],
@@ -23007,7 +23007,7 @@ export const SITE_DATA = {
               "talk_id": "1884bd84-3f0c-427c-a494-5e2632e32d8d"
             }
           ],
-          "person_key": "icrs-p-02112",
+          "person_key": "icrs-p-02111",
           "attended": false
         },
         {
@@ -23353,7 +23353,7 @@ export const SITE_DATA = {
               "talk_id": "5fac12e1-ab5b-4246-8715-b9c400d95d25"
             }
           ],
-          "person_key": "icrs-p-01998",
+          "person_key": "icrs-p-01997",
           "attended": false
         }
       ],
@@ -24238,7 +24238,7 @@ export const SITE_DATA = {
               "talk_id": "c09ff4aa-88b2-4b07-bd1d-1482f5ffcc44"
             }
           ],
-          "person_key": "icrs-p-02031",
+          "person_key": "icrs-p-02030",
           "attended": false
         },
         {
@@ -24261,7 +24261,7 @@ export const SITE_DATA = {
               "talk_id": "69677ef7-c86c-4495-b525-98790d0877bf"
             }
           ],
-          "person_key": "icrs-p-02052",
+          "person_key": "icrs-p-02051",
           "attended": false
         }
       ],
@@ -26629,7 +26629,7 @@ export const SITE_DATA = {
               "talk_id": "6808de05-fb06-4d81-a93d-33ad473fc48c"
             }
           ],
-          "person_key": "icrs-p-02138",
+          "person_key": "icrs-p-02137",
           "attended": false
         }
       ],
@@ -27742,7 +27742,7 @@ export const SITE_DATA = {
               "talk_id": "292f1aa0-6db8-42a2-b204-e231f1114268"
             }
           ],
-          "person_key": "icrs-p-02158",
+          "person_key": "icrs-p-02157",
           "attended": false
         }
       ],
@@ -28575,7 +28575,7 @@ export const SITE_DATA = {
               "talk_id": "185324f2-1e5b-4ad1-819f-d07c752d04e8"
             }
           ],
-          "person_key": "icrs-p-02087",
+          "person_key": "icrs-p-02086",
           "attended": false
         },
         {
@@ -28624,7 +28624,7 @@ export const SITE_DATA = {
               "talk_id": "26ccc408-a5fb-42bc-9150-212af06b3630"
             }
           ],
-          "person_key": "icrs-p-02166",
+          "person_key": "icrs-p-02165",
           "attended": false
         },
         {
@@ -29215,7 +29215,7 @@ export const SITE_DATA = {
               "talk_id": "67dfedd3-ff47-4873-8588-902f5d5852ed"
             }
           ],
-          "person_key": "icrs-p-02028",
+          "person_key": "icrs-p-02027",
           "attended": false
         }
       ],
@@ -29290,7 +29290,7 @@ export const SITE_DATA = {
               "talk_id": "b3a89365-aa8c-4edd-bdfe-aa20e7f8f17d"
             }
           ],
-          "person_key": "icrs-p-01964",
+          "person_key": "icrs-p-01963",
           "attended": false
         },
         {
@@ -29975,7 +29975,7 @@ export const SITE_DATA = {
               "talk_id": "16f016e3-de2f-4dd0-a314-46b9197a3a4a"
             }
           ],
-          "person_key": "icrs-p-01985",
+          "person_key": "icrs-p-01984",
           "attended": false
         }
       ],
@@ -30090,7 +30090,7 @@ export const SITE_DATA = {
               "talk_id": "0b6058a0-3052-4d7e-bd7f-2496f4562ae1"
             }
           ],
-          "person_key": "icrs-p-02024",
+          "person_key": "icrs-p-02023",
           "attended": false
         }
       ],
@@ -30188,7 +30188,7 @@ export const SITE_DATA = {
               "talk_id": "735c2f66-cd93-4c63-82d3-faf4ad6c40d6"
             }
           ],
-          "person_key": "icrs-p-02089",
+          "person_key": "icrs-p-02088",
           "attended": false
         },
         {
@@ -30339,7 +30339,7 @@ export const SITE_DATA = {
               "talk_id": "d845d7f7-e549-4e4a-936c-cbc81d0dd552"
             }
           ],
-          "person_key": "icrs-p-02015",
+          "person_key": "icrs-p-02014",
           "attended": false
         }
       ],
@@ -31270,7 +31270,7 @@ export const SITE_DATA = {
               "talk_id": "fa9e6f91-5be9-4449-a4b8-98c7016cb00a"
             }
           ],
-          "person_key": "icrs-p-02033",
+          "person_key": "icrs-p-02032",
           "attended": false
         }
       ],
@@ -31510,7 +31510,7 @@ export const SITE_DATA = {
               "talk_id": "a666164e-f77c-427c-87c7-d85154bd4bc9"
             }
           ],
-          "person_key": "icrs-p-02142",
+          "person_key": "icrs-p-02141",
           "attended": false
         }
       ],
@@ -32399,7 +32399,7 @@ export const SITE_DATA = {
               "talk_id": "27c316ff-d33b-40a1-ad8e-eeffe24bc088"
             }
           ],
-          "person_key": "icrs-p-02001",
+          "person_key": "icrs-p-02000",
           "attended": false
         }
       ],
@@ -32845,7 +32845,7 @@ export const SITE_DATA = {
               "talk_id": "cd849f88-1f51-42af-bed9-c91f67b675c6"
             }
           ],
-          "person_key": "icrs-p-02042",
+          "person_key": "icrs-p-02041",
           "attended": false
         },
         {
@@ -33593,7 +33593,7 @@ export const SITE_DATA = {
               "talk_id": "2a9dfe21-93b2-4ce6-9999-87aac872d5ba"
             }
           ],
-          "person_key": "icrs-p-02130",
+          "person_key": "icrs-p-02129",
           "attended": false
         }
       ],
@@ -34526,7 +34526,7 @@ export const SITE_DATA = {
               "talk_id": "d99e7e61-05e1-451d-aafa-1b2557e4fc04"
             }
           ],
-          "person_key": "icrs-p-02100",
+          "person_key": "icrs-p-02099",
           "attended": false
         },
         {
@@ -35949,7 +35949,7 @@ export const SITE_DATA = {
               "talk_id": "c306ccaa-95b1-4ab3-a546-de357d36a47a"
             }
           ],
-          "person_key": "icrs-p-02070",
+          "person_key": "icrs-p-02069",
           "attended": false
         }
       ],
@@ -36320,7 +36320,7 @@ export const SITE_DATA = {
               "talk_id": "fb6e3302-d022-4525-9138-9a5299a365df"
             }
           ],
-          "person_key": "icrs-p-02019",
+          "person_key": "icrs-p-02018",
           "attended": false
         },
         {
@@ -37030,7 +37030,7 @@ export const SITE_DATA = {
               "talk_id": "f71bb26f-a8f6-4f67-ac7e-19a92208d041"
             }
           ],
-          "person_key": "icrs-p-02079",
+          "person_key": "icrs-p-02078",
           "attended": false
         },
         {
@@ -38360,7 +38360,7 @@ export const SITE_DATA = {
               "talk_id": "793fd5a2-3430-4440-9667-e1659aaee4ab"
             }
           ],
-          "person_key": "icrs-p-02056",
+          "person_key": "icrs-p-02055",
           "attended": false
         }
       ],
@@ -38690,7 +38690,7 @@ export const SITE_DATA = {
               "talk_id": "de92bc19-9fee-4a5e-9d40-f544956c4805"
             }
           ],
-          "person_key": "icrs-p-01983",
+          "person_key": "icrs-p-01982",
           "attended": false
         },
         {
@@ -38804,7 +38804,7 @@ export const SITE_DATA = {
               "talk_id": "0aa5660d-aa88-4a4e-ad75-8de831442930"
             }
           ],
-          "person_key": "icrs-p-02115",
+          "person_key": "icrs-p-02114",
           "attended": false
         },
         {
@@ -38971,7 +38971,7 @@ export const SITE_DATA = {
               "talk_id": "0aa5660d-aa88-4a4e-ad75-8de831442930"
             }
           ],
-          "person_key": "icrs-p-02199",
+          "person_key": "icrs-p-02198",
           "attended": false
         }
       ],
@@ -39504,7 +39504,7 @@ export const SITE_DATA = {
               "talk_id": "525767b2-f223-4f0d-9c41-b1a7ad833179"
             }
           ],
-          "person_key": "icrs-p-01972",
+          "person_key": "icrs-p-01971",
           "attended": false
         },
         {
@@ -39894,7 +39894,7 @@ export const SITE_DATA = {
               "talk_id": "65fa605e-5798-4481-9cde-27b9c073e245"
             }
           ],
-          "person_key": "icrs-p-02072",
+          "person_key": "icrs-p-02071",
           "attended": false
         },
         {
@@ -40056,7 +40056,7 @@ export const SITE_DATA = {
               "talk_id": "2e6054ba-d4cd-45e0-939b-8fafeb793e6e"
             }
           ],
-          "person_key": "icrs-p-02169",
+          "person_key": "icrs-p-02168",
           "attended": false
         }
       ],
@@ -40213,7 +40213,7 @@ export const SITE_DATA = {
               "talk_id": "7fb61d54-9487-4aec-9a33-0073c95fb8b6"
             }
           ],
-          "person_key": "icrs-p-02200",
+          "person_key": "icrs-p-02199",
           "attended": false
         }
       ],
@@ -42060,7 +42060,7 @@ export const SITE_DATA = {
               "talk_id": "cc2ad165-c045-4270-9850-1d0df7e8bb26"
             }
           ],
-          "person_key": "icrs-p-02006",
+          "person_key": "icrs-p-02005",
           "attended": false
         }
       ],
@@ -42165,6 +42165,7 @@ export const SITE_DATA = {
         "Ove Hoegh-Guldberg",
         "Peter Mumby",
         "Rinaldi Gotama",
+        "Rio Button",
         "Sharad Bayyana",
         "Suki Leung",
         "Sun Kim",
@@ -42888,6 +42889,19 @@ export const SITE_DATA = {
           "attended": true
         },
         {
+          "name": "Rio Button",
+          "search_text": "rio button reef risk land-based pollution threatens 30% of the worlds coral reefs. we know sediment pollution has complex and deleterious impacts on coral reefs. decision makers in developing countries urgently need tools to make informed development and conservation decisions. existing coral reef prediction tools that incorporate sediment pollution are area-specific and require extensive data input. our newly developed framework addresses these gaps by requiring only commonly collected coral reef data. additionally, it offers preassembled, regionally specific default inputs where data is lacking, making it versatile and accessible. coupled with the in development global sediment prediction model clean reefs this tool aims to empower local management with the necessary insights to protect and sustain coral reef ecosystems into the future.",
+          "talk_titles": [
+            {
+              "title": "Reef Risk",
+              "primary": true,
+              "talk_id": "e5874acf-15d0-44d2-970a-6483b6b95836"
+            }
+          ],
+          "person_key": "icrs-p-00255",
+          "attended": true
+        },
+        {
           "name": "Sharad Bayyana",
           "search_text": "sharad bayyana climate-smart spatial prioritisation of reef habitats in the indian ocean in the anthropocene, a major threat to biodiversity is the ongoing rapid changes in climatic conditions. the indian ocean is already experiencing the fastest rate of ocean warming of any ocean, along with oxygen depletion and ocean acidification, severely impacting the biodiversity. as species are expected to move and track their optimal climate niche with changing climatic conditions, this raises an important question about the viability of current conservation plans and marine protected areas (mpas) designed to protect coral reef habitats in the region.  playing an important role in systematic conservation planning, spatial prioritization is an optimization tool to provide cost-effective solutions by incorporating ecological and socio-economic information.  by incorporating climate change projections in spatial prioritization, it is possible to optimize conservation plans to be resilient to future climate change. this approach is also proven beneficial in regions lacking robust ecological data for regional conservation and management applications. in this study, we showcase multiple climate metrics using data from the coupled model intercomparison project phase 6 (cmip6) and examine how environmental complexity can improve projections of climate hazards. we found spatial variation in the climate hazard across mpas and highlighted the most at risk mpas in the region. we applied these climate metrics to prioritization frameworks to identify areas across the indian ocean that can be recommended for long-term management. this study highlights the spatial variability in climate hazard across reef habitats and contemporary mpas, emphasizing the importance of region-specific climate action plans, and presents an approach to investigate climate-smart mpas in the indian ocean.",
           "talk_titles": [
@@ -43056,12 +43070,12 @@ export const SITE_DATA = {
           "attended": true
         }
       ],
-      "speaker_count": 29,
-      "talk_count": 30,
+      "speaker_count": 30,
+      "talk_count": 31,
       "geocode_level": "institute",
       "distance_km": 2288.5,
-      "search_text": "university of queensland a/prof cheong xin (cx) chan arne adam chris roelfsema daniel harris devin rowell dr chris lawson dr taison chang dylan cowley emer cunningham hisatake ishida ilha byrne javiera olivares-rojas joanna smart julian gueho kailash cook katrina mcguigan liam lachs mandy cheung maria kottermair nicole leonard ove hoegh-guldberg peter mumby rinaldi gotama sharad bayyana suki leung sun kim tania kenyon yves-marie bozec zoe meziere cheong xin chan genomics-powered insights into diversity, ecology and evolution of coral algal symbionts symbiodiniaceae are a specialised family of dinoflagellates best known for their symbiotic partnerships with corals and many other reef organisms; these relationships are critical for sustaining coral reef health. genome data from symbiodiniaceae are essential for understanding the molecular and evolutionary mechanisms that underpin their symbioses across diverse hosts. genome resources for symbiodiniaceae have expanded in recent years, spanning at least 22 taxa to date. these genomes reveal remarkable divergence, including phylogenetic diversity obscured by near-identical morphologies, and heterogeneous evolutionary patterns shaped by distinct selective pressures across different genomic regions. we recently sequenced multiple isolates of the naturally thermotolerant symbiont durusdinium trenchii (~2 gbp) and the free-living lineage effrenium voratum (~1.2 gbp). comparative analyses incorporating all available symbiodiniaceae genomes uncovered evidence of whole-genome duplication in d. trenchii, along with condition-specific expression of duplicated genes. we hypothesise that increased gene dosage, together with its facultative lifestyle, provides functional redundancy and flexibility that enhanced the efficiency of d. trenchii as a coral symbiont. our analysis of the e. voratum genomes further revealed ancient genome reduction predating the diversification of symbiodiniaceae, and how gene duplication and adaptation to free-living versus symbiotic lifestyles intersect to shape genome evolution of symbiodiniaceae. we also identified key molecular regulatory mechanisms of gene expression in dinoflagellates, including differential rna editing, differential exon usage, and prevalence of long non-coding rnas. in combination, these results demonstrate how genomic approaches are transforming our understanding of symbiodiniaceae diversification and the evolutionary innovations that enable these dinoflagellates to support coral reef health. these data provide foundational resources that now enable emerging hologenomics approaches to study coral-algal symbioses in hospite, advancing our capacity to investigate the in situ diversity and dynamics of “unculturable” coral algal symbionts. arne adam the role of disturbance history in shaping coral thermal tolerance and restoration strategy as conservation measures are generally insufficient in mitigating coral reef degradation, restoration strategies are widely applied globally to speed up reef recovery. nevertheless, many restoration projects often fall short when the reefs restoration potential is not properly estimated. recent studies highlight how the context of coral outplanting interventions impact restoration benefits such as the role of disturbances both before and after the restoration. what is unclear is how much past bleaching influences thermal tolerance through natural adaptation, thereby mediating the impact of future bleaching.\r\nhere, we used an ecological model, reefmod, to investigate restoration benefits by simulating coral outplanting on bleaching refugia and non-refugia (hotspots) under future climate bleaching stress. in this intervention model, reefs represent bleaching refugia and hotspots, identified across 3806 reefs at the great barrier reef, each one exhibiting a distribution of corals belonging to six species with unique thermal tolerance profile based on approximately 22 years of disturbance history (2008-2030). higher restoration benefits (percentage coral cover gained compared to a non-intervention scenario) were predicted ~1-3 years earlier at reefs where the coral community has experienced frequent and extensive bleaching events, with benefits ranging between 0-13% in bleaching hotspots and only 0-8% in bleaching refugia. under intense warming, higher benefits can be achieved at bleaching hotspots compared to refugia. these results show that restoring reefs based on inherent heat tolerance signatures could promote long-term restoration benefits. but, restoring bleaching hotspots might only be effective if the adaptive potential of outplanted corals matches or supersedes those of the local population which is yet to be seen.  our findings help to design efficient restoration strategies by accounting for disturbance history as contributing factor to success. chris roelfsema 20 years of annual monitoring of coral reef benthos using innovative approaches, heron reef, australia coral reefs are dynamic environments where temporal changes occur within and across reefs as a result of natural drivers and impacts such as bleaching, cyclones and diseases. due to mounting climatic pressures, there is an urgent need to better understand reef dynamics at extensive spatial and temporal scales to aid reef management. recent developments in low cost cameras and gps, machine learning and earth observation have rapidly increased our ability to monitor reefs at various spatial and temporal scales. \r\n\r\nhere we present some of the innovations that let to the analyses of over 20 years of annual coral reef benthic monitoring combining, citizen science, photo quadrates, satellite imagery and machine learning applied at heron reef (28 km2), southern great barrier reef, australia. \r\n\r\nannual surveys included: coralwatch colour health chart surveys, +4000 geolocated photo quadrats covering +30 km of transects, and coincident high resolution multi spectral satellite imagery. the photos were analysed through machine learning using reefcloud/coralnet, and were integrated with high spatial resolution multi spectral satellite imagery, water depth, and waves using object based analysis and random forest classifier to produce high resolution habitat maps. these data sets provided benthic composition at individual photo quadrat, site, geomorphic zone and reef scales over time. analysis gave us further insights into: benthic cover change, carbonate budgets, bleaching-cyclone-disease impacts, and reef resilience. \r\n\r\nour findings highlight recent innovations that increase our ability to monitor reefs at various spatial scales, while also making research methods more accessible, repeatable, and robust. the developed approaches formed the basis for various mapping initiatives locally to globally scales. we also show that coral benthic communities vary within and across reefs over time and space, and site selection is crucial for understanding reef dynamics. future research directions will focus on real time analysis, autonomous monitoring and integration with hyperspectral imagery. daniel harris rubble storage on reef flats may provide a multi-decadal buffer to long-term reef island erosion reef islands are considered some of the most at risk regions on earth due to the twin threats of sea level rise and coral reef degradation under climate change. understanding both past accumulation and future change of reef islands is dependent on the supply of calcium carbonate material – sediment and rubble – from the surrounding coral reef system. the transport rates and temporary storage of carbonate material on coral reef flats are critical knowledge gaps in forecasting long-term sediment supply to reef islands. here, we use wave and sediment transport models to determine the transport rate of coral rubble, or rubble flux, across a reef flat to a coral rubble reef island. we also perform volumetric analysis of rubble deposits on the reef flat to determine the capacity of the reef flat to temporarily store carbonate material. we find that the rates of rubble flux were similar to estimates of long-term sediment input to coral reef islands globally. however, these rates suggest that it would take over ten years to transport the rubble deposits currently on the reef flat to the island under present wave and sea level conditions. thus, the reef flats in this study could be classed as transport-limited settings which can provide a decadal scale buffer against future shoreline erosion by storing carbonate material. these results suggest that identifying transport limited reef flats that are proximal to reef islands may aid in rapid assessments of future island risk. devin rowell overview of current interventions, gaps, and opportunities in water quality management land-based pollution remains one of the most significant pressures on coral reefs, yet the global understanding of how water-quality interventions perform across different socio-ecological contexts is still incomplete. building on the emerging cordap roadmap for coral reef water-quality interventions and insights from an international workshop involving scientists, practitioners, and policymakers, we synthesise the current landscape of agricultural, sanitation, and coastal nature-based solutions designed to reduce nutrient, sediment, and pathogen inputs to coastal waters.\r\nour review highlights that many interventions–such as riparian buffers, precision nutrient management, decentralized wastewater treatment, constructed wetlands, and restored mangrove and seagrass systems–demonstrate strong potential to improve water quality. however, both the roadmap analysis and workshop discussions revealed persistent gaps, including limited long-term monitoring linking pollution reductions to reef recovery, underrepresentation of socio-economic and governance constraints, and insufficient community engagement during design and implementation.\r\nin response, we are developing a suite of water-quality toolkits that translate the roadmap findings into practical guidance for managers. these toolkits will illustrate how to identify pollution sources, match them with appropriate intervention pathways, and evaluate feasibility across ecological, social, and governance dimensions. by showcasing real-world examples, decision pathways, and enabling conditions, the toolkits aim to support more informed, context-specific, and integrated planning of water-quality solutions for coral reefs.\r\nthese insights provide a foundation for coordinated global action through mechanisms such as the un ocean decade programme nutrient pollution – global action network (np-gan). by consolidating evidence and practitioner experience, this work clarifies where interventions are most effective, where critical gaps persist, and where the greatest opportunities lie to advance water-quality management that improves coral reef resilience. christopher l. lawson choosing sampling sites to maximise impact of reconnaissance on decision making reef interventions require strategic decisions about resource allocation, as management efforts typically reach only a small fraction of possible reefs. determining where to intervene requires data on current reef state across vast areas, though not necessarily high-resolution taxonomic detail. recent technological advances have transformed who can contribute such information via improved underwater photography, remote internet connectivity, and artificial intelligence.\r\n\r\nthe great reef census provides the infrastructure for citizen scientists to easily collect standardised survey imagery, capitalising on public interest. images undergo dual analysis: semantic segmentation by deep learning models and verification by online citizen scientists. this hybrid approach achieves over 95% accuracy for key coral morphologies when compared to expert assessments. the most recent annual survey programme documented approximately 380 reefs across the great barrier reef within four months. the platform now operates globally, scaling up into regions including hawaii, red sea, and coral triangle. the programme is operated through a collaborative network spanning universities, not-for-profits, traditional owners, government agencies, and technology companies.\r\n\r\nto harness this infrastructure most effectively, a recent critical innovation optimises where surveys should be conducted, rather than relying on random volunteer deployment. priority mapping algorithms identify reefs where resolving coral cover uncertainty most influences management decisions. this approach accounts for larval connectivity networks, disturbance history, and uncertainty propagation through reef networks. several hundred strategically selected surveys can effectively inform intervention allocation across thousands of potential sites.\r\n\r\napplications include optimising pest control programmes that can reach less than 5% of reefs, targeting restoration efforts toward key larval source reefs, and prioritising fishing compliance enforcement. by combining accessible technology with decision-focused survey design, this approach demonstrates how broadscale citizen science can meaningfully enhance cost-effectiveness and ecological impact of targeted reef interventions. taison ka tai chang population density patterns and allee effects in palauan coral reefs low coral colony density in reef habitats can reduce population fitness, known as the allee effect. this occurs through diminished reproductive success owing to declines in sperm concentration and thus fertilisation success with increasing distance among neighbouring colonies. for less abundant coral species, overcoming the challenge of allee effects is critical for their persistence. here, we create orthomosaics using large-area reef photogrammetry to examine coral density, spatial distribution, nearest intercolonial distances, and clustering patterns in a pristine reef, uchelbeluu reef, in palau. we examine coral colony density patterns using six 2000 m² plots in three wave-exposed and three wave-sheltered sites. we first determine the proportion of populations that is reproductively isolated with large intercolonial distances. our findings highlight that many species on individual reefs may occur below their critical fertilisation densities. we then estimate the total reproductive output of these reefs by modelling fertilisation success for two coral species, acropora hyacinthus and acropora tenuis. these results can be used to inform restoration strategies for degraded reefs, guiding the spatial configuration of outplanted corals required to establish reproductively viable coral clusters. dylan cowley coral reef benthic configuration relationships to inform pixel cover thresholds in satellite-based monitoring coral reefs are structurally diverse, house significant biodiversity, and provide essential ecosystem services to coastal communities, with each function tightly linked to the spatial distribution of reef benthic communities. understanding the spatial variability of reef habitats and the co-occurrence of key, broad scale benthic features (e.g., hard corals, macroalgae, sand) is essential for the accurate delineation of benthic features across broad spatial scales derived from earth observation image pixels. here, we used >100,000 benthic photoquadrats collected over 20+ years, which provide high spatial resolution (<1 m²) in situ benthic cover data from multiple reef environments (e.g., oceanic atolls, fringing reefs). benthic cover data was utilised to identify distinct assemblages of co-occurring benthic features at varying spatial scales based on existing and planned satellite-based sensors (pixel sizes of 1-300 m). we derived probabilities of co-occurrence for groups of benthic features at different sites, to identify variations in benthic configuration between locations for benthic cover types relevant to monitoring with spaceborne sensors over regional scales and larger (10’s 100’s of km²). co-occurrence relationships were defined using simple presence/absence metrics as well as proportional cover, derived from multiple decades of benthic photoquadrats classified using an expertly trained machine learning model (reefcloud). we identified key spatial thresholds (e.g., pixel sizes) at which co-occurrence relationships vary significantly, for the context of satellite-based coral reef monitoring. these probabilities of co-occurrence help quantify the spatial heterogeneity across a reef system while providing guidelines, rules, and thresholds for habitat mapping classification tools. we highlight which ecologically relevant features should be considered for understanding what an earth observation based pixel consists of, supporting not only our understanding of reef composition but also what earth observation imagery can identify. emer cunningham detecting ecological novelty in modern reef coral communities earth’s ecological assemblages are being driven rapidly towards unprecedented, novel states. under global anthropogenic change, the detection, assessment, and monitoring of novel states require innovative and robust tools that can be applied across scales. these detection tools could have significant utility for ecologists and ecosystem managers, but we currently lack both a standardised methodology for detecting novelty and a guide for interpreting inherent gradients in novelty. here, we use coral community data to develop and test a toolset for quantifying ecological novelty across space. we expand the pandolfi et al. (2020) statistical framework, which operates on time series data, to assess anomalous coral compositions using photogrammetry survey data from heron reef (bailai, gurang, gooreng gooreng, and taribelang bunda sea country). we explicitly address how various spatial and ecological features (e.g., quadrat size, sample size, type of community comparison) affect our understanding of what constitutes a novel coral community in its broader context. once established, these methods can incorporate survey data from multiple spatial, temporal, and biotic scales to facilitate similar comparisons in different systems. developing this foundational and standardised understanding of ecological novelty across space could help scientists and managers identify priority areas for conservation and restoration efforts, in the face of ongoing and intensifying ecosystem change. hisatake ishida comparative hologenomics of reef-building corals highlights diversity, lifestyle, and genome evolution of endosymbiotic dinoflagellates a coral holobiont consists of the coral host, endosymbiotic dinoflagellates of the family symbiodiniaceae, and other microbial symbionts that together sustain the productivity and health of the holobiont. coral hologenome data, generated by sequencing all interacting components of a coral holobiont, are key for elucidating the molecular mechanisms that underpin holobiont resilience to changing marine environments. although these data are often dominated by host coral genomic sequences, they provide an avenue to recover genomic sequences from microbial symbionts in hospite. here, we discuss computational methods to assess compositional diversity and functional capacity of symbiodiniaceae in hospite using coral hologenome sequence data. we broadly categorised these as assembly-based and read-based methods, including alignment-aware and alignment-free methods. using datasets of genus acropora, stylophora, and seriatopora from the great barrier reef (gbr), we highlight the utility of hologenome data for assessing symbiodiniaceae diversity and function in coral holobionts. leveraging these datasets, we found that the compositional diversity of symbiodiniaceae communities is largely structured along latitudinal and cross-shelf environmental gradients of gbr. we also reconstructed draft metagenome assembled genomes of in hospite symbiodiniaceae taxa from the c1 radiation. our methodological framework and findings provide a foundation for future hologenome analyses of microbial eukaryotic symbionts, extracting value from previously underutilized sequence data and bypassing the need for culturing and amplification of selected marker genes. ilha byrne genomic evidence of cryptic species and habitat specialization in the brooding coral seriatopora hystrix along the great barrier reef genomic studies increasingly reveal that many coral taxa are comprised of morphologically indistinguishable yet genetically distinct species occurring across diverse habitats in sympatry. there is also evidence that these cryptic coral species may be specialised to distinct environmental niches, suggesting potential for differential adaptive responses to changing ocean conditions. however, investigations of cryptic coral diversity have predominantly focused on well-studied broadcast spawning genera such as acropora, with comparatively little attention given to brooding corals despite greater opportunities for local adaptation in the context of limited dispersal and gene flow.\r\n\r\nthis study aims to investigate the genomic basis of cryptic diversity and local adaptation in brooding corals across environmental gradients of the great barrier reef (gbr). to do this, we sampled corals within the species complex seriatopora hystrix along an expansive latitudinal gradient of the gbr. we employed low-coverage whole-genome sequencing to assess genome-wide variation and divergence within and among putative cryptic species. our analyses of over 100,000 single-nucleotide polymorphisms revealed at least three distinct genetic lineages, with two co-occurring in sympatry at several sampling locations. we further identified genetically distinct populations associated with specific depths, habitat types, and reef locations, suggesting fine-scale local adaptation.\r\n\r\nongoing analyses are focused on identifying candidate genes under environmental selection using genotype-environment association analyses and genome scans. we also aim to examine micro-morphological skeletal characteristics and symbiont community composition across the three distinct taxa to determine the functional basis of their divergence. as coral reefs face increasing threats from climate change, our results highlight the importance of recognizing evolutionarily distinct and differentially adapted coral lineages within nominal species. our findings have important implications for protected area design and restoration initiatives. conservation efforts should consider preserving and harnessing this cryptic diversity to maintain adaptive potential and resilience in coral reef ecosystems. javiera olivares-rojas a management framework leveraging thermal regimes and connectivity to promote evolutionary adaptation across coral reef seascapes coral heat tolerance has gradually increased over recent decades, but the rising frequency of marine heatwaves may well outpace future rates of adaptation. as the climate continues to warm, coral reef conservation and restoration must harness corals’ evolutionary potential. however, there is currently limited operational guidance on how to translate evolutionary principles into actionable, spatially explicit management strategies across reef seascapes. we present a framework that integrates patterns of thermal exposure with larval dispersal networks to classify reefs into functional units with distinct management priorities. our framework addresses two practical questions: (1) which management intervention–among protection, restoration, or assisted evolution via deployment or collection of heat-tolerant corals–is most appropriate for a given reef, and (2) where should each intervention be prioritised to maximise long-term adaptive capacity across reef seascapes? applying the framework to the great barrier reef as a case study, we identified complementary regional priorities: southern reefs emerge as priorities for protection and the deployment of heat-adapted corals, while northern reefs serve as valuable heat-tolerant sources and targets for restoration. we also tested the sensitivity of the classification criteria across three threshold scenarios and found that stricter criteria progressively identify smaller, more confident sets of priority reefs, demonstrating how threshold choices influence management flexibility. in the coming years, our framework can be updated to support adaptive management as new insights become available from the rapidly advancing field of coral evolutionary biology. this framework offers restoration practitioners and reef managers a practical, evidence-based tool for translating evolutionary principles into strategic, climate-informed restoration planning that supports both ecological resilience and long-term adaptive potential as climate pressures intensify. joanna smart a validated benthic habitat classification scheme for hyperspectral remote sensing: integrating ecological relevance and spectral separability. ecologically meaningful field monitoring classification schemes often include subtle distinctions that are not spectrally distinguishable using remote sensing. while remote sensing classifications sacrifice ecological detail due to sensor limitations. this disconnects results in separate schemes for field work and remote sensing, limiting integration between methods. to combat this, we present reefclass, a five-level hierarchical benthic habitat classification scheme that bridges this gap by co-designing ecological relevance with spectral separability. the hierarchy ranges from broad functional groups to detailed morphological and colour distinctions, with explicit compatibility mapping to established monitoring programs. to validate the scheme, we collected in-situ hyperspectral reflectance signatures (400-700 nm) for a set of endmember categories ecologically relevant across three australian reef systems. the signatures were deposited and analysed in a specially created open-access spectral repository called wavelength. linear discriminant analysis demonstrated complete separation of broad functional groups at functional levels, confirming ecologically relevant distinctions are spectrally achievable. random forest classification suggested that where high spectral resolution data is available, classification accuracy can exceed 80%, even at high thematic resolutions. hierarchical clustering revealed that pigmentation, rather than morphology or taxonomy, primarily drives spectral similarity, with coral colour dominating over functional ecology. our results suggest that reefclass provides a validated classification framework for hyperspectral mapping, allowing users to select appropriate classification levels based on data quality and monitoring objectives. the scheme enables integration of existing monitoring data as training datasets while acknowledging realistic limits of spectral discrimination. further work will validate these derived separability patterns against operational hyperspectral satellite imagery to assess performance under real-world atmospheric and water column conditions. julian gueho understanding benthic roughness: how does spatial scale affect the measurement of reef structural complexity? structural complexity underpins critical ecological functions on coral reefs and is central to multiple quantitative metrics used in reef assessment and monitoring. it is associated with high biodiversity, enhanced wave attenuation, and increased ecosystem resilience. concerningly, coral reefs worldwide are experiencing an unprecedented decline in structural complexity and are shifting from live coral to rubble-dominated states due to the increasing frequency of harmful disturbance events. the geo-ecological health of a coral reef, defined as its capacity to maintain structural integrity, is closely linked to benthic structural complexity and represents an important metric in reef monitoring. however, complexity is often measured within a narrow range of spatial scales and methodological approaches, despite its strong scale dependence, and frequently overlooks the contribution of dead and mobile components to seabed rugosity. in this study, we investigated how structural complexity varies across spatial scales and assessed the contribution of key benthic classes to overall seabed rugosity. structure-from-motion photogrammetry was used to generate sub-centimetre-resolution orthomosaics and digital elevation models for two contrasting reef environments at heron reef: one dominated by rubble and one dominated by complex branching coral. seabed structural complexity was quantified using the vector ruggedness measure across nine spatial scales, and benthic classes (including coral rubble as a distinct class) were classified using object-based image analysis. results revealed that roughness increased logarithmically with spatial scale. higher-magnitude roughness at coral-dominated locations occurred at finer scales, whereas the highest roughness values at rubble-dominated locations occurred at broader scales. although the greatest structural complexity was associated with coral-dominated areas, coral rubble contributed between 18% and 48% of total benthic roughness across all scales. these findings demonstrate that rubble can contribute substantially to reef structural complexity and highlight the importance of including non-living and mobile components in future assessments of reef structural change. kailash cook marine heatwaves disrupt the culling of crown-of-thorns starfish on the great barrier reef crown-of-thorns starfish (cots) predation poses an enduring threat to coral health on the great barrier reef (gbr), driving substantial investment in research and control efforts. however, how cots respond to heat stress in-situ remains uncertain, limiting our ability to optimise control efforts. we analysed 33 years of cots control records, including pre-culling surveys (manta tows) and cull data, with satellite-derived thermal stress metrics to investigate how heat stress influences cots detections and detectability patterns across the gbr. cots detections on pre-culling surveys declined significantly with cumulative heat stress, decreasing by 22% per °c-week increase in degree heating weeks (dhw) to a maximum absolute decrease of 95% at 12°c-weeks. cull data showed 9–14% fewer cots culled per dive per °c-week depending on size. these patterns underpin a seasonal response: cots culling efficiency peaks in winter and declines in summer, with deeper and longer summer troughs under higher annual heat stress. we incorporated these empirical relationships into an ecosystem model of the gbr (reefmod-gbr) to investigate their effects on coral cover benefits from the cots control program. simulations indicated that these heat stress effects on cots detectability reduced predicted coral cover benefits up to 2040. however, these reductions were mitigated when adopting strategies that when culling effort was redistributed away from heat-stressed reefs, highlighting opportunities to refine cots management in a warming climate. katrina mcguigan data mining and data archiving to support management of coral resilience climate-smart reef restoration depends on identifying coral genotypes and phenotypes with high resilience to warming, yet collecting the necessary survival and reproduction data is resource-intensive. in this talk, we propose that a substantial body of published data already exists that could be used more effectively to support restoration decisions, including donor colony selection, site prioritization, and planning for adaptive potential.\r\n\r\nwe review the current landscape of resilience-relevant coral data, highlight common limitations in experimental design and curation, and propose simple, low-cost changes that restoration projects can implement to rapidly build more informative datasets. through re-analysis of published studies, we will show how integrating these data may reveal new insights into coral thermal tolerance directly applicable to climate-smart restoration. we seek to make data management recommendations that offer practical, scalable tools to help restoration practitioners embed climate resilience into their current workflows. liam lachs choice of traits defines the scope for assisted evolution of corals leveraging heatwave gradients to support coral persistence and adaptation in a warming world marine heatwaves, exacerbated by climate change, are causing widespread coral mortality. novel host-associated assisted evolution interventions, like selective breeding, are now being considered to enhance coral heatwave tolerance and promote population persistence. yet, the evolutionary constraints associated with targeting different heat tolerance traits and the risks of unintended fitness costs remain unknown. here, we quantify key life history traits for acropora cf. digitifera  corals in a pedigree-tracked managed population4. we find weak-to-moderate positive genetic correlations among coral’s tolerance to a one-month 32.5°c heatwave and shorter acute exposures–1-2 weeks at 34.5°c and six days of 36°c daily pulses–suggesting a partially shared genetic architecture. however, photosymbiont efficiency loss under a rapid heat shock assay reaching 38.5°c was genetically uncorrelated with bleaching and mortality-based heatwave tolerance, indicating that such widely-used assays cannot reliably identify tolerant coral genotypes for breeding and conservation. encouragingly, we detected no genetically-based trade-offs between heat tolerance and other fitness traits–reproduction, growth, tissue biomass, and symbiont affinity–and a weak positive correlation with calcification. evolutionary simulations show that achieving the tolerance levels required to withstand future heatwaves is theoretically possible but requires extremely strong selection that introduces additional challenges and risks. alongside rapid emissions reductions, reef management and restoration interventions will need to carefully consider trait selection to fully harness the evolutionary potential of corals under climate change. anthropogenic climate warming is driving thermal evolution across the tree of life, and coral populations are already exhibiting signs of selection for heatwave tolerance. yet, the pace of ocean warming may soon exceed the pace of natural adaptation. whether conservation strategies can effectively harness the adaptive potential of corals remains uncertain. to address this, we extended an eco-evolutionary meta-population model of corymbose acropora at a remote west pacific coral reef system to incorporate theoretical non-thermal disturbance regimes–such as storms, crown-of-thorns outbreaks, or destructive fishing or land-use practices–and simplified conservation actions. we asked how natural gradients of heatwave exposure across reef seascapes could be leveraged to enhance system-wide coral cover and evolution of heat tolerance. we simulated two management approaches–local protection against non-thermal disturbances and coral restoration via outplanting–and evaluated whether targeting heat exposed “hotspot” reefs, thermal refugia, or random reefs yields better ecological outcomes. overall, any local reef management outperformed the counterfactual of no action, but network-wide benefits were modest. targeting hotspots consistently produced the strongest gains in coral heat tolerance evolution for both protection and restoration. however, strategies diverged when considering coral cover: for protection, a focus on thermal refugia increased cover more effectively, but for restoration, the better spatial strategy depended on the time horizon and future warming. under a higher warming scenario, prioritising refugia produced greater coral cover by the 2050s, whereas targeting hotspots generated larger gains by 2100, reflecting delayed benefits of accelerated heatwave tolerance evolution. our findings highlight that the optimal spatial management strategies to support coral persistence and adaptation are inherently context-dependent, shaped in part by local heatwave exposure gradients and the severity of future warming. mandy cheung ocean warming fragments coral connectivity on the great barrier reef ocean warming disrupts coral larval connectivity through two major mechanisms, including altered larval development in response to warming and reduced reproductive output from a shrinking coral population. the extent to which these combined impacts can subsequently alter dispersal patterns across the vast coral reef ecosystems has not been extensively studied. using a 1 km coral larval dispersal model, climate model projected sea temperatures during spawning months, and a spatially-explicit model of coral population dynamics, we examine how climate change disrupts the connectivity of the great barrier reef (gbr) from 2025 to 2100 under four climate scenarios. under the highest emission scenarios of ssp5-8.5, the combined impacts reduce the number and strength of source-sink connections by 49.7% and 99.6%, respectively, by the end of the century. the mean number of reef clusters increases by 6%, while the mean size of clusters decreases by 46%, suggesting potential habitat fragmentation. conversely, under the lower emission scenario of ssp2-4.5, the number and strength of connections are predicted to be reduced by 12.4% and 74.4%, respectively, and the clustering of reefs remains consistent by 2100. the weakening of larval connectivity and the increasingly isolated reef patches will potentially reduce the exchange of genetic materials between coral populations and the potential for rescue effects of larvae after local extirpation of corals from disturbances. we have also identified key source reefs, mainly distributed in the northern and southern regions, that have a high potential to replenish many other reefs consistently in over half of the hydrodynamic scenarios, given that larval production remains stable. conservation actions should be prioritised in these reefs that maintain connectivity to increase the post-disturbance recovery potential of the gbr. maria kottermair shoreline changes in 2d versus 3d: case study from ulithi atoll, micronesia reef islands are small, low-lying landforms composed of loose reef-derived sediments, making them highly dynamic and susceptible to climate-driven coastal hazards. previous research has largely concentrated on planimetric (2d) shoreline changes to assess island persistence, leaving an important gap in understanding how these changes translate into three dimensions (3d). this study addresses that gap by mapping and monitoring reef island shorelines in both horizontal and vertical dimensions and examining whether 3d changes correspond with 2d trends. field surveys were conducted on ulithi atoll (micronesia) using structure-from-motion (sfm) photogrammetry and mobile laser scanning. shoreline indicators such as vegetation line, beach berm, and beach volume were analyzed to compare 2d and 3d changes. findings reveal that 3d changes do not consistently mirror 2d patterns and vary across islands and indicators, indicating that long-term planform studies reporting stability or accretion may need to be interpreted with caution. this research demonstrates that 3d shoreline dynamics can be effectively quantified using drone-based sfm and laser scanning, though each technique involves trade-offs in acquisition time, cost, resolution, and coverage. the results refine conceptual and methodological approaches for monitoring reef island evolution and underscore the importance of selecting appropriate shoreline proxies. a better understanding of 3d changes improves predictive models of island futures and informs climate adaptation strategies, critical for atoll nations facing severe climate uncertainty and limited relocation options. nicole leonard utilising u-th dating to assess past reef growth, future reef potential and acute mortality events in the face of challenges to coral reefs it is important to understand responses to climatic and environmental changes at multiple spatial and temporal scales. yet, there is currently a disconnect between understanding past reef growth, modern disturbance regimes, and the potential of future reef growth. to bridge the gap between biological and geological timescales we here present the results of ~500 u-th dated corals obtained from reef matrix cores, death assemblages and fossil microatolls from eleven continental island fringing reefs in the keppel islands, southern great barrier reef (gbr). data from reef flat cores show that reefs initiated prior to 7500 years before present (yr.bp-1950), although not contemporaneously among sites. reef accretion rates following initiation were comparable to reefs elsewhere on the gbr, but rapidly outpaced average rates reported for central and northern inshore gbr sites in the subsequent 1500 years when sea levels were higher, and sea surface temperatures (sst’s) were ~1°c warmer. reef slope cores show limited net accretion from ~500 yrbp to present at two reef sites suggesting these reefs have reached their geomorphological limits. u-th dates from coral death assemblages were highly variable until a multi-site peak centered around the 2006 bleaching event, suggesting unprecedented modern regional scale mortality. death assemblage data was also used to spatially interpolate past coral mortality and compare this data to in situ observations of mortality following known bleaching events. \r\ndata obtained from the keppel islands provides evidence for optimal growth phases, site specific geomorphological limitations and underestimation of acute mortality events when compared to observational reports. this information can be used to prioritise active reef restoration efforts and guide regional management strategies and expectations. ove hoegh-guldberg coral reefs at the precipice: accelerating science and policy under rapid global change modern scleractinian corals have engineered complex reef frameworks for 240 million years, at times sheltering a quarter of all marine species.  anthropogenic climate change, however, has breached critical thermal and chemical thresholds, destabilising the fragile symbioses between coral hosts and endosymbiotic dinoflagellates. as global sea surface temperatures have reached 1.5°c above pre-industrial levels, marine heatwaves, ocean acidification, intensifying storms, and declining calcification rates have increasingly jeopardised these vital ecosystems.  current interventions, including assisted evolution, large-scale restoration, and dynamic management, falter when scaled beyond localised trials. furthermore, earth system modelling warns that passing critical emission boundaries risks triggering large-scale tipping points, such as the collapse of the atlantic meridional overturning circulation (amoc). such a collapse would radically alter poleward heat transport and exacerbate destructive thermal extremes across coasts and oceans.  forty years of limited conservation success demand an urgent, two-pronged strategy: (1) accelerate decarbonization and rapidly transition to a 100 % global carbon-free renewable infrastructure by 2030, and (2) protect areas that have the best chances of success in climate change, while preserving and protecting the genetic reservoirs necessary to reseed ecosystems once the climate has stabilised. failure to mitigate risks of ecological collapse will expose at least 500 million people to acute food insecurity, severe coastal hazards, and lost livelihoods. while dismantling reliance on fossil fuels poses formidable socioeconomic hurdles, international climate governance must accelerate efforts to rebuild the atmosphere by rapidly transitioning to renewables and transforming land-use. global frameworks must build and enforce science-based policies to address the imminent threat to the biosphere. peter mumby the impact of allee effects on coral reef futures coral populations are being progressively thinned by climate change, which elevates the \r\nrisk of reproductive failure from allee effects during fertilization. studies have shown that fertilization success improves during more intense and synchronized spawning, but the local dependence of fertilization on coral density remains unknown in wild populations. in a series of experimental and observational studies in australia and palau, incorporating three species of acropora, we find strong evidence of spatial allee effects. in a. hyacinthus, fertilization averaged 30% when colonies were in close proximity (<0.5 m), but this declined rapidly to less than 10% at a separation of 10 m and virtually zero by 15 to 20 m. while colony spacing is consistently important in driving fertilization outcomes, other factors, including depth and current velocity, exert important impacts on fertilization success. paternity assignments verify that most coral fertilization events occur between colonies found within 3 m of one another. to explore the long-term consequences of allee effects we incorporated our results into a complex and field-validated simulation model (reefmod) and projected coral futures under the current emissions trajectory. we find that allee effects hasten the onset of local (within-reef) population extinction by a decade. early extinction is less likely in reefs with greater larval connectivity. in principle, reactive restoration can mitigate allee effects and we discuss the scope of such actions to help maintain coral population viability. rinaldi gotama simulating climate-induced disturbances for the assessment of mpa effectiveness spatial models are powerful tools to identify optimal areas for marine protected areas (mpa) that balance ecological and fisheries targets. in indo-pacific coral reefs, mpas are established to mitigate the over-exploitation of commercially targeted reef fishes, yet their effectiveness is threatened by climate-induced disturbances that are becoming more frequent and severe. for example, coral bleaching and tropical cyclones reduce live coral cover, degrade structural complexity, and alter food availability for fish populations. these changes can modify fish population dynamics by lowering habitat carrying capacity, restricting adult movement, and reducing juvenile recruitment success. this study used a spatially explicit, age-structured, discreet-time fisheries model to simulate climate-induced disturbances and evaluated their impacts across 1000 hypothetical reef patches. we tested how factors such as the type (biological vs physical), spatial scale (localised vs widespread), and temporal scale (immediate vs gradual) of disturbance can influence fish populations at their juvenile and adult stages. \r\n\r\nwe found that all three factors significantly altered the prediction of fish biomass and catches after 100-year simulations, and models that ignore bottom-up effects of habitat quality degradation may risk overestimating long-term mpa benefits. in our model, biological disturbances such as coral bleaching reduces live coral cover but temporarily maintains structural complexity. this setting allows for patchy turf algal growth that can induce adult herbivore aggregation but still provide shelter for all juvenile fish. in contrast, cyclones cause immediate structural loss and generate rubble fields on their pathway. this physical damage negates potential short-term benefits seen after bleaching and can produce more pronounced declines in fish biomass. all in all, incorporating habitat quality dynamics into spatial models can improve predictions of how climate disturbances affect coral reef fish populations and improve mpa site selection for effective management. sharad bayyana climate-smart spatial prioritisation of reef habitats in the indian ocean in the anthropocene, a major threat to biodiversity is the ongoing rapid changes in climatic conditions. the indian ocean is already experiencing the fastest rate of ocean warming of any ocean, along with oxygen depletion and ocean acidification, severely impacting the biodiversity. as species are expected to move and track their optimal climate niche with changing climatic conditions, this raises an important question about the viability of current conservation plans and marine protected areas (mpas) designed to protect coral reef habitats in the region.  playing an important role in systematic conservation planning, spatial prioritization is an optimization tool to provide cost-effective solutions by incorporating ecological and socio-economic information.  by incorporating climate change projections in spatial prioritization, it is possible to optimize conservation plans to be resilient to future climate change. this approach is also proven beneficial in regions lacking robust ecological data for regional conservation and management applications. in this study, we showcase multiple climate metrics using data from the coupled model intercomparison project phase 6 (cmip6) and examine how environmental complexity can improve projections of climate hazards. we found spatial variation in the climate hazard across mpas and highlighted the most at risk mpas in the region. we applied these climate metrics to prioritization frameworks to identify areas across the indian ocean that can be recommended for long-term management. this study highlights the spatial variability in climate hazard across reef habitats and contemporary mpas, emphasizing the importance of region-specific climate action plans, and presents an approach to investigate climate-smart mpas in the indian ocean. shu kiu leung adaptive management of crown-of-thorns starfish during bleaching events on the great barrier reef crown-of-thorns starfish (cots; acanthaster spp.), a voracious corallivore, are a major driver of coral loss on the great barrier reef. despite being naturally present at low densities, cots undergo episodic irruptions (outbreaks) that cause widespread coral mortality. these impacts are compounded by disturbances driven by climate change, such as marine heatwaves and cyclones, undermining reef resilience. the reef authority’s cots control program (ccp) uses direct culling with vinegar or bile-salt injections to maintain cots densities below ecological thresholds that allow reef recovery. given the gbr’s vast spatial extent, ccp applies ecological modelling to prioritise reefs annually by outbreak risk, as well as ecological and economic value, ensuring control efforts are directed where they will be most effective. this targeted approach has enabled the program to successfully suppress cots outbreaks and prevent their spread to other vulnerable reefs. however, climate change threatens ccp’s long-term effectiveness as culling efficiency declines drastically during bleaching events. cots feeding scars become less distinguishable against bleached corals, and heat stress may alter starfish behaviour, making them harder to locate and cull. adaptive strategies during bleaching, such as redirecting culling efforts to reefs experiencing lower thermal stress or temporarily switching to monitoring, could improve culling efficiency and optimise resource allocation. we use reefmod-gbr, a spatially explicit ecological model that integrates coral and cots demography and disturbance regimes (bleaching, cyclones), to forecast outcomes across 3,806 reefs in the gbr under different management strategies. reefmod-gbr simulations quantify the impacts of adaptive management strategies on coral cover, species diversity, cots density, and outbreak frequency, guiding decisions that maximise cots control benefits. these results directly inform ccp management to enhance reef resilience and offer a transferable framework for cots control across the indo-pacific, which will become increasingly important as climate change drives more frequent and severe bleaching events. sun kim a portfolio approach to climate hazard modelling on coral reefs climate-driven environmental degradation poses a critical threat to coral reef ecosystems. while some individuals may adapt to changing environmental conditions, large portions of existing communities are likely to move to locate favourable conditions or perish under climate change. these responses inevitably lead to changes in community composition and community-level environmental tolerance limits over time. despite the dynamic nature of ecological communities, ecosystem modelling studies incorporating climate hazard metrics commonly apply a fixed baseline to the metrics over time. in this study, we compare climate hazard metrics conventionally used in coral ecosystem modelling with emerging concepts that can incorporate the temporal dynamics of coral reef communities. we use a high-resolution atmosphere-ocean coupled climate model to dynamically downscale an ensemble of cmip6 sea surface temperatures in australian waters and project characteristics of extreme temperature events at different global warming levels. conventional hazard metrics project significantly greater intensity and duration of extreme temperature events than dynamic metrics. difference between the metrics is spatially variable, with the central and southern gbr and high-latitude reef locations along the east coast of australia exhibiting greater discrepancies between the metrics than other australian reef locations. an inferential threshold (e.g., a hazard category) amplifies the difference between the metrics. we highlight the complementarity of conventional and dynamic thresholds and showcase a portfolio approach to climate hazard modelling that can benefit multiple stakeholder groups. tania kenyon the growing legacy challenge of coral rubble: tools for triage, detection and stabilisation the severity and frequency of acute rubble-generating disturbances is increasing on reefs globally. through a body of work spanning the past nine years across the maldives, indonesia and australia, our understanding of rubble bed dynamics and recovery processes has substantially advanced. we now have a clearer understanding of the flow threshold velocities that generate rubble, move rubble, and break apart bound rubble. we also better grasp the broad variance in binding strength and binding rates among the organisms that naturally stabilise loose rubble. most recently, we determined that the threshold velocity required to break apart bound rubble at most experimental sites increased from ~1 m/s after 4 months of stability and binding succession, to ~3 m/s after 18 months. we then scaled up these findings across the great barrier reef, combining them with time series hydrodynamic data to estimate rubble mobilisation risks and rubble bed recovery potential across the region. this modelling provides a practical tool for triage, helping to identify coral reefs that have a low likelihood of natural stabilisation and recovery. for these ‘at-risk’ reefs, rubble stabilisation methods can be very effective. however, our investigations revealed that many methods are still considered small-scale, labour-intensive and expensive, although innovative techniques are emerging. rubble remains a pervasive and key management challenge worldwide and will continue to shape reef recovery outcomes into the future. this talk will consolidate what we have learned to date and outline current research directions related to: improving modelled recovery potential predictions; formalising damage assessment protocols; advancing approaches for monitoring temporal trends in rubble generation and persistence; improving rubble-detection techniques; and enhancing the effectiveness of stabilisation methods. yves-marie bozec eco-evolutionary dynamics of coral reefs under alternative warming futures and innovative interventions global warming is compromising the function and adaptive potential of coral populations worldwide. the ability of corals to withstand rising sea temperatures and associated mass bleaching will depend on their adaptive capacity, yet how natural selection can enhance heat tolerance amidst frequent marine heatwaves remains uncertain. we used a field-validated simulation model of coral populations, incorporating mechanisms of selection and heritability of thermal tolerance, to explore coral adaptation on australia’s great barrier reef under multiple warming scenarios. our projections show rapid coral decline by mid-century under all emission scenarios, with further loss under the current trajectory of global warming. while keeping global warming below 2°c allows thermal adaptation to keep pace in the long term, management interventions may be required to promote recovery and persistence locally. we thus explored innovative interventions to enhance thermal adaptation on heavily degraded reefs by simulating coral seeding scenarios over decadal timescales. these included deploying aquaculture-produced coral settlers with enhanced heat tolerance but low diversity, and seeding wild-captured settlers from larval slicks, which are more diverse and adapted to their local thermal environments. we found limited benefits of coral seeding for thermal adaptation, with impacts mostly confined to the seeding locations and minimal spillover through larval connectivity. while culture-reared, thermally-enhanced corals may support coral persistence on severely degraded reefs, wild-captured larvae better preserve local diversity, particularly on reefs that have the capacity to adapt to their changing thermal environment. our simulations show that management opportunities exist to promote adaptation in a range of thermal environments, but they also highlight that curbing global warming is essential for enabling thermal adaptation across larger spatial scales. zoe meziere genomic repeatability and predictability of local (mal)adaptation in a reef-building coral although local adaptation is widely recognised as a central process shaping genetic diversity, its genetic basis and ecological implications remain poorly understood. here, we integrate whole-genome sequencing, genotype–environment associations, and predictive modelling to investigate climate adaptation in stylophora pistillata corals sampled across the great barrier reef. we characterise the genomic architecture of thermal adaptation across populations and show that populations rely on different combinations of putatively adaptive genomic regions. we find that genotype–environment relationships inferred from geographically broad sampling can reliably predict local adaptation patterns across space and forward in time. importantly, we provide the most spatially explicit quantification of genomic vulnerability under future warming scenarios for a coral species. together, our results offer novel insights into the genomic basis of coral adaptation and highlight the value of integrating evolutionary principles in coral reef ecological forecasting.",
-      "connection_count": 29
+      "search_text": "university of queensland a/prof cheong xin (cx) chan arne adam chris roelfsema daniel harris devin rowell dr chris lawson dr taison chang dylan cowley emer cunningham hisatake ishida ilha byrne javiera olivares-rojas joanna smart julian gueho kailash cook katrina mcguigan liam lachs mandy cheung maria kottermair nicole leonard ove hoegh-guldberg peter mumby rinaldi gotama rio button sharad bayyana suki leung sun kim tania kenyon yves-marie bozec zoe meziere cheong xin chan genomics-powered insights into diversity, ecology and evolution of coral algal symbionts symbiodiniaceae are a specialised family of dinoflagellates best known for their symbiotic partnerships with corals and many other reef organisms; these relationships are critical for sustaining coral reef health. genome data from symbiodiniaceae are essential for understanding the molecular and evolutionary mechanisms that underpin their symbioses across diverse hosts. genome resources for symbiodiniaceae have expanded in recent years, spanning at least 22 taxa to date. these genomes reveal remarkable divergence, including phylogenetic diversity obscured by near-identical morphologies, and heterogeneous evolutionary patterns shaped by distinct selective pressures across different genomic regions. we recently sequenced multiple isolates of the naturally thermotolerant symbiont durusdinium trenchii (~2 gbp) and the free-living lineage effrenium voratum (~1.2 gbp). comparative analyses incorporating all available symbiodiniaceae genomes uncovered evidence of whole-genome duplication in d. trenchii, along with condition-specific expression of duplicated genes. we hypothesise that increased gene dosage, together with its facultative lifestyle, provides functional redundancy and flexibility that enhanced the efficiency of d. trenchii as a coral symbiont. our analysis of the e. voratum genomes further revealed ancient genome reduction predating the diversification of symbiodiniaceae, and how gene duplication and adaptation to free-living versus symbiotic lifestyles intersect to shape genome evolution of symbiodiniaceae. we also identified key molecular regulatory mechanisms of gene expression in dinoflagellates, including differential rna editing, differential exon usage, and prevalence of long non-coding rnas. in combination, these results demonstrate how genomic approaches are transforming our understanding of symbiodiniaceae diversification and the evolutionary innovations that enable these dinoflagellates to support coral reef health. these data provide foundational resources that now enable emerging hologenomics approaches to study coral-algal symbioses in hospite, advancing our capacity to investigate the in situ diversity and dynamics of “unculturable” coral algal symbionts. arne adam the role of disturbance history in shaping coral thermal tolerance and restoration strategy as conservation measures are generally insufficient in mitigating coral reef degradation, restoration strategies are widely applied globally to speed up reef recovery. nevertheless, many restoration projects often fall short when the reefs restoration potential is not properly estimated. recent studies highlight how the context of coral outplanting interventions impact restoration benefits such as the role of disturbances both before and after the restoration. what is unclear is how much past bleaching influences thermal tolerance through natural adaptation, thereby mediating the impact of future bleaching.\r\nhere, we used an ecological model, reefmod, to investigate restoration benefits by simulating coral outplanting on bleaching refugia and non-refugia (hotspots) under future climate bleaching stress. in this intervention model, reefs represent bleaching refugia and hotspots, identified across 3806 reefs at the great barrier reef, each one exhibiting a distribution of corals belonging to six species with unique thermal tolerance profile based on approximately 22 years of disturbance history (2008-2030). higher restoration benefits (percentage coral cover gained compared to a non-intervention scenario) were predicted ~1-3 years earlier at reefs where the coral community has experienced frequent and extensive bleaching events, with benefits ranging between 0-13% in bleaching hotspots and only 0-8% in bleaching refugia. under intense warming, higher benefits can be achieved at bleaching hotspots compared to refugia. these results show that restoring reefs based on inherent heat tolerance signatures could promote long-term restoration benefits. but, restoring bleaching hotspots might only be effective if the adaptive potential of outplanted corals matches or supersedes those of the local population which is yet to be seen.  our findings help to design efficient restoration strategies by accounting for disturbance history as contributing factor to success. chris roelfsema 20 years of annual monitoring of coral reef benthos using innovative approaches, heron reef, australia coral reefs are dynamic environments where temporal changes occur within and across reefs as a result of natural drivers and impacts such as bleaching, cyclones and diseases. due to mounting climatic pressures, there is an urgent need to better understand reef dynamics at extensive spatial and temporal scales to aid reef management. recent developments in low cost cameras and gps, machine learning and earth observation have rapidly increased our ability to monitor reefs at various spatial and temporal scales. \r\n\r\nhere we present some of the innovations that let to the analyses of over 20 years of annual coral reef benthic monitoring combining, citizen science, photo quadrates, satellite imagery and machine learning applied at heron reef (28 km2), southern great barrier reef, australia. \r\n\r\nannual surveys included: coralwatch colour health chart surveys, +4000 geolocated photo quadrats covering +30 km of transects, and coincident high resolution multi spectral satellite imagery. the photos were analysed through machine learning using reefcloud/coralnet, and were integrated with high spatial resolution multi spectral satellite imagery, water depth, and waves using object based analysis and random forest classifier to produce high resolution habitat maps. these data sets provided benthic composition at individual photo quadrat, site, geomorphic zone and reef scales over time. analysis gave us further insights into: benthic cover change, carbonate budgets, bleaching-cyclone-disease impacts, and reef resilience. \r\n\r\nour findings highlight recent innovations that increase our ability to monitor reefs at various spatial scales, while also making research methods more accessible, repeatable, and robust. the developed approaches formed the basis for various mapping initiatives locally to globally scales. we also show that coral benthic communities vary within and across reefs over time and space, and site selection is crucial for understanding reef dynamics. future research directions will focus on real time analysis, autonomous monitoring and integration with hyperspectral imagery. daniel harris rubble storage on reef flats may provide a multi-decadal buffer to long-term reef island erosion reef islands are considered some of the most at risk regions on earth due to the twin threats of sea level rise and coral reef degradation under climate change. understanding both past accumulation and future change of reef islands is dependent on the supply of calcium carbonate material – sediment and rubble – from the surrounding coral reef system. the transport rates and temporary storage of carbonate material on coral reef flats are critical knowledge gaps in forecasting long-term sediment supply to reef islands. here, we use wave and sediment transport models to determine the transport rate of coral rubble, or rubble flux, across a reef flat to a coral rubble reef island. we also perform volumetric analysis of rubble deposits on the reef flat to determine the capacity of the reef flat to temporarily store carbonate material. we find that the rates of rubble flux were similar to estimates of long-term sediment input to coral reef islands globally. however, these rates suggest that it would take over ten years to transport the rubble deposits currently on the reef flat to the island under present wave and sea level conditions. thus, the reef flats in this study could be classed as transport-limited settings which can provide a decadal scale buffer against future shoreline erosion by storing carbonate material. these results suggest that identifying transport limited reef flats that are proximal to reef islands may aid in rapid assessments of future island risk. devin rowell overview of current interventions, gaps, and opportunities in water quality management land-based pollution remains one of the most significant pressures on coral reefs, yet the global understanding of how water-quality interventions perform across different socio-ecological contexts is still incomplete. building on the emerging cordap roadmap for coral reef water-quality interventions and insights from an international workshop involving scientists, practitioners, and policymakers, we synthesise the current landscape of agricultural, sanitation, and coastal nature-based solutions designed to reduce nutrient, sediment, and pathogen inputs to coastal waters.\r\nour review highlights that many interventions–such as riparian buffers, precision nutrient management, decentralized wastewater treatment, constructed wetlands, and restored mangrove and seagrass systems–demonstrate strong potential to improve water quality. however, both the roadmap analysis and workshop discussions revealed persistent gaps, including limited long-term monitoring linking pollution reductions to reef recovery, underrepresentation of socio-economic and governance constraints, and insufficient community engagement during design and implementation.\r\nin response, we are developing a suite of water-quality toolkits that translate the roadmap findings into practical guidance for managers. these toolkits will illustrate how to identify pollution sources, match them with appropriate intervention pathways, and evaluate feasibility across ecological, social, and governance dimensions. by showcasing real-world examples, decision pathways, and enabling conditions, the toolkits aim to support more informed, context-specific, and integrated planning of water-quality solutions for coral reefs.\r\nthese insights provide a foundation for coordinated global action through mechanisms such as the un ocean decade programme nutrient pollution – global action network (np-gan). by consolidating evidence and practitioner experience, this work clarifies where interventions are most effective, where critical gaps persist, and where the greatest opportunities lie to advance water-quality management that improves coral reef resilience. christopher l. lawson choosing sampling sites to maximise impact of reconnaissance on decision making reef interventions require strategic decisions about resource allocation, as management efforts typically reach only a small fraction of possible reefs. determining where to intervene requires data on current reef state across vast areas, though not necessarily high-resolution taxonomic detail. recent technological advances have transformed who can contribute such information via improved underwater photography, remote internet connectivity, and artificial intelligence.\r\n\r\nthe great reef census provides the infrastructure for citizen scientists to easily collect standardised survey imagery, capitalising on public interest. images undergo dual analysis: semantic segmentation by deep learning models and verification by online citizen scientists. this hybrid approach achieves over 95% accuracy for key coral morphologies when compared to expert assessments. the most recent annual survey programme documented approximately 380 reefs across the great barrier reef within four months. the platform now operates globally, scaling up into regions including hawaii, red sea, and coral triangle. the programme is operated through a collaborative network spanning universities, not-for-profits, traditional owners, government agencies, and technology companies.\r\n\r\nto harness this infrastructure most effectively, a recent critical innovation optimises where surveys should be conducted, rather than relying on random volunteer deployment. priority mapping algorithms identify reefs where resolving coral cover uncertainty most influences management decisions. this approach accounts for larval connectivity networks, disturbance history, and uncertainty propagation through reef networks. several hundred strategically selected surveys can effectively inform intervention allocation across thousands of potential sites.\r\n\r\napplications include optimising pest control programmes that can reach less than 5% of reefs, targeting restoration efforts toward key larval source reefs, and prioritising fishing compliance enforcement. by combining accessible technology with decision-focused survey design, this approach demonstrates how broadscale citizen science can meaningfully enhance cost-effectiveness and ecological impact of targeted reef interventions. taison ka tai chang population density patterns and allee effects in palauan coral reefs low coral colony density in reef habitats can reduce population fitness, known as the allee effect. this occurs through diminished reproductive success owing to declines in sperm concentration and thus fertilisation success with increasing distance among neighbouring colonies. for less abundant coral species, overcoming the challenge of allee effects is critical for their persistence. here, we create orthomosaics using large-area reef photogrammetry to examine coral density, spatial distribution, nearest intercolonial distances, and clustering patterns in a pristine reef, uchelbeluu reef, in palau. we examine coral colony density patterns using six 2000 m² plots in three wave-exposed and three wave-sheltered sites. we first determine the proportion of populations that is reproductively isolated with large intercolonial distances. our findings highlight that many species on individual reefs may occur below their critical fertilisation densities. we then estimate the total reproductive output of these reefs by modelling fertilisation success for two coral species, acropora hyacinthus and acropora tenuis. these results can be used to inform restoration strategies for degraded reefs, guiding the spatial configuration of outplanted corals required to establish reproductively viable coral clusters. dylan cowley coral reef benthic configuration relationships to inform pixel cover thresholds in satellite-based monitoring coral reefs are structurally diverse, house significant biodiversity, and provide essential ecosystem services to coastal communities, with each function tightly linked to the spatial distribution of reef benthic communities. understanding the spatial variability of reef habitats and the co-occurrence of key, broad scale benthic features (e.g., hard corals, macroalgae, sand) is essential for the accurate delineation of benthic features across broad spatial scales derived from earth observation image pixels. here, we used >100,000 benthic photoquadrats collected over 20+ years, which provide high spatial resolution (<1 m²) in situ benthic cover data from multiple reef environments (e.g., oceanic atolls, fringing reefs). benthic cover data was utilised to identify distinct assemblages of co-occurring benthic features at varying spatial scales based on existing and planned satellite-based sensors (pixel sizes of 1-300 m). we derived probabilities of co-occurrence for groups of benthic features at different sites, to identify variations in benthic configuration between locations for benthic cover types relevant to monitoring with spaceborne sensors over regional scales and larger (10’s 100’s of km²). co-occurrence relationships were defined using simple presence/absence metrics as well as proportional cover, derived from multiple decades of benthic photoquadrats classified using an expertly trained machine learning model (reefcloud). we identified key spatial thresholds (e.g., pixel sizes) at which co-occurrence relationships vary significantly, for the context of satellite-based coral reef monitoring. these probabilities of co-occurrence help quantify the spatial heterogeneity across a reef system while providing guidelines, rules, and thresholds for habitat mapping classification tools. we highlight which ecologically relevant features should be considered for understanding what an earth observation based pixel consists of, supporting not only our understanding of reef composition but also what earth observation imagery can identify. emer cunningham detecting ecological novelty in modern reef coral communities earth’s ecological assemblages are being driven rapidly towards unprecedented, novel states. under global anthropogenic change, the detection, assessment, and monitoring of novel states require innovative and robust tools that can be applied across scales. these detection tools could have significant utility for ecologists and ecosystem managers, but we currently lack both a standardised methodology for detecting novelty and a guide for interpreting inherent gradients in novelty. here, we use coral community data to develop and test a toolset for quantifying ecological novelty across space. we expand the pandolfi et al. (2020) statistical framework, which operates on time series data, to assess anomalous coral compositions using photogrammetry survey data from heron reef (bailai, gurang, gooreng gooreng, and taribelang bunda sea country). we explicitly address how various spatial and ecological features (e.g., quadrat size, sample size, type of community comparison) affect our understanding of what constitutes a novel coral community in its broader context. once established, these methods can incorporate survey data from multiple spatial, temporal, and biotic scales to facilitate similar comparisons in different systems. developing this foundational and standardised understanding of ecological novelty across space could help scientists and managers identify priority areas for conservation and restoration efforts, in the face of ongoing and intensifying ecosystem change. hisatake ishida comparative hologenomics of reef-building corals highlights diversity, lifestyle, and genome evolution of endosymbiotic dinoflagellates a coral holobiont consists of the coral host, endosymbiotic dinoflagellates of the family symbiodiniaceae, and other microbial symbionts that together sustain the productivity and health of the holobiont. coral hologenome data, generated by sequencing all interacting components of a coral holobiont, are key for elucidating the molecular mechanisms that underpin holobiont resilience to changing marine environments. although these data are often dominated by host coral genomic sequences, they provide an avenue to recover genomic sequences from microbial symbionts in hospite. here, we discuss computational methods to assess compositional diversity and functional capacity of symbiodiniaceae in hospite using coral hologenome sequence data. we broadly categorised these as assembly-based and read-based methods, including alignment-aware and alignment-free methods. using datasets of genus acropora, stylophora, and seriatopora from the great barrier reef (gbr), we highlight the utility of hologenome data for assessing symbiodiniaceae diversity and function in coral holobionts. leveraging these datasets, we found that the compositional diversity of symbiodiniaceae communities is largely structured along latitudinal and cross-shelf environmental gradients of gbr. we also reconstructed draft metagenome assembled genomes of in hospite symbiodiniaceae taxa from the c1 radiation. our methodological framework and findings provide a foundation for future hologenome analyses of microbial eukaryotic symbionts, extracting value from previously underutilized sequence data and bypassing the need for culturing and amplification of selected marker genes. ilha byrne genomic evidence of cryptic species and habitat specialization in the brooding coral seriatopora hystrix along the great barrier reef genomic studies increasingly reveal that many coral taxa are comprised of morphologically indistinguishable yet genetically distinct species occurring across diverse habitats in sympatry. there is also evidence that these cryptic coral species may be specialised to distinct environmental niches, suggesting potential for differential adaptive responses to changing ocean conditions. however, investigations of cryptic coral diversity have predominantly focused on well-studied broadcast spawning genera such as acropora, with comparatively little attention given to brooding corals despite greater opportunities for local adaptation in the context of limited dispersal and gene flow.\r\n\r\nthis study aims to investigate the genomic basis of cryptic diversity and local adaptation in brooding corals across environmental gradients of the great barrier reef (gbr). to do this, we sampled corals within the species complex seriatopora hystrix along an expansive latitudinal gradient of the gbr. we employed low-coverage whole-genome sequencing to assess genome-wide variation and divergence within and among putative cryptic species. our analyses of over 100,000 single-nucleotide polymorphisms revealed at least three distinct genetic lineages, with two co-occurring in sympatry at several sampling locations. we further identified genetically distinct populations associated with specific depths, habitat types, and reef locations, suggesting fine-scale local adaptation.\r\n\r\nongoing analyses are focused on identifying candidate genes under environmental selection using genotype-environment association analyses and genome scans. we also aim to examine micro-morphological skeletal characteristics and symbiont community composition across the three distinct taxa to determine the functional basis of their divergence. as coral reefs face increasing threats from climate change, our results highlight the importance of recognizing evolutionarily distinct and differentially adapted coral lineages within nominal species. our findings have important implications for protected area design and restoration initiatives. conservation efforts should consider preserving and harnessing this cryptic diversity to maintain adaptive potential and resilience in coral reef ecosystems. javiera olivares-rojas a management framework leveraging thermal regimes and connectivity to promote evolutionary adaptation across coral reef seascapes coral heat tolerance has gradually increased over recent decades, but the rising frequency of marine heatwaves may well outpace future rates of adaptation. as the climate continues to warm, coral reef conservation and restoration must harness corals’ evolutionary potential. however, there is currently limited operational guidance on how to translate evolutionary principles into actionable, spatially explicit management strategies across reef seascapes. we present a framework that integrates patterns of thermal exposure with larval dispersal networks to classify reefs into functional units with distinct management priorities. our framework addresses two practical questions: (1) which management intervention–among protection, restoration, or assisted evolution via deployment or collection of heat-tolerant corals–is most appropriate for a given reef, and (2) where should each intervention be prioritised to maximise long-term adaptive capacity across reef seascapes? applying the framework to the great barrier reef as a case study, we identified complementary regional priorities: southern reefs emerge as priorities for protection and the deployment of heat-adapted corals, while northern reefs serve as valuable heat-tolerant sources and targets for restoration. we also tested the sensitivity of the classification criteria across three threshold scenarios and found that stricter criteria progressively identify smaller, more confident sets of priority reefs, demonstrating how threshold choices influence management flexibility. in the coming years, our framework can be updated to support adaptive management as new insights become available from the rapidly advancing field of coral evolutionary biology. this framework offers restoration practitioners and reef managers a practical, evidence-based tool for translating evolutionary principles into strategic, climate-informed restoration planning that supports both ecological resilience and long-term adaptive potential as climate pressures intensify. joanna smart a validated benthic habitat classification scheme for hyperspectral remote sensing: integrating ecological relevance and spectral separability. ecologically meaningful field monitoring classification schemes often include subtle distinctions that are not spectrally distinguishable using remote sensing. while remote sensing classifications sacrifice ecological detail due to sensor limitations. this disconnects results in separate schemes for field work and remote sensing, limiting integration between methods. to combat this, we present reefclass, a five-level hierarchical benthic habitat classification scheme that bridges this gap by co-designing ecological relevance with spectral separability. the hierarchy ranges from broad functional groups to detailed morphological and colour distinctions, with explicit compatibility mapping to established monitoring programs. to validate the scheme, we collected in-situ hyperspectral reflectance signatures (400-700 nm) for a set of endmember categories ecologically relevant across three australian reef systems. the signatures were deposited and analysed in a specially created open-access spectral repository called wavelength. linear discriminant analysis demonstrated complete separation of broad functional groups at functional levels, confirming ecologically relevant distinctions are spectrally achievable. random forest classification suggested that where high spectral resolution data is available, classification accuracy can exceed 80%, even at high thematic resolutions. hierarchical clustering revealed that pigmentation, rather than morphology or taxonomy, primarily drives spectral similarity, with coral colour dominating over functional ecology. our results suggest that reefclass provides a validated classification framework for hyperspectral mapping, allowing users to select appropriate classification levels based on data quality and monitoring objectives. the scheme enables integration of existing monitoring data as training datasets while acknowledging realistic limits of spectral discrimination. further work will validate these derived separability patterns against operational hyperspectral satellite imagery to assess performance under real-world atmospheric and water column conditions. julian gueho understanding benthic roughness: how does spatial scale affect the measurement of reef structural complexity? structural complexity underpins critical ecological functions on coral reefs and is central to multiple quantitative metrics used in reef assessment and monitoring. it is associated with high biodiversity, enhanced wave attenuation, and increased ecosystem resilience. concerningly, coral reefs worldwide are experiencing an unprecedented decline in structural complexity and are shifting from live coral to rubble-dominated states due to the increasing frequency of harmful disturbance events. the geo-ecological health of a coral reef, defined as its capacity to maintain structural integrity, is closely linked to benthic structural complexity and represents an important metric in reef monitoring. however, complexity is often measured within a narrow range of spatial scales and methodological approaches, despite its strong scale dependence, and frequently overlooks the contribution of dead and mobile components to seabed rugosity. in this study, we investigated how structural complexity varies across spatial scales and assessed the contribution of key benthic classes to overall seabed rugosity. structure-from-motion photogrammetry was used to generate sub-centimetre-resolution orthomosaics and digital elevation models for two contrasting reef environments at heron reef: one dominated by rubble and one dominated by complex branching coral. seabed structural complexity was quantified using the vector ruggedness measure across nine spatial scales, and benthic classes (including coral rubble as a distinct class) were classified using object-based image analysis. results revealed that roughness increased logarithmically with spatial scale. higher-magnitude roughness at coral-dominated locations occurred at finer scales, whereas the highest roughness values at rubble-dominated locations occurred at broader scales. although the greatest structural complexity was associated with coral-dominated areas, coral rubble contributed between 18% and 48% of total benthic roughness across all scales. these findings demonstrate that rubble can contribute substantially to reef structural complexity and highlight the importance of including non-living and mobile components in future assessments of reef structural change. kailash cook marine heatwaves disrupt the culling of crown-of-thorns starfish on the great barrier reef crown-of-thorns starfish (cots) predation poses an enduring threat to coral health on the great barrier reef (gbr), driving substantial investment in research and control efforts. however, how cots respond to heat stress in-situ remains uncertain, limiting our ability to optimise control efforts. we analysed 33 years of cots control records, including pre-culling surveys (manta tows) and cull data, with satellite-derived thermal stress metrics to investigate how heat stress influences cots detections and detectability patterns across the gbr. cots detections on pre-culling surveys declined significantly with cumulative heat stress, decreasing by 22% per °c-week increase in degree heating weeks (dhw) to a maximum absolute decrease of 95% at 12°c-weeks. cull data showed 9–14% fewer cots culled per dive per °c-week depending on size. these patterns underpin a seasonal response: cots culling efficiency peaks in winter and declines in summer, with deeper and longer summer troughs under higher annual heat stress. we incorporated these empirical relationships into an ecosystem model of the gbr (reefmod-gbr) to investigate their effects on coral cover benefits from the cots control program. simulations indicated that these heat stress effects on cots detectability reduced predicted coral cover benefits up to 2040. however, these reductions were mitigated when adopting strategies that when culling effort was redistributed away from heat-stressed reefs, highlighting opportunities to refine cots management in a warming climate. katrina mcguigan data mining and data archiving to support management of coral resilience climate-smart reef restoration depends on identifying coral genotypes and phenotypes with high resilience to warming, yet collecting the necessary survival and reproduction data is resource-intensive. in this talk, we propose that a substantial body of published data already exists that could be used more effectively to support restoration decisions, including donor colony selection, site prioritization, and planning for adaptive potential.\r\n\r\nwe review the current landscape of resilience-relevant coral data, highlight common limitations in experimental design and curation, and propose simple, low-cost changes that restoration projects can implement to rapidly build more informative datasets. through re-analysis of published studies, we will show how integrating these data may reveal new insights into coral thermal tolerance directly applicable to climate-smart restoration. we seek to make data management recommendations that offer practical, scalable tools to help restoration practitioners embed climate resilience into their current workflows. liam lachs choice of traits defines the scope for assisted evolution of corals leveraging heatwave gradients to support coral persistence and adaptation in a warming world marine heatwaves, exacerbated by climate change, are causing widespread coral mortality. novel host-associated assisted evolution interventions, like selective breeding, are now being considered to enhance coral heatwave tolerance and promote population persistence. yet, the evolutionary constraints associated with targeting different heat tolerance traits and the risks of unintended fitness costs remain unknown. here, we quantify key life history traits for acropora cf. digitifera  corals in a pedigree-tracked managed population4. we find weak-to-moderate positive genetic correlations among coral’s tolerance to a one-month 32.5°c heatwave and shorter acute exposures–1-2 weeks at 34.5°c and six days of 36°c daily pulses–suggesting a partially shared genetic architecture. however, photosymbiont efficiency loss under a rapid heat shock assay reaching 38.5°c was genetically uncorrelated with bleaching and mortality-based heatwave tolerance, indicating that such widely-used assays cannot reliably identify tolerant coral genotypes for breeding and conservation. encouragingly, we detected no genetically-based trade-offs between heat tolerance and other fitness traits–reproduction, growth, tissue biomass, and symbiont affinity–and a weak positive correlation with calcification. evolutionary simulations show that achieving the tolerance levels required to withstand future heatwaves is theoretically possible but requires extremely strong selection that introduces additional challenges and risks. alongside rapid emissions reductions, reef management and restoration interventions will need to carefully consider trait selection to fully harness the evolutionary potential of corals under climate change. anthropogenic climate warming is driving thermal evolution across the tree of life, and coral populations are already exhibiting signs of selection for heatwave tolerance. yet, the pace of ocean warming may soon exceed the pace of natural adaptation. whether conservation strategies can effectively harness the adaptive potential of corals remains uncertain. to address this, we extended an eco-evolutionary meta-population model of corymbose acropora at a remote west pacific coral reef system to incorporate theoretical non-thermal disturbance regimes–such as storms, crown-of-thorns outbreaks, or destructive fishing or land-use practices–and simplified conservation actions. we asked how natural gradients of heatwave exposure across reef seascapes could be leveraged to enhance system-wide coral cover and evolution of heat tolerance. we simulated two management approaches–local protection against non-thermal disturbances and coral restoration via outplanting–and evaluated whether targeting heat exposed “hotspot” reefs, thermal refugia, or random reefs yields better ecological outcomes. overall, any local reef management outperformed the counterfactual of no action, but network-wide benefits were modest. targeting hotspots consistently produced the strongest gains in coral heat tolerance evolution for both protection and restoration. however, strategies diverged when considering coral cover: for protection, a focus on thermal refugia increased cover more effectively, but for restoration, the better spatial strategy depended on the time horizon and future warming. under a higher warming scenario, prioritising refugia produced greater coral cover by the 2050s, whereas targeting hotspots generated larger gains by 2100, reflecting delayed benefits of accelerated heatwave tolerance evolution. our findings highlight that the optimal spatial management strategies to support coral persistence and adaptation are inherently context-dependent, shaped in part by local heatwave exposure gradients and the severity of future warming. mandy cheung ocean warming fragments coral connectivity on the great barrier reef ocean warming disrupts coral larval connectivity through two major mechanisms, including altered larval development in response to warming and reduced reproductive output from a shrinking coral population. the extent to which these combined impacts can subsequently alter dispersal patterns across the vast coral reef ecosystems has not been extensively studied. using a 1 km coral larval dispersal model, climate model projected sea temperatures during spawning months, and a spatially-explicit model of coral population dynamics, we examine how climate change disrupts the connectivity of the great barrier reef (gbr) from 2025 to 2100 under four climate scenarios. under the highest emission scenarios of ssp5-8.5, the combined impacts reduce the number and strength of source-sink connections by 49.7% and 99.6%, respectively, by the end of the century. the mean number of reef clusters increases by 6%, while the mean size of clusters decreases by 46%, suggesting potential habitat fragmentation. conversely, under the lower emission scenario of ssp2-4.5, the number and strength of connections are predicted to be reduced by 12.4% and 74.4%, respectively, and the clustering of reefs remains consistent by 2100. the weakening of larval connectivity and the increasingly isolated reef patches will potentially reduce the exchange of genetic materials between coral populations and the potential for rescue effects of larvae after local extirpation of corals from disturbances. we have also identified key source reefs, mainly distributed in the northern and southern regions, that have a high potential to replenish many other reefs consistently in over half of the hydrodynamic scenarios, given that larval production remains stable. conservation actions should be prioritised in these reefs that maintain connectivity to increase the post-disturbance recovery potential of the gbr. maria kottermair shoreline changes in 2d versus 3d: case study from ulithi atoll, micronesia reef islands are small, low-lying landforms composed of loose reef-derived sediments, making them highly dynamic and susceptible to climate-driven coastal hazards. previous research has largely concentrated on planimetric (2d) shoreline changes to assess island persistence, leaving an important gap in understanding how these changes translate into three dimensions (3d). this study addresses that gap by mapping and monitoring reef island shorelines in both horizontal and vertical dimensions and examining whether 3d changes correspond with 2d trends. field surveys were conducted on ulithi atoll (micronesia) using structure-from-motion (sfm) photogrammetry and mobile laser scanning. shoreline indicators such as vegetation line, beach berm, and beach volume were analyzed to compare 2d and 3d changes. findings reveal that 3d changes do not consistently mirror 2d patterns and vary across islands and indicators, indicating that long-term planform studies reporting stability or accretion may need to be interpreted with caution. this research demonstrates that 3d shoreline dynamics can be effectively quantified using drone-based sfm and laser scanning, though each technique involves trade-offs in acquisition time, cost, resolution, and coverage. the results refine conceptual and methodological approaches for monitoring reef island evolution and underscore the importance of selecting appropriate shoreline proxies. a better understanding of 3d changes improves predictive models of island futures and informs climate adaptation strategies, critical for atoll nations facing severe climate uncertainty and limited relocation options. nicole leonard utilising u-th dating to assess past reef growth, future reef potential and acute mortality events in the face of challenges to coral reefs it is important to understand responses to climatic and environmental changes at multiple spatial and temporal scales. yet, there is currently a disconnect between understanding past reef growth, modern disturbance regimes, and the potential of future reef growth. to bridge the gap between biological and geological timescales we here present the results of ~500 u-th dated corals obtained from reef matrix cores, death assemblages and fossil microatolls from eleven continental island fringing reefs in the keppel islands, southern great barrier reef (gbr). data from reef flat cores show that reefs initiated prior to 7500 years before present (yr.bp-1950), although not contemporaneously among sites. reef accretion rates following initiation were comparable to reefs elsewhere on the gbr, but rapidly outpaced average rates reported for central and northern inshore gbr sites in the subsequent 1500 years when sea levels were higher, and sea surface temperatures (sst’s) were ~1°c warmer. reef slope cores show limited net accretion from ~500 yrbp to present at two reef sites suggesting these reefs have reached their geomorphological limits. u-th dates from coral death assemblages were highly variable until a multi-site peak centered around the 2006 bleaching event, suggesting unprecedented modern regional scale mortality. death assemblage data was also used to spatially interpolate past coral mortality and compare this data to in situ observations of mortality following known bleaching events. \r\ndata obtained from the keppel islands provides evidence for optimal growth phases, site specific geomorphological limitations and underestimation of acute mortality events when compared to observational reports. this information can be used to prioritise active reef restoration efforts and guide regional management strategies and expectations. ove hoegh-guldberg coral reefs at the precipice: accelerating science and policy under rapid global change modern scleractinian corals have engineered complex reef frameworks for 240 million years, at times sheltering a quarter of all marine species.  anthropogenic climate change, however, has breached critical thermal and chemical thresholds, destabilising the fragile symbioses between coral hosts and endosymbiotic dinoflagellates. as global sea surface temperatures have reached 1.5°c above pre-industrial levels, marine heatwaves, ocean acidification, intensifying storms, and declining calcification rates have increasingly jeopardised these vital ecosystems.  current interventions, including assisted evolution, large-scale restoration, and dynamic management, falter when scaled beyond localised trials. furthermore, earth system modelling warns that passing critical emission boundaries risks triggering large-scale tipping points, such as the collapse of the atlantic meridional overturning circulation (amoc). such a collapse would radically alter poleward heat transport and exacerbate destructive thermal extremes across coasts and oceans.  forty years of limited conservation success demand an urgent, two-pronged strategy: (1) accelerate decarbonization and rapidly transition to a 100 % global carbon-free renewable infrastructure by 2030, and (2) protect areas that have the best chances of success in climate change, while preserving and protecting the genetic reservoirs necessary to reseed ecosystems once the climate has stabilised. failure to mitigate risks of ecological collapse will expose at least 500 million people to acute food insecurity, severe coastal hazards, and lost livelihoods. while dismantling reliance on fossil fuels poses formidable socioeconomic hurdles, international climate governance must accelerate efforts to rebuild the atmosphere by rapidly transitioning to renewables and transforming land-use. global frameworks must build and enforce science-based policies to address the imminent threat to the biosphere. peter mumby the impact of allee effects on coral reef futures coral populations are being progressively thinned by climate change, which elevates the \r\nrisk of reproductive failure from allee effects during fertilization. studies have shown that fertilization success improves during more intense and synchronized spawning, but the local dependence of fertilization on coral density remains unknown in wild populations. in a series of experimental and observational studies in australia and palau, incorporating three species of acropora, we find strong evidence of spatial allee effects. in a. hyacinthus, fertilization averaged 30% when colonies were in close proximity (<0.5 m), but this declined rapidly to less than 10% at a separation of 10 m and virtually zero by 15 to 20 m. while colony spacing is consistently important in driving fertilization outcomes, other factors, including depth and current velocity, exert important impacts on fertilization success. paternity assignments verify that most coral fertilization events occur between colonies found within 3 m of one another. to explore the long-term consequences of allee effects we incorporated our results into a complex and field-validated simulation model (reefmod) and projected coral futures under the current emissions trajectory. we find that allee effects hasten the onset of local (within-reef) population extinction by a decade. early extinction is less likely in reefs with greater larval connectivity. in principle, reactive restoration can mitigate allee effects and we discuss the scope of such actions to help maintain coral population viability. rinaldi gotama simulating climate-induced disturbances for the assessment of mpa effectiveness spatial models are powerful tools to identify optimal areas for marine protected areas (mpa) that balance ecological and fisheries targets. in indo-pacific coral reefs, mpas are established to mitigate the over-exploitation of commercially targeted reef fishes, yet their effectiveness is threatened by climate-induced disturbances that are becoming more frequent and severe. for example, coral bleaching and tropical cyclones reduce live coral cover, degrade structural complexity, and alter food availability for fish populations. these changes can modify fish population dynamics by lowering habitat carrying capacity, restricting adult movement, and reducing juvenile recruitment success. this study used a spatially explicit, age-structured, discreet-time fisheries model to simulate climate-induced disturbances and evaluated their impacts across 1000 hypothetical reef patches. we tested how factors such as the type (biological vs physical), spatial scale (localised vs widespread), and temporal scale (immediate vs gradual) of disturbance can influence fish populations at their juvenile and adult stages. \r\n\r\nwe found that all three factors significantly altered the prediction of fish biomass and catches after 100-year simulations, and models that ignore bottom-up effects of habitat quality degradation may risk overestimating long-term mpa benefits. in our model, biological disturbances such as coral bleaching reduces live coral cover but temporarily maintains structural complexity. this setting allows for patchy turf algal growth that can induce adult herbivore aggregation but still provide shelter for all juvenile fish. in contrast, cyclones cause immediate structural loss and generate rubble fields on their pathway. this physical damage negates potential short-term benefits seen after bleaching and can produce more pronounced declines in fish biomass. all in all, incorporating habitat quality dynamics into spatial models can improve predictions of how climate disturbances affect coral reef fish populations and improve mpa site selection for effective management. rio button reef risk land-based pollution threatens 30% of the worlds coral reefs. we know sediment pollution has complex and deleterious impacts on coral reefs. decision makers in developing countries urgently need tools to make informed development and conservation decisions. existing coral reef prediction tools that incorporate sediment pollution are area-specific and require extensive data input. our newly developed framework addresses these gaps by requiring only commonly collected coral reef data. additionally, it offers preassembled, regionally specific default inputs where data is lacking, making it versatile and accessible. coupled with the in development global sediment prediction model clean reefs this tool aims to empower local management with the necessary insights to protect and sustain coral reef ecosystems into the future. sharad bayyana climate-smart spatial prioritisation of reef habitats in the indian ocean in the anthropocene, a major threat to biodiversity is the ongoing rapid changes in climatic conditions. the indian ocean is already experiencing the fastest rate of ocean warming of any ocean, along with oxygen depletion and ocean acidification, severely impacting the biodiversity. as species are expected to move and track their optimal climate niche with changing climatic conditions, this raises an important question about the viability of current conservation plans and marine protected areas (mpas) designed to protect coral reef habitats in the region.  playing an important role in systematic conservation planning, spatial prioritization is an optimization tool to provide cost-effective solutions by incorporating ecological and socio-economic information.  by incorporating climate change projections in spatial prioritization, it is possible to optimize conservation plans to be resilient to future climate change. this approach is also proven beneficial in regions lacking robust ecological data for regional conservation and management applications. in this study, we showcase multiple climate metrics using data from the coupled model intercomparison project phase 6 (cmip6) and examine how environmental complexity can improve projections of climate hazards. we found spatial variation in the climate hazard across mpas and highlighted the most at risk mpas in the region. we applied these climate metrics to prioritization frameworks to identify areas across the indian ocean that can be recommended for long-term management. this study highlights the spatial variability in climate hazard across reef habitats and contemporary mpas, emphasizing the importance of region-specific climate action plans, and presents an approach to investigate climate-smart mpas in the indian ocean. shu kiu leung adaptive management of crown-of-thorns starfish during bleaching events on the great barrier reef crown-of-thorns starfish (cots; acanthaster spp.), a voracious corallivore, are a major driver of coral loss on the great barrier reef. despite being naturally present at low densities, cots undergo episodic irruptions (outbreaks) that cause widespread coral mortality. these impacts are compounded by disturbances driven by climate change, such as marine heatwaves and cyclones, undermining reef resilience. the reef authority’s cots control program (ccp) uses direct culling with vinegar or bile-salt injections to maintain cots densities below ecological thresholds that allow reef recovery. given the gbr’s vast spatial extent, ccp applies ecological modelling to prioritise reefs annually by outbreak risk, as well as ecological and economic value, ensuring control efforts are directed where they will be most effective. this targeted approach has enabled the program to successfully suppress cots outbreaks and prevent their spread to other vulnerable reefs. however, climate change threatens ccp’s long-term effectiveness as culling efficiency declines drastically during bleaching events. cots feeding scars become less distinguishable against bleached corals, and heat stress may alter starfish behaviour, making them harder to locate and cull. adaptive strategies during bleaching, such as redirecting culling efforts to reefs experiencing lower thermal stress or temporarily switching to monitoring, could improve culling efficiency and optimise resource allocation. we use reefmod-gbr, a spatially explicit ecological model that integrates coral and cots demography and disturbance regimes (bleaching, cyclones), to forecast outcomes across 3,806 reefs in the gbr under different management strategies. reefmod-gbr simulations quantify the impacts of adaptive management strategies on coral cover, species diversity, cots density, and outbreak frequency, guiding decisions that maximise cots control benefits. these results directly inform ccp management to enhance reef resilience and offer a transferable framework for cots control across the indo-pacific, which will become increasingly important as climate change drives more frequent and severe bleaching events. sun kim a portfolio approach to climate hazard modelling on coral reefs climate-driven environmental degradation poses a critical threat to coral reef ecosystems. while some individuals may adapt to changing environmental conditions, large portions of existing communities are likely to move to locate favourable conditions or perish under climate change. these responses inevitably lead to changes in community composition and community-level environmental tolerance limits over time. despite the dynamic nature of ecological communities, ecosystem modelling studies incorporating climate hazard metrics commonly apply a fixed baseline to the metrics over time. in this study, we compare climate hazard metrics conventionally used in coral ecosystem modelling with emerging concepts that can incorporate the temporal dynamics of coral reef communities. we use a high-resolution atmosphere-ocean coupled climate model to dynamically downscale an ensemble of cmip6 sea surface temperatures in australian waters and project characteristics of extreme temperature events at different global warming levels. conventional hazard metrics project significantly greater intensity and duration of extreme temperature events than dynamic metrics. difference between the metrics is spatially variable, with the central and southern gbr and high-latitude reef locations along the east coast of australia exhibiting greater discrepancies between the metrics than other australian reef locations. an inferential threshold (e.g., a hazard category) amplifies the difference between the metrics. we highlight the complementarity of conventional and dynamic thresholds and showcase a portfolio approach to climate hazard modelling that can benefit multiple stakeholder groups. tania kenyon the growing legacy challenge of coral rubble: tools for triage, detection and stabilisation the severity and frequency of acute rubble-generating disturbances is increasing on reefs globally. through a body of work spanning the past nine years across the maldives, indonesia and australia, our understanding of rubble bed dynamics and recovery processes has substantially advanced. we now have a clearer understanding of the flow threshold velocities that generate rubble, move rubble, and break apart bound rubble. we also better grasp the broad variance in binding strength and binding rates among the organisms that naturally stabilise loose rubble. most recently, we determined that the threshold velocity required to break apart bound rubble at most experimental sites increased from ~1 m/s after 4 months of stability and binding succession, to ~3 m/s after 18 months. we then scaled up these findings across the great barrier reef, combining them with time series hydrodynamic data to estimate rubble mobilisation risks and rubble bed recovery potential across the region. this modelling provides a practical tool for triage, helping to identify coral reefs that have a low likelihood of natural stabilisation and recovery. for these ‘at-risk’ reefs, rubble stabilisation methods can be very effective. however, our investigations revealed that many methods are still considered small-scale, labour-intensive and expensive, although innovative techniques are emerging. rubble remains a pervasive and key management challenge worldwide and will continue to shape reef recovery outcomes into the future. this talk will consolidate what we have learned to date and outline current research directions related to: improving modelled recovery potential predictions; formalising damage assessment protocols; advancing approaches for monitoring temporal trends in rubble generation and persistence; improving rubble-detection techniques; and enhancing the effectiveness of stabilisation methods. yves-marie bozec eco-evolutionary dynamics of coral reefs under alternative warming futures and innovative interventions global warming is compromising the function and adaptive potential of coral populations worldwide. the ability of corals to withstand rising sea temperatures and associated mass bleaching will depend on their adaptive capacity, yet how natural selection can enhance heat tolerance amidst frequent marine heatwaves remains uncertain. we used a field-validated simulation model of coral populations, incorporating mechanisms of selection and heritability of thermal tolerance, to explore coral adaptation on australia’s great barrier reef under multiple warming scenarios. our projections show rapid coral decline by mid-century under all emission scenarios, with further loss under the current trajectory of global warming. while keeping global warming below 2°c allows thermal adaptation to keep pace in the long term, management interventions may be required to promote recovery and persistence locally. we thus explored innovative interventions to enhance thermal adaptation on heavily degraded reefs by simulating coral seeding scenarios over decadal timescales. these included deploying aquaculture-produced coral settlers with enhanced heat tolerance but low diversity, and seeding wild-captured settlers from larval slicks, which are more diverse and adapted to their local thermal environments. we found limited benefits of coral seeding for thermal adaptation, with impacts mostly confined to the seeding locations and minimal spillover through larval connectivity. while culture-reared, thermally-enhanced corals may support coral persistence on severely degraded reefs, wild-captured larvae better preserve local diversity, particularly on reefs that have the capacity to adapt to their changing thermal environment. our simulations show that management opportunities exist to promote adaptation in a range of thermal environments, but they also highlight that curbing global warming is essential for enabling thermal adaptation across larger spatial scales. zoe meziere genomic repeatability and predictability of local (mal)adaptation in a reef-building coral although local adaptation is widely recognised as a central process shaping genetic diversity, its genetic basis and ecological implications remain poorly understood. here, we integrate whole-genome sequencing, genotype–environment associations, and predictive modelling to investigate climate adaptation in stylophora pistillata corals sampled across the great barrier reef. we characterise the genomic architecture of thermal adaptation across populations and show that populations rely on different combinations of putatively adaptive genomic regions. we find that genotype–environment relationships inferred from geographically broad sampling can reliably predict local adaptation patterns across space and forward in time. importantly, we provide the most spatially explicit quantification of genomic vulnerability under future warming scenarios for a coral species. together, our results offer novel insights into the genomic basis of coral adaptation and highlight the value of integrating evolutionary principles in coral reef ecological forecasting.",
+      "connection_count": 30
     },
     {
       "id": "loc-0551",
@@ -44126,7 +44140,7 @@ export const SITE_DATA = {
               "talk_id": "904b848b-2bce-40b4-90cd-976b9d4166cf"
             }
           ],
-          "person_key": "icrs-p-02045",
+          "person_key": "icrs-p-02044",
           "attended": false
         },
         {
@@ -45805,7 +45819,7 @@ export const SITE_DATA = {
               "talk_id": "2bbbf5a9-4181-4b2d-b02a-fc26d8a662b9"
             }
           ],
-          "person_key": "icrs-p-02071",
+          "person_key": "icrs-p-02070",
           "attended": false
         },
         {
@@ -45929,7 +45943,7 @@ export const SITE_DATA = {
               "talk_id": "35ddc04c-aaf3-4943-ad94-b0df88de4dda"
             }
           ],
-          "person_key": "icrs-p-02179",
+          "person_key": "icrs-p-02178",
           "attended": false
         }
       ],
@@ -45959,7 +45973,7 @@ export const SITE_DATA = {
               "talk_id": "8d38320d-5b71-4228-89ae-4e4911864651"
             }
           ],
-          "person_key": "icrs-p-02167",
+          "person_key": "icrs-p-02166",
           "attended": false
         }
       ],
@@ -46051,7 +46065,7 @@ export const SITE_DATA = {
               "talk_id": "3a2c2502-c1b5-4ad6-a630-006284be2167"
             }
           ],
-          "person_key": "icrs-p-01969",
+          "person_key": "icrs-p-01968",
           "attended": false
         },
         {
@@ -46322,7 +46336,7 @@ export const SITE_DATA = {
               "talk_id": "3ccecfee-1590-45c7-8dc0-8f6dba32d5f0"
             }
           ],
-          "person_key": "icrs-p-02050",
+          "person_key": "icrs-p-02049",
           "attended": false
         },
         {
@@ -46399,7 +46413,7 @@ export const SITE_DATA = {
               "talk_id": "ba60c5b6-175c-48fb-915c-3d15202d56c1"
             }
           ],
-          "person_key": "icrs-p-02105",
+          "person_key": "icrs-p-02104",
           "attended": false
         },
         {
@@ -46504,7 +46518,7 @@ export const SITE_DATA = {
               "talk_id": "1a12ad73-2101-4aaa-861d-e96dd338010f"
             }
           ],
-          "person_key": "icrs-p-02162",
+          "person_key": "icrs-p-02161",
           "attended": false
         },
         {
@@ -47660,7 +47674,7 @@ export const SITE_DATA = {
               "talk_id": "16aaeef9-e718-4323-a3fb-e179d8662c67"
             }
           ],
-          "person_key": "icrs-p-02205",
+          "person_key": "icrs-p-02204",
           "attended": false
         }
       ],
@@ -47802,7 +47816,7 @@ export const SITE_DATA = {
               "talk_id": "11c66692-4523-4cd0-b1cc-1c552a1624d2"
             }
           ],
-          "person_key": "icrs-p-01965",
+          "person_key": "icrs-p-01964",
           "attended": false
         },
         {
@@ -47884,7 +47898,7 @@ export const SITE_DATA = {
               "talk_id": "aed50f47-708d-452b-ab0c-96d671c93806"
             }
           ],
-          "person_key": "icrs-p-02160",
+          "person_key": "icrs-p-02159",
           "attended": false
         },
         {
@@ -47975,7 +47989,7 @@ export const SITE_DATA = {
               "talk_id": "46784c16-6c7e-4670-9237-803079a858c9"
             }
           ],
-          "person_key": "icrs-p-02165",
+          "person_key": "icrs-p-02164",
           "attended": false
         },
         {
@@ -48033,7 +48047,7 @@ export const SITE_DATA = {
               "talk_id": "69677ef7-c86c-4495-b525-98790d0877bf"
             }
           ],
-          "person_key": "icrs-p-02181",
+          "person_key": "icrs-p-02180",
           "attended": false
         }
       ],
@@ -48287,7 +48301,7 @@ export const SITE_DATA = {
               "talk_id": "b1294768-6f96-4701-bbaf-06cfa801eb2d"
             }
           ],
-          "person_key": "icrs-p-02082",
+          "person_key": "icrs-p-02081",
           "attended": false
         },
         {
@@ -48871,7 +48885,7 @@ export const SITE_DATA = {
               "talk_id": "faa74ec1-1c6d-40ce-ab53-c0a5d39617d3"
             }
           ],
-          "person_key": "icrs-p-01984",
+          "person_key": "icrs-p-01983",
           "attended": false
         },
         {
@@ -49552,7 +49566,7 @@ export const SITE_DATA = {
               "talk_id": "db62e763-5b02-4c94-bffb-576329016ffb"
             }
           ],
-          "person_key": "icrs-p-02121",
+          "person_key": "icrs-p-02120",
           "attended": false
         },
         {
@@ -50179,11 +50193,19 @@ export const SITE_DATA = {
       "speakers": [
         "Alice Rogers",
         "Alisha Gill",
+        "Alyssa Tomkies",
+        "Amber Kirk",
+        "Ashtyn Isaak",
+        "Barbara Graham",
         "Chelsey Beese",
+        "Chiara de Jong",
         "Christopher Cornwall",
+        "Denisa Berbece",
         "Dr Clint Oakley",
+        "Holly Koch",
         "Jade Shivak",
         "Jeff Shima",
+        "Miriam Pierotti",
         "Rianna Collins"
       ],
       "speaker_details": [
@@ -50229,6 +50251,73 @@ export const SITE_DATA = {
           "attended": true
         },
         {
+          "name": "Alyssa Tomkies",
+          "search_text": "alyssa tomkies cladocopium-durusdinium co-occurrence patterns and disturbance-driven shifts: insights into the microecology of coral photosymbionts the endosymbiosis between tropical reef-building corals and dinoflagellate algae of the family symbiodiniaceae underpins the healthy functioning of coral reef ecosystems. although dominant host-symbiodiniaceae pairings differ across spatial scales (e.g., bioregion, reef zone, and depth), corals often associate with multiple symbiodiniaceae. where diverse symbiodiniaceae occur together, the local-scale ecology of symbionts remains poorly understood. here, we integrated high-throughput sequencing of the its2 gene region with digital 3d photogrammetry to evaluate host structural complexity and contextualise patterns of symbiont distribution. symbiont assemblages were characterised along a vertical gradient (coral apex to base) across 50 hydnophora microconos colonies from rarotonga, cook islands. we identified dominance by the genera durusdinium and cladocopium, with inter-genus co-occurrence present in 60% of coral colonies. geometric quantification from digital 3d reconstructions of coral colonies indicated that single-symbiont colonies exhibited reduced morphological range compared to those associating with mixed symbiont communities. where cladocopium-durusdinium communities were present, durusdinium prevalence increased toward the colony base, corresponding to regions with the greatest occlusion of modelled downwelling light. disturbance imposed via in situ manual bleaching across a subset of host colonies resulted in a marked shift toward durusdinium dominance, whereas community structure persisted in the absence of disturbance pressure. collectively, these findings suggest that coral structural heterogeneity supports symbiodiniaceae diversity and highlight the value of resolving microhabitat-level variation to understand the community dynamics of co-occurring symbionts.",
+          "talk_titles": [
+            {
+              "title": "Cladocopium-Durusdinium co-occurrence patterns and disturbance-driven shifts: insights into the microecology of coral photosymbionts",
+              "primary": true,
+              "talk_id": "39171e3e-98c5-43a4-9004-d8f7850bfd93"
+            },
+            {
+              "title": "Impact of thermal stress on the secretome of the coral Acropora millepora",
+              "primary": false,
+              "talk_id": "b543613e-783a-46b9-bd06-8ed4139844d2"
+            }
+          ],
+          "person_key": "icrs-p-01757",
+          "attended": true
+        },
+        {
+          "name": "Amber Kirk",
+          "search_text": "amber kirk thermal sensitivity and microbial responses of fiordland’s black coral antipathella fiordensis to a simulated marine heatwave marine heatwaves (mhws) are intensifying across aotearoa new zealand, with fiordland experiencing two of its most severe events on record within the past decade. the 2022 fiordland mhw triggered severe bleaching and mass mortality in the sponge cymbastella lamellata and may have had other ecological impacts. fiordland supports one of the world’s largest black coral populations, with an estimated seven million antipathella fiordensis colonies forming complex biogenic habitat for diverse fish, sponges, and invertebrate communities. although a. fiordensis showed no obvious decline during the 2022 event, these corals were not closely monitored, and their thermal tolerance and susceptibility to future warming remain unknown. here, we present results from a controlled laboratory experiment that simulated a mhw mimicking conditions from the 2022 event. juvenile a. fiordensis were exposed to mhw and control treatments to assess visual stress indicators, survival, respiration, and associated microbial community dynamics. no differences in coral physiology were detected between treatments, indicating short-term resilience to this level of warming. however, 16s rrna sequencing revealed significant shifts in microbial community composition under mhw conditions, indicating sub-lethal disturbance to coral holobiont at proximity to the upper thermal limits. together, these findings suggest that a. fiordensis is resilient to the magnitude of recent warming events, aligning with field observations. yet, microbial shifts suggest possible vulnerability or early adaptive response under future warming, with potential consequences for fiordland’s coral-dominated ecosystems. this study provides the first experimental evidence of thermal sensitivity in a. fiordensis and offers important insight for the conservation of aotearoa’s unique cold-water coral ecosystems.",
+          "talk_titles": [
+            {
+              "title": "Thermal sensitivity and microbial responses of Fiordland’s black coral Antipathella fiordensis to a simulated marine heatwave",
+              "primary": true,
+              "talk_id": "7d880cd8-4987-4660-b6f3-64bd25a1ec6f"
+            }
+          ],
+          "person_key": "icrs-p-00923",
+          "attended": true
+        },
+        {
+          "name": "Ashtyn Isaak",
+          "search_text": "ashtyn isaak does ocean acidification exacerbate bleaching? multistressor insights from corals and coralline algae two habitat-forming groups, scleractinian corals and crustose coralline algae (cca), underpin the structure and function of coral reefs, yet both are increasingly threatened by climate-driven stressors. marine heatwaves are well-established triggers of bleaching, but ocean acidification (oa) has historically been reported to induce bleaching under certain conditions. however, the physiological pathways through which decreased seawater ph influence bleaching are complex and may differ from initial expectations. this study investigates whether oa directly induces coral and coralline algal bleaching, and whether any observed bleaching is instead driven by exposure to elevated temperature, high light, and reduced ph. an eight-week multistressor experiment was conducted at the australian institute of marine science (aims) national sea simulator (seasim) facility, in which four ph levels spanning near-future projections to extreme low-ph conditions were crossed with high- and low-light regimes and maintained at either ambient or elevated temperatures. this design enabled us to evaluate whether oa can induce bleaching independently of thermal stress or in combination with high light across multiple coral and cca species. we assessed bleaching and stress physiology using high-resolution photophysiological measurements, calcification-related analyses (including raman spectroscopy), and a novel application of ndvi to quantify bleaching in both corals and cca. together, these complementary approaches provide a mechanistic perspective on how these taxa respond across gradients of temperature, light, and ph, with a focus on distinguishing stressor-specific versus shared bleaching responses. these findings refine our understanding of the environmental conditions that initiate bleaching and alter key physiological functions in corals and cca, providing context for interpreting early shifts in reef condition and offering actionable insight for reef management.",
+          "talk_titles": [
+            {
+              "title": "Does Ocean Acidification Exacerbate Bleaching? Multistressor Insights from Corals and Coralline Algae",
+              "primary": true,
+              "talk_id": "83e3cdaa-d0f9-4d14-bc52-13473a598e95"
+            },
+            {
+              "title": "Impact of thermal stress on the secretome of the coral Acropora millepora",
+              "primary": false,
+              "talk_id": "b543613e-783a-46b9-bd06-8ed4139844d2"
+            },
+            {
+              "title": "Persistence of coral reef structures into the 21st Century",
+              "primary": false,
+              "talk_id": "a5378266-7243-4296-b123-4f9e667d3880"
+            }
+          ],
+          "person_key": "icrs-p-00817",
+          "attended": true
+        },
+        {
+          "name": "Barbara Graham",
+          "search_text": "barbara graham high thermotolerance to extreme marine heatwaves for four new caledonian sponges and their symbionts marine heatwaves (mhws) are increasingly recognised as a more immediate threat to the persistence of coral reefs than the longer-term impacts of climate change. sponges are functionally important to coral reefs globally and house diverse microbial communities that contribute to the health of the sponge host. we conducted a simulated mhw experiment on four ecologically important new caledonian sponges from two abiotically contrasting sites, the highly fluctuating and thermally extreme mangrove lagoon at bouraké, with daily variation of 6.5°c and a summer maximum of 33.8°c, and the relatively stable nouméa lagoon, measuring both physiological (respiration and photosynthesis) and microbial community (16s rrna gene sequencing and its2 genotyping) responses to gain a whole-holobiont perspective. we hypothesised that sponges from bouraké would show thermal tolerance, in stable physiology and microbial communities, revealing mechanisms for adaptations to extreme mhws, and that those from nl would be sensitive to short-term temperature increase, showing physiological stress and microbial shifts. under thermal profiles based on the site-specific monthly mean temperatures (26°c at nl; 28°c at bouraké), significant sublethal effects on respiration and photosynthetic efficiency were found in cliona orientalis (both sites) and spheciospongia vagabunda (nl), up to +4°c and +6°c for bouraké and nl species, respectively. in contrast, rhabdastrella globostellata (bouraké) and cliona jullieni (nl) exhibited only minor signs of stress at these temperatures. above ~33.5°c, both species from bouraké presented sudden and acute stress (bleaching, necrosis and mortality), mirrored by significant destabilising microbiome shifts, while nl species, exposed to just 32°c, persisted. all four species, and independent of the collection site, showed holobiont tolerance up to at least 32°c. these findings indicate that tropical sponges from new caledonia have an inherent ability to tolerate future warming and mhw scenarios up to a strict thermal threshold, and that current environmental variability may not increase adaptation potential.",
+          "talk_titles": [
+            {
+              "title": "High thermotolerance to extreme marine heatwaves for four New Caledonian sponges and their symbionts",
+              "primary": true,
+              "talk_id": "79ef1ccf-58f5-46ce-81e0-f4f512cafc8b"
+            }
+          ],
+          "person_key": "icrs-p-00681",
+          "attended": true
+        },
+        {
           "name": "Chelsey Beese",
           "search_text": "chelsey beese linking habitat complexity to reef function using multi-species size-spectrum models mizerreef: an r package to create multi-species size spectrum models for structurally complex habitats time-lagged impacts of lost habitat structure on reef fish communities the submitter has requested this abstract be considered for an oral talk only.\r\n\r\ncoral reef ecosystem function is underpinned by the diversity of physical and behavioural traits within a system. this functional diversity shapes how communities respond to environmental change. as bleaching and other environmental stressors degrade coral reef habitat globally, reef function, community structure, and ecosystem services are also changing. using a model built with the mizerreef r package, we examine how changes to habitat structural complexity shape fish assemblage composition and the provision of ecosystem services. habitat structure is captured by the refuge profile; a set of proportions that describes the provision of predation refuge across fish size classes.  we find that fish assemblage structure changes significantly with the refuge profile, highlighting the importance of trait differences in organism-habitat relationships. reefs that provide plentiful refuge for small-bodied fish consistently outperform other arrangements in terms of ecosystem service provision, emphasising the critical role of refuge availability for juveniles. by capturing and predicting changes to fish assemblage structure and ecosystem service provision, mizerreef offers a potentially valuable tool for ecosystem assessment and management. the submitter has requested this abstract be considered for a poster only.\r\n\r\ncoral reefs are increasingly degraded by persistent and worsening global stressors. despite the role of habitat complexity in upholding reef function and production, few management tools account for the role of habitat structures in shaping community dynamics. we present mizerreef, an extension of the r package mizer that integrates habitat structure into multi-species size-spectrum models (mssm). mizerreef represents the ecological function of three-dimensional structures through their capacity to provide refuge from predators, enabling realistic simulations of trophic interactions in complex habitats. mizerreef builds on previous frameworks by enabling dozens of species groups with customizable life-history traits, diets, and relationships to habitat. habitat complexity is represented by the refuge profile, a function that describes the proportion of fish protected by habitat structures. this profile can be parameterised in several ways depending on user goals and available data. mizerreef also introduces benthic coupling to better represent coastal ecosystems. models built with mizerreef can reveal how gradual habitat loss reshapes communities over decades. this framework helps researchers and managers anticipate ecological shifts and design proactive conservation strategies. coral reef ecosystems face an unprecedented combination of natural and anthropogenic stressors at multiple scales, leading to widespread coral mortality. habitat degradation on reefs is slow and continual, yet most monitoring data spans too little time to capture gradual changes, making it difficult to predict how fish communities will respond in the future. using an ecosystem model built with the mizerreef r package, we simulate the long-term decline in structural habitat complexity that follows bleaching events. drawing from data on coral resilience, growth, recovery, and fish–coral associations, we developed three 15-year time series that alter the availability of predation refuges for different fish size classes in the years following a bleaching event. these trajectories represent three common post-disturbance states: a rubble field with minimal living coral, a regime-shifted system dominated by macroalgae, and a reef where corals recover to pre-disturbance levels. forty-year simulations reveal time-lagged impacts on fish biomass and productivity that persist for up to three decades after a bleaching event, suggesting that the recency of mass bleaching may skew our understanding of long-term ecological change. these results highlight the importance of considering slow habitat degradation when assessing reef futures.",
           "talk_titles": [
@@ -50254,6 +50343,29 @@ export const SITE_DATA = {
             }
           ],
           "person_key": "icrs-p-00138",
+          "attended": true
+        },
+        {
+          "name": "Chiara de Jong",
+          "search_text": "chiara de jong irradiance-dependent oxidative mechanisms of bleaching in exaiptasia diaphana hosting breviolum minutum or durusdinium trenchii the oxidative stress theory of bleaching, where thermal and light stress generate reactive oxygen species (ros) and reactive nitrogen species (rns) that damage the cnidarian-symbiodiniaceae symbiosis, has shaped coral bleaching research for decades. yet studies question whether oxidative stress is a primary driver or simply one of several parallel pathways. this uncertainty underscores the need to test oxidative theory using molecular level tools, like oxidative proteomics, to track changes in the oxidative state of the proteome.\r\n\r\nusing exaiptasia diaphana hosting either breviolum minutum or durusdinium trenchii, we exposed anemones to a 1 °c day⁻¹ heat ramp until reaching 34 °c under high (400 par) and low (50 par) irradiance. physiological measurements including photosynthetic efficiency, chlorophyll a content, symbiont density and respirometry were paired with oxidative proteomic analyses of the symbionts to detect oxidative modifications and stress-signalling pathways. sampling occurred at four timepoints representing the onset, progression and advanced stages of stress (initial, ed5, ed50, and ed95), allowing us to track how oxidative profiles evolve during bleaching.\r\n\r\nunder high irradiance, breviolum minutum in hospite showed earlier photophysiological changes accompanied by oxidative proteomic patterns broadly consistent with ros-associated stress. across timepoints, oxidative profiles differed between irradiance treatments, with patterns aligning with irradiance-dependent expectations, including a tendency toward more ros-associated signatures under high light. bleaching progression tracked these shifting oxidative landscapes, providing protein level resolution and identifying redox-regulated proteins of interest during the bleaching cascade.",
+          "talk_titles": [
+            {
+              "title": "Irradiance-dependent oxidative mechanisms of bleaching in Exaiptasia diaphana hosting Breviolum minutum or Durusdinium trenchii",
+              "primary": true,
+              "talk_id": "53f67a50-ecab-41c3-b008-380b7a1e8d2a"
+            },
+            {
+              "title": "Impacts of the sunscreen oxybenzone on the oxidative proteome of the coral model Exaiptasia",
+              "primary": false,
+              "talk_id": "5e89a2dd-aafb-4e2d-af83-f57adcfa47a3"
+            },
+            {
+              "title": "Using oxidative proteomics to unravel eventual molecular regulation of coral bleaching in the model organism Exaiptasia diaphana",
+              "primary": false,
+              "talk_id": "26c3f43c-f3bf-494e-b9a9-0f15a15c0002"
+            }
+          ],
+          "person_key": "icrs-p-00428",
           "attended": true
         },
         {
@@ -50300,6 +50412,34 @@ export const SITE_DATA = {
           "attended": true
         },
         {
+          "name": "Denisa Berbece",
+          "search_text": "denisa berbece inorganic carbon physiology and skeletal mineralogy of coralline algae living within a naturally variable environment. marine biogenic calcifiers are under severe threat from future global change. coralline algae are particularly susceptible to ocean acidification, affecting their physiology and mineralogy, which impacts their role as settlement substrate, reef accretors, and seed banks. laboratory environments offer an excellent opportunity to study the impacts of key drivers under controlled conditions. however, natural laboratories, where environmental conditions are already close to predicted levels under future global change, provide a unique opportunity to study the effects of these key drivers in-situ. bourakè, in new caledonia is a semi-enclosed bay where tidal variation drives extreme diel changes in temperature, ph, and oxygen. coralline algae can survive within this extreme environment, indicating that it is likely that some forms of adaptation to local environmental stressors could have occurred. previous laboratory studies have indicated that the ability of coralline algae to shift dissolved inorganic carbon (dic) use (from energetically expensive bicarbonate (hco3-) to readily available carbon dioxide (co2)), and to maintain control of their calcification physiology (i.e. high internal caco3 saturation state (ω) and low % magnesium (%mg)) under low ph, is related to tolerance. in this study, we conducted a reciprocal transplant of coralline algae living within (1) a low ph and (2) a nearby control site in bourakè, to assess short-term acclimatisation processes and physiological responses to novel environmental conditions. our hypotheses are: (1) coralline algae from bourakè will show physiological differences compared to those from the control site; (2) they will display greater control of their calcification physiology (high internal caco3 ω and low %mg) and preferentially take up co2 for photosynthesis; (3) individuals transplanted to novel environmental conditions will not be able to acclimatise over the short-term; and (4) those transplanted into the low ph (bourakè) environment, will be most negatively affected.",
+          "talk_titles": [
+            {
+              "title": "Inorganic Carbon Physiology and Skeletal Mineralogy of Coralline Algae Living Within a Naturally Variable Environment.",
+              "primary": true,
+              "talk_id": "cd31ecf6-4b84-41ed-9807-1416b6ca1cd0"
+            },
+            {
+              "title": "Does Ocean Acidification Exacerbate Bleaching? Multistressor Insights from Corals and Coralline Algae",
+              "primary": false,
+              "talk_id": "83e3cdaa-d0f9-4d14-bc52-13473a598e95"
+            },
+            {
+              "title": "Persistence of coral reef structures into the 21st Century",
+              "primary": false,
+              "talk_id": "a5378266-7243-4296-b123-4f9e667d3880"
+            },
+            {
+              "title": "Physiological acclimatization and diversity of coralline algae in Bouraké, New Caledonia",
+              "primary": false,
+              "talk_id": "555766ec-7960-4457-8a42-a833aebfb9e3"
+            }
+          ],
+          "person_key": "icrs-p-00156",
+          "attended": true
+        },
+        {
           "name": "Dr Clint Oakley",
           "search_text": "clinton oakley impacts of the sunscreen oxybenzone on the oxidative proteome of the coral model exaiptasia sunscreens, including oxybenzone, have been identified as potential contributors to localized coral reef decline by exacerbating coral bleaching. oxybenzone has been proposed to have phototoxic effects on corals during ultraviolet (uv) light exposure through its metabolism to the photosensitizer oxybenzone-glucoside, and accumulation of oxybenzone-glucoside has been demonstrated in the anemone model exaiptasia diaphana. here, we investigated the effects of oxybenzone on the oxidative state of the host proteome in the exaiptasia–dinoflagellate symbiosis. reversible cysteine oxidation is a widespread means of protein activation, regulation, and signalling. consequently, analyzing the cnidarian oxidative proteome in the presence of oxybenzone can reveal the cellular components and protein networks underlying the physiological response.\r\n\r\nwe assessed the reversible oxidative state of cysteine-containing peptides via liquid chromatography-mass spectrometry. exaiptasia diaphana either hosting breviolum minutum or lacking symbionts (aposymbiotic) were exposed to 8.8 µm oxybenzone in seawater at 26 °c and 100 µm quanta m−2 s−1 irradiance, with or without the presence of uv light. anemones were monitored daily by pulse-amplitude modulated fluorometry and sampled after seven days (symbiotic) or three days (aposymbiotic) oxybenzone/uv exposure. protein samples were processed by solid-phase extraction followed by resin-assisted capture of cysteine-containing peptides. \r\n\r\nwe quantified the reversible cysteine oxidative state in thousands of exaiptasia proteins exposed to oxybenzone with and without uv light. we found shifts in the redox state of host mitochondrial and cytoplasmic proteins that are consistent with host oxidative stress and stress responses. aposymbiotic exaiptasia showed larger shifts in the oxidative proteome under oxybenzone+uv exposure than symbiotic anemones. oxybenzone in the absence of uv light induced relatively limited changes to the host proteome. by better understanding the cellular effects and specific metabolic and signalling pathways affected by uv-absorbing compounds, we can better predict their biological effects in the reef environment and select for effective but less-toxic sunscreens.",
           "talk_titles": [
@@ -50335,6 +50475,34 @@ export const SITE_DATA = {
             }
           ],
           "person_key": "icrs-p-01275",
+          "attended": true
+        },
+        {
+          "name": "Holly Koch",
+          "search_text": "holly koch physiological acclimatization and diversity of coralline algae in bouraké, new caledonia anthropogenic climate change is rapidly altering marine ecosystems. ocean acidification (oa: low ph and altered carbonate chemistry) and ocean warming (ow: elevated temperatures) are two major factors affecting calcifying marine organisms such as coralline algae. coralline algae are an important foundation species in coral reef ecosystems, providing essential habitat and substrate for reef organisms, yet they remain one of the most sensitive taxa to oa. however, select species of coralline algae persist at some naturally low ph/high temperature ecosystems. we wish to understand what traits these coralline algae possess that may confer resilience to future ocean conditions. we hypothesize that either species-specific physiological and ecological traits enable these coralline algae to survive at such sites, or that coralline algae at such sites persist with lower metabolic rates (e.g. calcification). we test this using a reciprocal transplant experiment where multiple coralline algal species from a natural analogue were collected and transplanted to both control and the natural analogue site. bouraké, new caledonia is a semi-enclosed lagoon that experiences low ph and high temperatures because of daily tidal shifts, creating conditions analogous to projected end-of-century ocean scenarios. species diversity at each site was quantified using molecular species identification (dna barcoding), allowing us to determine species-level composition and verify sample identity. using this approach, we test whether coralline algae are able to acclimatize to extreme environments through phenotypic plasticity or whether survival depends on pre-existing species-specific adaptations. we assessed this by comparing short-term calcification and photosynthetic rates, and long-term calcification across transplant treatments and species. these physiological metrics allowed us to evaluate which species are capable of maintaining function under extreme conditions. by assessing which species have the potential to acclimatize to future climate conditions, this research provides critical insights into the resilience potential of foundation species in a changing ocean.",
+          "talk_titles": [
+            {
+              "title": "Physiological acclimatization and diversity of coralline algae in Bouraké, New Caledonia",
+              "primary": true,
+              "talk_id": "555766ec-7960-4457-8a42-a833aebfb9e3"
+            },
+            {
+              "title": "Does Ocean Acidification Exacerbate Bleaching? Multistressor Insights from Corals and Coralline Algae",
+              "primary": false,
+              "talk_id": "83e3cdaa-d0f9-4d14-bc52-13473a598e95"
+            },
+            {
+              "title": "Inorganic Carbon Physiology and Skeletal Mineralogy of Coralline Algae Living Within a Naturally Variable Environment.",
+              "primary": false,
+              "talk_id": "cd31ecf6-4b84-41ed-9807-1416b6ca1cd0"
+            },
+            {
+              "title": "Persistence of coral reef structures into the 21st Century",
+              "primary": false,
+              "talk_id": "a5378266-7243-4296-b123-4f9e667d3880"
+            }
+          ],
+          "person_key": "icrs-p-00939",
           "attended": true
         },
         {
@@ -50374,6 +50542,24 @@ export const SITE_DATA = {
           "attended": true
         },
         {
+          "name": "Miriam Pierotti",
+          "search_text": "miriam pierotti genomic insights into population structure and connectivity of the new zealand black coral antipathella fiordensis determining levels of genetic variation within and among populations is fundamental for effective genetic management for conservation. in temperate mesophotic ecosystems (tmes), sessile and long-lived taxa, such as black corals, play key ecological roles. by forming complex three-dimensional structures, black coral populations support diverse associated fauna and contribute to nutrient cycling and habitat complexity. despite their ecological significance, levels of genetic variation and population structure of temperate black corals remain largely unexplored. in aotearoa new zealand’s fiordland system, the endemic black coral antipathella fiordensis dominates shallow mesophotic zones (< 20 m), where low-light conditions are more typical of deeper habitats. fiordland’s environmental conditions provide an opportunity to address key questions about black coral population connectivity, adaptive capacity, and resilience to environmental change. through whole-genome sequencing, here we investigate the population structure and adaptive variation in a. fiordensis across multiple fiordland populations. by generating a high-resolution snp dataset, we aim to assess patterns of genetic differentiation. we focus on identifying both neutral snps, reflecting demographic history and connectivity, and putatively adaptive loci that may underpin resilience to environmental gradients. our findings will provide a genomic baseline for black corals and support management of key tme species. ultimately, our work aims to highlight the potential of genomic tools to address conservation issues in non-model taxa.",
+          "talk_titles": [
+            {
+              "title": "Genomic Insights into Population Structure and Connectivity of the New Zealand Black Coral Antipathella fiordensis",
+              "primary": true,
+              "talk_id": "b39812cf-6cd7-4d0d-a95f-55486a8ac5f3"
+            },
+            {
+              "title": "RSP: A Reef Stereo Photogrammetry Toolkit for Time and Cost-Effective Underwater 3D Reconstruction",
+              "primary": false,
+              "talk_id": "ba4c816d-7eef-4ce9-bc6c-7f023c33a686"
+            }
+          ],
+          "person_key": "icrs-p-01354",
+          "attended": true
+        },
+        {
           "name": "Rianna Collins",
           "search_text": "rianna collins impact of thermal stress on the secretome of the coral acropora millepora coral mucus is an important carbon source for the reef ecosystem, hosts a distinct suite of microorganisms, lubricates the coral surface, and aids heterotrophic feeding. despite these roles, past research has focused on characterising mucus biochemical properties, including carbohydrate composition, lipid content, and bacterial community composition. however, despite the identification of mucin-like proteins nearly two decades ago, our knowledge of the proteins contained within the mucus remains poor. here, we characterised the first mucosal proteome of acropora millepora under control and thermal stress conditions using liquid chromatography–mass spectrometry.  our results clearly distinguish the coral host tissue and mucus proteomes: 3179 proteins were detected in the mucus, including identification of mucin isomers. 1250 differentially abundant proteins that were enriched in control mucus vs. host tissues were putatively associated with immunity and homeostatic processes, such as mucociliary clearance across coral surfaces and detoxification. 1075 differentially abundant proteins that were enriched in thermally stressed mucus were similar to those in control mucus, again including those associated with ciliary clearance, as well as ion transmembrane transport. these proteins may form the ‘core mucosal proteome’ of a. millepora. however, other mucosal proteins that were specific to thermal stress were associated with inflammation and immunity, including chaperone proteins, detoxifying enzymes, macrophages, and immunomodulators of the nf-κb pathway. in addition, we found evidence of bacterial pathogenesis in thermally stressed mucus through the presence of mucin-degrading enzymes. this research emphasises the potential role that mucus plays in the innate immune immunity of scleractinian corals under control and thermal stress conditions, while providing a foundation for enhancing our understanding of the complex coral holobiont as we seek new tools to combat the ‘coral reef crisis'.",
           "talk_titles": [
@@ -50387,12 +50573,12 @@ export const SITE_DATA = {
           "attended": true
         }
       ],
-      "speaker_count": 8,
-      "talk_count": 10,
+      "speaker_count": 16,
+      "talk_count": 18,
       "geocode_level": "institute",
       "distance_km": 493.9,
-      "search_text": "victoria university of wellington alice rogers alisha gill chelsey beese christopher cornwall dr clint oakley jade shivak jeff shima rianna collins alice rogers revealing patterns of agreement and divergence in reef fish production estimates accurate estimates of fish productivity are essential for understanding how coral reefs support fisheries and how this capacity may change under ongoing habitat degradation. multiple approaches exist, yet their agreement, divergence, and underlying assumptions have rarely been evaluated. here, we compare two approaches for estimating fish production: (1) the empirical, trait-based method of morais et al. (2020), which derives individual somatic production from visual census data and fixed growth parameters, and (2) mizerreef, a multispecies, size-spectrum ecosystem model (mssm) that incorporates trophic interactions, habitat-dependent predation refuge, and species-specific growth dynamics. both approaches produce similar patterns in the relative production of major functional groups, indicating strong agreement on the broad energetic structure of coral reef fish communities. however, mizerreef consistently estimates higher total production; differences likely driven by processes absent from the empirical method, including habitat-mediated variation in growth, survivorship, prey availability, and feedbacks between predators and prey. while the empirical approach offers a rapid, data-efficient snapshot of realised production, mizerreef explicitly links structural complexity to demographic rates and can identify which groups gain or lose production as refuge availability changes. crucially, only the mssm framework can simulate production under future habitat scenarios. together, these results highlight the complementary strengths of empirical and process-based approaches and underscore the need for field validation to refine predictions of fish production on changing reefscapes. alisha gill how reef fish larvae navigate predator threats between ocean realms coral reef ecosystems are tightly connected to the open ocean, where physical and biological processes influence reef productivity and community structure. most coral reef fishes have a pelagic larval phase that may offer refuge from the predator-filled reefs. yet, life in the open ocean is far from risk-free. each night, vertically migrating mesopelagic predators ascend toward the surface, exposing larvae to new sources of mortality. to increase our understanding of how this daily vertical migration shapes larval survival and recruitment, we combined field sampling and behavioral experiments in moorea, french polynesia. using crest nets deployed over two lunar cycles, we quantified temporal patterns in reef fish recruitment. recruitment peaks occurred near the new moon, when darkness may suppress reef predation by visual predators and coincide with the shallowest vertical migrations of mesopelagic zooplankton, a potential source of pelagic predation. to explore direct larval behavioral responses to the dvm, we conducted laboratory trials exposing recently recruited larvae to olfactory cues from both reef and mesopelagic predators. together, these findings add to our understanding of how lunar cycles mediate predator–prey interactions in pelagic and reef ecosystems. our research of these temporal and trophic connections provides new insights into how pelagic processes influence replenishment of coral reef fish populations. chelsey beese linking habitat complexity to reef function using multi-species size-spectrum models mizerreef: an r package to create multi-species size spectrum models for structurally complex habitats time-lagged impacts of lost habitat structure on reef fish communities the submitter has requested this abstract be considered for an oral talk only.\r\n\r\ncoral reef ecosystem function is underpinned by the diversity of physical and behavioural traits within a system. this functional diversity shapes how communities respond to environmental change. as bleaching and other environmental stressors degrade coral reef habitat globally, reef function, community structure, and ecosystem services are also changing. using a model built with the mizerreef r package, we examine how changes to habitat structural complexity shape fish assemblage composition and the provision of ecosystem services. habitat structure is captured by the refuge profile; a set of proportions that describes the provision of predation refuge across fish size classes.  we find that fish assemblage structure changes significantly with the refuge profile, highlighting the importance of trait differences in organism-habitat relationships. reefs that provide plentiful refuge for small-bodied fish consistently outperform other arrangements in terms of ecosystem service provision, emphasising the critical role of refuge availability for juveniles. by capturing and predicting changes to fish assemblage structure and ecosystem service provision, mizerreef offers a potentially valuable tool for ecosystem assessment and management. the submitter has requested this abstract be considered for a poster only.\r\n\r\ncoral reefs are increasingly degraded by persistent and worsening global stressors. despite the role of habitat complexity in upholding reef function and production, few management tools account for the role of habitat structures in shaping community dynamics. we present mizerreef, an extension of the r package mizer that integrates habitat structure into multi-species size-spectrum models (mssm). mizerreef represents the ecological function of three-dimensional structures through their capacity to provide refuge from predators, enabling realistic simulations of trophic interactions in complex habitats. mizerreef builds on previous frameworks by enabling dozens of species groups with customizable life-history traits, diets, and relationships to habitat. habitat complexity is represented by the refuge profile, a function that describes the proportion of fish protected by habitat structures. this profile can be parameterised in several ways depending on user goals and available data. mizerreef also introduces benthic coupling to better represent coastal ecosystems. models built with mizerreef can reveal how gradual habitat loss reshapes communities over decades. this framework helps researchers and managers anticipate ecological shifts and design proactive conservation strategies. coral reef ecosystems face an unprecedented combination of natural and anthropogenic stressors at multiple scales, leading to widespread coral mortality. habitat degradation on reefs is slow and continual, yet most monitoring data spans too little time to capture gradual changes, making it difficult to predict how fish communities will respond in the future. using an ecosystem model built with the mizerreef r package, we simulate the long-term decline in structural habitat complexity that follows bleaching events. drawing from data on coral resilience, growth, recovery, and fish–coral associations, we developed three 15-year time series that alter the availability of predation refuges for different fish size classes in the years following a bleaching event. these trajectories represent three common post-disturbance states: a rubble field with minimal living coral, a regime-shifted system dominated by macroalgae, and a reef where corals recover to pre-disturbance levels. forty-year simulations reveal time-lagged impacts on fish biomass and productivity that persist for up to three decades after a bleaching event, suggesting that the recency of mass bleaching may skew our understanding of long-term ecological change. these results highlight the importance of considering slow habitat degradation when assessing reef futures. christopher cornwall persistence of coral reef structures into the 21st century coral reefs provide immense socio-ecological services, but climate change threatens these benefits by disrupting the balance between rates of calcium carbonate production and erosion. in this talk, we highlight gaps in our understanding of reef accretion,  and carbonate production and erosion, and consider the effects of ocean warming and acidification on key reef-building and eroding taxa in the future. combined stressors substantially reduce net carbonate production, with calcifying algae showing greater sensitivity than corals. however, declining coral cover driven by marine heatwaves and mass bleaching will likely be the dominant driver of future reef carbonate budgets compared to today, and thus only reefs with thermally adapted populations are likely to maintain the ability to sustain positive calcium carbonate production under climate change, even if calcareous algal cover increases. the longevity of pre-existing reef frameworks under future conditions as carbonate budgets become negative remains unknown and understudied due to the timescales required to meaningfully assess framework removal rates. improving estimates of the rates of biologically- driven framework loss and chemical dissolution will also be important in better understanding future reef persistence.  key knowledge gaps exist in understanding the impacts of deoxygenation, and the impacts of climate change on understudied sediment producing taxa such as foraminifera and tropical molluscs. clinton oakley impacts of the sunscreen oxybenzone on the oxidative proteome of the coral model exaiptasia sunscreens, including oxybenzone, have been identified as potential contributors to localized coral reef decline by exacerbating coral bleaching. oxybenzone has been proposed to have phototoxic effects on corals during ultraviolet (uv) light exposure through its metabolism to the photosensitizer oxybenzone-glucoside, and accumulation of oxybenzone-glucoside has been demonstrated in the anemone model exaiptasia diaphana. here, we investigated the effects of oxybenzone on the oxidative state of the host proteome in the exaiptasia–dinoflagellate symbiosis. reversible cysteine oxidation is a widespread means of protein activation, regulation, and signalling. consequently, analyzing the cnidarian oxidative proteome in the presence of oxybenzone can reveal the cellular components and protein networks underlying the physiological response.\r\n\r\nwe assessed the reversible oxidative state of cysteine-containing peptides via liquid chromatography-mass spectrometry. exaiptasia diaphana either hosting breviolum minutum or lacking symbionts (aposymbiotic) were exposed to 8.8 µm oxybenzone in seawater at 26 °c and 100 µm quanta m−2 s−1 irradiance, with or without the presence of uv light. anemones were monitored daily by pulse-amplitude modulated fluorometry and sampled after seven days (symbiotic) or three days (aposymbiotic) oxybenzone/uv exposure. protein samples were processed by solid-phase extraction followed by resin-assisted capture of cysteine-containing peptides. \r\n\r\nwe quantified the reversible cysteine oxidative state in thousands of exaiptasia proteins exposed to oxybenzone with and without uv light. we found shifts in the redox state of host mitochondrial and cytoplasmic proteins that are consistent with host oxidative stress and stress responses. aposymbiotic exaiptasia showed larger shifts in the oxidative proteome under oxybenzone+uv exposure than symbiotic anemones. oxybenzone in the absence of uv light induced relatively limited changes to the host proteome. by better understanding the cellular effects and specific metabolic and signalling pathways affected by uv-absorbing compounds, we can better predict their biological effects in the reef environment and select for effective but less-toxic sunscreens. jade shivak symbiont digestion and nutrient limitation: mechanistic insights from starvation experiments in aiptasia the ecological success of coral reefs is underpinned by their association with symbiotic dinoflagellates, which provide their hosts with photosynthate in return for a supply of inorganic nutrients. the breakdown of this relationship in response to environmental changes has led to widespread bleaching events. these events may be further exacerbated by the increase in stratification predicted to accompany sea surface warming, leading to nutrient limitation for future reefs. while early evidence has suggested that corals can digest their symbionts to obtain nutrients, the process has not been well-characterized. in this study, we endeavored to observe and quantify markers of symbiont digestion during starvation in the model anemone aiptasia. following eight weeks of feeding or starvation, anemones and their symbionts were sampled for physiological measurements and proteomics. starvation decreased algal populations and host protein content, indicating a state of nutrient deprivation. the proteome, which is pending but will be presented, is predicted to reveal proteins related to symbiont digestion, including those involved in immunity, phagosomal maturation, and autophagy. in addition, we are currently using confocal microscopy to immunolocalize markers for the lysosome and late endosome. this will allow us to confirm whether symbiont digestion is occurring and, along with the results of the proteome, distinguish between potential digestive mechanisms. this research will provide insight into a strategy that corals may use to survive periods of nutrient limitation during future warming events and shed light on an understudied, potentially additional mechanism of bleaching. jeff shima variation in environmental dna across interconnected habitats, time, and life history traits coral reef ecosystems are embedded within a mosaic of interconnected habitats, spanning shallow reefs to offshore/deeper waters. many reef-associated organisms move among these habitats over daily, lunar, or ontogenetic cycles.  additionally, diel vertical migrations link mesopelagic predators and deep-water food webs to surface communities. despite the ecological importance of these cross-habitat exchanges, their expression in environmental dna (edna) signatures remains poorly resolved. we addressed this gap with high-resolution spatiotemporal sampling of a shallow lagoon, an adjacent epipelagic site, and a deeper (~960 m) mesopelagic/mesophotic site on tetiaroa atoll.  we sampled these locations both day and night, across four lunar phases, and during a lunar eclipse. we asked: (1) do fish communities exhibit consistent diel differences across a lunar cycle? (2) are such diel patterns stable or moon-phase dependent? (3) do pelagic and demersal organisms show similar or distinct lunar dynamics? and (4) can edna detections provide an index of species’ relative abundance?  community ordinations showed strong spatial structuring among habitats and clear diel shifts in assemblage composition. species detections and relative edna concentrations varied with the interaction of lunar phase, diel activity guild, and habitat. epipelagic daytime communities were comparatively stable across the lunar month, whereas nighttime communities exhibited pronounced lunar-phase-specific peaks, especially for diurnally active species at the new moon and nocturnal species at both the new and first-quarter moons. lagoon communities were more variable overall and showed distinct responses to waxing phases and a coincident lunar eclipse. pelagic and demersal taxa displayed divergent lunar signatures across habitats.  across all habitats and lunar conditions, species richness was strongly and linearly related to relative edna concentration, with diel activity guilds showing distinct relationships. these relationships indicate that edna detections can serve as a consistent index of relative abundance while resolving fine-scale diel and lunar dynamics across connected reef–ocean ecosystems. rianna collins impact of thermal stress on the secretome of the coral acropora millepora coral mucus is an important carbon source for the reef ecosystem, hosts a distinct suite of microorganisms, lubricates the coral surface, and aids heterotrophic feeding. despite these roles, past research has focused on characterising mucus biochemical properties, including carbohydrate composition, lipid content, and bacterial community composition. however, despite the identification of mucin-like proteins nearly two decades ago, our knowledge of the proteins contained within the mucus remains poor. here, we characterised the first mucosal proteome of acropora millepora under control and thermal stress conditions using liquid chromatography–mass spectrometry.  our results clearly distinguish the coral host tissue and mucus proteomes: 3179 proteins were detected in the mucus, including identification of mucin isomers. 1250 differentially abundant proteins that were enriched in control mucus vs. host tissues were putatively associated with immunity and homeostatic processes, such as mucociliary clearance across coral surfaces and detoxification. 1075 differentially abundant proteins that were enriched in thermally stressed mucus were similar to those in control mucus, again including those associated with ciliary clearance, as well as ion transmembrane transport. these proteins may form the ‘core mucosal proteome’ of a. millepora. however, other mucosal proteins that were specific to thermal stress were associated with inflammation and immunity, including chaperone proteins, detoxifying enzymes, macrophages, and immunomodulators of the nf-κb pathway. in addition, we found evidence of bacterial pathogenesis in thermally stressed mucus through the presence of mucin-degrading enzymes. this research emphasises the potential role that mucus plays in the innate immune immunity of scleractinian corals under control and thermal stress conditions, while providing a foundation for enhancing our understanding of the complex coral holobiont as we seek new tools to combat the ‘coral reef crisis'.",
-      "connection_count": 10
+      "search_text": "victoria university of wellington alice rogers alisha gill alyssa tomkies amber kirk ashtyn isaak barbara graham chelsey beese chiara de jong christopher cornwall denisa berbece dr clint oakley holly koch jade shivak jeff shima miriam pierotti rianna collins alice rogers revealing patterns of agreement and divergence in reef fish production estimates accurate estimates of fish productivity are essential for understanding how coral reefs support fisheries and how this capacity may change under ongoing habitat degradation. multiple approaches exist, yet their agreement, divergence, and underlying assumptions have rarely been evaluated. here, we compare two approaches for estimating fish production: (1) the empirical, trait-based method of morais et al. (2020), which derives individual somatic production from visual census data and fixed growth parameters, and (2) mizerreef, a multispecies, size-spectrum ecosystem model (mssm) that incorporates trophic interactions, habitat-dependent predation refuge, and species-specific growth dynamics. both approaches produce similar patterns in the relative production of major functional groups, indicating strong agreement on the broad energetic structure of coral reef fish communities. however, mizerreef consistently estimates higher total production; differences likely driven by processes absent from the empirical method, including habitat-mediated variation in growth, survivorship, prey availability, and feedbacks between predators and prey. while the empirical approach offers a rapid, data-efficient snapshot of realised production, mizerreef explicitly links structural complexity to demographic rates and can identify which groups gain or lose production as refuge availability changes. crucially, only the mssm framework can simulate production under future habitat scenarios. together, these results highlight the complementary strengths of empirical and process-based approaches and underscore the need for field validation to refine predictions of fish production on changing reefscapes. alisha gill how reef fish larvae navigate predator threats between ocean realms coral reef ecosystems are tightly connected to the open ocean, where physical and biological processes influence reef productivity and community structure. most coral reef fishes have a pelagic larval phase that may offer refuge from the predator-filled reefs. yet, life in the open ocean is far from risk-free. each night, vertically migrating mesopelagic predators ascend toward the surface, exposing larvae to new sources of mortality. to increase our understanding of how this daily vertical migration shapes larval survival and recruitment, we combined field sampling and behavioral experiments in moorea, french polynesia. using crest nets deployed over two lunar cycles, we quantified temporal patterns in reef fish recruitment. recruitment peaks occurred near the new moon, when darkness may suppress reef predation by visual predators and coincide with the shallowest vertical migrations of mesopelagic zooplankton, a potential source of pelagic predation. to explore direct larval behavioral responses to the dvm, we conducted laboratory trials exposing recently recruited larvae to olfactory cues from both reef and mesopelagic predators. together, these findings add to our understanding of how lunar cycles mediate predator–prey interactions in pelagic and reef ecosystems. our research of these temporal and trophic connections provides new insights into how pelagic processes influence replenishment of coral reef fish populations. alyssa tomkies cladocopium-durusdinium co-occurrence patterns and disturbance-driven shifts: insights into the microecology of coral photosymbionts the endosymbiosis between tropical reef-building corals and dinoflagellate algae of the family symbiodiniaceae underpins the healthy functioning of coral reef ecosystems. although dominant host-symbiodiniaceae pairings differ across spatial scales (e.g., bioregion, reef zone, and depth), corals often associate with multiple symbiodiniaceae. where diverse symbiodiniaceae occur together, the local-scale ecology of symbionts remains poorly understood. here, we integrated high-throughput sequencing of the its2 gene region with digital 3d photogrammetry to evaluate host structural complexity and contextualise patterns of symbiont distribution. symbiont assemblages were characterised along a vertical gradient (coral apex to base) across 50 hydnophora microconos colonies from rarotonga, cook islands. we identified dominance by the genera durusdinium and cladocopium, with inter-genus co-occurrence present in 60% of coral colonies. geometric quantification from digital 3d reconstructions of coral colonies indicated that single-symbiont colonies exhibited reduced morphological range compared to those associating with mixed symbiont communities. where cladocopium-durusdinium communities were present, durusdinium prevalence increased toward the colony base, corresponding to regions with the greatest occlusion of modelled downwelling light. disturbance imposed via in situ manual bleaching across a subset of host colonies resulted in a marked shift toward durusdinium dominance, whereas community structure persisted in the absence of disturbance pressure. collectively, these findings suggest that coral structural heterogeneity supports symbiodiniaceae diversity and highlight the value of resolving microhabitat-level variation to understand the community dynamics of co-occurring symbionts. amber kirk thermal sensitivity and microbial responses of fiordland’s black coral antipathella fiordensis to a simulated marine heatwave marine heatwaves (mhws) are intensifying across aotearoa new zealand, with fiordland experiencing two of its most severe events on record within the past decade. the 2022 fiordland mhw triggered severe bleaching and mass mortality in the sponge cymbastella lamellata and may have had other ecological impacts. fiordland supports one of the world’s largest black coral populations, with an estimated seven million antipathella fiordensis colonies forming complex biogenic habitat for diverse fish, sponges, and invertebrate communities. although a. fiordensis showed no obvious decline during the 2022 event, these corals were not closely monitored, and their thermal tolerance and susceptibility to future warming remain unknown. here, we present results from a controlled laboratory experiment that simulated a mhw mimicking conditions from the 2022 event. juvenile a. fiordensis were exposed to mhw and control treatments to assess visual stress indicators, survival, respiration, and associated microbial community dynamics. no differences in coral physiology were detected between treatments, indicating short-term resilience to this level of warming. however, 16s rrna sequencing revealed significant shifts in microbial community composition under mhw conditions, indicating sub-lethal disturbance to coral holobiont at proximity to the upper thermal limits. together, these findings suggest that a. fiordensis is resilient to the magnitude of recent warming events, aligning with field observations. yet, microbial shifts suggest possible vulnerability or early adaptive response under future warming, with potential consequences for fiordland’s coral-dominated ecosystems. this study provides the first experimental evidence of thermal sensitivity in a. fiordensis and offers important insight for the conservation of aotearoa’s unique cold-water coral ecosystems. ashtyn isaak does ocean acidification exacerbate bleaching? multistressor insights from corals and coralline algae two habitat-forming groups, scleractinian corals and crustose coralline algae (cca), underpin the structure and function of coral reefs, yet both are increasingly threatened by climate-driven stressors. marine heatwaves are well-established triggers of bleaching, but ocean acidification (oa) has historically been reported to induce bleaching under certain conditions. however, the physiological pathways through which decreased seawater ph influence bleaching are complex and may differ from initial expectations. this study investigates whether oa directly induces coral and coralline algal bleaching, and whether any observed bleaching is instead driven by exposure to elevated temperature, high light, and reduced ph. an eight-week multistressor experiment was conducted at the australian institute of marine science (aims) national sea simulator (seasim) facility, in which four ph levels spanning near-future projections to extreme low-ph conditions were crossed with high- and low-light regimes and maintained at either ambient or elevated temperatures. this design enabled us to evaluate whether oa can induce bleaching independently of thermal stress or in combination with high light across multiple coral and cca species. we assessed bleaching and stress physiology using high-resolution photophysiological measurements, calcification-related analyses (including raman spectroscopy), and a novel application of ndvi to quantify bleaching in both corals and cca. together, these complementary approaches provide a mechanistic perspective on how these taxa respond across gradients of temperature, light, and ph, with a focus on distinguishing stressor-specific versus shared bleaching responses. these findings refine our understanding of the environmental conditions that initiate bleaching and alter key physiological functions in corals and cca, providing context for interpreting early shifts in reef condition and offering actionable insight for reef management. barbara graham high thermotolerance to extreme marine heatwaves for four new caledonian sponges and their symbionts marine heatwaves (mhws) are increasingly recognised as a more immediate threat to the persistence of coral reefs than the longer-term impacts of climate change. sponges are functionally important to coral reefs globally and house diverse microbial communities that contribute to the health of the sponge host. we conducted a simulated mhw experiment on four ecologically important new caledonian sponges from two abiotically contrasting sites, the highly fluctuating and thermally extreme mangrove lagoon at bouraké, with daily variation of 6.5°c and a summer maximum of 33.8°c, and the relatively stable nouméa lagoon, measuring both physiological (respiration and photosynthesis) and microbial community (16s rrna gene sequencing and its2 genotyping) responses to gain a whole-holobiont perspective. we hypothesised that sponges from bouraké would show thermal tolerance, in stable physiology and microbial communities, revealing mechanisms for adaptations to extreme mhws, and that those from nl would be sensitive to short-term temperature increase, showing physiological stress and microbial shifts. under thermal profiles based on the site-specific monthly mean temperatures (26°c at nl; 28°c at bouraké), significant sublethal effects on respiration and photosynthetic efficiency were found in cliona orientalis (both sites) and spheciospongia vagabunda (nl), up to +4°c and +6°c for bouraké and nl species, respectively. in contrast, rhabdastrella globostellata (bouraké) and cliona jullieni (nl) exhibited only minor signs of stress at these temperatures. above ~33.5°c, both species from bouraké presented sudden and acute stress (bleaching, necrosis and mortality), mirrored by significant destabilising microbiome shifts, while nl species, exposed to just 32°c, persisted. all four species, and independent of the collection site, showed holobiont tolerance up to at least 32°c. these findings indicate that tropical sponges from new caledonia have an inherent ability to tolerate future warming and mhw scenarios up to a strict thermal threshold, and that current environmental variability may not increase adaptation potential. chelsey beese linking habitat complexity to reef function using multi-species size-spectrum models mizerreef: an r package to create multi-species size spectrum models for structurally complex habitats time-lagged impacts of lost habitat structure on reef fish communities the submitter has requested this abstract be considered for an oral talk only.\r\n\r\ncoral reef ecosystem function is underpinned by the diversity of physical and behavioural traits within a system. this functional diversity shapes how communities respond to environmental change. as bleaching and other environmental stressors degrade coral reef habitat globally, reef function, community structure, and ecosystem services are also changing. using a model built with the mizerreef r package, we examine how changes to habitat structural complexity shape fish assemblage composition and the provision of ecosystem services. habitat structure is captured by the refuge profile; a set of proportions that describes the provision of predation refuge across fish size classes.  we find that fish assemblage structure changes significantly with the refuge profile, highlighting the importance of trait differences in organism-habitat relationships. reefs that provide plentiful refuge for small-bodied fish consistently outperform other arrangements in terms of ecosystem service provision, emphasising the critical role of refuge availability for juveniles. by capturing and predicting changes to fish assemblage structure and ecosystem service provision, mizerreef offers a potentially valuable tool for ecosystem assessment and management. the submitter has requested this abstract be considered for a poster only.\r\n\r\ncoral reefs are increasingly degraded by persistent and worsening global stressors. despite the role of habitat complexity in upholding reef function and production, few management tools account for the role of habitat structures in shaping community dynamics. we present mizerreef, an extension of the r package mizer that integrates habitat structure into multi-species size-spectrum models (mssm). mizerreef represents the ecological function of three-dimensional structures through their capacity to provide refuge from predators, enabling realistic simulations of trophic interactions in complex habitats. mizerreef builds on previous frameworks by enabling dozens of species groups with customizable life-history traits, diets, and relationships to habitat. habitat complexity is represented by the refuge profile, a function that describes the proportion of fish protected by habitat structures. this profile can be parameterised in several ways depending on user goals and available data. mizerreef also introduces benthic coupling to better represent coastal ecosystems. models built with mizerreef can reveal how gradual habitat loss reshapes communities over decades. this framework helps researchers and managers anticipate ecological shifts and design proactive conservation strategies. coral reef ecosystems face an unprecedented combination of natural and anthropogenic stressors at multiple scales, leading to widespread coral mortality. habitat degradation on reefs is slow and continual, yet most monitoring data spans too little time to capture gradual changes, making it difficult to predict how fish communities will respond in the future. using an ecosystem model built with the mizerreef r package, we simulate the long-term decline in structural habitat complexity that follows bleaching events. drawing from data on coral resilience, growth, recovery, and fish–coral associations, we developed three 15-year time series that alter the availability of predation refuges for different fish size classes in the years following a bleaching event. these trajectories represent three common post-disturbance states: a rubble field with minimal living coral, a regime-shifted system dominated by macroalgae, and a reef where corals recover to pre-disturbance levels. forty-year simulations reveal time-lagged impacts on fish biomass and productivity that persist for up to three decades after a bleaching event, suggesting that the recency of mass bleaching may skew our understanding of long-term ecological change. these results highlight the importance of considering slow habitat degradation when assessing reef futures. chiara de jong irradiance-dependent oxidative mechanisms of bleaching in exaiptasia diaphana hosting breviolum minutum or durusdinium trenchii the oxidative stress theory of bleaching, where thermal and light stress generate reactive oxygen species (ros) and reactive nitrogen species (rns) that damage the cnidarian-symbiodiniaceae symbiosis, has shaped coral bleaching research for decades. yet studies question whether oxidative stress is a primary driver or simply one of several parallel pathways. this uncertainty underscores the need to test oxidative theory using molecular level tools, like oxidative proteomics, to track changes in the oxidative state of the proteome.\r\n\r\nusing exaiptasia diaphana hosting either breviolum minutum or durusdinium trenchii, we exposed anemones to a 1 °c day⁻¹ heat ramp until reaching 34 °c under high (400 par) and low (50 par) irradiance. physiological measurements including photosynthetic efficiency, chlorophyll a content, symbiont density and respirometry were paired with oxidative proteomic analyses of the symbionts to detect oxidative modifications and stress-signalling pathways. sampling occurred at four timepoints representing the onset, progression and advanced stages of stress (initial, ed5, ed50, and ed95), allowing us to track how oxidative profiles evolve during bleaching.\r\n\r\nunder high irradiance, breviolum minutum in hospite showed earlier photophysiological changes accompanied by oxidative proteomic patterns broadly consistent with ros-associated stress. across timepoints, oxidative profiles differed between irradiance treatments, with patterns aligning with irradiance-dependent expectations, including a tendency toward more ros-associated signatures under high light. bleaching progression tracked these shifting oxidative landscapes, providing protein level resolution and identifying redox-regulated proteins of interest during the bleaching cascade. christopher cornwall persistence of coral reef structures into the 21st century coral reefs provide immense socio-ecological services, but climate change threatens these benefits by disrupting the balance between rates of calcium carbonate production and erosion. in this talk, we highlight gaps in our understanding of reef accretion,  and carbonate production and erosion, and consider the effects of ocean warming and acidification on key reef-building and eroding taxa in the future. combined stressors substantially reduce net carbonate production, with calcifying algae showing greater sensitivity than corals. however, declining coral cover driven by marine heatwaves and mass bleaching will likely be the dominant driver of future reef carbonate budgets compared to today, and thus only reefs with thermally adapted populations are likely to maintain the ability to sustain positive calcium carbonate production under climate change, even if calcareous algal cover increases. the longevity of pre-existing reef frameworks under future conditions as carbonate budgets become negative remains unknown and understudied due to the timescales required to meaningfully assess framework removal rates. improving estimates of the rates of biologically- driven framework loss and chemical dissolution will also be important in better understanding future reef persistence.  key knowledge gaps exist in understanding the impacts of deoxygenation, and the impacts of climate change on understudied sediment producing taxa such as foraminifera and tropical molluscs. denisa berbece inorganic carbon physiology and skeletal mineralogy of coralline algae living within a naturally variable environment. marine biogenic calcifiers are under severe threat from future global change. coralline algae are particularly susceptible to ocean acidification, affecting their physiology and mineralogy, which impacts their role as settlement substrate, reef accretors, and seed banks. laboratory environments offer an excellent opportunity to study the impacts of key drivers under controlled conditions. however, natural laboratories, where environmental conditions are already close to predicted levels under future global change, provide a unique opportunity to study the effects of these key drivers in-situ. bourakè, in new caledonia is a semi-enclosed bay where tidal variation drives extreme diel changes in temperature, ph, and oxygen. coralline algae can survive within this extreme environment, indicating that it is likely that some forms of adaptation to local environmental stressors could have occurred. previous laboratory studies have indicated that the ability of coralline algae to shift dissolved inorganic carbon (dic) use (from energetically expensive bicarbonate (hco3-) to readily available carbon dioxide (co2)), and to maintain control of their calcification physiology (i.e. high internal caco3 saturation state (ω) and low % magnesium (%mg)) under low ph, is related to tolerance. in this study, we conducted a reciprocal transplant of coralline algae living within (1) a low ph and (2) a nearby control site in bourakè, to assess short-term acclimatisation processes and physiological responses to novel environmental conditions. our hypotheses are: (1) coralline algae from bourakè will show physiological differences compared to those from the control site; (2) they will display greater control of their calcification physiology (high internal caco3 ω and low %mg) and preferentially take up co2 for photosynthesis; (3) individuals transplanted to novel environmental conditions will not be able to acclimatise over the short-term; and (4) those transplanted into the low ph (bourakè) environment, will be most negatively affected. clinton oakley impacts of the sunscreen oxybenzone on the oxidative proteome of the coral model exaiptasia sunscreens, including oxybenzone, have been identified as potential contributors to localized coral reef decline by exacerbating coral bleaching. oxybenzone has been proposed to have phototoxic effects on corals during ultraviolet (uv) light exposure through its metabolism to the photosensitizer oxybenzone-glucoside, and accumulation of oxybenzone-glucoside has been demonstrated in the anemone model exaiptasia diaphana. here, we investigated the effects of oxybenzone on the oxidative state of the host proteome in the exaiptasia–dinoflagellate symbiosis. reversible cysteine oxidation is a widespread means of protein activation, regulation, and signalling. consequently, analyzing the cnidarian oxidative proteome in the presence of oxybenzone can reveal the cellular components and protein networks underlying the physiological response.\r\n\r\nwe assessed the reversible oxidative state of cysteine-containing peptides via liquid chromatography-mass spectrometry. exaiptasia diaphana either hosting breviolum minutum or lacking symbionts (aposymbiotic) were exposed to 8.8 µm oxybenzone in seawater at 26 °c and 100 µm quanta m−2 s−1 irradiance, with or without the presence of uv light. anemones were monitored daily by pulse-amplitude modulated fluorometry and sampled after seven days (symbiotic) or three days (aposymbiotic) oxybenzone/uv exposure. protein samples were processed by solid-phase extraction followed by resin-assisted capture of cysteine-containing peptides. \r\n\r\nwe quantified the reversible cysteine oxidative state in thousands of exaiptasia proteins exposed to oxybenzone with and without uv light. we found shifts in the redox state of host mitochondrial and cytoplasmic proteins that are consistent with host oxidative stress and stress responses. aposymbiotic exaiptasia showed larger shifts in the oxidative proteome under oxybenzone+uv exposure than symbiotic anemones. oxybenzone in the absence of uv light induced relatively limited changes to the host proteome. by better understanding the cellular effects and specific metabolic and signalling pathways affected by uv-absorbing compounds, we can better predict their biological effects in the reef environment and select for effective but less-toxic sunscreens. holly koch physiological acclimatization and diversity of coralline algae in bouraké, new caledonia anthropogenic climate change is rapidly altering marine ecosystems. ocean acidification (oa: low ph and altered carbonate chemistry) and ocean warming (ow: elevated temperatures) are two major factors affecting calcifying marine organisms such as coralline algae. coralline algae are an important foundation species in coral reef ecosystems, providing essential habitat and substrate for reef organisms, yet they remain one of the most sensitive taxa to oa. however, select species of coralline algae persist at some naturally low ph/high temperature ecosystems. we wish to understand what traits these coralline algae possess that may confer resilience to future ocean conditions. we hypothesize that either species-specific physiological and ecological traits enable these coralline algae to survive at such sites, or that coralline algae at such sites persist with lower metabolic rates (e.g. calcification). we test this using a reciprocal transplant experiment where multiple coralline algal species from a natural analogue were collected and transplanted to both control and the natural analogue site. bouraké, new caledonia is a semi-enclosed lagoon that experiences low ph and high temperatures because of daily tidal shifts, creating conditions analogous to projected end-of-century ocean scenarios. species diversity at each site was quantified using molecular species identification (dna barcoding), allowing us to determine species-level composition and verify sample identity. using this approach, we test whether coralline algae are able to acclimatize to extreme environments through phenotypic plasticity or whether survival depends on pre-existing species-specific adaptations. we assessed this by comparing short-term calcification and photosynthetic rates, and long-term calcification across transplant treatments and species. these physiological metrics allowed us to evaluate which species are capable of maintaining function under extreme conditions. by assessing which species have the potential to acclimatize to future climate conditions, this research provides critical insights into the resilience potential of foundation species in a changing ocean. jade shivak symbiont digestion and nutrient limitation: mechanistic insights from starvation experiments in aiptasia the ecological success of coral reefs is underpinned by their association with symbiotic dinoflagellates, which provide their hosts with photosynthate in return for a supply of inorganic nutrients. the breakdown of this relationship in response to environmental changes has led to widespread bleaching events. these events may be further exacerbated by the increase in stratification predicted to accompany sea surface warming, leading to nutrient limitation for future reefs. while early evidence has suggested that corals can digest their symbionts to obtain nutrients, the process has not been well-characterized. in this study, we endeavored to observe and quantify markers of symbiont digestion during starvation in the model anemone aiptasia. following eight weeks of feeding or starvation, anemones and their symbionts were sampled for physiological measurements and proteomics. starvation decreased algal populations and host protein content, indicating a state of nutrient deprivation. the proteome, which is pending but will be presented, is predicted to reveal proteins related to symbiont digestion, including those involved in immunity, phagosomal maturation, and autophagy. in addition, we are currently using confocal microscopy to immunolocalize markers for the lysosome and late endosome. this will allow us to confirm whether symbiont digestion is occurring and, along with the results of the proteome, distinguish between potential digestive mechanisms. this research will provide insight into a strategy that corals may use to survive periods of nutrient limitation during future warming events and shed light on an understudied, potentially additional mechanism of bleaching. jeff shima variation in environmental dna across interconnected habitats, time, and life history traits coral reef ecosystems are embedded within a mosaic of interconnected habitats, spanning shallow reefs to offshore/deeper waters. many reef-associated organisms move among these habitats over daily, lunar, or ontogenetic cycles.  additionally, diel vertical migrations link mesopelagic predators and deep-water food webs to surface communities. despite the ecological importance of these cross-habitat exchanges, their expression in environmental dna (edna) signatures remains poorly resolved. we addressed this gap with high-resolution spatiotemporal sampling of a shallow lagoon, an adjacent epipelagic site, and a deeper (~960 m) mesopelagic/mesophotic site on tetiaroa atoll.  we sampled these locations both day and night, across four lunar phases, and during a lunar eclipse. we asked: (1) do fish communities exhibit consistent diel differences across a lunar cycle? (2) are such diel patterns stable or moon-phase dependent? (3) do pelagic and demersal organisms show similar or distinct lunar dynamics? and (4) can edna detections provide an index of species’ relative abundance?  community ordinations showed strong spatial structuring among habitats and clear diel shifts in assemblage composition. species detections and relative edna concentrations varied with the interaction of lunar phase, diel activity guild, and habitat. epipelagic daytime communities were comparatively stable across the lunar month, whereas nighttime communities exhibited pronounced lunar-phase-specific peaks, especially for diurnally active species at the new moon and nocturnal species at both the new and first-quarter moons. lagoon communities were more variable overall and showed distinct responses to waxing phases and a coincident lunar eclipse. pelagic and demersal taxa displayed divergent lunar signatures across habitats.  across all habitats and lunar conditions, species richness was strongly and linearly related to relative edna concentration, with diel activity guilds showing distinct relationships. these relationships indicate that edna detections can serve as a consistent index of relative abundance while resolving fine-scale diel and lunar dynamics across connected reef–ocean ecosystems. miriam pierotti genomic insights into population structure and connectivity of the new zealand black coral antipathella fiordensis determining levels of genetic variation within and among populations is fundamental for effective genetic management for conservation. in temperate mesophotic ecosystems (tmes), sessile and long-lived taxa, such as black corals, play key ecological roles. by forming complex three-dimensional structures, black coral populations support diverse associated fauna and contribute to nutrient cycling and habitat complexity. despite their ecological significance, levels of genetic variation and population structure of temperate black corals remain largely unexplored. in aotearoa new zealand’s fiordland system, the endemic black coral antipathella fiordensis dominates shallow mesophotic zones (< 20 m), where low-light conditions are more typical of deeper habitats. fiordland’s environmental conditions provide an opportunity to address key questions about black coral population connectivity, adaptive capacity, and resilience to environmental change. through whole-genome sequencing, here we investigate the population structure and adaptive variation in a. fiordensis across multiple fiordland populations. by generating a high-resolution snp dataset, we aim to assess patterns of genetic differentiation. we focus on identifying both neutral snps, reflecting demographic history and connectivity, and putatively adaptive loci that may underpin resilience to environmental gradients. our findings will provide a genomic baseline for black corals and support management of key tme species. ultimately, our work aims to highlight the potential of genomic tools to address conservation issues in non-model taxa. rianna collins impact of thermal stress on the secretome of the coral acropora millepora coral mucus is an important carbon source for the reef ecosystem, hosts a distinct suite of microorganisms, lubricates the coral surface, and aids heterotrophic feeding. despite these roles, past research has focused on characterising mucus biochemical properties, including carbohydrate composition, lipid content, and bacterial community composition. however, despite the identification of mucin-like proteins nearly two decades ago, our knowledge of the proteins contained within the mucus remains poor. here, we characterised the first mucosal proteome of acropora millepora under control and thermal stress conditions using liquid chromatography–mass spectrometry.  our results clearly distinguish the coral host tissue and mucus proteomes: 3179 proteins were detected in the mucus, including identification of mucin isomers. 1250 differentially abundant proteins that were enriched in control mucus vs. host tissues were putatively associated with immunity and homeostatic processes, such as mucociliary clearance across coral surfaces and detoxification. 1075 differentially abundant proteins that were enriched in thermally stressed mucus were similar to those in control mucus, again including those associated with ciliary clearance, as well as ion transmembrane transport. these proteins may form the ‘core mucosal proteome’ of a. millepora. however, other mucosal proteins that were specific to thermal stress were associated with inflammation and immunity, including chaperone proteins, detoxifying enzymes, macrophages, and immunomodulators of the nf-κb pathway. in addition, we found evidence of bacterial pathogenesis in thermally stressed mucus through the presence of mucin-degrading enzymes. this research emphasises the potential role that mucus plays in the innate immune immunity of scleractinian corals under control and thermal stress conditions, while providing a foundation for enhancing our understanding of the complex coral holobiont as we seek new tools to combat the ‘coral reef crisis'.",
+      "connection_count": 18
     },
     {
       "id": "loc-0604",
@@ -50691,7 +50877,7 @@ export const SITE_DATA = {
               "talk_id": "2d926bff-d9e8-415a-8e4c-d0bb6a10bff6"
             }
           ],
-          "person_key": "icrs-p-02049",
+          "person_key": "icrs-p-02048",
           "attended": false
         }
       ],
@@ -51176,7 +51362,7 @@ export const SITE_DATA = {
               "talk_id": "c344fd36-55a6-4122-9e86-31f7c86b4533"
             }
           ],
-          "person_key": "icrs-p-02120",
+          "person_key": "icrs-p-02119",
           "attended": false
         }
       ],
@@ -55568,9 +55754,9 @@ export const SITE_DATA = {
           "author_role": "co_author",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": false,
-          "external_coauthor": true,
+          "external_coauthor": false,
           "connections": 14,
           "lat": -19.2678413,
           "lon": 147.0555877,
@@ -56138,9 +56324,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02165",
+          "id": "person:icrs-p-02164",
           "label": "Shay Viehman",
-          "person_key": "icrs-p-02165",
+          "person_key": "icrs-p-02164",
           "kind": "individual",
           "affiliation": "National Oceanic and Atmospheric Administration",
           "author_role": "presenter",
@@ -56852,9 +57038,9 @@ export const SITE_DATA = {
           "distance_km": 9563.0
         },
         {
-          "id": "person:icrs-p-01969",
+          "id": "person:icrs-p-01968",
           "label": "Ambrocio Melvin Matias",
-          "person_key": "icrs-p-01969",
+          "person_key": "icrs-p-01968",
           "kind": "individual",
           "affiliation": "University Of The Philippines - Diliman",
           "author_role": "presenter",
@@ -56869,9 +57055,9 @@ export const SITE_DATA = {
           "distance_km": 8021.7
         },
         {
-          "id": "person:icrs-p-02181",
+          "id": "person:icrs-p-02180",
           "label": "Thomas Oliver",
-          "person_key": "icrs-p-02181",
+          "person_key": "icrs-p-02180",
           "kind": "individual",
           "affiliation": "National Oceanic and Atmospheric Administration",
           "author_role": "presenter",
@@ -57277,9 +57463,9 @@ export const SITE_DATA = {
           "distance_km": 9134.8
         },
         {
-          "id": "person:icrs-p-01972",
+          "id": "person:icrs-p-01971",
           "label": "Ana Palacio-castro",
-          "person_key": "icrs-p-01972",
+          "person_key": "icrs-p-01971",
           "kind": "individual",
           "affiliation": "University Of Miami",
           "author_role": "presenter",
@@ -58093,9 +58279,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02031",
+          "id": "person:icrs-p-02030",
           "label": "Hannah Barkley",
-          "person_key": "icrs-p-02031",
+          "person_key": "icrs-p-02030",
           "kind": "individual",
           "affiliation": "Pacific Islands Fisheries Science Center",
           "author_role": "presenter",
@@ -58110,9 +58296,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02072",
+          "id": "person:icrs-p-02071",
           "label": "Katherine Hardy",
-          "person_key": "icrs-p-02072",
+          "person_key": "icrs-p-02071",
           "kind": "individual",
           "affiliation": "University Of Miami",
           "author_role": "presenter",
@@ -58127,9 +58313,9 @@ export const SITE_DATA = {
           "distance_km": 12955.2
         },
         {
-          "id": "person:icrs-p-02096",
+          "id": "person:icrs-p-02095",
           "label": "Luisa Fontoura",
-          "person_key": "icrs-p-02096",
+          "person_key": "icrs-p-02095",
           "kind": "individual",
           "affiliation": "Macquarie University",
           "author_role": "presenter",
@@ -58790,9 +58976,9 @@ export const SITE_DATA = {
           "distance_km": 12955.2
         },
         {
-          "id": "person:icrs-p-02172",
+          "id": "person:icrs-p-02171",
           "label": "Stacy Jupiter",
-          "person_key": "icrs-p-02172",
+          "person_key": "icrs-p-02171",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society",
           "author_role": "presenter",
@@ -58807,9 +58993,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02203",
+          "id": "person:icrs-p-02202",
           "label": "Yusuf El-Khaled",
-          "person_key": "icrs-p-02203",
+          "person_key": "icrs-p-02202",
           "kind": "individual",
           "affiliation": "KAUST",
           "author_role": "presenter",
@@ -60286,9 +60472,9 @@ export const SITE_DATA = {
           "distance_km": 10476.4
         },
         {
-          "id": "person:icrs-p-01983",
+          "id": "person:icrs-p-01982",
           "label": "Ashfaaq Korimbocus",
-          "person_key": "icrs-p-01983",
+          "person_key": "icrs-p-01982",
           "kind": "individual",
           "affiliation": "University Of Mauritius",
           "author_role": "presenter",
@@ -60303,9 +60489,9 @@ export const SITE_DATA = {
           "distance_km": 10880.3
         },
         {
-          "id": "person:icrs-p-02022",
+          "id": "person:icrs-p-02021",
           "label": "Erick Geiger",
-          "person_key": "icrs-p-02022",
+          "person_key": "icrs-p-02021",
           "kind": "individual",
           "affiliation": "Global Science and Technology, LLC",
           "author_role": "presenter",
@@ -60320,9 +60506,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02024",
+          "id": "person:icrs-p-02023",
           "label": "Ezri Tarazi",
-          "person_key": "icrs-p-02024",
+          "person_key": "icrs-p-02023",
           "kind": "individual",
           "affiliation": "Technion",
           "author_role": "presenter",
@@ -60337,9 +60523,9 @@ export const SITE_DATA = {
           "distance_km": 16339.0
         },
         {
-          "id": "person:icrs-p-02025",
+          "id": "person:icrs-p-02024",
           "label": "Forest Rohwer",
-          "person_key": "icrs-p-02025",
+          "person_key": "icrs-p-02024",
           "kind": "individual",
           "affiliation": "San Diego State University",
           "author_role": "presenter",
@@ -60354,9 +60540,9 @@ export const SITE_DATA = {
           "distance_km": 10482.0
         },
         {
-          "id": "person:icrs-p-02137",
+          "id": "person:icrs-p-02136",
           "label": "Nicole Besemer",
-          "person_key": "icrs-p-02137",
+          "person_key": "icrs-p-02136",
           "kind": "individual",
           "affiliation": "Atlantic Oceanographic and Meteorological Laboratory",
           "author_role": "presenter",
@@ -60371,9 +60557,9 @@ export const SITE_DATA = {
           "distance_km": 12966.1
         },
         {
-          "id": "person:icrs-p-02138",
+          "id": "person:icrs-p-02137",
           "label": "Nicole Krampitz",
-          "person_key": "icrs-p-02138",
+          "person_key": "icrs-p-02137",
           "kind": "individual",
           "affiliation": "RPI under contract to NOAA National Ocean Service",
           "author_role": "presenter",
@@ -62462,9 +62648,9 @@ export const SITE_DATA = {
           "distance_km": 12756.0
         },
         {
-          "id": "person:icrs-p-02060",
+          "id": "person:icrs-p-02059",
           "label": "Jonathan Whitney",
-          "person_key": "icrs-p-02060",
+          "person_key": "icrs-p-02059",
           "kind": "individual",
           "affiliation": "National Oceanic and Atmospheric Administration - Pacific Islands",
           "author_role": "presenter",
@@ -62479,9 +62665,9 @@ export const SITE_DATA = {
           "distance_km": 6830.5
         },
         {
-          "id": "person:icrs-p-02115",
+          "id": "person:icrs-p-02114",
           "label": "Maukshada Kamakshi Ramkalam",
-          "person_key": "icrs-p-02115",
+          "person_key": "icrs-p-02114",
           "kind": "individual",
           "affiliation": "University Of Mauritius",
           "author_role": "presenter",
@@ -62496,9 +62682,9 @@ export const SITE_DATA = {
           "distance_km": 10880.3
         },
         {
-          "id": "person:icrs-p-02200",
+          "id": "person:icrs-p-02199",
           "label": "Yohan Louis",
-          "person_key": "icrs-p-02200",
+          "person_key": "icrs-p-02199",
           "kind": "individual",
           "affiliation": "University of Milano - Bicocca",
           "author_role": "presenter",
@@ -63711,7 +63897,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 4,
@@ -64714,7 +64900,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 4,
@@ -65794,9 +65980,9 @@ export const SITE_DATA = {
           "distance_km": 6417.9
         },
         {
-          "id": "person:icrs-p-01965",
+          "id": "person:icrs-p-01964",
           "label": "Alexis Sturm",
-          "person_key": "icrs-p-01965",
+          "person_key": "icrs-p-01964",
           "kind": "individual",
           "affiliation": "National Oceanic and Atmospheric Administration",
           "author_role": "presenter",
@@ -65811,9 +65997,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-01967",
+          "id": "person:icrs-p-01966",
           "label": "Alma Rodríguez-troncoso",
-          "person_key": "icrs-p-01967",
+          "person_key": "icrs-p-01966",
           "kind": "individual",
           "affiliation": "Universidad De Guadalajara",
           "author_role": "presenter",
@@ -65828,9 +66014,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-01978",
+          "id": "person:icrs-p-01977",
           "label": "Anieka Parry",
-          "person_key": "icrs-p-01978",
+          "person_key": "icrs-p-01977",
           "kind": "individual",
           "affiliation": "KAUST",
           "author_role": "presenter",
@@ -65845,9 +66031,9 @@ export const SITE_DATA = {
           "distance_km": 15479.4
         },
         {
-          "id": "person:icrs-p-02029",
+          "id": "person:icrs-p-02028",
           "label": "Halwi",
-          "person_key": "icrs-p-02029",
+          "person_key": "icrs-p-02028",
           "kind": "individual",
           "affiliation": "Hasanuddin University",
           "author_role": "presenter",
@@ -65862,9 +66048,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-02082",
+          "id": "person:icrs-p-02081",
           "label": "Kristin Grimes",
-          "person_key": "icrs-p-02082",
+          "person_key": "icrs-p-02081",
           "kind": "individual",
           "affiliation": "University of the Virgin Islands",
           "author_role": "presenter",
@@ -65879,9 +66065,9 @@ export const SITE_DATA = {
           "distance_km": 13883.0
         },
         {
-          "id": "person:icrs-p-02127",
+          "id": "person:icrs-p-02126",
           "label": "Nancy Prouty",
-          "person_key": "icrs-p-02127",
+          "person_key": "icrs-p-02126",
           "kind": "individual",
           "affiliation": "United States Geological Survey",
           "author_role": "presenter",
@@ -65896,9 +66082,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02161",
+          "id": "person:icrs-p-02160",
           "label": "Seonggil Go",
-          "person_key": "icrs-p-02161",
+          "person_key": "icrs-p-02160",
           "kind": "individual",
           "affiliation": "KIOST",
           "author_role": "presenter",
@@ -65913,9 +66099,9 @@ export const SITE_DATA = {
           "distance_km": 9286.8
         },
         {
-          "id": "person:icrs-p-02197",
+          "id": "person:icrs-p-02196",
           "label": "William Greene",
-          "person_key": "icrs-p-02197",
+          "person_key": "icrs-p-02196",
           "kind": "individual",
           "affiliation": "Perry Institute for Marine Science",
           "author_role": "presenter",
@@ -68794,7 +68980,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 3,
@@ -69576,7 +69762,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 3,
@@ -71982,9 +72168,9 @@ export const SITE_DATA = {
           "distance_km": 17346.9
         },
         {
-          "id": "person:icrs-p-01968",
+          "id": "person:icrs-p-01967",
           "label": "Amanda Quasunella",
-          "person_key": "icrs-p-01968",
+          "person_key": "icrs-p-01967",
           "kind": "individual",
           "affiliation": "Southern Cross University",
           "author_role": "presenter",
@@ -71999,9 +72185,9 @@ export const SITE_DATA = {
           "distance_km": 2188.6
         },
         {
-          "id": "person:icrs-p-01976",
+          "id": "person:icrs-p-01975",
           "label": "Andrea Rivera-sosa",
-          "person_key": "icrs-p-01976",
+          "person_key": "icrs-p-01975",
           "kind": "individual",
           "affiliation": "Coral Reef Alliance",
           "author_role": "presenter",
@@ -72016,9 +72202,9 @@ export const SITE_DATA = {
           "distance_km": 11646.6
         },
         {
-          "id": "person:icrs-p-01985",
+          "id": "person:icrs-p-01984",
           "label": "Bilgi Deepak S",
-          "person_key": "icrs-p-01985",
+          "person_key": "icrs-p-01984",
           "kind": "individual",
           "affiliation": "Tamil Nadu Coastal Restoration Mission",
           "author_role": "presenter",
@@ -72033,9 +72219,9 @@ export const SITE_DATA = {
           "distance_km": 7634.5
         },
         {
-          "id": "person:icrs-p-01999",
+          "id": "person:icrs-p-01998",
           "label": "Courtney Tierney",
-          "person_key": "icrs-p-01999",
+          "person_key": "icrs-p-01998",
           "kind": "individual",
           "affiliation": "Department of Planning and Natural Resources - Virgin Islands",
           "author_role": "presenter",
@@ -72050,9 +72236,9 @@ export const SITE_DATA = {
           "distance_km": 13890.5
         },
         {
-          "id": "person:icrs-p-02003",
+          "id": "person:icrs-p-02002",
           "label": "Dane Erlo Matorres",
-          "person_key": "icrs-p-02003",
+          "person_key": "icrs-p-02002",
           "kind": "individual",
           "affiliation": "Marine Environment and Resources Foundation",
           "author_role": "presenter",
@@ -72067,9 +72253,9 @@ export const SITE_DATA = {
           "distance_km": 8021.4
         },
         {
-          "id": "person:icrs-p-02045",
+          "id": "person:icrs-p-02044",
           "label": "Jackson Shields",
-          "person_key": "icrs-p-02045",
+          "person_key": "icrs-p-02044",
           "kind": "individual",
           "affiliation": "University of Sydney",
           "author_role": "presenter",
@@ -72084,9 +72270,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02047",
+          "id": "person:icrs-p-02046",
           "label": "James Westphalen",
-          "person_key": "icrs-p-02047",
+          "person_key": "icrs-p-02046",
           "kind": "individual",
           "affiliation": "Georgia Southern University",
           "author_role": "presenter",
@@ -72101,9 +72287,9 @@ export const SITE_DATA = {
           "distance_km": 13187.3
         },
         {
-          "id": "person:icrs-p-02051",
+          "id": "person:icrs-p-02050",
           "label": "Jennifer Ha",
-          "person_key": "icrs-p-02051",
+          "person_key": "icrs-p-02050",
           "kind": "individual",
           "affiliation": "Division of Aquatic and Wildlife Resources - Guam",
           "author_role": "presenter",
@@ -72118,9 +72304,9 @@ export const SITE_DATA = {
           "distance_km": 6417.9
         },
         {
-          "id": "person:icrs-p-02052",
+          "id": "person:icrs-p-02051",
           "label": "Jennifer Samson",
-          "person_key": "icrs-p-02052",
+          "person_key": "icrs-p-02051",
           "kind": "individual",
           "affiliation": "Pacific Islands Fisheries Science Center",
           "author_role": "presenter",
@@ -72135,9 +72321,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02053",
+          "id": "person:icrs-p-02052",
           "label": "Jessica Lueders-Dumont",
-          "person_key": "icrs-p-02053",
+          "person_key": "icrs-p-02052",
           "kind": "individual",
           "affiliation": "Boston College",
           "author_role": "presenter",
@@ -72152,9 +72338,9 @@ export const SITE_DATA = {
           "distance_km": 14474.8
         },
         {
-          "id": "person:icrs-p-02078",
+          "id": "person:icrs-p-02077",
           "label": "Kelly W. Johnson",
-          "person_key": "icrs-p-02078",
+          "person_key": "icrs-p-02077",
           "kind": "individual",
           "affiliation": "University of Amsterdam",
           "author_role": "presenter",
@@ -72169,9 +72355,9 @@ export const SITE_DATA = {
           "distance_km": 18115.6
         },
         {
-          "id": "person:icrs-p-02087",
+          "id": "person:icrs-p-02086",
           "label": "Lei Jiang",
-          "person_key": "icrs-p-02087",
+          "person_key": "icrs-p-02086",
           "kind": "individual",
           "affiliation": "South China Sea Institute of Oceanology",
           "author_role": "presenter",
@@ -72186,9 +72372,9 @@ export const SITE_DATA = {
           "distance_km": 8586.2
         },
         {
-          "id": "person:icrs-p-02093",
+          "id": "person:icrs-p-02092",
           "label": "Lucas Lutzenkirchen",
-          "person_key": "icrs-p-02093",
+          "person_key": "icrs-p-02092",
           "kind": "individual",
           "affiliation": "Edith Cowan University",
           "author_role": "presenter",
@@ -72203,9 +72389,9 @@ export const SITE_DATA = {
           "distance_km": 5362.9
         },
         {
-          "id": "person:icrs-p-02100",
+          "id": "person:icrs-p-02099",
           "label": "Madeleine Ward",
-          "person_key": "icrs-p-02100",
+          "person_key": "icrs-p-02099",
           "kind": "individual",
           "affiliation": "University of California - Santa Barbara",
           "author_role": "presenter",
@@ -72220,9 +72406,9 @@ export const SITE_DATA = {
           "distance_km": 10415.4
         },
         {
-          "id": "person:icrs-p-02112",
+          "id": "person:icrs-p-02111",
           "label": "Matias Gomez Corrales",
-          "person_key": "icrs-p-02112",
+          "person_key": "icrs-p-02111",
           "kind": "individual",
           "affiliation": "Nova Southeastern University",
           "author_role": "presenter",
@@ -72237,9 +72423,9 @@ export const SITE_DATA = {
           "distance_km": 12978.0
         },
         {
-          "id": "person:icrs-p-02160",
+          "id": "person:icrs-p-02159",
           "label": "Sarah O'Connor",
-          "person_key": "icrs-p-02160",
+          "person_key": "icrs-p-02159",
           "kind": "individual",
           "affiliation": "National Oceanic and Atmospheric Administration",
           "author_role": "presenter",
@@ -72254,9 +72440,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02192",
+          "id": "person:icrs-p-02191",
           "label": "Vivien Samantha Ferrer",
-          "person_key": "icrs-p-02192",
+          "person_key": "icrs-p-02191",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society",
           "author_role": "presenter",
@@ -72271,9 +72457,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02196",
+          "id": "person:icrs-p-02195",
           "label": "William Barnes",
-          "person_key": "icrs-p-02196",
+          "person_key": "icrs-p-02195",
           "kind": "individual",
           "affiliation": "Royal Netherlands Institute for Sea Research",
           "author_role": "presenter",
@@ -79216,7 +79402,7 @@ export const SITE_DATA = {
           "affiliation_explicit": true,
           "affiliation_mapped": true,
           "attended": true,
-          "on_programme": false,
+          "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
           "lat": 52.52,
@@ -81102,7 +81288,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
@@ -82598,7 +82784,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
@@ -83372,9 +83558,9 @@ export const SITE_DATA = {
           "distance_km": 10476.4
         },
         {
-          "id": "person:icrs-p-01964",
+          "id": "person:icrs-p-01963",
           "label": "Alexandra Khrizman",
-          "person_key": "icrs-p-01964",
+          "person_key": "icrs-p-01963",
           "kind": "individual",
           "affiliation": "Stanford University",
           "author_role": "presenter",
@@ -83389,9 +83575,9 @@ export const SITE_DATA = {
           "distance_km": 10496.3
         },
         {
-          "id": "person:icrs-p-01992",
+          "id": "person:icrs-p-01991",
           "label": "Cedric Robillot",
-          "person_key": "icrs-p-01992",
+          "person_key": "icrs-p-01991",
           "kind": "individual",
           "affiliation": "Great Barrier Reef Foundation",
           "author_role": "presenter",
@@ -83406,9 +83592,9 @@ export const SITE_DATA = {
           "distance_km": 2288.8
         },
         {
-          "id": "person:icrs-p-01996",
+          "id": "person:icrs-p-01995",
           "label": "Christina Hicks",
-          "person_key": "icrs-p-01996",
+          "person_key": "icrs-p-01995",
           "kind": "individual",
           "affiliation": "Lancaster University",
           "author_role": "presenter",
@@ -83423,9 +83609,9 @@ export const SITE_DATA = {
           "distance_km": 18097.5
         },
         {
-          "id": "person:icrs-p-01998",
+          "id": "person:icrs-p-01997",
           "label": "Claire Guillier",
-          "person_key": "icrs-p-01998",
+          "person_key": "icrs-p-01997",
           "kind": "individual",
           "affiliation": "Observatoire Océanologique De Banyuls-sur-mer",
           "author_role": "presenter",
@@ -83440,9 +83626,9 @@ export const SITE_DATA = {
           "distance_km": 19064.2
         },
         {
-          "id": "person:icrs-p-02001",
+          "id": "person:icrs-p-02000",
           "label": "Cristina Linares Prats",
-          "person_key": "icrs-p-02001",
+          "person_key": "icrs-p-02000",
           "kind": "individual",
           "affiliation": "Universitat de Barcelona",
           "author_role": "presenter",
@@ -83457,9 +83643,9 @@ export const SITE_DATA = {
           "distance_km": 19201.8
         },
         {
-          "id": "person:icrs-p-02008",
+          "id": "person:icrs-p-02007",
           "label": "Dean Apistar",
-          "person_key": "icrs-p-02008",
+          "person_key": "icrs-p-02007",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society",
           "author_role": "presenter",
@@ -83474,9 +83660,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02011",
+          "id": "person:icrs-p-02010",
           "label": "Doris Kalamasaru",
-          "person_key": "icrs-p-02011",
+          "person_key": "icrs-p-02010",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society",
           "author_role": "presenter",
@@ -83491,9 +83677,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02019",
+          "id": "person:icrs-p-02018",
           "label": "Emily Rutkowski",
-          "person_key": "icrs-p-02019",
+          "person_key": "icrs-p-02018",
           "kind": "individual",
           "affiliation": "University of Hawaiʻi - Mānoa",
           "author_role": "presenter",
@@ -83508,9 +83694,9 @@ export const SITE_DATA = {
           "distance_km": 7078.9
         },
         {
-          "id": "person:icrs-p-02020",
+          "id": "person:icrs-p-02019",
           "label": "Eric Béraud",
-          "person_key": "icrs-p-02020",
+          "person_key": "icrs-p-02019",
           "kind": "individual",
           "affiliation": "Centre Scientifique de Monaco",
           "author_role": "presenter",
@@ -83525,9 +83711,9 @@ export const SITE_DATA = {
           "distance_km": 18698.7
         },
         {
-          "id": "person:icrs-p-02023",
+          "id": "person:icrs-p-02022",
           "label": "Estrella Y. Villamizar González",
-          "person_key": "icrs-p-02023",
+          "person_key": "icrs-p-02022",
           "kind": "individual",
           "affiliation": "Universidad Central de Venezuela",
           "author_role": "presenter",
@@ -83542,9 +83728,9 @@ export const SITE_DATA = {
           "distance_km": 13216.9
         },
         {
-          "id": "person:icrs-p-02032",
+          "id": "person:icrs-p-02031",
           "label": "Harshul Thareja",
-          "person_key": "icrs-p-02032",
+          "person_key": "icrs-p-02031",
           "kind": "individual",
           "affiliation": "Nature Conservation Foundation",
           "author_role": "presenter",
@@ -83559,9 +83745,9 @@ export const SITE_DATA = {
           "distance_km": 12487.9
         },
         {
-          "id": "person:icrs-p-02049",
+          "id": "person:icrs-p-02048",
           "label": "Jeffrey Simprota",
-          "person_key": "icrs-p-02049",
+          "person_key": "icrs-p-02048",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society - Philippines",
           "author_role": "presenter",
@@ -83576,9 +83762,9 @@ export const SITE_DATA = {
           "distance_km": 8023.4
         },
         {
-          "id": "person:icrs-p-02058",
+          "id": "person:icrs-p-02057",
           "label": "Joeli Veitayaki",
-          "person_key": "icrs-p-02058",
+          "person_key": "icrs-p-02057",
           "kind": "individual",
           "affiliation": "Blue Prosperity Fiji",
           "author_role": "presenter",
@@ -83593,9 +83779,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-02061",
+          "id": "person:icrs-p-02060",
           "label": "Jone Tamanitoakula",
-          "person_key": "icrs-p-02061",
+          "person_key": "icrs-p-02060",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society",
           "author_role": "presenter",
@@ -83610,9 +83796,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02071",
+          "id": "person:icrs-p-02070",
           "label": "Karim Primov",
-          "person_key": "icrs-p-02071",
+          "person_key": "icrs-p-02070",
           "kind": "individual",
           "affiliation": "University of Texas - Austin",
           "author_role": "presenter",
@@ -83627,9 +83813,9 @@ export const SITE_DATA = {
           "distance_km": 11764.7
         },
         {
-          "id": "person:icrs-p-02079",
+          "id": "person:icrs-p-02078",
           "label": "Keolohilani Lopes Jr",
-          "person_key": "icrs-p-02079",
+          "person_key": "icrs-p-02078",
           "kind": "individual",
           "affiliation": "University of Hawaiʻi",
           "author_role": "presenter",
@@ -83644,9 +83830,9 @@ export const SITE_DATA = {
           "distance_km": 7076.4
         },
         {
-          "id": "person:icrs-p-02080",
+          "id": "person:icrs-p-02079",
           "label": "Kirsty Smith",
-          "person_key": "icrs-p-02080",
+          "person_key": "icrs-p-02079",
           "kind": "individual",
           "affiliation": "Cawthron Institute",
           "author_role": "presenter",
@@ -83661,9 +83847,9 @@ export const SITE_DATA = {
           "distance_km": 507.9
         },
         {
-          "id": "person:icrs-p-02091",
+          "id": "person:icrs-p-02090",
           "label": "Louis Rycx",
-          "person_key": "icrs-p-02091",
+          "person_key": "icrs-p-02090",
           "kind": "individual",
           "affiliation": "Earth and Life Institute",
           "author_role": "presenter",
@@ -83678,9 +83864,9 @@ export const SITE_DATA = {
           "distance_km": 18290.1
         },
         {
-          "id": "person:icrs-p-02094",
+          "id": "person:icrs-p-02093",
           "label": "Lucian Himes",
-          "person_key": "icrs-p-02094",
+          "person_key": "icrs-p-02093",
           "kind": "individual",
           "affiliation": "Mahonia Na Dari",
           "author_role": "presenter",
@@ -83695,9 +83881,9 @@ export const SITE_DATA = {
           "distance_km": 4120.3
         },
         {
-          "id": "person:icrs-p-02113",
+          "id": "person:icrs-p-02112",
           "label": "Matt Glue",
-          "person_key": "icrs-p-02113",
+          "person_key": "icrs-p-02112",
           "kind": "individual",
           "affiliation": "University Of Queensland",
           "author_role": "presenter",
@@ -83712,9 +83898,9 @@ export const SITE_DATA = {
           "distance_km": 2288.5
         },
         {
-          "id": "person:icrs-p-02114",
+          "id": "person:icrs-p-02113",
           "label": "Matteo Collina",
-          "person_key": "icrs-p-02114",
+          "person_key": "icrs-p-02113",
           "kind": "individual",
           "affiliation": "Victoria University of Wellington",
           "author_role": "presenter",
@@ -83729,9 +83915,9 @@ export const SITE_DATA = {
           "distance_km": 493.9
         },
         {
-          "id": "person:icrs-p-02117",
+          "id": "person:icrs-p-02116",
           "label": "Michelle Dobler",
-          "person_key": "icrs-p-02117",
+          "person_key": "icrs-p-02116",
           "kind": "individual",
           "affiliation": "Coral Restoration Foundation",
           "author_role": "presenter",
@@ -83746,9 +83932,9 @@ export const SITE_DATA = {
           "distance_km": 12890.5
         },
         {
-          "id": "person:icrs-p-02120",
+          "id": "person:icrs-p-02119",
           "label": "Mohammad Agung Wahyudi Prasetyo",
-          "person_key": "icrs-p-02120",
+          "person_key": "icrs-p-02119",
           "kind": "individual",
           "affiliation": "Wwf - Id",
           "author_role": "presenter",
@@ -83763,9 +83949,9 @@ export const SITE_DATA = {
           "distance_km": 7629.9
         },
         {
-          "id": "person:icrs-p-02121",
+          "id": "person:icrs-p-02120",
           "label": "Molly Mae Baker",
-          "person_key": "icrs-p-02121",
+          "person_key": "icrs-p-02120",
           "kind": "individual",
           "affiliation": "University of Western Australia",
           "author_role": "presenter",
@@ -83780,9 +83966,9 @@ export const SITE_DATA = {
           "distance_km": 5349.1
         },
         {
-          "id": "person:icrs-p-02125",
+          "id": "person:icrs-p-02124",
           "label": "Murugan Vasanthakumaran",
-          "person_key": "icrs-p-02125",
+          "person_key": "icrs-p-02124",
           "kind": "individual",
           "affiliation": "National Taiwan Ocean University",
           "author_role": "presenter",
@@ -83797,9 +83983,9 @@ export const SITE_DATA = {
           "distance_km": 8726.3
         },
         {
-          "id": "person:icrs-p-02139",
+          "id": "person:icrs-p-02138",
           "label": "Noreen Marie G. Follosco",
-          "person_key": "icrs-p-02139",
+          "person_key": "icrs-p-02138",
           "kind": "individual",
           "affiliation": "ACIAR Coral Restoration Governance Project",
           "author_role": "presenter",
@@ -83814,9 +84000,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-02142",
+          "id": "person:icrs-p-02141",
           "label": "Or Ben-Zvi",
-          "person_key": "icrs-p-02142",
+          "person_key": "icrs-p-02141",
           "kind": "individual",
           "affiliation": "UCSD",
           "author_role": "presenter",
@@ -83831,9 +84017,9 @@ export const SITE_DATA = {
           "distance_km": 10478.5
         },
         {
-          "id": "person:icrs-p-02144",
+          "id": "person:icrs-p-02143",
           "label": "Paula E. Pabon Quintero",
-          "person_key": "icrs-p-02144",
+          "person_key": "icrs-p-02143",
           "kind": "individual",
           "affiliation": "Florida International University",
           "author_role": "presenter",
@@ -83848,9 +84034,9 @@ export const SITE_DATA = {
           "distance_km": 12948.9
         },
         {
-          "id": "person:icrs-p-02151",
+          "id": "person:icrs-p-02150",
           "label": "Ravienkha Raishasaras Budaya",
-          "person_key": "icrs-p-02151",
+          "person_key": "icrs-p-02150",
           "kind": "individual",
           "affiliation": "Maritime And Marine Science Center Of Excellence Of Pattimura University",
           "author_role": "presenter",
@@ -83865,9 +84051,9 @@ export const SITE_DATA = {
           "distance_km": 6008.7
         },
         {
-          "id": "person:icrs-p-02169",
+          "id": "person:icrs-p-02168",
           "label": "Sophia Lee",
-          "person_key": "icrs-p-02169",
+          "person_key": "icrs-p-02168",
           "kind": "individual",
           "affiliation": "University Of Miami",
           "author_role": "presenter",
@@ -83882,9 +84068,9 @@ export const SITE_DATA = {
           "distance_km": 12955.2
         },
         {
-          "id": "person:icrs-p-02186",
+          "id": "person:icrs-p-02185",
           "label": "Val Brown",
-          "person_key": "icrs-p-02186",
+          "person_key": "icrs-p-02185",
           "kind": "individual",
           "affiliation": "National Marine Sanctuary of American Samoa",
           "author_role": "presenter",
@@ -83899,9 +84085,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-02187",
+          "id": "person:icrs-p-02186",
           "label": "Van Wishingrad",
-          "person_key": "icrs-p-02187",
+          "person_key": "icrs-p-02186",
           "kind": "individual",
           "affiliation": "Hawaiʻi Institute of Marine Biology",
           "author_role": "presenter",
@@ -83916,9 +84102,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02194",
+          "id": "person:icrs-p-02193",
           "label": "Wei-Chen Tung",
-          "person_key": "icrs-p-02194",
+          "person_key": "icrs-p-02193",
           "kind": "individual",
           "affiliation": "Biodiversity Research Center, Academia Sinica",
           "author_role": "presenter",
@@ -83933,9 +84119,9 @@ export const SITE_DATA = {
           "distance_km": 8848.5
         },
         {
-          "id": "person:icrs-p-02199",
+          "id": "person:icrs-p-02198",
           "label": "Yashvi Nundlall",
-          "person_key": "icrs-p-02199",
+          "person_key": "icrs-p-02198",
           "kind": "individual",
           "affiliation": "University Of Mauritius",
           "author_role": "presenter",
@@ -83950,9 +84136,9 @@ export const SITE_DATA = {
           "distance_km": 10880.3
         },
         {
-          "id": "person:icrs-p-02202",
+          "id": "person:icrs-p-02201",
           "label": "Yuk Kwan Wong",
-          "person_key": "icrs-p-02202",
+          "person_key": "icrs-p-02201",
           "kind": "individual",
           "affiliation": "Hong Kong University of Science and Technology",
           "author_role": "presenter",
@@ -96028,7 +96214,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
@@ -98493,7 +98679,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
@@ -99853,7 +100039,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
@@ -105268,9 +105454,9 @@ export const SITE_DATA = {
           "distance_km": 17967.9
         },
         {
-          "id": "person:icrs-p-01970",
+          "id": "person:icrs-p-01969",
           "label": "Ana-Belen Yanez-Suarez",
-          "person_key": "icrs-p-01970",
+          "person_key": "icrs-p-01969",
           "kind": "individual",
           "affiliation": "Memorial University",
           "author_role": "presenter",
@@ -105285,9 +105471,9 @@ export const SITE_DATA = {
           "distance_km": 15994.6
         },
         {
-          "id": "person:icrs-p-01981",
+          "id": "person:icrs-p-01980",
           "label": "Apimeleki Cokanasiga",
-          "person_key": "icrs-p-01981",
+          "person_key": "icrs-p-01980",
           "kind": "individual",
           "affiliation": "Conservation International",
           "author_role": "presenter",
@@ -105302,9 +105488,9 @@ export const SITE_DATA = {
           "distance_km": 1807.5
         },
         {
-          "id": "person:icrs-p-01984",
+          "id": "person:icrs-p-01983",
           "label": "Ayumi Maeda",
-          "person_key": "icrs-p-01984",
+          "person_key": "icrs-p-01983",
           "kind": "individual",
           "affiliation": "University of Tokyo",
           "author_role": "presenter",
@@ -105319,9 +105505,9 @@ export const SITE_DATA = {
           "distance_km": 8840.6
         },
         {
-          "id": "person:icrs-p-01986",
+          "id": "person:icrs-p-01985",
           "label": "Callum Backstrom",
-          "person_key": "icrs-p-01986",
+          "person_key": "icrs-p-01985",
           "kind": "individual",
           "affiliation": "University of Washington",
           "author_role": "presenter",
@@ -105336,9 +105522,9 @@ export const SITE_DATA = {
           "distance_km": 11276.7
         },
         {
-          "id": "person:icrs-p-02005",
+          "id": "person:icrs-p-02004",
           "label": "Danielle Becker",
-          "person_key": "icrs-p-02005",
+          "person_key": "icrs-p-02004",
           "kind": "individual",
           "affiliation": "National Marine Sanctuary Foundation",
           "author_role": "presenter",
@@ -105353,9 +105539,9 @@ export const SITE_DATA = {
           "distance_km": 13884.7
         },
         {
-          "id": "person:icrs-p-02006",
+          "id": "person:icrs-p-02005",
           "label": "David Munoz-Maravilla",
-          "person_key": "icrs-p-02006",
+          "person_key": "icrs-p-02005",
           "kind": "individual",
           "affiliation": "University of Puerto Rico at Mayagüez",
           "author_role": "presenter",
@@ -105370,9 +105556,9 @@ export const SITE_DATA = {
           "distance_km": 13682.8
         },
         {
-          "id": "person:icrs-p-02009",
+          "id": "person:icrs-p-02008",
           "label": "Despina Linaraki",
-          "person_key": "icrs-p-02009",
+          "person_key": "icrs-p-02008",
           "kind": "individual",
           "affiliation": "Griffith University",
           "author_role": "presenter",
@@ -105387,9 +105573,9 @@ export const SITE_DATA = {
           "distance_km": 2282.0
         },
         {
-          "id": "person:icrs-p-02012",
+          "id": "person:icrs-p-02011",
           "label": "Dorothy Joyce Marquez",
-          "person_key": "icrs-p-02012",
+          "person_key": "icrs-p-02011",
           "kind": "individual",
           "affiliation": "De La Salle University",
           "author_role": "presenter",
@@ -105404,9 +105590,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-02015",
+          "id": "person:icrs-p-02014",
           "label": "Eleanor TenBrink",
-          "person_key": "icrs-p-02015",
+          "person_key": "icrs-p-02014",
           "kind": "individual",
           "affiliation": "Texas A&M University - Corpus Christi",
           "author_role": "presenter",
@@ -105421,9 +105607,9 @@ export const SITE_DATA = {
           "distance_km": 11637.6
         },
         {
-          "id": "person:icrs-p-02028",
+          "id": "person:icrs-p-02027",
           "label": "Haiying Ma",
-          "person_key": "icrs-p-02028",
+          "person_key": "icrs-p-02027",
           "kind": "individual",
           "affiliation": "Southern Marine Science and Engineering Guangdong Laboratory",
           "author_role": "presenter",
@@ -105438,9 +105624,9 @@ export const SITE_DATA = {
           "distance_km": 10407.0
         },
         {
-          "id": "person:icrs-p-02033",
+          "id": "person:icrs-p-02032",
           "label": "Heather Bauer Reid",
-          "person_key": "icrs-p-02033",
+          "person_key": "icrs-p-02032",
           "kind": "individual",
           "affiliation": "Trent University",
           "author_role": "presenter",
@@ -105455,9 +105641,9 @@ export const SITE_DATA = {
           "distance_km": 14227.7
         },
         {
-          "id": "person:icrs-p-02041",
+          "id": "person:icrs-p-02040",
           "label": "Isabelle Osuna",
-          "person_key": "icrs-p-02041",
+          "person_key": "icrs-p-02040",
           "kind": "individual",
           "affiliation": "Georgia Institute of Technology",
           "author_role": "presenter",
@@ -105472,9 +105658,9 @@ export const SITE_DATA = {
           "distance_km": 13042.0
         },
         {
-          "id": "person:icrs-p-02042",
+          "id": "person:icrs-p-02041",
           "label": "Isla Turcke",
-          "person_key": "icrs-p-02042",
+          "person_key": "icrs-p-02041",
           "kind": "individual",
           "affiliation": "University of Alberta",
           "author_role": "presenter",
@@ -105489,9 +105675,9 @@ export const SITE_DATA = {
           "distance_km": 12169.9
         },
         {
-          "id": "person:icrs-p-02048",
+          "id": "person:icrs-p-02047",
           "label": "Jane Cita Syafitri Sudrajat",
-          "person_key": "icrs-p-02048",
+          "person_key": "icrs-p-02047",
           "kind": "individual",
           "affiliation": "IPB University",
           "author_role": "presenter",
@@ -105506,9 +105692,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-02050",
+          "id": "person:icrs-p-02049",
           "label": "Jeffry Jeve",
-          "person_key": "icrs-p-02050",
+          "person_key": "icrs-p-02049",
           "kind": "individual",
           "affiliation": "University Of The Philippines - Diliman",
           "author_role": "presenter",
@@ -105523,9 +105709,9 @@ export const SITE_DATA = {
           "distance_km": 8021.7
         },
         {
-          "id": "person:icrs-p-02056",
+          "id": "person:icrs-p-02055",
           "label": "Joanne Salzer",
-          "person_key": "icrs-p-02056",
+          "person_key": "icrs-p-02055",
           "kind": "individual",
           "affiliation": "University of Maryland Center for Environmental Sciences- Institute of Marine and Environmental Technology",
           "author_role": "presenter",
@@ -105540,9 +105726,9 @@ export const SITE_DATA = {
           "distance_km": 13891.3
         },
         {
-          "id": "person:icrs-p-02064",
+          "id": "person:icrs-p-02063",
           "label": "Joy Falotico",
-          "person_key": "icrs-p-02064",
+          "person_key": "icrs-p-02063",
           "kind": "individual",
           "affiliation": "California Academy of Sciences",
           "author_role": "presenter",
@@ -105557,9 +105743,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02065",
+          "id": "person:icrs-p-02064",
           "label": "Juan Esquivel-muelbert",
-          "person_key": "icrs-p-02065",
+          "person_key": "icrs-p-02064",
           "kind": "individual",
           "affiliation": "Macquarie University",
           "author_role": "presenter",
@@ -105574,9 +105760,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02070",
+          "id": "person:icrs-p-02069",
           "label": "Kamaka Frasco",
-          "person_key": "icrs-p-02070",
+          "person_key": "icrs-p-02069",
           "kind": "individual",
           "affiliation": "University of Hawaiʻi - Hilo",
           "author_role": "presenter",
@@ -105591,9 +105777,9 @@ export const SITE_DATA = {
           "distance_km": 7038.8
         },
         {
-          "id": "person:icrs-p-02076",
+          "id": "person:icrs-p-02075",
           "label": "Keivan Kabiri",
-          "person_key": "icrs-p-02076",
+          "person_key": "icrs-p-02075",
           "kind": "individual",
           "affiliation": "Iranian National Institute for Oceanography and Atmospheric Science",
           "author_role": "presenter",
@@ -105608,9 +105794,9 @@ export const SITE_DATA = {
           "distance_km": 15015.1
         },
         {
-          "id": "person:icrs-p-02083",
+          "id": "person:icrs-p-02082",
           "label": "Krystle-blue Pahl",
-          "person_key": "icrs-p-02083",
+          "person_key": "icrs-p-02082",
           "kind": "individual",
           "affiliation": "University of Alabama",
           "author_role": "presenter",
@@ -105625,9 +105811,9 @@ export const SITE_DATA = {
           "distance_km": 12756.0
         },
         {
-          "id": "person:icrs-p-02086",
+          "id": "person:icrs-p-02085",
           "label": "Laura Isabel Giraldo Herreño",
-          "person_key": "icrs-p-02086",
+          "person_key": "icrs-p-02085",
           "kind": "individual",
           "affiliation": "National Natural Parks of Colombia. Utria National Natural Park",
           "author_role": "presenter",
@@ -105642,9 +105828,9 @@ export const SITE_DATA = {
           "distance_km": 12008.0
         },
         {
-          "id": "person:icrs-p-02089",
+          "id": "person:icrs-p-02088",
           "label": "Liat Biniuri",
-          "person_key": "icrs-p-02089",
+          "person_key": "icrs-p-02088",
           "kind": "individual",
           "affiliation": "Tel Aviv University",
           "author_role": "presenter",
@@ -105659,9 +105845,9 @@ export const SITE_DATA = {
           "distance_km": 16334.4
         },
         {
-          "id": "person:icrs-p-02090",
+          "id": "person:icrs-p-02089",
           "label": "Lilian Bradshaw",
-          "person_key": "icrs-p-02090",
+          "person_key": "icrs-p-02089",
           "kind": "individual",
           "affiliation": "Florida State University",
           "author_role": "presenter",
@@ -105676,9 +105862,9 @@ export const SITE_DATA = {
           "distance_km": 12873.1
         },
         {
-          "id": "person:icrs-p-02092",
+          "id": "person:icrs-p-02091",
           "label": "Luca Saponari",
-          "person_key": "icrs-p-02092",
+          "person_key": "icrs-p-02091",
           "kind": "individual",
           "affiliation": "Nature Seychelles",
           "author_role": "presenter",
@@ -105693,9 +105879,9 @@ export const SITE_DATA = {
           "distance_km": 12232.6
         },
         {
-          "id": "person:icrs-p-02095",
+          "id": "person:icrs-p-02094",
           "label": "Lucian Muala",
-          "person_key": "icrs-p-02095",
+          "person_key": "icrs-p-02094",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society",
           "author_role": "presenter",
@@ -105710,9 +105896,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02099",
+          "id": "person:icrs-p-02098",
           "label": "Ma Victoria Stephane Asio",
-          "person_key": "icrs-p-02099",
+          "person_key": "icrs-p-02098",
           "kind": "individual",
           "affiliation": "James Cook University",
           "author_role": "presenter",
@@ -105727,9 +105913,9 @@ export const SITE_DATA = {
           "distance_km": 3346.6
         },
         {
-          "id": "person:icrs-p-02105",
+          "id": "person:icrs-p-02104",
           "label": "Maria Jordana Olano",
-          "person_key": "icrs-p-02105",
+          "person_key": "icrs-p-02104",
           "kind": "individual",
           "affiliation": "University Of The Philippines - Diliman",
           "author_role": "presenter",
@@ -105744,9 +105930,9 @@ export const SITE_DATA = {
           "distance_km": 8021.7
         },
         {
-          "id": "person:icrs-p-02107",
+          "id": "person:icrs-p-02106",
           "label": "Maria Rebecca Ferreras",
-          "person_key": "icrs-p-02107",
+          "person_key": "icrs-p-02106",
           "kind": "individual",
           "affiliation": "Wildlife Conservation Society",
           "author_role": "presenter",
@@ -105761,9 +105947,9 @@ export const SITE_DATA = {
           "distance_km": 2303.7
         },
         {
-          "id": "person:icrs-p-02110",
+          "id": "person:icrs-p-02109",
           "label": "Marina Palacios",
-          "person_key": "icrs-p-02110",
+          "person_key": "icrs-p-02109",
           "kind": "individual",
           "affiliation": "Coral soul",
           "author_role": "presenter",
@@ -105778,9 +105964,9 @@ export const SITE_DATA = {
           "distance_km": 19882.4
         },
         {
-          "id": "person:icrs-p-02123",
+          "id": "person:icrs-p-02122",
           "label": "Moshe Perez",
-          "person_key": "icrs-p-02123",
+          "person_key": "icrs-p-02122",
           "kind": "individual",
           "affiliation": "Bar-Ilan University",
           "author_role": "presenter",
@@ -105795,9 +105981,9 @@ export const SITE_DATA = {
           "distance_km": 16329.3
         },
         {
-          "id": "person:icrs-p-02130",
+          "id": "person:icrs-p-02129",
           "label": "Natascha Varona",
-          "person_key": "icrs-p-02130",
+          "person_key": "icrs-p-02129",
           "kind": "individual",
           "affiliation": "University of California - Berkeley",
           "author_role": "presenter",
@@ -105812,9 +105998,9 @@ export const SITE_DATA = {
           "distance_km": 10525.3
         },
         {
-          "id": "person:icrs-p-02136",
+          "id": "person:icrs-p-02135",
           "label": "Nicolas Andrialovanirina",
-          "person_key": "icrs-p-02136",
+          "person_key": "icrs-p-02135",
           "kind": "individual",
           "affiliation": "Ifremer",
           "author_role": "presenter",
@@ -105829,9 +106015,9 @@ export const SITE_DATA = {
           "distance_km": 1809.0
         },
         {
-          "id": "person:icrs-p-02145",
+          "id": "person:icrs-p-02144",
           "label": "Ping Hung Chang",
-          "person_key": "icrs-p-02145",
+          "person_key": "icrs-p-02144",
           "kind": "individual",
           "affiliation": "Fisheries Research Institute",
           "author_role": "presenter",
@@ -105846,9 +106032,9 @@ export const SITE_DATA = {
           "distance_km": 8848.0
         },
         {
-          "id": "person:icrs-p-02146",
+          "id": "person:icrs-p-02145",
           "label": "Pranay Sawant",
-          "person_key": "icrs-p-02146",
+          "person_key": "icrs-p-02145",
           "kind": "individual",
           "affiliation": "CSIR National Institute of Oceanography",
           "author_role": "presenter",
@@ -105863,9 +106049,9 @@ export const SITE_DATA = {
           "distance_km": 11300.2
         },
         {
-          "id": "person:icrs-p-02148",
+          "id": "person:icrs-p-02147",
           "label": "Rakotomahatsiaro Eric Dayda",
-          "person_key": "icrs-p-02148",
+          "person_key": "icrs-p-02147",
           "kind": "individual",
           "affiliation": "Koraï and IH.SM",
           "author_role": "presenter",
@@ -105880,9 +106066,9 @@ export const SITE_DATA = {
           "distance_km": 11711.8
         },
         {
-          "id": "person:icrs-p-02149",
+          "id": "person:icrs-p-02148",
           "label": "Ramkumaran Kamaraj",
-          "person_key": "icrs-p-02149",
+          "person_key": "icrs-p-02148",
           "kind": "individual",
           "affiliation": "Zoological Survey of India",
           "author_role": "presenter",
@@ -105897,9 +106083,9 @@ export const SITE_DATA = {
           "distance_km": 12487.9
         },
         {
-          "id": "person:icrs-p-02155",
+          "id": "person:icrs-p-02154",
           "label": "Rodrigo Alfredo Nunez Inzunza",
-          "person_key": "icrs-p-02155",
+          "person_key": "icrs-p-02154",
           "kind": "individual",
           "affiliation": "MesoReef DAO Foundation",
           "author_role": "presenter",
@@ -105914,9 +106100,9 @@ export const SITE_DATA = {
           "distance_km": null
         },
         {
-          "id": "person:icrs-p-02158",
+          "id": "person:icrs-p-02157",
           "label": "Sara Asadi Gharabaghi",
-          "person_key": "icrs-p-02158",
+          "person_key": "icrs-p-02157",
           "kind": "individual",
           "affiliation": "Shahid Beheshti University Of Tehran",
           "author_role": "presenter",
@@ -105931,9 +106117,9 @@ export const SITE_DATA = {
           "distance_km": 15017.5
         },
         {
-          "id": "person:icrs-p-02162",
+          "id": "person:icrs-p-02161",
           "label": "Serafin Iii Geson",
-          "person_key": "icrs-p-02162",
+          "person_key": "icrs-p-02161",
           "kind": "individual",
           "affiliation": "University Of The Philippines - Diliman",
           "author_role": "presenter",
@@ -105948,9 +106134,9 @@ export const SITE_DATA = {
           "distance_km": 8021.7
         },
         {
-          "id": "person:icrs-p-02166",
+          "id": "person:icrs-p-02165",
           "label": "Sheng Liu",
-          "person_key": "icrs-p-02166",
+          "person_key": "icrs-p-02165",
           "kind": "individual",
           "affiliation": "South China Sea Institute of Oceanology",
           "author_role": "presenter",
@@ -105965,9 +106151,9 @@ export const SITE_DATA = {
           "distance_km": 8586.2
         },
         {
-          "id": "person:icrs-p-02167",
+          "id": "person:icrs-p-02166",
           "label": "Sherry Lyn Sayco",
-          "person_key": "icrs-p-02167",
+          "person_key": "icrs-p-02166",
           "kind": "individual",
           "affiliation": "University of the Philippines - Cebu",
           "author_role": "presenter",
@@ -105982,9 +106168,9 @@ export const SITE_DATA = {
           "distance_km": 7459.1
         },
         {
-          "id": "person:icrs-p-02171",
+          "id": "person:icrs-p-02170",
           "label": "Sophia Rahnke",
-          "person_key": "icrs-p-02171",
+          "person_key": "icrs-p-02170",
           "kind": "individual",
           "affiliation": "Hawaiʻi Institute of Marine Biology",
           "author_role": "presenter",
@@ -105999,9 +106185,9 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "person:icrs-p-02173",
+          "id": "person:icrs-p-02172",
           "label": "Stephanie Reynaud",
-          "person_key": "icrs-p-02173",
+          "person_key": "icrs-p-02172",
           "kind": "individual",
           "affiliation": "Centre Scientifique de Monaco",
           "author_role": "presenter",
@@ -106016,9 +106202,9 @@ export const SITE_DATA = {
           "distance_km": 18698.7
         },
         {
-          "id": "person:icrs-p-02179",
+          "id": "person:icrs-p-02178",
           "label": "Tanya Brown",
-          "person_key": "icrs-p-02179",
+          "person_key": "icrs-p-02178",
           "kind": "individual",
           "affiliation": "University of Texas - Tyler",
           "author_role": "presenter",
@@ -106033,9 +106219,9 @@ export const SITE_DATA = {
           "distance_km": 12085.5
         },
         {
-          "id": "person:icrs-p-02190",
+          "id": "person:icrs-p-02189",
           "label": "Victor Manuel Pinon Gonzlez",
-          "person_key": "icrs-p-02190",
+          "person_key": "icrs-p-02189",
           "kind": "individual",
           "affiliation": "Academia Sinica",
           "author_role": "presenter",
@@ -106050,9 +106236,9 @@ export const SITE_DATA = {
           "distance_km": 8848.1
         },
         {
-          "id": "person:icrs-p-02195",
+          "id": "person:icrs-p-02194",
           "label": "Wei Quan Joel Tan",
-          "person_key": "icrs-p-02195",
+          "person_key": "icrs-p-02194",
           "kind": "individual",
           "affiliation": "National University of Singapore",
           "author_role": "presenter",
@@ -106067,9 +106253,9 @@ export const SITE_DATA = {
           "distance_km": 493.5
         },
         {
-          "id": "person:icrs-p-02205",
+          "id": "person:icrs-p-02204",
           "label": "Zahidah Afrin",
-          "person_key": "icrs-p-02205",
+          "person_key": "icrs-p-02204",
           "kind": "individual",
           "affiliation": "University Of The South Pacific",
           "author_role": "presenter",
@@ -106084,9 +106270,9 @@ export const SITE_DATA = {
           "distance_km": 2110.4
         },
         {
-          "id": "person:icrs-p-02206",
+          "id": "person:icrs-p-02205",
           "label": "ZAHIR RIDWAN",
-          "person_key": "icrs-p-02206",
+          "person_key": "icrs-p-02205",
           "kind": "individual",
           "affiliation": "Indonesian Librarian Association of South Sulawesi",
           "author_role": "presenter",
@@ -106101,9 +106287,9 @@ export const SITE_DATA = {
           "distance_km": 7634.5
         },
         {
-          "id": "person:icrs-p-02207",
+          "id": "person:icrs-p-02206",
           "label": "Zhi Ting Yip",
-          "person_key": "icrs-p-02207",
+          "person_key": "icrs-p-02206",
           "kind": "individual",
           "affiliation": "National University of Singapore",
           "author_role": "presenter",
@@ -157459,38 +157645,38 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:deron burkepile",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:thomas adam",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:jordan casey",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01001",
-          "target": "person:icrs-p-02100",
+          "target": "person:icrs-p-02099",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:juan pablo lozano pe a",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01700",
-          "target": "person:icrs-p-02100",
+          "target": "person:icrs-p-02099",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01425",
-          "target": "person:icrs-p-02100",
+          "target": "person:icrs-p-02099",
           "weight": 2
         },
         {
@@ -157690,7 +157876,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01325",
-          "target": "person:icrs-p-02032",
+          "target": "person:icrs-p-02031",
           "weight": 2
         },
         {
@@ -157714,22 +157900,22 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02032",
+          "source": "person:icrs-p-02031",
           "target": "author:rohan arthur",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02032",
+          "source": "person:icrs-p-02031",
           "target": "author:teresa alcoverro",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02032",
+          "source": "person:icrs-p-02031",
           "target": "author:sandeep pulla",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02032",
+          "source": "person:icrs-p-02031",
           "target": "author:rucha karkarey",
           "weight": 2
         },
@@ -158050,11 +158236,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01018",
-          "target": "person:icrs-p-02112",
+          "target": "person:icrs-p-02111",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:jose v ctor lopez",
           "weight": 1
         },
@@ -158080,7 +158266,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01872",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 4
         },
         {
@@ -158125,7 +158311,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00999",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 2
         },
         {
@@ -158164,7 +158350,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:cailyn joseph",
           "weight": 2
         },
@@ -158200,7 +158386,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00359",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
@@ -158235,32 +158421,32 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01675",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 5
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:richard karp",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:juan carlos carrasco navas parejo",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:ross cunning",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:antal borcsok",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00088",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 8
         },
         {
@@ -158589,7 +158775,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:kisei tanaka",
           "weight": 3
         },
@@ -158625,32 +158811,32 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00380",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 5
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:andrew shantz",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01780",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:edoardo sena",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:jessica perelman",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00800",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 2
         },
         {
@@ -160335,7 +160521,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01051",
-          "target": "person:icrs-p-02089",
+          "target": "person:icrs-p-02088",
           "weight": 1
         },
         {
@@ -160475,42 +160661,42 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01063",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00473",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:muhamad fajrin m rahayaan",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01101",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01969",
-          "target": "person:icrs-p-02029",
+          "source": "person:icrs-p-01968",
+          "target": "person:icrs-p-02028",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00332",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01026",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00139",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 4
         },
         {
@@ -160530,7 +160716,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01063",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 3
         },
         {
@@ -160560,7 +160746,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00473",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 3
         },
         {
@@ -160584,7 +160770,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:muhamad fajrin m rahayaan",
           "weight": 1
         },
@@ -160605,7 +160791,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01101",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 3
         },
         {
@@ -160625,17 +160811,17 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00332",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 9
         },
         {
           "source": "person:icrs-p-01026",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 9
         },
         {
           "source": "person:icrs-p-00139",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 10
         },
         {
@@ -161350,7 +161536,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00069",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -161375,11 +161561,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01432",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:joshua madin",
           "weight": 2
         },
@@ -162220,7 +162406,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00603",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 3
         },
         {
@@ -162255,7 +162441,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00211",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 3
         },
         {
@@ -162295,7 +162481,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01941",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 5
         },
         {
@@ -162335,7 +162521,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00334",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 3
         },
         {
@@ -162365,7 +162551,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00391",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 2
         },
         {
@@ -162389,7 +162575,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:amelia errington",
           "weight": 1
         },
@@ -162424,33 +162610,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:will marais",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:rachael woods",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:pim edelaar",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:kevin lala",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:joshua madin",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00487",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 3
         },
         {
@@ -162525,27 +162711,27 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01344",
-          "target": "person:icrs-p-02202",
+          "target": "person:icrs-p-02201",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02202",
+          "source": "person:icrs-p-02201",
           "target": "author:ziqiang zheng",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02202",
+          "source": "person:icrs-p-02201",
           "target": "author:emma paul",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02202",
+          "source": "person:icrs-p-02201",
           "target": "author:valeriano parravicini",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01919",
-          "target": "person:icrs-p-02202",
+          "target": "person:icrs-p-02201",
           "weight": 2
         },
         {
@@ -162755,7 +162941,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00939",
-          "target": "person:icrs-p-02114",
+          "target": "person:icrs-p-02113",
           "weight": 1
         },
         {
@@ -162780,7 +162966,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00156",
-          "target": "person:icrs-p-02114",
+          "target": "person:icrs-p-02113",
           "weight": 1
         },
         {
@@ -162804,23 +162990,23 @@ export const SITE_DATA = {
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02114",
+          "source": "person:icrs-p-02113",
           "target": "author:riccardo rodolfo metalpa",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02114",
+          "source": "person:icrs-p-02113",
           "target": "author:juan diego gaitan espitia",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02114",
+          "source": "person:icrs-p-02113",
           "target": "author:wendy a nelson",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00374",
-          "target": "person:icrs-p-02114",
+          "target": "person:icrs-p-02113",
           "weight": 1
         },
         {
@@ -163030,52 +163216,52 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00932",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
-          "target": "person:icrs-p-02051",
+          "source": "person:icrs-p-01977",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:jacqueline garc a",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00451",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00374",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00236",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00950",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:carlos m duarte",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:maggie johnson",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00932",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 4
         },
         {
@@ -163114,37 +163300,37 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:jacqueline garc a",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00451",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00374",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00236",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00950",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:carlos m duarte",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:maggie johnson",
           "weight": 2
         },
@@ -165590,7 +165776,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01295",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
@@ -165629,37 +165815,37 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:neus garcias bonet",
           "weight": 5
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:matteo monti",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:kevin schuster",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:tyler w lebaron",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00290",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:raquel s peixoto",
           "weight": 6
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:christian wild",
           "weight": 1
         },
@@ -165830,7 +166016,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00841",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 2
         },
         {
@@ -165839,12 +166025,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:lance smith",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:chelsey young",
           "weight": 1
         },
@@ -167419,42 +167605,42 @@ export const SITE_DATA = {
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02001",
+          "source": "person:icrs-p-02000",
           "target": "author:yanis zentner",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02001",
+          "source": "person:icrs-p-02000",
           "target": "author:pol capdevila",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02001",
+          "source": "person:icrs-p-02000",
           "target": "author:daniel gomez gras",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00909",
-          "target": "person:icrs-p-02001",
+          "target": "person:icrs-p-02000",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02001",
+          "source": "person:icrs-p-02000",
           "target": "author:julia sarda",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02001",
+          "source": "person:icrs-p-02000",
           "target": "author:nuria viladrich",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02001",
+          "source": "person:icrs-p-02000",
           "target": "author:andrea gori",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02001",
+          "source": "person:icrs-p-02000",
           "target": "author:joaquim garrabou",
           "weight": 1
         },
@@ -169214,17 +169400,17 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02033",
+          "source": "person:icrs-p-02032",
           "target": "author:ricardo beldade",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02033",
+          "source": "person:icrs-p-02032",
           "target": "author:graham raby",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02033",
+          "source": "person:icrs-p-02032",
           "target": "author:suzanne mills",
           "weight": 1
         },
@@ -169699,18 +169885,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02195",
+          "source": "person:icrs-p-02194",
           "target": "author:yongjian glendon teo",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01753",
-          "target": "person:icrs-p-02195",
+          "target": "person:icrs-p-02194",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01713",
-          "target": "person:icrs-p-02195",
+          "target": "person:icrs-p-02194",
           "weight": 1
         },
         {
@@ -170210,46 +170396,46 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01369",
-          "target": "person:icrs-p-02173",
+          "target": "person:icrs-p-02172",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02173",
+          "source": "person:icrs-p-02172",
           "target": "author:marion tredez",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02173",
+          "source": "person:icrs-p-02172",
           "target": "author:stephane roberty",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02173",
+          "source": "person:icrs-p-02172",
           "target": "author:marine canesi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
-          "target": "person:icrs-p-02173",
+          "source": "person:icrs-p-02019",
+          "target": "person:icrs-p-02172",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00491",
-          "target": "person:icrs-p-02173",
+          "target": "person:icrs-p-02172",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01950",
-          "target": "person:icrs-p-02173",
+          "target": "person:icrs-p-02172",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02173",
+          "source": "person:icrs-p-02172",
           "target": "author:eric gilson",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02173",
+          "source": "person:icrs-p-02172",
           "target": "author:paola furla",
           "weight": 1
         },
@@ -170270,7 +170456,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01369",
-          "target": "person:icrs-p-02020",
+          "target": "person:icrs-p-02019",
           "weight": 1
         },
         {
@@ -170304,7 +170490,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:marion tredez",
           "weight": 1
         },
@@ -170334,7 +170520,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:stephane roberty",
           "weight": 1
         },
@@ -170359,7 +170545,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:marine canesi",
           "weight": 1
         },
@@ -170385,21 +170571,21 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00491",
-          "target": "person:icrs-p-02020",
+          "target": "person:icrs-p-02019",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01950",
-          "target": "person:icrs-p-02020",
+          "target": "person:icrs-p-02019",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:eric gilson",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:paola furla",
           "weight": 1
         },
@@ -171075,7 +171261,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01876",
-          "target": "person:icrs-p-01999",
+          "target": "person:icrs-p-01998",
           "weight": 1
         },
         {
@@ -171119,7 +171305,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01999",
+          "source": "person:icrs-p-01998",
           "target": "author:alexandra gutting",
           "weight": 1
         },
@@ -171159,7 +171345,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01999",
+          "source": "person:icrs-p-01998",
           "target": "author:racquel maronde",
           "weight": 1
         },
@@ -171194,7 +171380,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01999",
+          "source": "person:icrs-p-01998",
           "target": "author:larry dew",
           "weight": 1
         },
@@ -171224,7 +171410,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01999",
+          "source": "person:icrs-p-01998",
           "target": "author:jessica ward",
           "weight": 1
         },
@@ -171250,7 +171436,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00777",
-          "target": "person:icrs-p-01999",
+          "target": "person:icrs-p-01998",
           "weight": 1
         },
         {
@@ -171275,22 +171461,22 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00815",
-          "target": "person:icrs-p-01999",
+          "target": "person:icrs-p-01998",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01999",
+          "source": "person:icrs-p-01998",
           "target": "author:grant ballard",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01644",
-          "target": "person:icrs-p-01999",
+          "target": "person:icrs-p-01998",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00213",
-          "target": "person:icrs-p-01999",
+          "target": "person:icrs-p-01998",
           "weight": 3
         },
         {
@@ -171460,7 +171646,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01055",
-          "target": "person:icrs-p-02093",
+          "target": "person:icrs-p-02092",
           "weight": 1
         },
         {
@@ -171474,13 +171660,13 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02093",
+          "source": "person:icrs-p-02092",
           "target": "author:diego barneche",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01630",
-          "target": "person:icrs-p-02093",
+          "target": "person:icrs-p-02092",
           "weight": 3
         },
         {
@@ -171845,7 +172031,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00243",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 4
         },
         {
@@ -171885,7 +172071,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00553",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 4
         },
         {
@@ -171920,7 +172106,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01069",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 5
         },
         {
@@ -171950,7 +172136,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00111",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 5
         },
         {
@@ -171975,7 +172161,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01422",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 5
         },
         {
@@ -171995,7 +172181,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00357",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 5
         },
         {
@@ -173205,7 +173391,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00085",
-          "target": "person:icrs-p-02019",
+          "target": "person:icrs-p-02018",
           "weight": 1
         },
         {
@@ -173294,7 +173480,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:shannon bennett",
           "weight": 1
         },
@@ -173379,7 +173565,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:david burdick",
           "weight": 1
         },
@@ -173459,7 +173645,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:lloyd dionisio",
           "weight": 1
         },
@@ -173534,7 +173720,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:kelsie ebeling whited",
           "weight": 1
         },
@@ -173604,7 +173790,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:daniel eisenhauer",
           "weight": 1
         },
@@ -173669,7 +173855,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:terrence goslinger",
           "weight": 1
         },
@@ -173729,7 +173915,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:johanna loacker",
           "weight": 1
         },
@@ -173784,7 +173970,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:durrell kapan",
           "weight": 1
         },
@@ -173834,7 +174020,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:christopher meyer",
           "weight": 1
         },
@@ -173879,7 +174065,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:diana noto",
           "weight": 1
         },
@@ -173919,7 +174105,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:jonathan perez",
           "weight": 1
         },
@@ -173954,7 +174140,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:christina piotrowski",
           "weight": 1
         },
@@ -173989,33 +174175,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:gabriella scat",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:yara tibiri",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:sarah tweedt",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:tito lotufo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:robert lasley jr",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01471",
-          "target": "person:icrs-p-02019",
+          "target": "person:icrs-p-02018",
           "weight": 1
         },
         {
@@ -174095,42 +174281,42 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00258",
-          "target": "person:icrs-p-02105",
+          "target": "person:icrs-p-02104",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00357",
-          "target": "person:icrs-p-02105",
+          "target": "person:icrs-p-02104",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02105",
+          "source": "person:icrs-p-02104",
           "target": "author:jeremiah noelle requilme",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00061",
-          "target": "person:icrs-p-02105",
+          "target": "person:icrs-p-02104",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01137",
-          "target": "person:icrs-p-02105",
+          "target": "person:icrs-p-02104",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02105",
+          "source": "person:icrs-p-02104",
           "target": "author:brian valencia",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02105",
+          "source": "person:icrs-p-02104",
           "target": "author:dan anthony u bataan",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00226",
-          "target": "person:icrs-p-02105",
+          "target": "person:icrs-p-02104",
           "weight": 1
         },
         {
@@ -175010,7 +175196,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00487",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 2
         },
         {
@@ -175064,7 +175250,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:mariana alvarez noriega",
           "weight": 2
         },
@@ -175094,7 +175280,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:mariana alvarez noriega",
           "weight": 2
         },
@@ -175145,7 +175331,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00069",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 2
         },
         {
@@ -175165,7 +175351,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00069",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 2
         },
         {
@@ -175200,7 +175386,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00147",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
@@ -175220,7 +175406,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00147",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 1
         },
         {
@@ -175269,7 +175455,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:suraj bijjahali",
           "weight": 2
         },
@@ -175299,7 +175485,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:suraj bijjahali",
           "weight": 2
         },
@@ -175359,7 +175545,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:nader boutros",
           "weight": 2
         },
@@ -175389,7 +175575,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:nader boutros",
           "weight": 2
         },
@@ -175440,7 +175626,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00211",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 2
         },
         {
@@ -175454,7 +175640,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:james cant",
           "weight": 1
         },
@@ -175474,7 +175660,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:james cant",
           "weight": 1
         },
@@ -175510,7 +175696,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00334",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 2
         },
         {
@@ -175535,7 +175721,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00391",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 1
         },
         {
@@ -175544,7 +175730,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:heather doig",
           "weight": 2
         },
@@ -175574,7 +175760,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:heather doig",
           "weight": 2
         },
@@ -175609,37 +175795,37 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:mia hoogenboom",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:oscar pizarro",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01558",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
-          "target": "person:icrs-p-02096",
+          "source": "person:icrs-p-02044",
+          "target": "person:icrs-p-02095",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:damaris torres pulliza",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:nicoline winding",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:devynn wulstein",
           "weight": 2
         },
@@ -175655,7 +175841,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00603",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 2
         },
         {
@@ -175679,7 +175865,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:mia hoogenboom",
           "weight": 2
         },
@@ -175724,7 +175910,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:will marais",
           "weight": 2
         },
@@ -175749,7 +175935,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:oscar pizarro",
           "weight": 3
         },
@@ -175785,7 +175971,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01558",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 2
         },
         {
@@ -175804,32 +175990,32 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:damaris torres pulliza",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:nicoline winding",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:rachael woods",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:devynn wulstein",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01941",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:joshua madin",
           "weight": 2
         },
@@ -176780,7 +176966,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01866",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
@@ -176814,7 +177000,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:nicholas kron",
           "weight": 1
         },
@@ -176845,7 +177031,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00187",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
@@ -176869,7 +177055,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:mark vermeij",
           "weight": 1
         },
@@ -176890,7 +177076,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00088",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 2
         },
         {
@@ -176910,17 +177096,17 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 9
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:javier del campo",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01687",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 2
         },
         {
@@ -177130,7 +177316,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00322",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 2
         },
         {
@@ -177165,7 +177351,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00644",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 2
         },
         {
@@ -177189,7 +177375,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:clara e divincenzo",
           "weight": 1
         },
@@ -177220,7 +177406,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01702",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 1
         },
         {
@@ -177235,7 +177421,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00612",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 2
         },
         {
@@ -177255,7 +177441,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00484",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 2
         },
         {
@@ -177275,17 +177461,17 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00694",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:xingchen wang",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00420",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 2
         },
         {
@@ -178465,7 +178651,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01619",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
@@ -178514,7 +178700,7 @@ export const SITE_DATA = {
           "weight": 7
         },
         {
-          "source": "person:icrs-p-02151",
+          "source": "person:icrs-p-02150",
           "target": "author:melchor deocadez",
           "weight": 2
         },
@@ -178560,7 +178746,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00473",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 2
         },
         {
@@ -178585,42 +178771,42 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01818",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01513",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02151",
+          "source": "person:icrs-p-02150",
           "target": "author:muhamad fajrin m rahayaan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02151",
+          "source": "person:icrs-p-02150",
           "target": "author:diana rose bugay",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00111",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00332",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00139",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01026",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
@@ -179534,12 +179720,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:justin suca",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:corinne amir",
           "weight": 1
         },
@@ -179645,7 +179831,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01644",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 3
         },
         {
@@ -179655,7 +179841,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00777",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 2
         },
         {
@@ -179665,12 +179851,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00213",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01285",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 2
         },
         {
@@ -179679,97 +179865,97 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:julia louise ang",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:reine luise cabreira",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:maria michelle cadiz",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:etienne joaquim cancio",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:westley clores",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:maria selina conchitina de leon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:russel christine corcino",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:jaime ferrer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:isabella julia hernandez",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:gabriel hildawa",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:carla louise jaurigue",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:jem mongado",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:denise danielle garcia",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:paulynn carla ubiadas",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:regine grace pisuena",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:marwille vardeleon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:giannina nicole feliciano",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:alexis principe",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02012",
+          "source": "person:icrs-p-02011",
           "target": "author:wilfredo licuanan",
           "weight": 1
         },
@@ -180679,17 +180865,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02146",
+          "source": "person:icrs-p-02145",
           "target": "author:balakrishnan manikandan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02146",
+          "source": "person:icrs-p-02145",
           "target": "author:pramod kumar maurya",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02146",
+          "source": "person:icrs-p-02145",
           "target": "author:k idreesbabu",
           "weight": 1
         },
@@ -181025,7 +181211,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00065",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
@@ -181035,7 +181221,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01635",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
@@ -181305,7 +181491,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00713",
-          "target": "person:icrs-p-02082",
+          "target": "person:icrs-p-02081",
           "weight": 2
         },
         {
@@ -181315,12 +181501,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00679",
-          "target": "person:icrs-p-02082",
+          "target": "person:icrs-p-02081",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00213",
-          "target": "person:icrs-p-02082",
+          "target": "person:icrs-p-02081",
           "weight": 4
         },
         {
@@ -181359,7 +181545,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:alexandra stevenson",
           "weight": 1
         },
@@ -181384,7 +181570,7 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:chloe camacho",
           "weight": 2
         },
@@ -181395,7 +181581,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00509",
-          "target": "person:icrs-p-02082",
+          "target": "person:icrs-p-02081",
           "weight": 3
         },
         {
@@ -181430,7 +181616,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01322",
-          "target": "person:icrs-p-01985",
+          "target": "person:icrs-p-01984",
           "weight": 2
         },
         {
@@ -181449,18 +181635,18 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01985",
+          "source": "person:icrs-p-01984",
           "target": "author:bakan jagdish sudhakar",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01985",
+          "source": "person:icrs-p-01984",
           "target": "author:thampi akhil",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01323",
-          "target": "person:icrs-p-01985",
+          "target": "person:icrs-p-01984",
           "weight": 2
         },
         {
@@ -181479,12 +181665,12 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02011",
+          "source": "person:icrs-p-02010",
           "target": "author:joelle albert",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02011",
+          "source": "person:icrs-p-02010",
           "target": "author:alec hughes",
           "weight": 2
         },
@@ -183955,7 +184141,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00454",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -184134,7 +184320,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:gonzalo perez rosales",
           "weight": 1
         },
@@ -184314,7 +184500,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:jack laverick",
           "weight": 1
         },
@@ -184484,7 +184670,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:mehdi adjeroud",
           "weight": 1
         },
@@ -184649,7 +184835,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:lorenzo alvarez filip",
           "weight": 1
         },
@@ -184814,7 +185000,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:phoebe argyle",
           "weight": 1
         },
@@ -184975,7 +185161,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00115",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -185125,7 +185311,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00188",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -185275,7 +185461,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00258",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -185419,7 +185605,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:patrick l colin",
           "weight": 1
         },
@@ -185559,7 +185745,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:john debuysser",
           "weight": 1
         },
@@ -185694,7 +185880,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:vianney denis",
           "weight": 1
         },
@@ -185825,7 +186011,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00476",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -185949,7 +186135,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:erin easton",
           "weight": 1
         },
@@ -186069,7 +186255,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:norbert englebert",
           "weight": 1
         },
@@ -186185,7 +186371,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00543",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -186294,7 +186480,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:gretchen goodbody gringley",
           "weight": 1
         },
@@ -186400,7 +186586,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00722",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -186490,7 +186676,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00752",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -186585,7 +186771,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00768",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -186669,7 +186855,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:phil hosegood",
           "weight": 1
         },
@@ -186750,7 +186936,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01904",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -186834,78 +187020,78 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:mauro maida",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:marine life sanctuaries society",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01208",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01305",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:lucie penin",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:miguel a perez",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01350",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:veronica radice",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01471",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01501",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:kaveh samimi namin",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01629",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:paris stefanoudis",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:angela stevenson",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00593",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 1
         },
         {
@@ -187675,7 +187861,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01385",
-          "target": "person:icrs-p-02112",
+          "target": "person:icrs-p-02111",
           "weight": 2
         },
         {
@@ -187699,7 +187885,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:john girard",
           "weight": 1
         },
@@ -187724,23 +187910,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:peter etnoyer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:kristopher benson",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:christopher gardner",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00973",
-          "target": "person:icrs-p-02112",
+          "target": "person:icrs-p-02111",
           "weight": 1
         },
         {
@@ -188189,7 +188375,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:marion chapeau",
           "weight": 1
         },
@@ -188219,7 +188405,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:marion chapeau",
           "weight": 1
         },
@@ -188270,7 +188456,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00518",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 4
         },
         {
@@ -188289,7 +188475,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:sophie cook",
           "weight": 2
         },
@@ -188304,7 +188490,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:sarah rojano",
           "weight": 2
         },
@@ -188315,12 +188501,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01002",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01536",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 2
         },
         {
@@ -193595,7 +193781,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01706",
-          "target": "person:icrs-p-02061",
+          "target": "person:icrs-p-02060",
           "weight": 1
         },
         {
@@ -193624,27 +193810,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02061",
+          "source": "person:icrs-p-02060",
           "target": "author:waisea naisilisili",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02061",
+          "source": "person:icrs-p-02060",
           "target": "author:sirilo dulunaqio",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02061",
+          "source": "person:icrs-p-02060",
           "target": "author:ana ciriyawa",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02061",
+          "source": "person:icrs-p-02060",
           "target": "author:joelle albert",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02061",
+          "source": "person:icrs-p-02060",
           "target": "author:jesse mosman",
           "weight": 1
         },
@@ -193709,18 +193895,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02056",
+          "source": "person:icrs-p-02055",
           "target": "author:jonathan deeds",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02056",
+          "source": "person:icrs-p-02055",
           "target": "author:tsvetan bachvaroff",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01367",
-          "target": "person:icrs-p-02056",
+          "target": "person:icrs-p-02055",
           "weight": 1
         },
         {
@@ -194109,23 +194295,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02167",
+          "source": "person:icrs-p-02166",
           "target": "author:hiroki taninaka",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01708",
-          "target": "person:icrs-p-02167",
+          "target": "person:icrs-p-02166",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01916",
-          "target": "person:icrs-p-02167",
+          "target": "person:icrs-p-02166",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00956",
-          "target": "person:icrs-p-02167",
+          "target": "person:icrs-p-02166",
           "weight": 1
         },
         {
@@ -195134,78 +195320,78 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
-          "target": "person:icrs-p-02115",
+          "source": "person:icrs-p-01982",
+          "target": "person:icrs-p-02114",
           "weight": 5
         },
         {
           "source": "person:icrs-p-00851",
-          "target": "person:icrs-p-02115",
+          "target": "person:icrs-p-02114",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00845",
-          "target": "person:icrs-p-02115",
+          "target": "person:icrs-p-02114",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:marwyn anasamy",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00887",
-          "target": "person:icrs-p-02115",
+          "target": "person:icrs-p-02114",
           "weight": 5
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:yoshimi suzuki",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:beatriz estela casareto",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00166",
-          "target": "person:icrs-p-02115",
+          "target": "person:icrs-p-02114",
           "weight": 5
         },
         {
           "source": "person:icrs-p-00851",
-          "target": "person:icrs-p-01983",
+          "target": "person:icrs-p-01982",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00845",
-          "target": "person:icrs-p-01983",
+          "target": "person:icrs-p-01982",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:marwyn anasamy",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00887",
-          "target": "person:icrs-p-01983",
+          "target": "person:icrs-p-01982",
           "weight": 6
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:yoshimi suzuki",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:beatriz estela casareto",
           "weight": 4
         },
         {
           "source": "person:icrs-p-00166",
-          "target": "person:icrs-p-01983",
+          "target": "person:icrs-p-01982",
           "weight": 6
         },
         {
@@ -195344,18 +195530,18 @@ export const SITE_DATA = {
           "weight": 5
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:scott bachman",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:rebecca green",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00594",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 2
         },
         {
@@ -195409,13 +195595,13 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02125",
+          "source": "person:icrs-p-02124",
           "target": "author:li chun tseng",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00805",
-          "target": "person:icrs-p-02125",
+          "target": "person:icrs-p-02124",
           "weight": 2
         },
         {
@@ -195489,17 +195675,17 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:rebecca green",
           "weight": 5
         },
         {
           "source": "person:icrs-p-00594",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 6
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:scott bachman",
           "weight": 5
         },
@@ -195700,7 +195886,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00331",
-          "target": "person:icrs-p-02161",
+          "target": "person:icrs-p-02160",
           "weight": 4
         },
         {
@@ -195720,7 +195906,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01651",
-          "target": "person:icrs-p-02161",
+          "target": "person:icrs-p-02160",
           "weight": 3
         },
         {
@@ -195735,16 +195921,16 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00917",
-          "target": "person:icrs-p-02161",
+          "target": "person:icrs-p-02160",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:seul yi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:sang rul park",
           "weight": 2
         },
@@ -196274,7 +196460,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02142",
+          "source": "person:icrs-p-02141",
           "target": "author:jules jaffe",
           "weight": 1
         },
@@ -196930,7 +197116,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00107",
-          "target": "person:icrs-p-02162",
+          "target": "person:icrs-p-02161",
           "weight": 1
         },
         {
@@ -202620,7 +202806,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00516",
-          "target": "person:icrs-p-01965",
+          "target": "person:icrs-p-01964",
           "weight": 1
         },
         {
@@ -202639,23 +202825,23 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01965",
+          "source": "person:icrs-p-01964",
           "target": "author:gabrielle s pantoni",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00288",
-          "target": "person:icrs-p-01965",
+          "target": "person:icrs-p-01964",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01965",
+          "source": "person:icrs-p-01964",
           "target": "author:santiago herrera",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01833",
-          "target": "person:icrs-p-01965",
+          "target": "person:icrs-p-01964",
           "weight": 1
         },
         {
@@ -203279,22 +203465,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:sylvio perrine",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:peter psomadakis",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:sylvio perrine",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:peter psomadakis",
           "weight": 1
         },
@@ -203485,21 +203671,21 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00581",
-          "target": "person:icrs-p-01999",
+          "target": "person:icrs-p-01998",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00906",
-          "target": "person:icrs-p-01999",
+          "target": "person:icrs-p-01998",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01999",
+          "source": "person:icrs-p-01998",
           "target": "author:alexander hall",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01999",
+          "source": "person:icrs-p-01998",
           "target": "author:gillian houston",
           "weight": 2
         },
@@ -206534,12 +206720,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02197",
+          "source": "person:icrs-p-02196",
           "target": "author:craig dahlgren",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02197",
+          "source": "person:icrs-p-02196",
           "target": "author:jiwei li",
           "weight": 3
         },
@@ -206704,7 +206890,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:alondra reyes",
           "weight": 1
         },
@@ -206719,7 +206905,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:andrea schmidt",
           "weight": 1
         },
@@ -206729,7 +206915,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:justin suca",
           "weight": 1
         },
@@ -206740,7 +206926,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00806",
-          "target": "person:icrs-p-02060",
+          "target": "person:icrs-p-02059",
           "weight": 1
         },
         {
@@ -208074,7 +208260,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:sukgeun jung",
           "weight": 1
         },
@@ -208120,11 +208306,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00185",
-          "target": "person:icrs-p-02041",
+          "target": "person:icrs-p-02040",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02041",
+          "source": "person:icrs-p-02040",
           "target": "author:justin p dunnavant",
           "weight": 1
         },
@@ -208695,7 +208881,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01197",
-          "target": "person:icrs-p-02025",
+          "target": "person:icrs-p-02024",
           "weight": 2
         },
         {
@@ -208719,7 +208905,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:c h m d k herath",
           "weight": 1
         },
@@ -208739,7 +208925,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:tharoshika thathsarani",
           "weight": 1
         },
@@ -208754,7 +208940,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:shamila nawarathna",
           "weight": 1
         },
@@ -208764,12 +208950,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:kanakka hewage isuru dapsara kularathna",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:qu wilson",
           "weight": 1
         },
@@ -210925,7 +211111,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01513",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
@@ -210944,7 +211130,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:melchor deocadez",
           "weight": 3
         },
@@ -211495,7 +211681,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01366",
-          "target": "person:icrs-p-02197",
+          "target": "person:icrs-p-02196",
           "weight": 1
         },
         {
@@ -211505,7 +211691,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01806",
-          "target": "person:icrs-p-02197",
+          "target": "person:icrs-p-02196",
           "weight": 1
         },
         {
@@ -212600,7 +212786,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01657",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 6
         },
         {
@@ -212635,32 +212821,32 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01036",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 6
         },
         {
           "source": "person:icrs-p-00946",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 5
         },
         {
-          "source": "person:icrs-p-02022",
+          "source": "person:icrs-p-02021",
           "target": "author:kristen brown",
           "weight": 6
         },
         {
           "source": "person:icrs-p-01375",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 5
         },
         {
           "source": "person:icrs-p-00753",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01089",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 6
         },
         {
@@ -212934,17 +213120,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02158",
+          "source": "person:icrs-p-02157",
           "target": "author:radhouane ben hamadou",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02158",
+          "source": "person:icrs-p-02157",
           "target": "author:jean fran ois flot",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02158",
+          "source": "person:icrs-p-02157",
           "target": "author:mohammad reza shokri",
           "weight": 1
         },
@@ -212990,7 +213176,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01037",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -213010,7 +213196,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00687",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 2
         },
         {
@@ -213024,7 +213210,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:diego lirman",
           "weight": 2
         },
@@ -213035,11 +213221,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00961",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:laura jay grove",
           "weight": 3
         },
@@ -214584,32 +214770,32 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02123",
+          "source": "person:icrs-p-02122",
           "target": "author:erez levanon levanon",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01012",
-          "target": "person:icrs-p-02123",
+          "target": "person:icrs-p-02122",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01621",
-          "target": "person:icrs-p-02123",
+          "target": "person:icrs-p-02122",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02123",
+          "source": "person:icrs-p-02122",
           "target": "author:inbal ayalon",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01151",
-          "target": "person:icrs-p-02123",
+          "target": "person:icrs-p-02122",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02123",
+          "source": "person:icrs-p-02122",
           "target": "author:elizabeth bovill",
           "weight": 1
         },
@@ -215224,7 +215410,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02093",
+          "source": "person:icrs-p-02092",
           "target": "author:glenn hyndes",
           "weight": 1
         },
@@ -215345,7 +215531,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01929",
-          "target": "person:icrs-p-02087",
+          "target": "person:icrs-p-02086",
           "weight": 1
         },
         {
@@ -215354,7 +215540,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02087",
+          "source": "person:icrs-p-02086",
           "target": "author:pan zhang",
           "weight": 1
         },
@@ -215364,7 +215550,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02087",
+          "source": "person:icrs-p-02086",
           "target": "author:hui huang",
           "weight": 2
         },
@@ -215720,26 +215906,26 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00716",
-          "target": "person:icrs-p-01984",
+          "target": "person:icrs-p-01983",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01984",
+          "source": "person:icrs-p-01983",
           "target": "author:miyuki nishijima",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00638",
-          "target": "person:icrs-p-01984",
+          "target": "person:icrs-p-01983",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01984",
+          "source": "person:icrs-p-01983",
           "target": "author:akira iguchi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01984",
+          "source": "person:icrs-p-01983",
           "target": "author:atsushi suzuki",
           "weight": 1
         },
@@ -215849,48 +216035,48 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:enrico montalbetti",
           "weight": 5
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:valerio isa",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:davide maggioni",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00646",
-          "target": "person:icrs-p-02200",
+          "target": "person:icrs-p-02199",
           "weight": 4
         },
         {
           "source": "person:icrs-p-01759",
-          "target": "person:icrs-p-02200",
+          "target": "person:icrs-p-02199",
           "weight": 5
         },
         {
           "source": "person:icrs-p-01201",
-          "target": "person:icrs-p-02200",
+          "target": "person:icrs-p-02199",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:silvia lavorano",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00611",
-          "target": "person:icrs-p-02200",
+          "target": "person:icrs-p-02199",
           "weight": 5
         },
         {
           "source": "person:icrs-p-01584",
-          "target": "person:icrs-p-02200",
+          "target": "person:icrs-p-02199",
           "weight": 5
         },
         {
@@ -218025,31 +218211,31 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00107",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01063",
-          "target": "person:icrs-p-02151",
+          "target": "person:icrs-p-02150",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02151",
+          "source": "person:icrs-p-02150",
           "target": "author:maarten de brauwer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02151",
+          "source": "person:icrs-p-02150",
           "target": "author:frensly d hukom",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02151",
+          "source": "person:icrs-p-02150",
           "target": "author:prakas santoso",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02151",
+          "source": "person:icrs-p-02150",
           "target": "author:ray purnama",
           "weight": 1
         },
@@ -219220,7 +219406,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00799",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 2
         },
         {
@@ -219294,7 +219480,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:donald potts",
           "weight": 1
         },
@@ -219364,7 +219550,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:jody webster",
           "weight": 3
         },
@@ -219439,7 +219625,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:juan carlos braga",
           "weight": 1
         },
@@ -219514,7 +219700,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:christina ravelo",
           "weight": 3
         },
@@ -219629,7 +219815,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:nicola allison",
           "weight": 2
         },
@@ -219759,7 +219945,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:ryuji asami",
           "weight": 2
         },
@@ -219884,7 +220070,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:brian boston",
           "weight": 1
         },
@@ -219965,7 +220151,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01492",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 1
         },
         {
@@ -220059,7 +220245,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:logan brenner",
           "weight": 2
         },
@@ -220169,7 +220355,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:hannah grant",
           "weight": 1
         },
@@ -220274,7 +220460,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:xuefei chen",
           "weight": 2
         },
@@ -220339,7 +220525,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:peter chutcharavan",
           "weight": 2
         },
@@ -220384,7 +220570,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:andrea dutton",
           "weight": 2
         },
@@ -220454,7 +220640,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:thomas felis",
           "weight": 2
         },
@@ -220539,7 +220725,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:naoto fukuyo",
           "weight": 1
         },
@@ -220594,7 +220780,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:eberhard gischler",
           "weight": 1
         },
@@ -220650,7 +220836,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00688",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 1
         },
         {
@@ -220719,7 +220905,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:amy hagen",
           "weight": 2
         },
@@ -220764,7 +220950,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:youri hamon",
           "weight": 1
         },
@@ -220804,7 +220990,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:ed hathorne",
           "weight": 2
         },
@@ -220844,7 +221030,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:stephan jorry",
           "weight": 1
         },
@@ -220864,7 +221050,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:pankaj khanna",
           "weight": 1
         },
@@ -220890,7 +221076,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01138",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 2
         },
         {
@@ -220924,7 +221110,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:richard mortlock",
           "weight": 2
         },
@@ -220939,7 +221125,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:theresa nohl",
           "weight": 1
         },
@@ -220949,7 +221135,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:ana prohaska",
           "weight": 1
         },
@@ -220979,27 +221165,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:willem renema",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:kenna rubin",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:marisa rydzy",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:hildegard westphal",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:yusuke yokoyama",
           "weight": 2
         },
@@ -221819,7 +222005,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:francesco cicala",
           "weight": 1
         },
@@ -221834,12 +222020,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:sofia borgonovo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:arianna banfi",
           "weight": 1
         },
@@ -222994,17 +223180,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02032",
+          "source": "person:icrs-p-02031",
           "target": "author:wenzel pinto",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00834",
-          "target": "person:icrs-p-02032",
+          "target": "person:icrs-p-02031",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02032",
+          "source": "person:icrs-p-02031",
           "target": "author:siya bhagat",
           "weight": 1
         },
@@ -223469,33 +223655,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02003",
+          "source": "person:icrs-p-02002",
           "target": "author:michael fabinyi",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02003",
+          "source": "person:icrs-p-02002",
           "target": "author:carla sbrocchi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02003",
+          "source": "person:icrs-p-02002",
           "target": "author:vera horigue",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00427",
-          "target": "person:icrs-p-02003",
+          "target": "person:icrs-p-02002",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02003",
+          "source": "person:icrs-p-02002",
           "target": "author:carmela therese novilla",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00103",
-          "target": "person:icrs-p-02003",
+          "target": "person:icrs-p-02002",
           "weight": 2
         },
         {
@@ -223625,7 +223811,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01540",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 3
         },
         {
@@ -223699,7 +223885,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:marco casartelli",
           "weight": 1
         },
@@ -223769,7 +223955,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:adam barno",
           "weight": 2
         },
@@ -223909,7 +224095,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:francisca garcia",
           "weight": 4
         },
@@ -223949,7 +224135,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:lilian hill",
           "weight": 1
         },
@@ -223994,7 +224180,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:chakkiath p antony",
           "weight": 2
         },
@@ -224029,7 +224215,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:pedro cardoso",
           "weight": 2
         },
@@ -224064,7 +224250,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:megan dear",
           "weight": 1
         },
@@ -224094,7 +224280,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:sebastian schmidt roach",
           "weight": 1
         },
@@ -224109,23 +224295,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:eslam o osman",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00500",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:carlos m duarte",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01691",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 3
         },
         {
@@ -228514,17 +228700,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02179",
+          "source": "person:icrs-p-02178",
           "target": "author:amy joffrion",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02179",
+          "source": "person:icrs-p-02178",
           "target": "author:torrence campos",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02179",
+          "source": "person:icrs-p-02178",
           "target": "author:virginia bradway",
           "weight": 1
         },
@@ -228709,27 +228895,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02099",
+          "source": "person:icrs-p-02098",
           "target": "author:christopher cvitanovic",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02099",
+          "source": "person:icrs-p-02098",
           "target": "author:jacqueline lau",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02099",
+          "source": "person:icrs-p-02098",
           "target": "author:maria mojena gonzales plasus",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02099",
+          "source": "person:icrs-p-02098",
           "target": "author:ria fitriana",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02099",
+          "source": "person:icrs-p-02098",
           "target": "author:amy diedrich",
           "weight": 1
         },
@@ -228845,7 +229031,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01748",
-          "target": "person:icrs-p-01981",
+          "target": "person:icrs-p-01980",
           "weight": 1
         },
         {
@@ -231315,7 +231501,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01095",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
@@ -231369,17 +231555,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:helena villela",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00900",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:rodrigo costa",
           "weight": 1
         },
@@ -232154,28 +232340,28 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02092",
+          "source": "person:icrs-p-02091",
           "target": "author:viktoria sturm",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02092",
+          "source": "person:icrs-p-02091",
           "target": "author:priya didon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02092",
+          "source": "person:icrs-p-02091",
           "target": "author:nirmal shah",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02092",
+          "source": "person:icrs-p-02091",
           "target": "author:r sceats",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00384",
-          "target": "person:icrs-p-02092",
+          "target": "person:icrs-p-02091",
           "weight": 1
         },
         {
@@ -233279,27 +233465,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02070",
+          "source": "person:icrs-p-02069",
           "target": "author:kamaile scholtz",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00486",
-          "target": "person:icrs-p-02070",
+          "target": "person:icrs-p-02069",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02070",
+          "source": "person:icrs-p-02069",
           "target": "author:keali ikaho onei ina perry",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00283",
-          "target": "person:icrs-p-02070",
+          "target": "person:icrs-p-02069",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02070",
+          "source": "person:icrs-p-02069",
           "target": "author:ka akapua swain",
           "weight": 1
         },
@@ -233714,17 +233900,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02049",
+          "source": "person:icrs-p-02048",
           "target": "author:janine villamor",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02049",
-          "target": "person:icrs-p-02192",
+          "source": "person:icrs-p-02048",
+          "target": "person:icrs-p-02191",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02192",
+          "source": "person:icrs-p-02191",
           "target": "author:janine villamor",
           "weight": 3
         },
@@ -234439,18 +234625,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:jennifer boothby",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01645",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01093",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 3
         },
         {
@@ -234564,7 +234750,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:jessica carilli",
           "weight": 1
         },
@@ -234589,7 +234775,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:jason baer",
           "weight": 2
         },
@@ -234609,7 +234795,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:mark little",
           "weight": 1
         },
@@ -234625,7 +234811,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00979",
-          "target": "person:icrs-p-02025",
+          "target": "person:icrs-p-02024",
           "weight": 2
         },
         {
@@ -234635,7 +234821,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00416",
-          "target": "person:icrs-p-02025",
+          "target": "person:icrs-p-02024",
           "weight": 1
         },
         {
@@ -234645,7 +234831,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00729",
-          "target": "person:icrs-p-02025",
+          "target": "person:icrs-p-02024",
           "weight": 1
         },
         {
@@ -237250,7 +237436,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00415",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
@@ -237359,7 +237545,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:anastasiya bavykina",
           "weight": 1
         },
@@ -237414,7 +237600,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:juan manuel colom",
           "weight": 1
         },
@@ -237464,7 +237650,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:luis garzon trovar",
           "weight": 1
         },
@@ -237539,7 +237725,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:mafalda isidro",
           "weight": 1
         },
@@ -237574,7 +237760,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:evan y dogus",
           "weight": 1
         },
@@ -237604,7 +237790,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:jessica glanz",
           "weight": 1
         },
@@ -237634,22 +237820,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:eveline van der steeg",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:manuel romeo",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01691",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:jorge gascon",
           "weight": 1
         },
@@ -238979,78 +239165,78 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
-          "target": "person:icrs-p-02169",
+          "source": "person:icrs-p-02071",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01675",
-          "target": "person:icrs-p-02169",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:kate etter",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00445",
-          "target": "person:icrs-p-02169",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:julianna kopp",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:kelly peebles",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:olivia williamson",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01289",
-          "target": "person:icrs-p-02169",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00088",
-          "target": "person:icrs-p-02169",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:kate etter",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00445",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:julianna kopp",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:kelly peebles",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:olivia williamson",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01289",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 4
         },
         {
@@ -239935,17 +240121,17 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01354",
-          "target": "person:icrs-p-02114",
+          "target": "person:icrs-p-02113",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02114",
+          "source": "person:icrs-p-02113",
           "target": "author:manon broadribb",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00140",
-          "target": "person:icrs-p-02114",
+          "target": "person:icrs-p-02113",
           "weight": 1
         },
         {
@@ -240090,7 +240276,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01499",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
@@ -240140,7 +240326,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01499",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
@@ -240169,93 +240355,93 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:bailey ross",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:emilia silverberg",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:ashley stevens",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:benjamin chomitz",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:taylor gill",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00353",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:morgan coleman",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:sophia ippolito",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:eliana galindo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:isabella valdes",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:cameron mcmath",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
-          "target": "person:icrs-p-02137",
+          "source": "person:icrs-p-02071",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:kate etter",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00961",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00088",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:dan holstein",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 6
         },
         {
           "source": "person:icrs-p-01687",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
@@ -240309,7 +240495,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:bailey ross",
           "weight": 1
         },
@@ -240389,7 +240575,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:emilia silverberg",
           "weight": 1
         },
@@ -240464,7 +240650,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:ashley stevens",
           "weight": 1
         },
@@ -240534,7 +240720,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:benjamin chomitz",
           "weight": 1
         },
@@ -240599,7 +240785,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:taylor gill",
           "weight": 1
         },
@@ -240655,7 +240841,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00353",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
@@ -240704,7 +240890,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:morgan coleman",
           "weight": 1
         },
@@ -240749,7 +240935,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:sophia ippolito",
           "weight": 1
         },
@@ -240794,7 +240980,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:eliana galindo",
           "weight": 1
         },
@@ -240834,7 +241020,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:isabella valdes",
           "weight": 1
         },
@@ -240869,7 +241055,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:cameron mcmath",
           "weight": 2
         },
@@ -240905,22 +241091,22 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00961",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:dan holstein",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01687",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
@@ -240970,12 +241156,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01304",
-          "target": "person:icrs-p-02050",
+          "target": "person:icrs-p-02049",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00107",
-          "target": "person:icrs-p-02050",
+          "target": "person:icrs-p-02049",
           "weight": 1
         },
         {
@@ -241020,7 +241206,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00424",
-          "target": "person:icrs-p-02199",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
@@ -241040,12 +241226,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00424",
-          "target": "person:icrs-p-01983",
+          "target": "person:icrs-p-01982",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00424",
-          "target": "person:icrs-p-02115",
+          "target": "person:icrs-p-02114",
           "weight": 1
         },
         {
@@ -241069,48 +241255,48 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02199",
+          "source": "person:icrs-p-02198",
           "target": "author:bhavna ramkisoon",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00845",
-          "target": "person:icrs-p-02199",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00851",
-          "target": "person:icrs-p-02199",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
-          "target": "person:icrs-p-02199",
+          "source": "person:icrs-p-01982",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02115",
-          "target": "person:icrs-p-02199",
+          "source": "person:icrs-p-02114",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01399",
-          "target": "person:icrs-p-02199",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01177",
-          "target": "person:icrs-p-02199",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00887",
-          "target": "person:icrs-p-02199",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00166",
-          "target": "person:icrs-p-02199",
+          "target": "person:icrs-p-02198",
           "weight": 1
         },
         {
@@ -241124,12 +241310,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:bhavna ramkisoon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:bhavna ramkisoon",
           "weight": 1
         },
@@ -241175,22 +241361,22 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01399",
-          "target": "person:icrs-p-01983",
+          "target": "person:icrs-p-01982",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01177",
-          "target": "person:icrs-p-01983",
+          "target": "person:icrs-p-01982",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01399",
-          "target": "person:icrs-p-02115",
+          "target": "person:icrs-p-02114",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01177",
-          "target": "person:icrs-p-02115",
+          "target": "person:icrs-p-02114",
           "weight": 1
         },
         {
@@ -241629,28 +241815,28 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:james higgs",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01150",
-          "target": "person:icrs-p-01992",
+          "target": "person:icrs-p-01991",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:mia hoogenboom",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:mark gibbs",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01332",
-          "target": "person:icrs-p-01992",
+          "target": "person:icrs-p-01991",
           "weight": 1
         },
         {
@@ -242780,7 +242966,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00225",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -243155,7 +243341,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00418",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -243339,7 +243525,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:lisa wedding",
           "weight": 1
         },
@@ -243519,7 +243705,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:phanor montoya moya",
           "weight": 1
         },
@@ -243690,7 +243876,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01691",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -243850,7 +244036,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01807",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -244010,7 +244196,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00271",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -244175,156 +244361,156 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01888",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:adriana santacruz castro",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:valerie chamberland",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01420",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:anastazia teresa banaszak",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01715",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:hannah stewart",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01823",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:samara neufeld",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:arnaud brival",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00714",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:david smith",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00392",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:andre saputra",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:nancy ogega",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:martine d alessandro",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01222",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:leon boey",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00380",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01011",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00107",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:juliet karisa",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00699",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01568",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:renata ferrari",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:margaux hein",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01257",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:tatiana villalobos",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:lauren toth",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:joan kleypas",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:patricia richards kramer",
           "weight": 1
         },
@@ -247169,13 +247355,13 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:alec hughes",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02011",
-          "target": "person:icrs-p-02172",
+          "source": "person:icrs-p-02010",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
@@ -247284,27 +247470,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02107",
+          "source": "person:icrs-p-02106",
           "target": "author:marianne saniano",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02107",
+          "source": "person:icrs-p-02106",
           "target": "author:aleja genisan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02107",
-          "target": "person:icrs-p-02192",
+          "source": "person:icrs-p-02106",
+          "target": "person:icrs-p-02191",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02107",
+          "source": "person:icrs-p-02106",
           "target": "author:janine villamor",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02107",
+          "source": "person:icrs-p-02106",
           "target": "author:kristine kate lim",
           "weight": 1
         },
@@ -247314,7 +247500,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02192",
+          "source": "person:icrs-p-02191",
           "target": "author:marianne saniano",
           "weight": 1
         },
@@ -247329,7 +247515,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02192",
+          "source": "person:icrs-p-02191",
           "target": "author:aleja genisan",
           "weight": 1
         },
@@ -247344,7 +247530,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02192",
+          "source": "person:icrs-p-02191",
           "target": "author:kristine kate lim",
           "weight": 1
         },
@@ -250839,22 +251025,22 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02149",
+          "source": "person:icrs-p-02148",
           "target": "author:chowdula satyanarayana",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02149",
+          "source": "person:icrs-p-02148",
           "target": "author:r chandran",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02149",
+          "source": "person:icrs-p-02148",
           "target": "author:m selva bharath",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02149",
+          "source": "person:icrs-p-02148",
           "target": "author:rajkumar rajan",
           "weight": 1
         },
@@ -253965,7 +254151,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01412",
-          "target": "person:icrs-p-01985",
+          "target": "person:icrs-p-01984",
           "weight": 1
         },
         {
@@ -254109,7 +254295,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02047",
+          "source": "person:icrs-p-02046",
           "target": "author:bradley d eyre",
           "weight": 3
         },
@@ -254119,7 +254305,7 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01968",
+          "source": "person:icrs-p-01967",
           "target": "author:bradley d eyre",
           "weight": 3
         },
@@ -254130,22 +254316,22 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01360",
-          "target": "person:icrs-p-02047",
+          "target": "person:icrs-p-02046",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01968",
-          "target": "person:icrs-p-02047",
+          "source": "person:icrs-p-01967",
+          "target": "person:icrs-p-02046",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02047",
+          "source": "person:icrs-p-02046",
           "target": "author:jacob yeo",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01360",
-          "target": "person:icrs-p-01968",
+          "target": "person:icrs-p-01967",
           "weight": 3
         },
         {
@@ -254154,7 +254340,7 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01968",
+          "source": "person:icrs-p-01967",
           "target": "author:jacob yeo",
           "weight": 3
         },
@@ -254954,22 +255140,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:jasmine hunter",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01309",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:elise beaumont",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:expedition 389 scientists",
           "weight": 1
         },
@@ -256150,7 +256336,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01761",
-          "target": "person:icrs-p-01967",
+          "target": "person:icrs-p-01966",
           "weight": 3
         },
         {
@@ -256159,7 +256345,7 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01967",
+          "source": "person:icrs-p-01966",
           "target": "author:am lcar lev cupul maga a",
           "weight": 4
         },
@@ -256410,7 +256596,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00055",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -256444,7 +256630,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:cheryl s harrison",
           "weight": 1
         },
@@ -256474,7 +256660,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:joan kleypas",
           "weight": 1
         },
@@ -256499,7 +256685,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:dan holstein",
           "weight": 1
         },
@@ -256524,22 +256710,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:victoria garza",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:kelsey e roberts",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:tyler felgenhauer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:danielle jayawardene",
           "weight": 1
         },
@@ -257454,58 +257640,58 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:jacqueline alva garcia",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:eleonora re",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01669",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01825",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:vanita dighe",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:taiba alamoudi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:elisa laiolo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:vincent pieribone",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:michael d fox",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:mohammad qurban",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00154",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 1
         },
         {
@@ -258544,33 +258730,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:j r my wicquart",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:la titia mathon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:auriane petit",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:lucie labbouz",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:thomas dallison",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01136",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
@@ -258979,43 +259165,43 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02031",
-          "target": "person:icrs-p-02052",
+          "source": "person:icrs-p-02030",
+          "target": "person:icrs-p-02051",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02052",
-          "target": "person:icrs-p-02181",
+          "source": "person:icrs-p-02051",
+          "target": "person:icrs-p-02180",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02052",
+          "source": "person:icrs-p-02051",
           "target": "author:andrew shantz",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-02052",
+          "target": "person:icrs-p-02051",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02031",
-          "target": "person:icrs-p-02181",
+          "source": "person:icrs-p-02030",
+          "target": "person:icrs-p-02180",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:andrew shantz",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -261840,7 +262026,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00606",
-          "target": "person:icrs-p-02080",
+          "target": "person:icrs-p-02079",
           "weight": 1
         },
         {
@@ -261874,7 +262060,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:caroline dornelles de azevedo",
           "weight": 1
         },
@@ -261904,7 +262090,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:tim harwood",
           "weight": 2
         },
@@ -261929,7 +262115,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:sam murray",
           "weight": 2
         },
@@ -261949,7 +262135,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:amna ashfaq",
           "weight": 1
         },
@@ -261964,7 +262150,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:richard lewis",
           "weight": 1
         },
@@ -261974,7 +262160,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:christopher bolch",
           "weight": 1
         },
@@ -261984,62 +262170,62 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:shauna murray",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:lesley rhodes",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:arjun verma",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:belinda curley",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:gurjeet kohli",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:j r me viallon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:h l ne taiana darius",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:mireille chinain",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:teina rongo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:june hosking",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:phoebe argyle",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02080",
+          "source": "person:icrs-p-02079",
           "target": "author:jacqui stuart",
           "weight": 1
         },
@@ -262869,52 +263055,52 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:meine boer",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01556",
-          "target": "person:icrs-p-02196",
+          "target": "person:icrs-p-02195",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02196",
-          "target": "person:icrs-p-02203",
+          "source": "person:icrs-p-02195",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:marleen franz",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:federico gigli",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:benjamin mueller",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:linda wegley kelly",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:craig nelson",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:mark vermeij",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:andreas haas",
           "weight": 3
         },
@@ -262924,7 +263110,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:meine boer",
           "weight": 1
         },
@@ -262965,7 +263151,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01556",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
@@ -262999,37 +263185,37 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:marleen franz",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:federico gigli",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:benjamin mueller",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:linda wegley kelly",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:craig nelson",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:mark vermeij",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:andreas haas",
           "weight": 1
         },
@@ -263754,7 +263940,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:hamed albalawi",
           "weight": 1
         },
@@ -263780,7 +263966,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00947",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
@@ -263814,18 +264000,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:khadija shirazi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:ayeesha mujeeb",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01773",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 2
         },
         {
@@ -264354,7 +264540,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:alfred degemmis",
           "weight": 1
         },
@@ -264415,7 +264601,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00418",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 4
         },
         {
@@ -264470,7 +264656,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01352",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
@@ -264519,7 +264705,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:victor brun",
           "weight": 1
         },
@@ -264564,7 +264750,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:joachim claudet",
           "weight": 1
         },
@@ -264609,42 +264795,42 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:margaux monfared",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:elizabeth mcleod",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00343",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:thomas dallison",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00836",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:andrew rylance",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:francis staub",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:nicole trudeau",
           "weight": 1
         },
@@ -264785,51 +264971,51 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00380",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:candace alagata",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00313",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:justine murray",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:zach taylor",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01613",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00892",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:travis courtney",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01212",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:alice webb",
           "weight": 3
         },
@@ -264919,7 +265105,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:candace alagata",
           "weight": 1
         },
@@ -264960,7 +265146,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00313",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -264994,7 +265180,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:justine murray",
           "weight": 1
         },
@@ -265024,7 +265210,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:zach taylor",
           "weight": 1
         },
@@ -265050,7 +265236,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01613",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -265070,7 +265256,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00892",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -265084,7 +265270,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:travis courtney",
           "weight": 1
         },
@@ -265095,11 +265281,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01212",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:alice webb",
           "weight": 2
         },
@@ -265704,37 +265890,37 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:aaron o dea",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00461",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:brigida de gracia",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:chien hsiang lin",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:sergey oleynik",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:seth finnegan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:daniel m sigman",
           "weight": 1
         },
@@ -265900,11 +266086,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01314",
-          "target": "person:icrs-p-02053",
+          "target": "person:icrs-p-02052",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02053",
+          "source": "person:icrs-p-02052",
           "target": "author:jonathan cybulski",
           "weight": 1
         },
@@ -266525,41 +266711,41 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00137",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:marcos l teixeira",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:juan sampere valverde",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:glafira kolbasova",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00870",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00640",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:duarte martins",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:torsten thomas",
           "weight": 1
         },
@@ -267589,17 +267775,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:kiara lange",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:l na canestrier",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02020",
+          "source": "person:icrs-p-02019",
           "target": "author:christine ferrier pag s",
           "weight": 1
         },
@@ -267619,18 +267805,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01986",
+          "source": "person:icrs-p-01985",
           "target": "author:dylan strauss",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01986",
+          "source": "person:icrs-p-01985",
           "target": "author:kat arnett",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01304",
-          "target": "person:icrs-p-01986",
+          "target": "person:icrs-p-01985",
           "weight": 1
         },
         {
@@ -268295,16 +268481,16 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00864",
-          "target": "person:icrs-p-02110",
+          "target": "person:icrs-p-02109",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02110",
+          "source": "person:icrs-p-02109",
           "target": "author:zaida parra garrido",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02110",
+          "source": "person:icrs-p-02109",
           "target": "author:pablo j lopez gonz lez",
           "weight": 1
         },
@@ -268649,12 +268835,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:sundy ramah",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:sundy ramah",
           "weight": 1
         },
@@ -268674,12 +268860,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:vikash munbodhe",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:vikash munbodhe",
           "weight": 1
         },
@@ -268694,12 +268880,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02115",
+          "source": "person:icrs-p-02114",
           "target": "author:mariette dine ogale",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01983",
+          "source": "person:icrs-p-01982",
           "target": "author:mariette dine ogale",
           "weight": 1
         },
@@ -268744,38 +268930,38 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01965",
-          "target": "person:icrs-p-02138",
+          "source": "person:icrs-p-01964",
+          "target": "person:icrs-p-02137",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-01965",
+          "target": "person:icrs-p-01964",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01965",
+          "source": "person:icrs-p-01964",
           "target": "author:ken buja",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01965",
-          "target": "person:icrs-p-02165",
+          "source": "person:icrs-p-01964",
+          "target": "person:icrs-p-02164",
           "weight": 3
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-02138",
+          "target": "person:icrs-p-02137",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02138",
+          "source": "person:icrs-p-02137",
           "target": "author:ken buja",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02138",
-          "target": "person:icrs-p-02165",
+          "source": "person:icrs-p-02137",
+          "target": "person:icrs-p-02164",
           "weight": 3
         },
         {
@@ -268785,17 +268971,17 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:ken buja",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01816",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -268815,16 +269001,16 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01816",
-          "target": "person:icrs-p-02052",
+          "target": "person:icrs-p-02051",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01642",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:laura gajdzik",
           "weight": 1
         },
@@ -268839,7 +269025,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02052",
+          "source": "person:icrs-p-02051",
           "target": "author:kisei tanaka",
           "weight": 1
         },
@@ -268850,11 +269036,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01642",
-          "target": "person:icrs-p-02052",
+          "target": "person:icrs-p-02051",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02052",
+          "source": "person:icrs-p-02051",
           "target": "author:laura gajdzik",
           "weight": 1
         },
@@ -269660,22 +269846,22 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01122",
-          "target": "person:icrs-p-02194",
+          "target": "person:icrs-p-02193",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02194",
+          "source": "person:icrs-p-02193",
           "target": "author:tzu yi chuang",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02194",
+          "source": "person:icrs-p-02193",
           "target": "author:chia yu kuo",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01029",
-          "target": "person:icrs-p-02194",
+          "target": "person:icrs-p-02193",
           "weight": 2
         },
         {
@@ -270295,27 +270481,27 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00945",
-          "target": "person:icrs-p-02025",
+          "target": "person:icrs-p-02024",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:antoni luque",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01012",
-          "target": "person:icrs-p-02142",
+          "target": "person:icrs-p-02141",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02142",
+          "source": "person:icrs-p-02141",
           "target": "author:nancy knowlton",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01151",
-          "target": "person:icrs-p-02142",
+          "target": "person:icrs-p-02141",
           "weight": 1
         },
         {
@@ -270335,7 +270521,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00578",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
@@ -270369,7 +270555,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:talita beneli",
           "weight": 1
         },
@@ -270409,7 +270595,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:carol le o",
           "weight": 1
         },
@@ -270445,7 +270631,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01271",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
@@ -270479,33 +270665,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:juan pablo quimbayo",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00145",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01055",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01042",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00565",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01630",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
@@ -272230,7 +272416,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00935",
-          "target": "person:icrs-p-02024",
+          "target": "person:icrs-p-02023",
           "weight": 2
         },
         {
@@ -272254,7 +272440,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:tomasi tikoibua",
           "weight": 1
         },
@@ -272269,7 +272455,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:taitusi dradra",
           "weight": 1
         },
@@ -272284,7 +272470,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:greg mitchell",
           "weight": 1
         },
@@ -272294,13 +272480,13 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:oren arbel",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01012",
-          "target": "person:icrs-p-02024",
+          "target": "person:icrs-p-02023",
           "weight": 3
         },
         {
@@ -272690,7 +272876,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01544",
-          "target": "person:icrs-p-01964",
+          "target": "person:icrs-p-01963",
           "weight": 1
         },
         {
@@ -272719,7 +272905,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:elisabeth l boles",
           "weight": 1
         },
@@ -272744,7 +272930,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:stephen g monismith",
           "weight": 1
         },
@@ -272765,7 +272951,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01223",
-          "target": "person:icrs-p-01964",
+          "target": "person:icrs-p-01963",
           "weight": 1
         },
         {
@@ -272779,7 +272965,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:robert b dunbar",
           "weight": 2
         },
@@ -272794,12 +272980,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:lyvonsky tatebe",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:rossella capozzi",
           "weight": 1
         },
@@ -272875,7 +273061,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01212",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 3
         },
         {
@@ -272900,7 +273086,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01212",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 4
         },
         {
@@ -272925,12 +273111,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00763",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00763",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 2
         },
         {
@@ -272955,7 +273141,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00763",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
@@ -272974,12 +273160,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:taylor gill",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:taylor gill",
           "weight": 1
         },
@@ -273009,7 +273195,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:alice webb",
           "weight": 3
         },
@@ -273034,7 +273220,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:alice webb",
           "weight": 2
         },
@@ -273044,12 +273230,12 @@ export const SITE_DATA = {
           "weight": 4
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:yuichiro takeshita",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:yuichiro takeshita",
           "weight": 1
         },
@@ -273074,7 +273260,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:yuichiro takeshita",
           "weight": 1
         },
@@ -273084,63 +273270,63 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
-          "target": "person:icrs-p-02031",
+          "source": "person:icrs-p-01971",
+          "target": "person:icrs-p-02030",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:joseph warren",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:benjamin werb",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:stephen g monismith",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00912",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01972",
-          "target": "person:icrs-p-02137",
+          "source": "person:icrs-p-01971",
+          "target": "person:icrs-p-02136",
           "weight": 4
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:joseph warren",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:benjamin werb",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:stephen g monismith",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00912",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
-          "target": "person:icrs-p-02137",
+          "source": "person:icrs-p-02030",
+          "target": "person:icrs-p-02136",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 3
         },
         {
@@ -273159,7 +273345,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:joseph warren",
           "weight": 1
         },
@@ -273179,7 +273365,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:benjamin werb",
           "weight": 1
         },
@@ -273194,7 +273380,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:stephen g monismith",
           "weight": 1
         },
@@ -273205,7 +273391,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00912",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
@@ -273745,7 +273931,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00123",
-          "target": "person:icrs-p-01967",
+          "target": "person:icrs-p-01966",
           "weight": 1
         },
         {
@@ -273764,7 +273950,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01967",
+          "source": "person:icrs-p-01966",
           "target": "author:enrique god nez dom nguez",
           "weight": 1
         },
@@ -274094,12 +274280,12 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:grace hanson",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:andy bruckner",
           "weight": 1
         },
@@ -274140,7 +274326,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-02160",
+          "target": "person:icrs-p-02159",
           "weight": 3
         },
         {
@@ -274165,17 +274351,17 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00131",
-          "target": "person:icrs-p-02160",
+          "target": "person:icrs-p-02159",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00131",
-          "target": "person:icrs-p-02052",
+          "target": "person:icrs-p-02051",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00131",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -274194,17 +274380,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02160",
+          "source": "person:icrs-p-02159",
           "target": "author:mary allen",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02052",
+          "source": "person:icrs-p-02051",
           "target": "author:mary allen",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:mary allen",
           "weight": 1
         },
@@ -274220,17 +274406,17 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02160",
+          "target": "person:icrs-p-02159",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02052",
+          "target": "person:icrs-p-02051",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 2
         },
         {
@@ -274239,12 +274425,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02160",
+          "source": "person:icrs-p-02159",
           "target": "author:laura jay grove",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02052",
+          "source": "person:icrs-p-02051",
           "target": "author:laura jay grove",
           "weight": 1
         },
@@ -274254,33 +274440,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02052",
-          "target": "person:icrs-p-02160",
+          "source": "person:icrs-p-02051",
+          "target": "person:icrs-p-02159",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02160",
-          "target": "person:icrs-p-02165",
+          "source": "person:icrs-p-02159",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01875",
-          "target": "person:icrs-p-02160",
+          "target": "person:icrs-p-02159",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02052",
-          "target": "person:icrs-p-02165",
+          "source": "person:icrs-p-02051",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01875",
-          "target": "person:icrs-p-02052",
+          "target": "person:icrs-p-02051",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01875",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -275824,43 +276010,43 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02117",
+          "source": "person:icrs-p-02116",
           "target": "author:phanor montoya moya",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01257",
-          "target": "person:icrs-p-02117",
+          "target": "person:icrs-p-02116",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02117",
+          "source": "person:icrs-p-02116",
           "target": "author:shayle matsuda",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02117",
+          "source": "person:icrs-p-02116",
           "target": "author:cj richard",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02117",
+          "source": "person:icrs-p-02116",
           "target": "author:kevin wong",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01872",
-          "target": "person:icrs-p-02117",
+          "target": "person:icrs-p-02116",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02117",
+          "source": "person:icrs-p-02116",
           "target": "author:natalia andrade rodriguez",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01133",
-          "target": "person:icrs-p-02117",
+          "target": "person:icrs-p-02116",
           "weight": 1
         },
         {
@@ -277974,7 +278160,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:dilip maity",
           "weight": 1
         },
@@ -278024,43 +278210,43 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:alessandro moret",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:walter dellisanti",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:abhijit kushwaha",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:sandip dighe",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:cesar pacherres",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:michael k hl",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01773",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00059",
-          "target": "person:icrs-p-01978",
+          "target": "person:icrs-p-01977",
           "weight": 2
         },
         {
@@ -278370,7 +278556,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01684",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 1
         },
         {
@@ -278429,22 +278615,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:thomas decarlo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:adina paytan",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01359",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:iodp exp 389 scientists",
           "weight": 1
         },
@@ -278955,26 +279141,26 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00107",
-          "target": "person:icrs-p-02048",
+          "target": "person:icrs-p-02047",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02048",
+          "source": "person:icrs-p-02047",
           "target": "author:sera maserati",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02048",
+          "source": "person:icrs-p-02047",
           "target": "author:permas b maulana",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02048",
+          "source": "person:icrs-p-02047",
           "target": "author:andi tantri abeng",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02048",
+          "source": "person:icrs-p-02047",
           "target": "author:timothy lamont",
           "weight": 1
         },
@@ -279060,7 +279246,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01240",
-          "target": "person:icrs-p-02060",
+          "target": "person:icrs-p-02059",
           "weight": 1
         },
         {
@@ -279099,7 +279285,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:julie zill",
           "weight": 1
         },
@@ -279134,7 +279320,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:honour booth",
           "weight": 1
         },
@@ -279164,7 +279350,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:rachel dacks",
           "weight": 1
         },
@@ -279189,7 +279375,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:catherine pirkle",
           "weight": 1
         },
@@ -279209,7 +279395,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:madeline schmidbauer",
           "weight": 1
         },
@@ -279224,7 +279410,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:max sudnovsky",
           "weight": 1
         },
@@ -279239,13 +279425,13 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:lauren arnold",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00482",
-          "target": "person:icrs-p-02060",
+          "target": "person:icrs-p-02059",
           "weight": 1
         },
         {
@@ -279590,7 +279776,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00280",
-          "target": "person:icrs-p-02094",
+          "target": "person:icrs-p-02093",
           "weight": 1
         },
         {
@@ -279604,7 +279790,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02094",
+          "source": "person:icrs-p-02093",
           "target": "author:florybeth la valle",
           "weight": 1
         },
@@ -279614,7 +279800,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02094",
+          "source": "person:icrs-p-02093",
           "target": "author:adrienne correa",
           "weight": 1
         },
@@ -279625,7 +279811,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01613",
-          "target": "person:icrs-p-02094",
+          "target": "person:icrs-p-02093",
           "weight": 1
         },
         {
@@ -280075,7 +280261,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 3
         },
         {
@@ -280090,7 +280276,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01764",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 3
         },
         {
@@ -283839,7 +284025,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02022",
+          "source": "person:icrs-p-02021",
           "target": "author:william j skirving",
           "weight": 1
         },
@@ -283879,7 +284065,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02022",
+          "source": "person:icrs-p-02021",
           "target": "author:jacqueline de la cour",
           "weight": 1
         },
@@ -283920,11 +284106,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00772",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02022",
+          "source": "person:icrs-p-02021",
           "target": "author:andrew norrie",
           "weight": 1
         },
@@ -285450,7 +285636,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01347",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
@@ -285489,7 +285675,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:cassady dougan",
           "weight": 1
         },
@@ -285524,7 +285710,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:regan mason",
           "weight": 1
         },
@@ -285555,7 +285741,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00204",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
@@ -285579,23 +285765,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02051",
+          "source": "person:icrs-p-02050",
           "target": "author:chris langdon",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00420",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00044",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01328",
-          "target": "person:icrs-p-02051",
+          "target": "person:icrs-p-02050",
           "weight": 1
         },
         {
@@ -285820,7 +286006,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01565",
-          "target": "person:icrs-p-02078",
+          "target": "person:icrs-p-02077",
           "weight": 3
         },
         {
@@ -285829,18 +286015,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02078",
+          "source": "person:icrs-p-02077",
           "target": "author:jette bardoel",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02078",
+          "source": "person:icrs-p-02077",
           "target": "author:nicole l brackenborough",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01376",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
@@ -285874,27 +286060,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:nash soderberg",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:mike jankulak",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:bailey ross",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:maija zidek",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:madison deperalto",
           "weight": 1
         },
@@ -285969,42 +286155,42 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01970",
+          "source": "person:icrs-p-01969",
           "target": "author:jorge cort s",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01718",
-          "target": "person:icrs-p-01970",
+          "target": "person:icrs-p-01969",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01970",
+          "source": "person:icrs-p-01969",
           "target": "author:b rbara de moura neves",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01970",
+          "source": "person:icrs-p-01969",
           "target": "author:odalisca breedy",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01970",
+          "source": "person:icrs-p-01969",
           "target": "author:banks stuart",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01970",
+          "source": "person:icrs-p-01969",
           "target": "author:rob hall",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01970",
+          "source": "person:icrs-p-01969",
           "target": "author:tim o hara",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01970",
+          "source": "person:icrs-p-01969",
           "target": "author:katleen robert",
           "weight": 1
         },
@@ -286144,7 +286330,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02078",
+          "source": "person:icrs-p-02077",
           "target": "author:rene van der zande",
           "weight": 2
         },
@@ -286154,7 +286340,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02078",
+          "source": "person:icrs-p-02077",
           "target": "author:sophie littke",
           "weight": 2
         },
@@ -287075,62 +287261,62 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00946",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:kisei tanaka",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00918",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01089",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00946",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:kisei tanaka",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00918",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01089",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00946",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:kisei tanaka",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00918",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01089",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 2
         },
         {
@@ -287180,7 +287366,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00763",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
@@ -287190,7 +287376,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00763",
-          "target": "person:icrs-p-02091",
+          "target": "person:icrs-p-02090",
           "weight": 2
         },
         {
@@ -287199,42 +287385,42 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02181",
+          "source": "person:icrs-p-02180",
           "target": "author:thomas dobbelaere",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02091",
-          "target": "person:icrs-p-02181",
+          "source": "person:icrs-p-02090",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
-          "target": "person:icrs-p-02181",
+          "source": "person:icrs-p-01971",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00717",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02181",
+          "target": "person:icrs-p-02180",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02091",
+          "source": "person:icrs-p-02090",
           "target": "author:thomas dobbelaere",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:thomas dobbelaere",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:thomas dobbelaere",
           "weight": 1
         },
@@ -287249,38 +287435,38 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
-          "target": "person:icrs-p-02091",
+          "source": "person:icrs-p-01971",
+          "target": "person:icrs-p-02090",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
-          "target": "person:icrs-p-02091",
+          "source": "person:icrs-p-02030",
+          "target": "person:icrs-p-02090",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02091",
+          "source": "person:icrs-p-02090",
           "target": "author:alice webb",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00717",
-          "target": "person:icrs-p-02091",
+          "target": "person:icrs-p-02090",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02091",
+          "target": "person:icrs-p-02090",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00717",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00717",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
@@ -287489,13 +287675,13 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01985",
+          "source": "person:icrs-p-01984",
           "target": "author:gilbert mathews",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01408",
-          "target": "person:icrs-p-01985",
+          "target": "person:icrs-p-01984",
           "weight": 1
         },
         {
@@ -287534,47 +287720,47 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:laura bloem",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:taquanna baron",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:vernon callwood",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:jason tajores",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:aquellah cantois",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:kahlifah powell",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00510",
-          "target": "person:icrs-p-02082",
+          "target": "person:icrs-p-02081",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:emily oritz franco",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:karen peterman",
           "weight": 1
         },
@@ -288499,32 +288685,32 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
-          "target": "person:icrs-p-02049",
+          "source": "person:icrs-p-02007",
+          "target": "person:icrs-p-02048",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02049",
+          "source": "person:icrs-p-02048",
           "target": "author:vanessa rathbone",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
-          "target": "person:icrs-p-02192",
+          "source": "person:icrs-p-02007",
+          "target": "person:icrs-p-02191",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:vanessa rathbone",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:janine villamor",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02192",
+          "source": "person:icrs-p-02191",
           "target": "author:vanessa rathbone",
           "weight": 1
         },
@@ -288534,28 +288720,28 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:ferdinand oberle",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:olivia cheriton",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:lauren toth",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02127",
+          "source": "person:icrs-p-02126",
           "target": "author:eric brown",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01680",
-          "target": "person:icrs-p-02127",
+          "target": "person:icrs-p-02126",
           "weight": 1
         },
         {
@@ -288620,7 +288806,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01642",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
@@ -288665,7 +288851,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01816",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
@@ -288730,7 +288916,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00116",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
@@ -288764,22 +288950,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:mia lamirand",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:roseanna lee",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:edoardo sena",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:bernardo vargas angel",
           "weight": 1
         },
@@ -292574,7 +292760,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02022",
+          "source": "person:icrs-p-02021",
           "target": "author:gcbe4 caribbean data consortium",
           "weight": 1
         },
@@ -292594,7 +292780,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02022",
+          "source": "person:icrs-p-02021",
           "target": "author:ross cunning",
           "weight": 2
         },
@@ -292610,7 +292796,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00485",
-          "target": "person:icrs-p-02022",
+          "target": "person:icrs-p-02021",
           "weight": 1
         },
         {
@@ -292804,7 +292990,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02022",
+          "source": "person:icrs-p-02021",
           "target": "author:richard karp",
           "weight": 1
         },
@@ -294464,7 +294650,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:mike jankulak",
           "weight": 1
         },
@@ -294649,17 +294835,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01967",
+          "source": "person:icrs-p-01966",
           "target": "author:gissel gavi o romero",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01967",
+          "source": "person:icrs-p-01966",
           "target": "author:lucy alarc n ortega",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01967",
+          "source": "person:icrs-p-01966",
           "target": "author:eric bautista guerrero",
           "weight": 1
         },
@@ -294694,137 +294880,137 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
-          "target": "person:icrs-p-02155",
+          "source": "person:icrs-p-01975",
+          "target": "person:icrs-p-02154",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:aaron israel mu iz castillo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:maria geovana le n pech",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:antonio cardenas",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:david gross",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:anderson mayfield",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:julieta maldonado",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:alvarado cer n viridiana",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:jose luis cabrera",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:jes s ernesto arias gonz lez",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:diana elizabeth morales de anda",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:johanna calle trivi o",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:colleen m flanigan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02155",
+          "source": "person:icrs-p-02154",
           "target": "author:lukas weidener",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:aaron israel mu iz castillo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:maria geovana le n pech",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:antonio cardenas",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:david gross",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:anderson mayfield",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:julieta maldonado",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:alvarado cer n viridiana",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:jose luis cabrera",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:jes s ernesto arias gonz lez",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:diana elizabeth morales de anda",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:johanna calle trivi o",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:colleen m flanigan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:lukas weidener",
           "weight": 1
         },
@@ -296025,11 +296211,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01147",
-          "target": "person:icrs-p-02171",
+          "target": "person:icrs-p-02170",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02171",
+          "source": "person:icrs-p-02170",
           "target": "author:kawika winter",
           "weight": 1
         },
@@ -296310,27 +296496,27 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00506",
-          "target": "person:icrs-p-02113",
+          "target": "person:icrs-p-02112",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02113",
+          "source": "person:icrs-p-02112",
           "target": "author:erin loyd lynch",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02113",
+          "source": "person:icrs-p-02112",
           "target": "author:loren recchi bannah",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02113",
+          "source": "person:icrs-p-02112",
           "target": "author:melanie johnson",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00772",
-          "target": "person:icrs-p-02113",
+          "target": "person:icrs-p-02112",
           "weight": 1
         },
         {
@@ -296390,7 +296576,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01652",
-          "target": "person:icrs-p-02161",
+          "target": "person:icrs-p-02160",
           "weight": 2
         },
         {
@@ -297619,17 +297805,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01968",
+          "source": "person:icrs-p-01967",
           "target": "author:joanne oakes",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00402",
-          "target": "person:icrs-p-01968",
+          "target": "person:icrs-p-01967",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01968",
+          "source": "person:icrs-p-01967",
           "target": "author:damien maher",
           "weight": 1
         },
@@ -297649,17 +297835,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02047",
+          "source": "person:icrs-p-02046",
           "target": "author:joanne oakes",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00402",
-          "target": "person:icrs-p-02047",
+          "target": "person:icrs-p-02046",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02047",
+          "source": "person:icrs-p-02046",
           "target": "author:damien maher",
           "weight": 1
         },
@@ -298274,17 +298460,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:mathilde lindhart",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:david mucciarone",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01964",
+          "source": "person:icrs-p-01963",
           "target": "author:jennifer yin",
           "weight": 1
         },
@@ -298874,12 +299060,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:silvia arossa",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01978",
+          "source": "person:icrs-p-01977",
           "target": "author:craig michell",
           "weight": 1
         },
@@ -299029,7 +299215,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:ofer berman",
           "weight": 2
         },
@@ -299049,7 +299235,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:andrey zavadsky",
           "weight": 1
         },
@@ -299064,7 +299250,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:nitai drimer",
           "weight": 1
         },
@@ -299074,17 +299260,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:nadav shashar",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:gil wang",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:rotem yifrach",
           "weight": 1
         },
@@ -299194,17 +299380,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02113",
+          "source": "person:icrs-p-02112",
           "target": "author:upendo hamidu",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01261",
-          "target": "person:icrs-p-02113",
+          "target": "person:icrs-p-02112",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02113",
+          "source": "person:icrs-p-02112",
           "target": "author:ambakisye simtoe",
           "weight": 1
         },
@@ -299429,27 +299615,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02139",
+          "source": "person:icrs-p-02138",
           "target": "author:vera horigue",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02003",
-          "target": "person:icrs-p-02139",
+          "source": "person:icrs-p-02002",
+          "target": "person:icrs-p-02138",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00107",
-          "target": "person:icrs-p-02139",
+          "target": "person:icrs-p-02138",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02139",
+          "source": "person:icrs-p-02138",
           "target": "author:michael fabinyi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02139",
+          "source": "person:icrs-p-02138",
           "target": "author:miledel christine quibilan",
           "weight": 1
         },
@@ -299465,11 +299651,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00107",
-          "target": "person:icrs-p-02003",
+          "target": "person:icrs-p-02002",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02003",
+          "source": "person:icrs-p-02002",
           "target": "author:miledel christine quibilan",
           "weight": 1
         },
@@ -299909,53 +300095,53 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:k lig mah",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:simeon archer rand",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:ian woodgate",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:elizabeth laman trip",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:torika warren peu christian",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:melva warren evans",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:michele christian",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:david roos",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02136",
+          "source": "person:icrs-p-02135",
           "target": "author:emilie poisson caillault",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01827",
-          "target": "person:icrs-p-02136",
+          "target": "person:icrs-p-02135",
           "weight": 1
         },
         {
@@ -300700,7 +300886,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01100",
-          "target": "person:icrs-p-02197",
+          "target": "person:icrs-p-02196",
           "weight": 1
         },
         {
@@ -300719,18 +300905,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02197",
+          "source": "person:icrs-p-02196",
           "target": "author:caleb labo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02197",
+          "source": "person:icrs-p-02196",
           "target": "author:nicholas vaughn",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00073",
-          "target": "person:icrs-p-02197",
+          "target": "person:icrs-p-02196",
           "weight": 1
         },
         {
@@ -302139,37 +302325,37 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02120",
+          "source": "person:icrs-p-02119",
           "target": "author:anzar anzar",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00261",
-          "target": "person:icrs-p-02120",
+          "target": "person:icrs-p-02119",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02120",
+          "source": "person:icrs-p-02119",
           "target": "author:muhammad gozali",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02120",
+          "source": "person:icrs-p-02119",
           "target": "author:kusnanto kusnanto",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00004",
-          "target": "person:icrs-p-02120",
+          "target": "person:icrs-p-02119",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02120",
+          "source": "person:icrs-p-02119",
           "target": "author:veda santiaji",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02120",
+          "source": "person:icrs-p-02119",
           "target": "author:candhika yusuf",
           "weight": 2
         },
@@ -303019,12 +303205,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02091",
+          "source": "person:icrs-p-02090",
           "target": "author:colin scherpereel",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02091",
+          "source": "person:icrs-p-02090",
           "target": "author:jonathan lambrechts",
           "weight": 1
         },
@@ -304785,7 +304971,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01596",
-          "target": "person:icrs-p-02087",
+          "target": "person:icrs-p-02086",
           "weight": 1
         },
         {
@@ -305199,7 +305385,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02090",
+          "source": "person:icrs-p-02089",
           "target": "author:sarah lester",
           "weight": 1
         },
@@ -305345,7 +305531,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00368",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
@@ -305374,18 +305560,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:benjamin chomitz",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:chris langdon",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00961",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
@@ -305939,12 +306125,12 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02148",
+          "source": "person:icrs-p-02147",
           "target": "author:chavent evelyne",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02148",
+          "source": "person:icrs-p-02147",
           "target": "author:todinanahary gildas",
           "weight": 1
         },
@@ -308254,7 +308440,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:lila uzzell",
           "weight": 1
         },
@@ -308329,7 +308515,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:shelby adkins",
           "weight": 1
         },
@@ -308365,7 +308551,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00067",
-          "target": "person:icrs-p-02082",
+          "target": "person:icrs-p-02081",
           "weight": 1
         },
         {
@@ -308389,7 +308575,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:margo boucetta",
           "weight": 1
         },
@@ -308414,7 +308600,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:lee richter",
           "weight": 1
         },
@@ -308434,7 +308620,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:kaitlin rommelfanger",
           "weight": 1
         },
@@ -308450,11 +308636,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00117",
-          "target": "person:icrs-p-02082",
+          "target": "person:icrs-p-02081",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02082",
+          "source": "person:icrs-p-02081",
           "target": "author:heather stewart",
           "weight": 1
         },
@@ -308479,7 +308665,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:kristina koenig",
           "weight": 1
         },
@@ -308514,7 +308700,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:kenneth anthony",
           "weight": 1
         },
@@ -308544,7 +308730,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:renata ferrari",
           "weight": 1
         },
@@ -308564,7 +308750,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:mike mcwilliam",
           "weight": 1
         },
@@ -308584,23 +308770,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:shaun wilson",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01121",
-          "target": "person:icrs-p-01992",
+          "target": "person:icrs-p-01991",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01992",
+          "source": "person:icrs-p-01991",
           "target": "author:takuya iwanaga",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01392",
-          "target": "person:icrs-p-01992",
+          "target": "person:icrs-p-01991",
           "weight": 1
         },
         {
@@ -308884,7 +309070,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02125",
+          "source": "person:icrs-p-02124",
           "target": "author:kadarkarai murugan",
           "weight": 1
         },
@@ -310125,7 +310311,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01703",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -310149,7 +310335,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:steven smith",
           "weight": 1
         },
@@ -310169,7 +310355,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:jiangang luo",
           "weight": 1
         },
@@ -310184,12 +310370,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:jeremiah blondeau",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:david graham",
           "weight": 1
         },
@@ -311024,7 +311210,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02003",
+          "source": "person:icrs-p-02002",
           "target": "author:nicholas mcclean",
           "weight": 1
         },
@@ -311100,7 +311286,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00541",
-          "target": "person:icrs-p-02139",
+          "target": "person:icrs-p-02138",
           "weight": 1
         },
         {
@@ -311125,12 +311311,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01693",
-          "target": "person:icrs-p-02139",
+          "target": "person:icrs-p-02138",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00103",
-          "target": "person:icrs-p-02139",
+          "target": "person:icrs-p-02138",
           "weight": 1
         },
         {
@@ -312144,12 +312330,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:ernest asamoah",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:maina mbui",
           "weight": 3
         },
@@ -313650,7 +313836,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01706",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
@@ -313660,71 +313846,71 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00269",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00536",
-          "target": "person:icrs-p-02008",
+          "target": "person:icrs-p-02007",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:john opina",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:alimar sakilan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:katrene cerna",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:aleja genisan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:jem mongado",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:gabriel hildawa",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:jaime ferrer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:richard muallil",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00418",
-          "target": "person:icrs-p-02008",
+          "target": "person:icrs-p-02007",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:alexandra kler lago",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:wilfredo licuanan",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02008",
+          "source": "person:icrs-p-02007",
           "target": "author:rene abesamis",
           "weight": 1
         },
@@ -314180,7 +314366,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01941",
-          "target": "person:icrs-p-02172",
+          "target": "person:icrs-p-02171",
           "weight": 1
         },
         {
@@ -314194,7 +314380,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:tim mcclanahan",
           "weight": 1
         },
@@ -314204,7 +314390,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:maina mbui",
           "weight": 1
         },
@@ -314254,13 +314440,13 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02207",
+          "source": "person:icrs-p-02206",
           "target": "author:zheng bin randolph quek",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00788",
-          "target": "person:icrs-p-02207",
+          "target": "person:icrs-p-02206",
           "weight": 1
         },
         {
@@ -314370,7 +314556,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01859",
-          "target": "person:icrs-p-02187",
+          "target": "person:icrs-p-02186",
           "weight": 1
         },
         {
@@ -314384,12 +314570,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02187",
+          "source": "person:icrs-p-02186",
           "target": "author:katherine viehl",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02187",
+          "source": "person:icrs-p-02186",
           "target": "author:rob toonen",
           "weight": 1
         },
@@ -314449,23 +314635,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02071",
+          "source": "person:icrs-p-02070",
           "target": "author:carly scott",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00804",
-          "target": "person:icrs-p-02071",
+          "target": "person:icrs-p-02070",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02071",
+          "source": "person:icrs-p-02070",
           "target": "author:mark kirkpatrick",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01124",
-          "target": "person:icrs-p-02071",
+          "target": "person:icrs-p-02070",
           "weight": 2
         },
         {
@@ -314919,7 +315105,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:tecla aramini",
           "weight": 1
         },
@@ -314944,7 +315130,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:marcella bonanomi",
           "weight": 1
         },
@@ -314964,7 +315150,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02200",
+          "source": "person:icrs-p-02199",
           "target": "author:daniela gaglio",
           "weight": 1
         },
@@ -316249,7 +316435,7 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02094",
+          "source": "person:icrs-p-02093",
           "target": "author:theresa rueger",
           "weight": 1
         },
@@ -316314,18 +316500,18 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02079",
+          "source": "person:icrs-p-02078",
           "target": "author:matthew dunbabin",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02079",
+          "source": "person:icrs-p-02078",
           "target": "author:tomoaki miura",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00595",
-          "target": "person:icrs-p-02079",
+          "target": "person:icrs-p-02078",
           "weight": 1
         },
         {
@@ -316344,32 +316530,32 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02079",
+          "source": "person:icrs-p-02078",
           "target": "author:anna mikkelsen",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:gideon billings",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00188",
-          "target": "person:icrs-p-02045",
+          "target": "person:icrs-p-02044",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:lachlan toohey",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:hongjie zhang",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02045",
+          "source": "person:icrs-p-02044",
           "target": "author:stefan williams",
           "weight": 1
         },
@@ -316544,12 +316730,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02120",
+          "source": "person:icrs-p-02119",
           "target": "author:petrus pulla",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02120",
+          "source": "person:icrs-p-02119",
           "target": "author:ratih syury",
           "weight": 1
         },
@@ -320750,36 +320936,36 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01159",
-          "target": "person:icrs-p-02015",
+          "target": "person:icrs-p-02014",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02015",
+          "source": "person:icrs-p-02014",
           "target": "author:nicholas hawco",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02015",
+          "source": "person:icrs-p-02014",
           "target": "author:conall mcnicholl",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01147",
-          "target": "person:icrs-p-02015",
+          "target": "person:icrs-p-02014",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02015",
-          "target": "person:icrs-p-02031",
+          "source": "person:icrs-p-02014",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02015",
+          "source": "person:icrs-p-02014",
           "target": "author:christopher sabine",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02015",
+          "source": "person:icrs-p-02014",
           "target": "author:keisha bahr",
           "weight": 1
         },
@@ -320790,7 +320976,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01159",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
@@ -320799,7 +320985,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:nicholas hawco",
           "weight": 1
         },
@@ -320809,13 +320995,13 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:conall mcnicholl",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01147",
-          "target": "person:icrs-p-02031",
+          "target": "person:icrs-p-02030",
           "weight": 1
         },
         {
@@ -320829,12 +321015,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:christopher sabine",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02031",
+          "source": "person:icrs-p-02030",
           "target": "author:keisha bahr",
           "weight": 1
         },
@@ -320860,7 +321046,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00659",
-          "target": "person:icrs-p-02169",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
@@ -320905,7 +321091,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00462",
-          "target": "person:icrs-p-02169",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
@@ -320944,7 +321130,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:marissa fine",
           "weight": 1
         },
@@ -320989,7 +321175,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:roseline gragg",
           "weight": 1
         },
@@ -321029,7 +321215,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:anthony insinilla",
           "weight": 1
         },
@@ -321069,37 +321255,37 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:daniella leon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:daniel olivares cordero",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:emily paslick",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:tatianna velicer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:hanna koch",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01222",
-          "target": "person:icrs-p-02169",
+          "target": "person:icrs-p-02168",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02169",
+          "source": "person:icrs-p-02168",
           "target": "author:carly kenkel",
           "weight": 1
         },
@@ -321254,33 +321440,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02042",
+          "source": "person:icrs-p-02041",
           "target": "author:courtney stuart",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02042",
+          "source": "person:icrs-p-02041",
           "target": "author:lisa wedding",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02042",
+          "source": "person:icrs-p-02041",
           "target": "author:simon pittman",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02042",
+          "source": "person:icrs-p-02041",
           "target": "author:joseph serafy",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02042",
+          "source": "person:icrs-p-02041",
           "target": "author:jeremiah blondeau",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00687",
-          "target": "person:icrs-p-02042",
+          "target": "person:icrs-p-02041",
           "weight": 1
         },
         {
@@ -321405,7 +321591,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00719",
-          "target": "person:icrs-p-02144",
+          "target": "person:icrs-p-02143",
           "weight": 2
         },
         {
@@ -321419,7 +321605,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02144",
+          "source": "person:icrs-p-02143",
           "target": "author:margaret malone",
           "weight": 1
         },
@@ -321600,7 +321786,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00594",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
@@ -321649,7 +321835,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:rebecca green",
           "weight": 1
         },
@@ -321699,7 +321885,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:scott bachman",
           "weight": 1
         },
@@ -321745,7 +321931,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00139",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
@@ -321770,7 +321956,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00196",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
@@ -321805,7 +321991,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00196",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
@@ -321825,7 +322011,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00256",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
@@ -321860,7 +322046,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00256",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
@@ -321874,7 +322060,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:arthur gleason",
           "weight": 1
         },
@@ -321909,7 +322095,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:arthur gleason",
           "weight": 1
         },
@@ -321945,7 +322131,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01026",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
@@ -321980,42 +322166,42 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01063",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:mayra nu ez vallecillo",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:pamela ortega",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:sam purkis",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:malin l pinsky",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01459",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:antonella rivera",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
-          "target": "person:icrs-p-01976",
+          "source": "person:icrs-p-01968",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
@@ -322034,7 +322220,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:mayra nu ez vallecillo",
           "weight": 1
         },
@@ -322054,7 +322240,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:pamela ortega",
           "weight": 1
         },
@@ -322074,7 +322260,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:sam purkis",
           "weight": 1
         },
@@ -322089,7 +322275,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:malin l pinsky",
           "weight": 1
         },
@@ -322100,11 +322286,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01459",
-          "target": "person:icrs-p-01976",
+          "target": "person:icrs-p-01975",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01976",
+          "source": "person:icrs-p-01975",
           "target": "author:antonella rivera",
           "weight": 1
         },
@@ -322790,27 +322976,27 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01851",
-          "target": "person:icrs-p-02083",
+          "target": "person:icrs-p-02082",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00191",
-          "target": "person:icrs-p-02083",
+          "target": "person:icrs-p-02082",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02083",
+          "source": "person:icrs-p-02082",
           "target": "author:grant lockridge",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00098",
-          "target": "person:icrs-p-02083",
+          "target": "person:icrs-p-02082",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00767",
-          "target": "person:icrs-p-02083",
+          "target": "person:icrs-p-02082",
           "weight": 1
         },
         {
@@ -322834,47 +323020,47 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02065",
-          "target": "person:icrs-p-02096",
+          "source": "person:icrs-p-02064",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01941",
-          "target": "person:icrs-p-02065",
+          "target": "person:icrs-p-02064",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02065",
+          "source": "person:icrs-p-02064",
           "target": "author:katherine erickson",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00573",
-          "target": "person:icrs-p-02065",
+          "target": "person:icrs-p-02064",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02065",
+          "source": "person:icrs-p-02064",
           "target": "author:joshua madin",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02065",
+          "source": "person:icrs-p-02064",
           "target": "author:melanie bishop",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:katherine erickson",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00573",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:melanie bishop",
           "weight": 1
         },
@@ -322959,7 +323145,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:amit adline",
           "weight": 1
         },
@@ -322979,7 +323165,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:gal elimelech",
           "weight": 1
         },
@@ -322990,7 +323176,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01094",
-          "target": "person:icrs-p-02024",
+          "target": "person:icrs-p-02023",
           "weight": 1
         },
         {
@@ -323000,11 +323186,11 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01621",
-          "target": "person:icrs-p-02024",
+          "target": "person:icrs-p-02023",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02024",
+          "source": "person:icrs-p-02023",
           "target": "author:natalie levy",
           "weight": 1
         },
@@ -323170,7 +323356,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01441",
-          "target": "person:icrs-p-02196",
+          "target": "person:icrs-p-02195",
           "weight": 1
         },
         {
@@ -323194,7 +323380,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:emily nixon",
           "weight": 1
         },
@@ -324025,7 +324211,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01319",
-          "target": "person:icrs-p-02060",
+          "target": "person:icrs-p-02059",
           "weight": 1
         },
         {
@@ -324040,7 +324226,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00249",
-          "target": "person:icrs-p-02060",
+          "target": "person:icrs-p-02059",
           "weight": 2
         },
         {
@@ -324055,12 +324241,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00677",
-          "target": "person:icrs-p-02060",
+          "target": "person:icrs-p-02059",
           "weight": 3
         },
         {
           "source": "person:icrs-p-00073",
-          "target": "person:icrs-p-02060",
+          "target": "person:icrs-p-02059",
           "weight": 3
         },
         {
@@ -324184,7 +324370,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:melchor deocadez",
           "weight": 2
         },
@@ -324209,7 +324395,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:mae angelie paradela",
           "weight": 2
         },
@@ -324269,7 +324455,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:argamar habibuddin",
           "weight": 2
         },
@@ -324330,27 +324516,27 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01818",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01619",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01513",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:morven rae seaman",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00075",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 2
         },
         {
@@ -324930,26 +325116,26 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01818",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:prakas santoso",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:frensly d hukom",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:maarten de brauwer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:matthew spencer",
           "weight": 1
         },
@@ -325624,7 +325810,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02006",
+          "source": "person:icrs-p-02005",
           "target": "author:nikolaos schizas",
           "weight": 1
         },
@@ -325654,7 +325840,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02006",
+          "source": "person:icrs-p-02005",
           "target": "author:daniel toledo rodriguez",
           "weight": 1
         },
@@ -325679,7 +325865,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02006",
+          "source": "person:icrs-p-02005",
           "target": "author:alex veglia",
           "weight": 1
         },
@@ -325699,7 +325885,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02006",
+          "source": "person:icrs-p-02005",
           "target": "author:ernesto weil",
           "weight": 1
         },
@@ -325715,7 +325901,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00850",
-          "target": "person:icrs-p-02006",
+          "target": "person:icrs-p-02005",
           "weight": 1
         },
         {
@@ -325724,7 +325910,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02006",
+          "source": "person:icrs-p-02005",
           "target": "author:joyce gomez samot",
           "weight": 1
         },
@@ -325735,7 +325921,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01135",
-          "target": "person:icrs-p-02006",
+          "target": "person:icrs-p-02005",
           "weight": 1
         },
         {
@@ -328035,7 +328221,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01062",
-          "target": "person:icrs-p-02100",
+          "target": "person:icrs-p-02099",
           "weight": 1
         },
         {
@@ -328059,7 +328245,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:alyssa griffin",
           "weight": 1
         },
@@ -328085,7 +328271,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01869",
-          "target": "person:icrs-p-02100",
+          "target": "person:icrs-p-02099",
           "weight": 1
         },
         {
@@ -328104,22 +328290,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:kathryn beheshti",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:leander anderegg",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:christopher jerde",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02100",
+          "source": "person:icrs-p-02099",
           "target": "author:lena capece",
           "weight": 1
         },
@@ -328154,17 +328340,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02028",
+          "source": "person:icrs-p-02027",
           "target": "author:changyu zhu",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01907",
-          "target": "person:icrs-p-02028",
+          "target": "person:icrs-p-02027",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02028",
+          "source": "person:icrs-p-02027",
           "target": "author:pei yuan qian",
           "weight": 1
         },
@@ -329860,7 +330046,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01790",
-          "target": "person:icrs-p-01998",
+          "target": "person:icrs-p-01997",
           "weight": 2
         },
         {
@@ -329919,58 +330105,58 @@ export const SITE_DATA = {
           "weight": 4
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:oceane romatif",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:r mi pillot",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:pascal romans",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:maeva giraudo",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:emeline hou l",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:sonja kristine fagervold",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:marcelino t suzuki",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:didier stien",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:philippe lebaron",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:eve toulza",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01820",
-          "target": "person:icrs-p-01998",
+          "target": "person:icrs-p-01997",
           "weight": 2
         },
         {
@@ -331044,37 +331230,37 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02009",
+          "source": "person:icrs-p-02008",
           "target": "author:hassan karampour",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:ryan kelly",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:chris teague",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:ashley willis",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:jameal samourhi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:owen liu",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:ole shelton",
           "weight": 1
         },
@@ -332139,12 +332325,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:vincent byzyk",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01998",
+          "source": "person:icrs-p-01997",
           "target": "author:luc a ortega monedero",
           "weight": 1
         },
@@ -332375,7 +332561,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00093",
-          "target": "person:icrs-p-02029",
+          "target": "person:icrs-p-02028",
           "weight": 1
         },
         {
@@ -332414,7 +332600,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:diana rose bugay",
           "weight": 1
         },
@@ -332469,7 +332655,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02029",
+          "source": "person:icrs-p-02028",
           "target": "author:dana manogan",
           "weight": 1
         },
@@ -332759,7 +332945,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02172",
+          "source": "person:icrs-p-02171",
           "target": "author:whitney friedman",
           "weight": 1
         },
@@ -333315,7 +333501,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00610",
-          "target": "person:icrs-p-02071",
+          "target": "person:icrs-p-02070",
           "weight": 1
         },
         {
@@ -333345,7 +333531,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00002",
-          "target": "person:icrs-p-02071",
+          "target": "person:icrs-p-02070",
           "weight": 1
         },
         {
@@ -333369,7 +333555,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02071",
+          "source": "person:icrs-p-02070",
           "target": "author:lisa rose mann",
           "weight": 1
         },
@@ -333399,12 +333585,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02071",
+          "source": "person:icrs-p-02070",
           "target": "author:camille brown",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02071",
+          "source": "person:icrs-p-02070",
           "target": "author:brian sedio",
           "weight": 1
         },
@@ -334470,7 +334656,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01927",
-          "target": "person:icrs-p-02023",
+          "target": "person:icrs-p-02022",
           "weight": 2
         },
         {
@@ -334484,7 +334670,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:jeannette p rez ben tez",
           "weight": 2
         },
@@ -334494,13 +334680,13 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:carlos pereira",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00754",
-          "target": "person:icrs-p-02023",
+          "target": "person:icrs-p-02022",
           "weight": 1
         },
         {
@@ -334514,32 +334700,32 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:jos gregorio rodr guez quintal",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:samuel narciso",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:bryan a rujano espinoza",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:rossana c jaspe",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:yoneira f sulbar n",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02023",
+          "source": "person:icrs-p-02022",
           "target": "author:flor h pujol",
           "weight": 1
         },
@@ -334729,22 +334915,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:margaret mcmanus",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:julia ehses",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:james ruzicka",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02060",
+          "source": "person:icrs-p-02059",
           "target": "author:gareth williams",
           "weight": 1
         },
@@ -336080,16 +336266,16 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01817",
-          "target": "person:icrs-p-02019",
+          "target": "person:icrs-p-02018",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:ji hoon han",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02019",
+          "source": "person:icrs-p-02018",
           "target": "author:rob toonen",
           "weight": 1
         },
@@ -336249,7 +336435,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:sanauz alaei",
           "weight": 1
         },
@@ -336289,7 +336475,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02072",
+          "source": "person:icrs-p-02071",
           "target": "author:haley saba",
           "weight": 1
         },
@@ -337025,7 +337211,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01248",
-          "target": "person:icrs-p-02117",
+          "target": "person:icrs-p-02116",
           "weight": 1
         },
         {
@@ -337039,7 +337225,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02117",
+          "source": "person:icrs-p-02116",
           "target": "author:robert nowicki",
           "weight": 1
         },
@@ -337049,7 +337235,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02117",
+          "source": "person:icrs-p-02116",
           "target": "author:arelys chaparro",
           "weight": 1
         },
@@ -337060,7 +337246,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00445",
-          "target": "person:icrs-p-02117",
+          "target": "person:icrs-p-02116",
           "weight": 1
         },
         {
@@ -337490,7 +337676,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01400",
-          "target": "person:icrs-p-02093",
+          "target": "person:icrs-p-02092",
           "weight": 1
         },
         {
@@ -337499,7 +337685,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02093",
+          "source": "person:icrs-p-02092",
           "target": "author:eben afrifa yamoah",
           "weight": 1
         },
@@ -337510,7 +337696,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01204",
-          "target": "person:icrs-p-02093",
+          "target": "person:icrs-p-02092",
           "weight": 1
         },
         {
@@ -337524,7 +337710,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:hamid hassan khan",
           "weight": 1
         },
@@ -337569,47 +337755,47 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:dilip maity",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:tomofey mukha",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00932",
-          "target": "person:icrs-p-02203",
+          "target": "person:icrs-p-02202",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:abhijit kushwaha",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:sandip dighe",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:mourad oulghelou",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:maggie johnson",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:michael d fox",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02203",
+          "source": "person:icrs-p-02202",
           "target": "author:matteo parsani",
           "weight": 1
         },
@@ -338104,7 +338290,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:anneke van der geer",
           "weight": 1
         },
@@ -339125,12 +339311,12 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00835",
-          "target": "person:icrs-p-02058",
+          "target": "person:icrs-p-02057",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01380",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 2
         },
         {
@@ -339169,32 +339355,32 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:adam stow",
           "weight": 2
         },
         {
           "source": "person:icrs-p-01679",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:alifereti tawake",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00795",
-          "target": "person:icrs-p-02096",
+          "target": "person:icrs-p-02095",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:waisiki sevalarua",
           "weight": 2
         },
         {
-          "source": "person:icrs-p-02096",
+          "source": "person:icrs-p-02095",
           "target": "author:sara krause",
           "weight": 2
         },
@@ -340690,7 +340876,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01937",
-          "target": "person:icrs-p-01996",
+          "target": "person:icrs-p-01995",
           "weight": 1
         },
         {
@@ -340770,7 +340956,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01468",
-          "target": "person:icrs-p-01996",
+          "target": "person:icrs-p-01995",
           "weight": 1
         },
         {
@@ -340849,7 +341035,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:christopher golden",
           "weight": 1
         },
@@ -340924,7 +341110,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:aaron macneil",
           "weight": 1
         },
@@ -340994,7 +341180,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:christopher free",
           "weight": 1
         },
@@ -341060,7 +341246,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00682",
-          "target": "person:icrs-p-01996",
+          "target": "person:icrs-p-01995",
           "weight": 1
         },
         {
@@ -341120,7 +341306,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00362",
-          "target": "person:icrs-p-01996",
+          "target": "person:icrs-p-01995",
           "weight": 1
         },
         {
@@ -341175,7 +341361,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00342",
-          "target": "person:icrs-p-01996",
+          "target": "person:icrs-p-01995",
           "weight": 1
         },
         {
@@ -341224,7 +341410,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:nisha marwaha",
           "weight": 1
         },
@@ -341269,7 +341455,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:laura elsler",
           "weight": 1
         },
@@ -341309,7 +341495,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:camille mellin",
           "weight": 1
         },
@@ -341344,7 +341530,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:daniel viana",
           "weight": 1
         },
@@ -341374,7 +341560,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:conor waldock",
           "weight": 1
         },
@@ -341399,7 +341585,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:david mouillot",
           "weight": 1
         },
@@ -341420,7 +341606,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00567",
-          "target": "person:icrs-p-01996",
+          "target": "person:icrs-p-01995",
           "weight": 1
         },
         {
@@ -341435,7 +341621,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00773",
-          "target": "person:icrs-p-01996",
+          "target": "person:icrs-p-01995",
           "weight": 1
         },
         {
@@ -341444,12 +341630,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:eva maire",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01996",
+          "source": "person:icrs-p-01995",
           "target": "author:jessica gephart",
           "weight": 1
         },
@@ -341590,7 +341776,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00074",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
@@ -341649,7 +341835,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:wahid suherfian",
           "weight": 1
         },
@@ -341704,7 +341890,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:haris setiawan",
           "weight": 1
         },
@@ -341754,7 +341940,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:mesva hilma",
           "weight": 1
         },
@@ -341784,7 +341970,7 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:benjamin siegelman",
           "weight": 1
         },
@@ -341809,7 +341995,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:eva medianti",
           "weight": 1
         },
@@ -341835,7 +342021,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01242",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
@@ -341859,7 +342045,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:la sara",
           "weight": 1
         },
@@ -341884,7 +342070,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01969",
+          "source": "person:icrs-p-01968",
           "target": "author:la ode muhammad ramadhan",
           "weight": 1
         },
@@ -341910,7 +342096,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00272",
-          "target": "person:icrs-p-01969",
+          "target": "person:icrs-p-01968",
           "weight": 1
         },
         {
@@ -341979,27 +342165,27 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:ana mar a gonz les angel",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:bishoy kamel",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01151",
-          "target": "person:icrs-p-02112",
+          "target": "person:icrs-p-02111",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:nancy knowlton",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02112",
+          "source": "person:icrs-p-02111",
           "target": "author:don levitan",
           "weight": 1
         },
@@ -343894,17 +344080,17 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02202",
+          "source": "person:icrs-p-02201",
           "target": "author:yue him wong",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02202",
+          "source": "person:icrs-p-02201",
           "target": "author:apple chui",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02202",
+          "source": "person:icrs-p-02201",
           "target": "author:ang jr put",
           "weight": 1
         },
@@ -343990,7 +344176,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01346",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -344035,7 +344221,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01353",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -344075,7 +344261,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01333",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -344104,7 +344290,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:nathaniel hanna holloway",
           "weight": 1
         },
@@ -344144,7 +344330,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:leeav cohen",
           "weight": 1
         },
@@ -344169,12 +344355,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:arthur gleason",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:falko kuester",
           "weight": 1
         },
@@ -344285,7 +344471,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01687",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
@@ -344320,7 +344506,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00529",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
@@ -344339,7 +344525,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:dan holstein",
           "weight": 1
         },
@@ -344349,7 +344535,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:dan holstein",
           "weight": 1
         },
@@ -344369,7 +344555,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:krithika layagala",
           "weight": 1
         },
@@ -344414,7 +344600,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:krithika layagala",
           "weight": 1
         },
@@ -344449,58 +344635,58 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:ashley stevens",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:emilia silverberg",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01499",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:morgan coleman",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00353",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
+          "source": "person:icrs-p-01971",
           "target": "author:juan mat",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00213",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01155",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-01972",
-          "target": "person:icrs-p-02186",
+          "source": "person:icrs-p-01971",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00445",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01001",
-          "target": "person:icrs-p-01972",
+          "target": "person:icrs-p-01971",
           "weight": 1
         },
         {
@@ -344519,7 +344705,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:ashley stevens",
           "weight": 1
         },
@@ -344554,7 +344740,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:emilia silverberg",
           "weight": 1
         },
@@ -344580,7 +344766,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01499",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
@@ -344604,7 +344790,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:morgan coleman",
           "weight": 1
         },
@@ -344630,7 +344816,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00353",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
@@ -344659,7 +344845,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:juan mat",
           "weight": 1
         },
@@ -344695,7 +344881,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00213",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
@@ -344730,7 +344916,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01155",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
@@ -344765,31 +344951,31 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00445",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00088",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:bailey ross",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:nash soderberg",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01001",
-          "target": "person:icrs-p-02186",
+          "target": "person:icrs-p-02185",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02186",
+          "source": "person:icrs-p-02185",
           "target": "author:benjamin chomitz",
           "weight": 1
         },
@@ -345605,7 +345791,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00555",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -345645,7 +345831,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00285",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -345699,7 +345885,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:miguel canals",
           "weight": 1
         },
@@ -345779,7 +345965,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:hannah craft",
           "weight": 1
         },
@@ -345840,7 +346026,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00670",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -345870,7 +346056,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01155",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -345904,7 +346090,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:stephen midway",
           "weight": 1
         },
@@ -345959,7 +346145,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:sonaljit mukherjee",
           "weight": 1
         },
@@ -345995,7 +346181,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01409",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -346010,7 +346196,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01499",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -346025,7 +346211,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01765",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -346065,31 +346251,31 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00057",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00213",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:adrienne correa",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01235",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01644",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:dan holstein",
           "weight": 1
         },
@@ -350425,7 +350611,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00989",
-          "target": "person:icrs-p-02161",
+          "target": "person:icrs-p-02160",
           "weight": 1
         },
         {
@@ -350509,37 +350695,37 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:do hyung kang",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:taeho kim",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00340",
-          "target": "person:icrs-p-02161",
+          "target": "person:icrs-p-02160",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00915",
-          "target": "person:icrs-p-02161",
+          "target": "person:icrs-p-02160",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:l onard pons",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:garance perrois",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02161",
+          "source": "person:icrs-p-02160",
           "target": "author:anna b j st",
           "weight": 1
         },
@@ -351324,33 +351510,33 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02194",
+          "source": "person:icrs-p-02193",
           "target": "author:ting hsuan hsu",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02005",
+          "source": "person:icrs-p-02004",
           "target": "author:ariana huffmeyer",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02005",
+          "source": "person:icrs-p-02004",
           "target": "author:lauren zane",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00723",
-          "target": "person:icrs-p-02005",
+          "target": "person:icrs-p-02004",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02005",
+          "source": "person:icrs-p-02004",
           "target": "author:terava atger",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01397",
-          "target": "person:icrs-p-02005",
+          "target": "person:icrs-p-02004",
           "weight": 1
         },
         {
@@ -351914,22 +352100,22 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02190",
+          "source": "person:icrs-p-02189",
           "target": "author:yi ling chiu",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02190",
+          "source": "person:icrs-p-02189",
           "target": "author:kai shiang yang",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02190",
+          "source": "person:icrs-p-02189",
           "target": "author:shinya shikina",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02190",
+          "source": "person:icrs-p-02189",
           "target": "author:yi jyun luo",
           "weight": 1
         },
@@ -352085,7 +352271,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00389",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 2
         },
         {
@@ -352164,7 +352350,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:vanessa haller bull",
           "weight": 1
         },
@@ -352290,7 +352476,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00017",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
@@ -352399,7 +352585,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:mariana alvarez noriega",
           "weight": 1
         },
@@ -352469,7 +352655,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:ken anthony",
           "weight": 1
         },
@@ -352579,7 +352765,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:chinenye ani",
           "weight": 1
         },
@@ -352689,107 +352875,107 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:diego barneche",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00209",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00247",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:carolina castro sanguino",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00395",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00489",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:katharina fabricius",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:renata ferrari",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:james gilmour",
           "weight": 2
         },
         {
           "source": "person:icrs-p-00668",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:sophie gordon",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:takuya iwanaga",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:marine lechene",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:justin moore",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01223",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:pascal omondiagbe",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01395",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:barbara robson",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:roberto salguero g mez",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:maren toor",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:juan ortiz",
           "weight": 1
         },
@@ -354475,46 +354661,46 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01556",
-          "target": "person:icrs-p-02130",
+          "target": "person:icrs-p-02129",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02130",
+          "source": "person:icrs-p-02129",
           "target": "author:bailey wallace",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02130",
-          "target": "person:icrs-p-02196",
+          "source": "person:icrs-p-02129",
+          "target": "person:icrs-p-02195",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01670",
-          "target": "person:icrs-p-02130",
+          "target": "person:icrs-p-02129",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02130",
+          "source": "person:icrs-p-02129",
           "target": "author:andreas haas",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02130",
+          "source": "person:icrs-p-02129",
           "target": "author:mohammad moniruzzaman",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01001",
-          "target": "person:icrs-p-02130",
+          "target": "person:icrs-p-02129",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01617",
-          "target": "person:icrs-p-02130",
+          "target": "person:icrs-p-02129",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02130",
+          "source": "person:icrs-p-02129",
           "target": "author:adrienne correa",
           "weight": 1
         },
@@ -354549,7 +354735,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:bailey wallace",
           "weight": 1
         },
@@ -354585,26 +354771,26 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01670",
-          "target": "person:icrs-p-02196",
+          "target": "person:icrs-p-02195",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:mohammad moniruzzaman",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01001",
-          "target": "person:icrs-p-02196",
+          "target": "person:icrs-p-02195",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01617",
-          "target": "person:icrs-p-02196",
+          "target": "person:icrs-p-02195",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02196",
+          "source": "person:icrs-p-02195",
           "target": "author:adrienne correa",
           "weight": 1
         },
@@ -354764,7 +354950,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02025",
+          "source": "person:icrs-p-02024",
           "target": "author:kevin green",
           "weight": 1
         },
@@ -354790,7 +354976,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01617",
-          "target": "person:icrs-p-02072",
+          "target": "person:icrs-p-02071",
           "weight": 1
         },
         {
@@ -355859,32 +356045,32 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:murray logan",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01518",
-          "target": "person:icrs-p-02121",
+          "target": "person:icrs-p-02120",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:michael renton",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:camille grimaldi",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:defne sahin",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02121",
+          "source": "person:icrs-p-02120",
           "target": "author:daniel pygas",
           "weight": 1
         },
@@ -355990,7 +356176,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00946",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
@@ -356014,32 +356200,32 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
-          "target": "person:icrs-p-02165",
+          "source": "person:icrs-p-02136",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01212",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02165",
+          "source": "person:icrs-p-02164",
           "target": "author:michaela wong",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01089",
-          "target": "person:icrs-p-02165",
+          "target": "person:icrs-p-02164",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00518",
-          "target": "person:icrs-p-02137",
+          "target": "person:icrs-p-02136",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02137",
+          "source": "person:icrs-p-02136",
           "target": "author:michaela wong",
           "weight": 1
         },
@@ -356141,7 +356327,7 @@ export const SITE_DATA = {
           "id": "aff:University of Queensland, Australia",
           "label": "University of Queensland, Australia",
           "kind": "affiliation",
-          "connections": 29,
+          "connections": 30,
           "lat": -27.4976696,
           "lon": 153.0128661,
           "distance_km": 2288.5
@@ -356208,6 +356394,15 @@ export const SITE_DATA = {
           "lat": 18.3398655,
           "lon": -64.9762924,
           "distance_km": 13883.0
+        },
+        {
+          "id": "aff:Victoria University of Wellington, New Zealand",
+          "label": "Victoria University of Wellington, New Zealand",
+          "kind": "affiliation",
+          "connections": 18,
+          "lat": -41.2901075,
+          "lon": 174.7678789,
+          "distance_km": 493.9
         },
         {
           "id": "aff:University of Guam, Guam",
@@ -356397,24 +356592,6 @@ export const SITE_DATA = {
           "lat": 26.2516868,
           "lon": 127.7684078,
           "distance_km": 8566.6
-        },
-        {
-          "id": "aff:Victoria University of Wellington",
-          "label": "Victoria University of Wellington",
-          "kind": "affiliation",
-          "connections": 10,
-          "lat": -41.2901075,
-          "lon": 174.7678789,
-          "distance_km": 493.9
-        },
-        {
-          "id": "aff:Victoria University of Wellington, New Zealand",
-          "label": "Victoria University of Wellington, New Zealand",
-          "kind": "affiliation",
-          "connections": 10,
-          "lat": -41.2901075,
-          "lon": 174.7678789,
-          "distance_km": 493.9
         },
         {
           "id": "aff:Boston University, United States",
@@ -358856,15 +359033,6 @@ export const SITE_DATA = {
           "distance_km": 18328.0
         },
         {
-          "id": "aff:University of Queensland",
-          "label": "University of Queensland",
-          "kind": "affiliation",
-          "connections": 2,
-          "lat": -27.4976696,
-          "lon": 153.0128661,
-          "distance_km": 2288.5
-        },
-        {
           "id": "aff:University of Queensland, Philippines",
           "label": "University of Queensland, Philippines",
           "kind": "affiliation",
@@ -358935,6 +359103,15 @@ export const SITE_DATA = {
           "lat": 50.8132068,
           "lon": 4.3822222,
           "distance_km": 18284.6
+        },
+        {
+          "id": "aff:Victoria University of Wellington",
+          "label": "Victoria University of Wellington",
+          "kind": "affiliation",
+          "connections": 2,
+          "lat": -41.2901075,
+          "lon": 174.7678789,
+          "distance_km": 493.9
         },
         {
           "id": "aff:Wildlife Conservation Society - Malaysia, Malaysia",
@@ -362546,6 +362723,15 @@ export const SITE_DATA = {
           "distance_km": 2288.5
         },
         {
+          "id": "aff:University of Queensland",
+          "label": "University of Queensland",
+          "kind": "affiliation",
+          "connections": 1,
+          "lat": -27.4976696,
+          "lon": 153.0128661,
+          "distance_km": 2288.5
+        },
+        {
           "id": "aff:University Of Queensland, Australia",
           "label": "University Of Queensland, Australia",
           "kind": "affiliation",
@@ -363056,7 +363242,7 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:Division of Aquatic and Wildlife Resources - Guam",
-          "target": "aff:Victoria University of Wellington",
+          "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 2
         },
         {
@@ -363916,8 +364102,8 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:KAUST, Saudi Arabia",
-          "target": "aff:Victoria University of Wellington",
-          "weight": 6
+          "target": "aff:Victoria University of Wellington, New Zealand",
+          "weight": 7
         },
         {
           "source": "aff:Institute for Research and Development, Mayotte",
@@ -364486,7 +364672,7 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:University of the Ryukyus, Japan",
-          "target": "aff:Victoria University of Wellington",
+          "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 6
         },
         {
@@ -364781,7 +364967,7 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:University of Melbourne, Australia",
-          "target": "aff:Victoria University of Wellington",
+          "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 2
         },
         {
@@ -364988,6 +365174,16 @@ export const SITE_DATA = {
           "source": "aff:University of Sydney, Australia",
           "target": "aff:University of Wollongong, Australia",
           "weight": 1
+        },
+        {
+          "source": "aff:KAUST, Saudi Arabia",
+          "target": "aff:Victoria University of Wellington",
+          "weight": 3
+        },
+        {
+          "source": "aff:University of the Ryukyus, Japan",
+          "target": "aff:Victoria University of Wellington",
+          "weight": 2
         },
         {
           "source": "aff:Bar-Ilan University, Israel",
@@ -365833,6 +366029,11 @@ export const SITE_DATA = {
           "source": "aff:University of Southern California, United States",
           "target": "aff:World Conservation Monitoring Centre, United Kingdom",
           "weight": 1
+        },
+        {
+          "source": "aff:Victoria University of Wellington",
+          "target": "aff:Victoria University of Wellington, New Zealand",
+          "weight": 3
         },
         {
           "source": "aff:Cooperative Institute for Marine and Atmospheric, United States",
@@ -366880,11 +367081,6 @@ export const SITE_DATA = {
           "weight": 5
         },
         {
-          "source": "aff:KAUST, Saudi Arabia",
-          "target": "aff:Victoria University of Wellington, New Zealand",
-          "weight": 3
-        },
-        {
           "source": "aff:Oregon State University, United States",
           "target": "aff:University of the Ryukyus, Japan",
           "weight": 1
@@ -366893,11 +367089,6 @@ export const SITE_DATA = {
           "source": "aff:Oregon State University, United States",
           "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
-        },
-        {
-          "source": "aff:University of the Ryukyus, Japan",
-          "target": "aff:Victoria University of Wellington, New Zealand",
-          "weight": 2
         },
         {
           "source": "aff:Australian Institute of Marine Science, Australia",
@@ -367691,12 +367882,12 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:California Academy of Sciences, Australia",
-          "target": "aff:Victoria University of Wellington",
+          "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
         },
         {
           "source": "aff:Helmholtz Institute for Functional Marine Biodiversity, Germany",
-          "target": "aff:Victoria University of Wellington",
+          "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
         },
         {
@@ -368086,11 +368277,6 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:California State University, United States",
-          "target": "aff:Victoria University of Wellington",
-          "weight": 1
-        },
-        {
-          "source": "aff:California State University, United States",
           "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
         },
@@ -368106,11 +368292,6 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:University Of Miami, United States",
-          "target": "aff:Victoria University of Wellington",
-          "weight": 1
-        },
-        {
-          "source": "aff:University Of Miami, United States",
           "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
         },
@@ -368121,28 +368302,13 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:University of Amsterdam, Netherlands",
-          "target": "aff:Victoria University of Wellington",
-          "weight": 1
-        },
-        {
-          "source": "aff:University of Amsterdam, Netherlands",
           "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
         },
         {
           "source": "aff:University of Cambridge, United Kingdom",
-          "target": "aff:Victoria University of Wellington",
-          "weight": 1
-        },
-        {
-          "source": "aff:University of Cambridge, United Kingdom",
           "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
-        },
-        {
-          "source": "aff:Victoria University of Wellington",
-          "target": "aff:Victoria University of Wellington, New Zealand",
-          "weight": 4
         },
         {
           "source": "aff:California State University Northridge, United States",
@@ -369275,16 +369441,6 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "aff:University of Queensland",
-          "target": "aff:University of Queensland, Australia",
-          "weight": 1
-        },
-        {
-          "source": "aff:University of Queensland",
-          "target": "aff:Wildlife Conservation Society, Australia",
-          "weight": 1
-        },
-        {
           "source": "aff:Cooperative Institute for Marine and Atmospheric, United States",
           "target": "aff:University of Hawai'i - Mānoa, United States",
           "weight": 1
@@ -369931,16 +370087,6 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:University of Hawai'i - Mānoa, United States",
-          "target": "aff:Victoria University of Wellington",
-          "weight": 1
-        },
-        {
-          "source": "aff:University of Hawai'i - Mānoa, United States",
-          "target": "aff:Victoria University of Wellington, New Zealand",
-          "weight": 1
-        },
-        {
-          "source": "aff:University of Melbourne, Australia",
           "target": "aff:Victoria University of Wellington, New Zealand",
           "weight": 1
         },
@@ -419900,7 +420046,7 @@ export const SITE_DATA = {
         "talk_id": "c2a56da4-a787-4cde-be1e-6715c43e5f1f"
       }
     ],
-    "icrs-p-01964": [
+    "icrs-p-01963": [
       {
         "title": "Reef-scale thermal variability: implications for conservation planning in large, remote marine protected areas",
         "primary": true,
@@ -419912,7 +420058,7 @@ export const SITE_DATA = {
         "talk_id": "b3a89365-aa8c-4edd-bdfe-aa20e7f8f17d"
       }
     ],
-    "icrs-p-01965": [
+    "icrs-p-01964": [
       {
         "title": "More than just counting corals: What the U.S. National Coral Reef Monitoring Program can tell Atlantic reef managers about benthic community status and trends",
         "primary": true,
@@ -419934,7 +420080,7 @@ export const SITE_DATA = {
         "talk_id": "11c66692-4523-4cd0-b1cc-1c552a1624d2"
       }
     ],
-    "icrs-p-01967": [
+    "icrs-p-01966": [
       {
         "title": "Microplastic accumulation in marine sediments: an increasing threat to coral communities in the Central Mexican Pacific.",
         "primary": true,
@@ -419956,7 +420102,7 @@ export const SITE_DATA = {
         "talk_id": "c3515721-ae89-427b-aab8-af477baf9511"
       }
     ],
-    "icrs-p-01968": [
+    "icrs-p-01967": [
       {
         "title": "Dissolved Oxygen Variability Across the Great Barrier Reef: The Influence of Benthic Habitat and Sediment Metabolism Along Disturbance Gradients",
         "primary": true,
@@ -419973,7 +420119,7 @@ export const SITE_DATA = {
         "talk_id": "4f05233e-10cf-46a3-a2dd-ab63b0ba6447"
       }
     ],
-    "icrs-p-01969": [
+    "icrs-p-01968": [
       {
         "title": "Imprints of Low Sea-level Stands on Tropical Coral Diversification",
         "primary": true,
@@ -420025,14 +420171,14 @@ export const SITE_DATA = {
         "talk_id": "3a2c2502-c1b5-4ad6-a630-006284be2167"
       }
     ],
-    "icrs-p-01970": [
+    "icrs-p-01969": [
       {
         "title": "Coral Garden Thriving in Anoxic Waters on an Underexplored Seamount in the Eastern Tropical Pacific",
         "primary": true,
         "talk_id": "3cd3df26-9c6f-45e5-93a8-2a36baba792b"
       }
     ],
-    "icrs-p-01972": [
+    "icrs-p-01971": [
       {
         "title": "A decade of high-accuracy subsurface temperature records reveals spatial variability and rising thermal stress across western Atlantic reefs",
         "primary": true,
@@ -420079,7 +420225,7 @@ export const SITE_DATA = {
         "talk_id": "525767b2-f223-4f0d-9c41-b1a7ad833179"
       }
     ],
-    "icrs-p-01976": [
+    "icrs-p-01975": [
       {
         "title": "Status and Trends of Caribbean Coral Reefs: 1970–2024",
         "primary": true,
@@ -420096,7 +420242,7 @@ export const SITE_DATA = {
         "talk_id": "2fd1d967-725c-41d0-8c6c-a2c56f253a6c"
       }
     ],
-    "icrs-p-01978": [
+    "icrs-p-01977": [
       {
         "title": "Unexpectedly high thermal tolerance of a symbiotic, mesophotic-specialist coral",
         "primary": true,
@@ -420118,14 +420264,14 @@ export const SITE_DATA = {
         "talk_id": "71833c94-d1fa-484c-a31e-90f629f5401f"
       }
     ],
-    "icrs-p-01981": [
+    "icrs-p-01980": [
       {
         "title": "Culturally Grounded Marine Management: Evidence from KIWA RESTORE Project and Pacific Case Studies",
         "primary": true,
         "talk_id": "1a090046-303d-4064-9a7b-6574b949d910"
       }
     ],
-    "icrs-p-01983": [
+    "icrs-p-01982": [
       {
         "title": "Comparative Assessment of Microbial Plankton Dynamics and Coral Reef Resilience Between Eastern and Western Reefs of Mauritius Island",
         "primary": true,
@@ -420157,14 +420303,14 @@ export const SITE_DATA = {
         "talk_id": "de92bc19-9fee-4a5e-9d40-f544956c4805"
       }
     ],
-    "icrs-p-01984": [
+    "icrs-p-01983": [
       {
         "title": "Separation of holobiont communities of large benthic foraminifers between reef flats and reef slopes",
         "primary": true,
         "talk_id": "faa74ec1-1c6d-40ce-ab53-c0a5d39617d3"
       }
     ],
-    "icrs-p-01985": [
+    "icrs-p-01984": [
       {
         "title": "Tamil Nadu: Sustainably Harnessing Ocean Resources and Blue Economy (TN-SHORE): A Science-Policy Framework for Coral Reef Resilience and Coastal Ecosystem Recovery in the Gulf of Mannar, India",
         "primary": true,
@@ -420181,14 +420327,14 @@ export const SITE_DATA = {
         "talk_id": "16f016e3-de2f-4dd0-a314-46b9197a3a4a"
       }
     ],
-    "icrs-p-01986": [
+    "icrs-p-01985": [
       {
         "title": "Thermal stress alters adhesion and ingestion of microplastics in Hawaiian reef corals",
         "primary": true,
         "talk_id": "1a27b7b0-c064-42cd-bb3b-fbdcb4e31071"
       }
     ],
-    "icrs-p-01992": [
+    "icrs-p-01991": [
       {
         "title": "Enablers to scale: The potential for turning transformative science into investable outcomes through nature markets for coral reef biodiversity",
         "primary": true,
@@ -420200,7 +420346,7 @@ export const SITE_DATA = {
         "talk_id": "4686a9eb-fbc5-4790-b158-105c7358e025"
       }
     ],
-    "icrs-p-01996": [
+    "icrs-p-01995": [
       {
         "title": "Diversity within coral reef fisheries supports productivity, equity, and sustainability",
         "primary": true,
@@ -420212,7 +420358,7 @@ export const SITE_DATA = {
         "talk_id": "a1b1052a-f1f5-4ec3-82be-144c1cd94871"
       }
     ],
-    "icrs-p-01998": [
+    "icrs-p-01997": [
       {
         "title": "Untargeted metabolomics reveals how Pocillopora acuta metabolizes organic UV filters",
         "primary": true,
@@ -420224,7 +420370,7 @@ export const SITE_DATA = {
         "talk_id": "5fac12e1-ab5b-4246-8715-b9c400d95d25"
       }
     ],
-    "icrs-p-01999": [
+    "icrs-p-01998": [
       {
         "title": "Spawnless Summer: A Post-Bleaching Coral Spawning Assessment in the Northern US Virgin Islands",
         "primary": true,
@@ -420236,7 +420382,7 @@ export const SITE_DATA = {
         "talk_id": "252530ba-afeb-4f1a-9e13-2bcccc66facd"
       }
     ],
-    "icrs-p-02001": [
+    "icrs-p-02000": [
       {
         "title": "Long-term consequences of warming in temperate reefs: from demographic and community shifts to erosion of ecosystem resilience",
         "primary": true,
@@ -420248,7 +420394,7 @@ export const SITE_DATA = {
         "talk_id": "27c316ff-d33b-40a1-ad8e-eeffe24bc088"
       }
     ],
-    "icrs-p-02003": [
+    "icrs-p-02002": [
       {
         "title": "Building better coral restoration projects in the Philippines: Combining science with local priorities for successful ecological and community outcomes",
         "primary": true,
@@ -420265,21 +420411,21 @@ export const SITE_DATA = {
         "talk_id": "93f21db7-90f6-4c26-afe0-8bc8c100efda"
       }
     ],
-    "icrs-p-02005": [
+    "icrs-p-02004": [
       {
         "title": "HEATWAVES TRIGGER ENVIRONMENTAL MEMORY ACROSS A GENERATION IN THE BROADCAST SPAWNING CORAL ACROPORA PULCHRA",
         "primary": true,
         "talk_id": "557ade56-1177-460f-9631-dfb5b6e0f612"
       }
     ],
-    "icrs-p-02006": [
+    "icrs-p-02005": [
       {
         "title": "Two new invasive Xeniid soft corals, Xenia umbellata and Latissimia ningalooensis, on Puerto Rican reefs",
         "primary": true,
         "talk_id": "cc2ad165-c045-4270-9850-1d0df7e8bb26"
       }
     ],
-    "icrs-p-02008": [
+    "icrs-p-02007": [
       {
         "title": "Mapping Climate Refugia: Coral Reef Resilience Across Bohol and Sulu Sea",
         "primary": true,
@@ -420291,14 +420437,14 @@ export const SITE_DATA = {
         "talk_id": "2d926bff-d9e8-415a-8e4c-d0bb6a10bff6"
       }
     ],
-    "icrs-p-02009": [
+    "icrs-p-02008": [
       {
         "title": "Living structures for coral and human habitation: Exploring Load-bearing biomaterials, and biomimetic structures",
         "primary": true,
         "talk_id": "ae0ec601-9890-49c1-958c-68b729a3c033"
       }
     ],
-    "icrs-p-02011": [
+    "icrs-p-02010": [
       {
         "title": "Local Knowledge, Lunar Cycles, and Fisheries Stewardship: Documenting and Protecting Fish Spawning Aggregations in Western Solomon Islands",
         "primary": true,
@@ -420310,21 +420456,21 @@ export const SITE_DATA = {
         "talk_id": "0ee4a3f2-7394-471f-9158-e2989d304572"
       }
     ],
-    "icrs-p-02012": [
+    "icrs-p-02011": [
       {
         "title": "The impact of accumulated heat stress and typhoons on hard coral cover and richness in western Luzon, The Philippines",
         "primary": true,
         "talk_id": "71e2a5a0-7cad-45f2-82aa-42848c45b712"
       }
     ],
-    "icrs-p-02015": [
+    "icrs-p-02014": [
       {
         "title": "Mitigation to Management: Evaluating Ocean Alkalinity Enhancement as a Tool for Coral Reef Restoration",
         "primary": true,
         "talk_id": "d845d7f7-e549-4e4a-936c-cbc81d0dd552"
       }
     ],
-    "icrs-p-02019": [
+    "icrs-p-02018": [
       {
         "title": "Investigating Sponge-Mediated Nutrient Transfer and Its Effect on Coral Growth in Kāne‘ohe Bay, Hawai'i",
         "primary": true,
@@ -420336,7 +420482,7 @@ export const SITE_DATA = {
         "talk_id": "fb6e3302-d022-4525-9138-9a5299a365df"
       }
     ],
-    "icrs-p-02020": [
+    "icrs-p-02019": [
       {
         "title": "Impact of micro-and nanoplastic contamination on reef-building corals",
         "primary": true,
@@ -420348,7 +420494,7 @@ export const SITE_DATA = {
         "talk_id": "84ae07c7-a797-4784-b23a-a228d2e81947"
       }
     ],
-    "icrs-p-02022": [
+    "icrs-p-02021": [
       {
         "title": "Comparison of Satellite Sea Surface and In Situ Temperatures across the Caribbean during record-setting marine heatwaves",
         "primary": true,
@@ -420380,7 +420526,7 @@ export const SITE_DATA = {
         "talk_id": "93728c42-c64c-4894-a7be-281fe34509fc"
       }
     ],
-    "icrs-p-02023": [
+    "icrs-p-02022": [
       {
         "title": "Pacific stony corals on the reef bottoms of the Venezuelan Caribbean, a threat to the country's native biodiversity",
         "primary": true,
@@ -420392,7 +420538,7 @@ export const SITE_DATA = {
         "talk_id": "7013e3bf-91a5-4169-8b5a-cfab24f7aeb8"
       }
     ],
-    "icrs-p-02024": [
+    "icrs-p-02023": [
       {
         "title": "A pure ceramic 3D printed artificial reef – stability and response",
         "primary": true,
@@ -420424,7 +420570,7 @@ export const SITE_DATA = {
         "talk_id": "0b6058a0-3052-4d7e-bd7f-2496f4562ae1"
       }
     ],
-    "icrs-p-02025": [
+    "icrs-p-02024": [
       {
         "title": "Certainty from Uncertainty: Thermodynamics and Coral Reefs",
         "primary": true,
@@ -420456,14 +420602,14 @@ export const SITE_DATA = {
         "talk_id": "aee8d518-b252-42a9-ab09-877d07d5f270"
       }
     ],
-    "icrs-p-02028": [
+    "icrs-p-02027": [
       {
         "title": "Insights into the population resilience of a keystone reef-building coral in China’s Greater Bay Area",
         "primary": true,
         "talk_id": "67dfedd3-ff47-4873-8588-902f5d5852ed"
       }
     ],
-    "icrs-p-02029": [
+    "icrs-p-02028": [
       {
         "title": "The Influence of Environmental Variables and Habitat Heterogeneity on Echinoderm Diversity in Two Regions of Eastern Indonesia",
         "primary": true,
@@ -420485,7 +420631,7 @@ export const SITE_DATA = {
         "talk_id": "8caf47eb-3c23-4491-a033-1604d49b2c02"
       }
     ],
-    "icrs-p-02031": [
+    "icrs-p-02030": [
       {
         "title": "Revisiting the Darwin Point 40 years later: spatial patterns and temporal change in coral reef carbonate production across the Hawaiian Archipelago",
         "primary": true,
@@ -420527,7 +420673,7 @@ export const SITE_DATA = {
         "talk_id": "c09ff4aa-88b2-4b07-bd1d-1482f5ffcc44"
       }
     ],
-    "icrs-p-02032": [
+    "icrs-p-02031": [
       {
         "title": "Can parrotfish social behaviour modulate herbivory on coral reefs?",
         "primary": true,
@@ -420539,28 +420685,28 @@ export const SITE_DATA = {
         "talk_id": "8b18452b-ba7a-49f2-a2b8-f5f6beeec8ba"
       }
     ],
-    "icrs-p-02033": [
+    "icrs-p-02032": [
       {
         "title": "Developmental acclimation to local thermal environments shapes physiological and hormonal responses to warming in anemone-associated reef fish",
         "primary": true,
         "talk_id": "fa9e6f91-5be9-4449-a4b8-98c7016cb00a"
       }
     ],
-    "icrs-p-02041": [
+    "icrs-p-02040": [
       {
         "title": "Increasing Temporal Resolution and Precision of Coral Paleothermometry Proxies through Tandem LA-ICP-MS and ICP-OES Analyses",
         "primary": true,
         "talk_id": "c35c06c7-190c-4695-8265-e143d315c5ad"
       }
     ],
-    "icrs-p-02042": [
+    "icrs-p-02041": [
       {
         "title": "Modeling habitat suitability for habitat-shifting fishes across a heterogeneous seascape to inform coastal management in the Florida Keys, U.S.A.",
         "primary": true,
         "talk_id": "cd849f88-1f51-42af-bed9-c91f67b675c6"
       }
     ],
-    "icrs-p-02045": [
+    "icrs-p-02044": [
       {
         "title": "Coordinated AUV and diver sampling for large-scale study of mesophotic reef systems",
         "primary": true,
@@ -420577,7 +420723,7 @@ export const SITE_DATA = {
         "talk_id": "904b848b-2bce-40b4-90cd-976b9d4166cf"
       }
     ],
-    "icrs-p-02047": [
+    "icrs-p-02046": [
       {
         "title": "Evaluating effects of ocean alkalinity enhancement on carbonate sand biogeochemistry across the Great Barrier Reef",
         "primary": true,
@@ -420594,14 +420740,14 @@ export const SITE_DATA = {
         "talk_id": "012ea4a2-3465-4d16-9ff7-56edee189a7f"
       }
     ],
-    "icrs-p-02048": [
+    "icrs-p-02047": [
       {
         "title": "Coral restoration drives rapid shifts in the functional structure of reef fish communities",
         "primary": true,
         "talk_id": "d6863c0d-a4f0-41bb-8633-2ad167268125"
       }
     ],
-    "icrs-p-02049": [
+    "icrs-p-02048": [
       {
         "title": "Ridge-to-reef Realities: What Siquijor’s Water Sources and Coastlines Tell us about Pollution on a Small Island",
         "primary": true,
@@ -420613,14 +420759,14 @@ export const SITE_DATA = {
         "talk_id": "2d926bff-d9e8-415a-8e4c-d0bb6a10bff6"
       }
     ],
-    "icrs-p-02050": [
+    "icrs-p-02049": [
       {
         "title": "Early Post-Settlement Bottlenecks in Stress-Tolerant Favites Recruits on a Turbid Philippine Reef",
         "primary": true,
         "talk_id": "3ccecfee-1590-45c7-8dc0-8f6dba32d5f0"
       }
     ],
-    "icrs-p-02051": [
+    "icrs-p-02050": [
       {
         "title": "Species-specific responses of coralline algae to deoxygenation and elevated temperature",
         "primary": true,
@@ -420637,7 +420783,7 @@ export const SITE_DATA = {
         "talk_id": "fb0e2044-4427-4248-b5d5-8ccc50f7de78"
       }
     ],
-    "icrs-p-02052": [
+    "icrs-p-02051": [
       {
         "title": "Maximizing Impact: Enhancing NOAA's Coral Reef Monitoring for Pacific Islands Management",
         "primary": true,
@@ -420654,7 +420800,7 @@ export const SITE_DATA = {
         "talk_id": "69677ef7-c86c-4495-b525-98790d0877bf"
       }
     ],
-    "icrs-p-02053": [
+    "icrs-p-02052": [
       {
         "title": "Fossil isotope evidence for trophic simplification on modern Caribbean reefs",
         "primary": true,
@@ -420671,14 +420817,14 @@ export const SITE_DATA = {
         "talk_id": "9d649d16-5d1d-46e0-bfbb-336413c45d1e"
       }
     ],
-    "icrs-p-02056": [
+    "icrs-p-02055": [
       {
         "title": "Identifying the Symbiont’s Role in Palytoxin Production from Aquarium Zoanthids: Implications for Human Health",
         "primary": true,
         "talk_id": "793fd5a2-3430-4440-9667-e1659aaee4ab"
       }
     ],
-    "icrs-p-02058": [
+    "icrs-p-02057": [
       {
         "title": "Blue Prosperity Fiji National Coral Reef Expedition: Key Findings & Pathways to Action",
         "primary": true,
@@ -420690,7 +420836,7 @@ export const SITE_DATA = {
         "talk_id": "38517946-dc7c-4648-9cc0-6cdbefb8fb2c"
       }
     ],
-    "icrs-p-02060": [
+    "icrs-p-02059": [
       {
         "title": "From DNA to Biomass: Joint Model Reveals Hidden Half of Reef Fish Communities",
         "primary": true,
@@ -420717,7 +420863,7 @@ export const SITE_DATA = {
         "talk_id": "dac3a179-a80a-4524-b956-4e854a648861"
       }
     ],
-    "icrs-p-02061": [
+    "icrs-p-02060": [
       {
         "title": "Integrating Science into management rules and strategies to strengthen Adaptive Community-Based Fisheries Management (CBFM)",
         "primary": true,
@@ -420729,28 +420875,28 @@ export const SITE_DATA = {
         "talk_id": "15f0a906-88b2-45a0-a452-dff2368870f5"
       }
     ],
-    "icrs-p-02064": [
+    "icrs-p-02063": [
       {
         "title": "Investigating Early-Life Heat Exposure as a Driver of Symbiont Community Assembly and Thermal Tolerance in Acropora millepora",
         "primary": true,
         "talk_id": "8d1fa54e-263b-424d-808a-3a0ddaab4aed"
       }
     ],
-    "icrs-p-02065": [
+    "icrs-p-02064": [
       {
         "title": "The natural architecture of oyster reefs maximises recruit survival",
         "primary": true,
         "talk_id": "d57c945f-e317-4d2d-a398-6f59f8be8968"
       }
     ],
-    "icrs-p-02070": [
+    "icrs-p-02069": [
       {
         "title": "He Pūkoʻa Kani ʻĀina",
         "primary": true,
         "talk_id": "c306ccaa-95b1-4ab3-a546-de357d36a47a"
       }
     ],
-    "icrs-p-02071": [
+    "icrs-p-02070": [
       {
         "title": "Acropora millepora’s microbiome is predicted by host genetics, algal symbiont genus, and the environment, not bleaching status",
         "primary": true,
@@ -420762,7 +420908,7 @@ export const SITE_DATA = {
         "talk_id": "2bbbf5a9-4181-4b2d-b02a-fc26d8a662b9"
       }
     ],
-    "icrs-p-02072": [
+    "icrs-p-02071": [
       {
         "title": "Biocompatibility of polymers for coral larval encapsulation: Iota-carrageenan enables complete ontogeny from larva to symbiotic recruit for hydrogel-based restoration.",
         "primary": true,
@@ -420804,14 +420950,14 @@ export const SITE_DATA = {
         "talk_id": "65fa605e-5798-4481-9cde-27b9c073e245"
       }
     ],
-    "icrs-p-02076": [
+    "icrs-p-02075": [
       {
         "title": "Multi-Sensor Integration for Coral Reef Mapping: Coupling Drone-based mapping, Satellite Imagery, and Diver-Based Observations in Kish Island, Persian Gulf",
         "primary": true,
         "talk_id": "4f1d6e2a-24d0-4536-8462-3790b96bddc6"
       }
     ],
-    "icrs-p-02078": [
+    "icrs-p-02077": [
       {
         "title": "Frequency-dependent priming shapes coral responses under combined deoxygenation and acidification",
         "primary": true,
@@ -420828,7 +420974,7 @@ export const SITE_DATA = {
         "talk_id": "1dc2d2fc-0971-4ec5-aa84-22ab58ccf648"
       }
     ],
-    "icrs-p-02079": [
+    "icrs-p-02078": [
       {
         "title": "Detecting Invasive Macroalgae Species in Remote Coral Reefs Using Three Novel Uncrewed Marine Systems; eDNA, Computer Vision, and Hyperspectral Imager",
         "primary": true,
@@ -420840,7 +420986,7 @@ export const SITE_DATA = {
         "talk_id": "f71bb26f-a8f6-4f67-ac7e-19a92208d041"
       }
     ],
-    "icrs-p-02080": [
+    "icrs-p-02079": [
       {
         "title": "Gambierdiscus (Dinophyta: Alveolata) community structure shapes ciguatoxin risk in a tropical lagoon ecosystem",
         "primary": true,
@@ -420852,7 +420998,7 @@ export const SITE_DATA = {
         "talk_id": "f1ad708c-b53c-45ff-a919-59e7950e7d7e"
       }
     ],
-    "icrs-p-02082": [
+    "icrs-p-02081": [
       {
         "title": "Building More Resilient Coastal Communities: Mangrove & Coral Restoration Education Programs in the U.S. Virgin Islands",
         "primary": true,
@@ -420874,21 +421020,21 @@ export const SITE_DATA = {
         "talk_id": "b1294768-6f96-4701-bbaf-06cfa801eb2d"
       }
     ],
-    "icrs-p-02083": [
+    "icrs-p-02082": [
       {
         "title": "Linking Phenomics to Resilience: Identification of Heat-Tolerant Coral Genotypes for Restoration in Fiji",
         "primary": true,
         "talk_id": "ebff1bdd-cf25-48d7-9f82-a3d9dbba5a56"
       }
     ],
-    "icrs-p-02086": [
+    "icrs-p-02085": [
       {
         "title": "Coral Restoration: A Bridge Between Research, Conservation, and Traditions in Colombia's North Pacific",
         "primary": true,
         "talk_id": "20cb7bb2-c608-45af-b2b5-827b9b7c308c"
       }
     ],
-    "icrs-p-02087": [
+    "icrs-p-02086": [
       {
         "title": "The combination of seascape genomics and ecological niche modeling illuminates the future climate vulnerability and conservation of the reef coral Porites lutea in South China Sea",
         "primary": true,
@@ -420905,21 +421051,21 @@ export const SITE_DATA = {
         "talk_id": "185324f2-1e5b-4ad1-819f-d07c752d04e8"
       }
     ],
-    "icrs-p-02089": [
+    "icrs-p-02088": [
       {
         "title": "Abundance and spatial distribution of boring bivalves in scleractinian coral hosts along a depth gradient in the Gulf of Eilat/Aqaba (GoE/A)",
         "primary": true,
         "talk_id": "735c2f66-cd93-4c63-82d3-faf4ad6c40d6"
       }
     ],
-    "icrs-p-02090": [
+    "icrs-p-02089": [
       {
         "title": "Assessing the spatio-temporal benthic community changes from climate and non-climate human influences in the Florida Keys",
         "primary": true,
         "talk_id": "dba4d03e-1490-411d-b785-a307115a1099"
       }
     ],
-    "icrs-p-02091": [
+    "icrs-p-02090": [
       {
         "title": "Winter Is Not Coming : Simulating Heat Stress on Florida's Coral Reef During GCBE4",
         "primary": true,
@@ -420931,14 +421077,14 @@ export const SITE_DATA = {
         "talk_id": "f6900aac-4cf8-4189-894e-413c15feea79"
       }
     ],
-    "icrs-p-02092": [
+    "icrs-p-02091": [
       {
         "title": "Cross-sector partnership enable documentation of first ex-situ spawning of the reef-building coral Acropora tenuis cf. macrostoma in the Western Indian Ocean",
         "primary": true,
         "talk_id": "aa9aa718-79b6-46c1-8b69-93dd096039e6"
       }
     ],
-    "icrs-p-02093": [
+    "icrs-p-02092": [
       {
         "title": "Global drivers of reef fish endemism in oceanic islands",
         "primary": true,
@@ -420955,7 +421101,7 @@ export const SITE_DATA = {
         "talk_id": "719beb5e-7af2-45e3-adae-9cefb770c09d"
       }
     ],
-    "icrs-p-02094": [
+    "icrs-p-02093": [
       {
         "title": "Drone imaging can accurately assess coral cover, growth form, and coral bleaching for shallow coral reefs",
         "primary": true,
@@ -420967,14 +421113,14 @@ export const SITE_DATA = {
         "talk_id": "2a90728c-6488-46c6-9a15-20c907d34189"
       }
     ],
-    "icrs-p-02095": [
+    "icrs-p-02094": [
       {
         "title": "Ecosystem-based Adaptation Plans: A Step Towards Protecting Vulnerable Coral Reefs and Sensitive Biodiversity in Central Province, Solomon Islands",
         "primary": true,
         "talk_id": "9c6042b7-407b-43e7-8788-02f2509651c2"
       }
     ],
-    "icrs-p-02096": [
+    "icrs-p-02095": [
       {
         "title": "Fish on the Move: The role of reef fish connectivity in community-based managed area networks in the South Pacific",
         "primary": true,
@@ -421016,14 +421162,14 @@ export const SITE_DATA = {
         "talk_id": "c42d3544-b784-4a17-81f4-5c62f7bba7dc"
       }
     ],
-    "icrs-p-02099": [
+    "icrs-p-02098": [
       {
         "title": "Local Knowledge Matters: Civil Society’s Contribution to Marine Governance",
         "primary": true,
         "talk_id": "0bcd5623-4e73-4ae8-82b7-ed261be8eaee"
       }
     ],
-    "icrs-p-02100": [
+    "icrs-p-02099": [
       {
         "title": "Dietary partitioning of herbivorous fishes differs across coral to algal gradients",
         "primary": true,
@@ -421040,28 +421186,28 @@ export const SITE_DATA = {
         "talk_id": "d99e7e61-05e1-451d-aafa-1b2557e4fc04"
       }
     ],
-    "icrs-p-02105": [
+    "icrs-p-02104": [
       {
         "title": "Fine-Scale Patterns of Coral Diversity Across the Shallow–Upper Mesophotic Depth Gradient",
         "primary": true,
         "talk_id": "ba60c5b6-175c-48fb-915c-3d15202d56c1"
       }
     ],
-    "icrs-p-02107": [
+    "icrs-p-02106": [
       {
         "title": "Intersections of Heritage and Habitat: Understanding Pamukad Traditional Fishing in Siquijor",
         "primary": true,
         "talk_id": "4964da1f-6d84-4386-aea1-a3f0de3d1093"
       }
     ],
-    "icrs-p-02110": [
+    "icrs-p-02109": [
       {
         "title": "Rebuilding Temperate Mesophotic Coral Ecosystems: A Five-Year Case Study of Dendrophyllia ramea Restoration, Protection, and Fisheries Stewardship in the Alboran Sea",
         "primary": true,
         "talk_id": "43ae0a58-f49c-411f-bf7a-61df5b276dcd"
       }
     ],
-    "icrs-p-02112": [
+    "icrs-p-02111": [
       {
         "title": "Transcriptomic Signatures of Resilience in Caribbean Octocorals",
         "primary": true,
@@ -421078,7 +421224,7 @@ export const SITE_DATA = {
         "talk_id": "1884bd84-3f0c-427c-a494-5e2632e32d8d"
       }
     ],
-    "icrs-p-02113": [
+    "icrs-p-02112": [
       {
         "title": "Resilient Reefs, Resilient Communities: Advancing Marine Conservation Through Education & Innovation",
         "primary": true,
@@ -421090,7 +421236,7 @@ export const SITE_DATA = {
         "talk_id": "f00ac240-01c1-470b-8a2d-f7cfe816be09"
       }
     ],
-    "icrs-p-02114": [
+    "icrs-p-02113": [
       {
         "title": "RSP: A Reef Stereo Photogrammetry Toolkit for Time and Cost-Effective Underwater 3D Reconstruction",
         "primary": true,
@@ -421102,7 +421248,7 @@ export const SITE_DATA = {
         "talk_id": "555766ec-7960-4457-8a42-a833aebfb9e3"
       }
     ],
-    "icrs-p-02115": [
+    "icrs-p-02114": [
       {
         "title": "Variable resilience of corals to marine heatwaves and potential of Pavona as a dominant species on future reefs",
         "primary": true,
@@ -421129,7 +421275,7 @@ export const SITE_DATA = {
         "talk_id": "0aa5660d-aa88-4a4e-ad75-8de831442930"
       }
     ],
-    "icrs-p-02117": [
+    "icrs-p-02116": [
       {
         "title": "From spawn to settlement: assessing the in-situ lifecycle of Florida’s Acropora corals for restoration management",
         "primary": true,
@@ -421141,7 +421287,7 @@ export const SITE_DATA = {
         "talk_id": "468345e9-25da-47b5-826d-8ad446386a4d"
       }
     ],
-    "icrs-p-02120": [
+    "icrs-p-02119": [
       {
         "title": "Making Reef Monitoring Accessible: Enabling Community-Based Monitoring Approaches in Potential OECM Sites of West Manggarai Regency, Indonesia",
         "primary": true,
@@ -421153,7 +421299,7 @@ export const SITE_DATA = {
         "talk_id": "c344fd36-55a6-4122-9e86-31f7c86b4533"
       }
     ],
-    "icrs-p-02121": [
+    "icrs-p-02120": [
       {
         "title": "Marine heatwaves reshape coral post-recruitment survival, revealing size- and taxa-specific vulnerabilities",
         "primary": true,
@@ -421165,14 +421311,14 @@ export const SITE_DATA = {
         "talk_id": "db62e763-5b02-4c94-bffb-576329016ffb"
       }
     ],
-    "icrs-p-02123": [
+    "icrs-p-02122": [
       {
         "title": "Epitranscriptomic RNA Editing in Corals Across Heat Stress and Spawning",
         "primary": true,
         "talk_id": "5cab1965-906f-478f-ba3e-8fb47f3dab97"
       }
     ],
-    "icrs-p-02125": [
+    "icrs-p-02124": [
       {
         "title": "Effects of Climate Change and Ocean Acidification on Biochemical ,Antioxidant Biomarkers and Ultrastructure of the Azooxanthellate Coral Tubastraea aurea",
         "primary": true,
@@ -421184,7 +421330,7 @@ export const SITE_DATA = {
         "talk_id": "3bc985f8-8383-4b75-9aba-61b1608919e5"
       }
     ],
-    "icrs-p-02127": [
+    "icrs-p-02126": [
       {
         "title": "Land-based Nutrient Flux to a Fringing Reef: Insights from Ofu Island, American Samoa",
         "primary": true,
@@ -421206,21 +421352,21 @@ export const SITE_DATA = {
         "talk_id": "d3e3b578-e291-494a-8b76-d20d09e8d480"
       }
     ],
-    "icrs-p-02130": [
+    "icrs-p-02129": [
       {
         "title": "Drivers and Influences of Viral Activity Across Coral Reef Microbial Communities",
         "primary": true,
         "talk_id": "2a9dfe21-93b2-4ce6-9999-87aac872d5ba"
       }
     ],
-    "icrs-p-02136": [
+    "icrs-p-02135": [
       {
         "title": "Otolith 2D shape analysis of two coral-reef associated groupers (Epinephelus fasciatus and Variola louti) from La Réunion and Pitcairn islands",
         "primary": true,
         "talk_id": "8395f4c2-38df-41ec-b36e-6a128d06ce34"
       }
     ],
-    "icrs-p-02137": [
+    "icrs-p-02136": [
       {
         "title": "Varying carbonate budget responses to temperature across US coral reef jurisdictions",
         "primary": true,
@@ -421252,7 +421398,7 @@ export const SITE_DATA = {
         "talk_id": "5ea79b6f-5fb2-4c76-8bdf-e79981d95f24"
       }
     ],
-    "icrs-p-02138": [
+    "icrs-p-02137": [
       {
         "title": "Endangered, Threatened, and Stressed Out: What the U.S. National Coral Reef Monitoring Program Reveals about ESA-Listed Caribbean Coral Populations",
         "primary": true,
@@ -421284,7 +421430,7 @@ export const SITE_DATA = {
         "talk_id": "6808de05-fb06-4d81-a93d-33ad473fc48c"
       }
     ],
-    "icrs-p-02139": [
+    "icrs-p-02138": [
       {
         "title": "Improving national policy for effective and sustainable coral restoration in the Philippines",
         "primary": true,
@@ -421296,7 +421442,7 @@ export const SITE_DATA = {
         "talk_id": "3ad0ae8d-ce99-4e4a-8823-a7f610b680d4"
       }
     ],
-    "icrs-p-02142": [
+    "icrs-p-02141": [
       {
         "title": "The Benthic Underwater Microscope Imaging PAM (BUMP): A Non-invasive Tool for In Situ Assessment of Microstructure and Photosynthetic Efficiency",
         "primary": true,
@@ -421308,7 +421454,7 @@ export const SITE_DATA = {
         "talk_id": "a666164e-f77c-427c-87c7-d85154bd4bc9"
       }
     ],
-    "icrs-p-02144": [
+    "icrs-p-02143": [
       {
         "title": "FISHSCAPE and Non-cryptic Fish Community Structure Assessed with BRUVs Across the Florida Keys National Marine Sanctuary Seascape, USA",
         "primary": true,
@@ -421320,35 +421466,35 @@ export const SITE_DATA = {
         "talk_id": "e2adcef4-3584-41fb-9d7f-d54a36ef02c4"
       }
     ],
-    "icrs-p-02145": [
+    "icrs-p-02144": [
       {
         "title": "Photoperiod regulation and multi-Layer aquaculture for the cultivation and restoration of Tripneustes gratilla",
         "primary": true,
         "talk_id": "17778932-c239-43ee-8d27-096ebef6fa14"
       }
     ],
-    "icrs-p-02146": [
+    "icrs-p-02145": [
       {
         "title": "Integrated Acoustic–Visual Monitoring for Reefs: Uncovering Behavioural Patterns of Reef Fish.",
         "primary": true,
         "talk_id": "897d0e78-19c3-4405-b90a-90a20c0339c8"
       }
     ],
-    "icrs-p-02148": [
+    "icrs-p-02147": [
       {
         "title": "Harnessing Ecotourism for Coral Reef Conservation in Nosy-Be: Ecological and Socioeconomic Perspectives.",
         "primary": true,
         "talk_id": "d06b4a7a-29d3-4b86-8832-2aa37757ffe2"
       }
     ],
-    "icrs-p-02149": [
+    "icrs-p-02148": [
       {
         "title": "Enhancing Fish Assemblages through Biorock Technology and Comparative Assessment with Natural Coral Reefs in the Gulf of Kachchh, India",
         "primary": true,
         "talk_id": "a687b5f9-783a-418d-9e39-8fd229f0aa89"
       }
     ],
-    "icrs-p-02151": [
+    "icrs-p-02150": [
       {
         "title": "Drivers of planktivore biomass across Eastern Indonesia coral reefs",
         "primary": true,
@@ -421360,21 +421506,21 @@ export const SITE_DATA = {
         "talk_id": "37d2c719-9ad7-4475-9f01-2668084dc1ab"
       }
     ],
-    "icrs-p-02155": [
+    "icrs-p-02154": [
       {
         "title": "A Decentralized Science Framework for d/acc Coral Reef Regeneration",
         "primary": true,
         "talk_id": "e6b532d5-bc57-4b9f-ba42-bc871514dfaa"
       }
     ],
-    "icrs-p-02158": [
+    "icrs-p-02157": [
       {
         "title": "Microbial plasticity of coral holobionts across depth and season under extreme environmental conditions in the Persian Gulf",
         "primary": true,
         "talk_id": "292f1aa0-6db8-42a2-b204-e231f1114268"
       }
     ],
-    "icrs-p-02160": [
+    "icrs-p-02159": [
       {
         "title": "Coral Data Access Evolution - Adapting Large-Scale Program Data Management to Meet Community Needs",
         "primary": true,
@@ -421391,7 +421537,7 @@ export const SITE_DATA = {
         "talk_id": "aed50f47-708d-452b-ab0c-96d671c93806"
       }
     ],
-    "icrs-p-02161": [
+    "icrs-p-02160": [
       {
         "title": "Bio-physical individual-based model projections of warming-driven shifts in larval chub mackerel (Scomber japonicus) distribution",
         "primary": true,
@@ -421413,14 +421559,14 @@ export const SITE_DATA = {
         "talk_id": "458c529b-cb82-478e-80f9-a31eb577bc6e"
       }
     ],
-    "icrs-p-02162": [
+    "icrs-p-02161": [
       {
         "title": "Symbiotic Scyphozoan jellyfish on the Reef: Characterizing the Mastigias sp. occurrence in a tropical reef",
         "primary": true,
         "talk_id": "1a12ad73-2101-4aaa-861d-e96dd338010f"
       }
     ],
-    "icrs-p-02165": [
+    "icrs-p-02164": [
       {
         "title": "More than a Decade of Rapid Coral Community Change on U.S. Atlantic Coral Reefs from Mass Bleaching and Disease - Insights from the National Coral Reef Monitoring Program",
         "primary": true,
@@ -421482,21 +421628,21 @@ export const SITE_DATA = {
         "talk_id": "46784c16-6c7e-4670-9237-803079a858c9"
       }
     ],
-    "icrs-p-02166": [
+    "icrs-p-02165": [
       {
         "title": "Coral Reef Conservation in China: An Integrated Policy Framework and Strategic Implementation",
         "primary": true,
         "talk_id": "26ccc408-a5fb-42bc-9150-212af06b3630"
       }
     ],
-    "icrs-p-02167": [
+    "icrs-p-02166": [
       {
         "title": "Zooxanthellae composition in the giant clam Tridacna crocea during bleaching and recovery under laboratory conditions",
         "primary": true,
         "talk_id": "8d38320d-5b71-4228-89ae-4e4911864651"
       }
     ],
-    "icrs-p-02169": [
+    "icrs-p-02168": [
       {
         "title": "Optimizing restoration using sexual recruits: Effect of outplant age and nursery pre-acclimation on the outplant performance of lab-reared Caribbean brain corals",
         "primary": true,
@@ -421508,14 +421654,14 @@ export const SITE_DATA = {
         "talk_id": "2e6054ba-d4cd-45e0-939b-8fafeb793e6e"
       }
     ],
-    "icrs-p-02171": [
+    "icrs-p-02170": [
       {
         "title": "Mechanisms of Sustainable Harvest in Complex Reef Ecosystems: Insights from Hawaiian Fisheries Stewardship",
         "primary": true,
         "talk_id": "c2b10586-f4f3-4147-81ba-e2035a62b5b3"
       }
     ],
-    "icrs-p-02172": [
+    "icrs-p-02171": [
       {
         "title": "Moderator",
         "primary": true,
@@ -421552,21 +421698,21 @@ export const SITE_DATA = {
         "talk_id": "22b61877-9b7c-43a8-97f9-ed71cfbf128a"
       }
     ],
-    "icrs-p-02173": [
+    "icrs-p-02172": [
       {
         "title": "Metabolic Reorganization and Physiological Plasticity of Porites under Naturally Acidified Reefs",
         "primary": true,
         "talk_id": "84ae07c7-a797-4784-b23a-a228d2e81947"
       }
     ],
-    "icrs-p-02179": [
+    "icrs-p-02178": [
       {
         "title": "When Bacteria attack: Virulence of the Opportunistic Coral Pathogen Serratia marcescens in the Exaiptasia diaphana Model System",
         "primary": true,
         "talk_id": "35ddc04c-aaf3-4943-ad94-b0df88de4dda"
       }
     ],
-    "icrs-p-02181": [
+    "icrs-p-02180": [
       {
         "title": "Decadal Reef-Scale Data Reveal Mosaic of Coral Resilience",
         "primary": true,
@@ -421618,7 +421764,7 @@ export const SITE_DATA = {
         "talk_id": "69677ef7-c86c-4495-b525-98790d0877bf"
       }
     ],
-    "icrs-p-02186": [
+    "icrs-p-02185": [
       {
         "title": "Marine Biosecurity in the Pacific Islands",
         "primary": true,
@@ -421630,7 +421776,7 @@ export const SITE_DATA = {
         "talk_id": "525767b2-f223-4f0d-9c41-b1a7ad833179"
       }
     ],
-    "icrs-p-02187": [
+    "icrs-p-02186": [
       {
         "title": "Surveying biodiverse coral reef ecosystems across the tree of life with environmental DNA",
         "primary": true,
@@ -421642,14 +421788,14 @@ export const SITE_DATA = {
         "talk_id": "4615db3f-0cef-474e-8409-fac2db2af95d"
       }
     ],
-    "icrs-p-02190": [
+    "icrs-p-02189": [
       {
         "title": "Integrative comparative genomics illuminates the molecular mechanisms of coral budding",
         "primary": true,
         "talk_id": "a946966f-b20c-481b-926c-a7ad522ef1c8"
       }
     ],
-    "icrs-p-02192": [
+    "icrs-p-02191": [
       {
         "title": "Smalls Islands, Big Pressures: Linking Watershed Pressures, Sanitation Gaps, and Coastal Conditions in Siquijor, Philippines",
         "primary": true,
@@ -421666,7 +421812,7 @@ export const SITE_DATA = {
         "talk_id": "67e37b0d-3c24-47b6-8a2b-36663742bd91"
       }
     ],
-    "icrs-p-02194": [
+    "icrs-p-02193": [
       {
         "title": "Fine-scale soundscape mapping reveals biological sound hotspots in degraded shallow coral reefs",
         "primary": true,
@@ -421678,14 +421824,14 @@ export const SITE_DATA = {
         "talk_id": "cbb45dde-c506-49f1-b66f-fd7ba3955c52"
       }
     ],
-    "icrs-p-02195": [
+    "icrs-p-02194": [
       {
         "title": "Visual cover as a double-edged sword: balancing refuge and risk for grazing reef fishes",
         "primary": true,
         "talk_id": "6f2d407f-9d11-4921-9a5d-2049b5b86ab2"
       }
     ],
-    "icrs-p-02196": [
+    "icrs-p-02195": [
       {
         "title": "A Pandemic-Scale Natural Experiment Reveals the Effect of Tourism on Coral Reef Biogeochemistry",
         "primary": true,
@@ -421702,7 +421848,7 @@ export const SITE_DATA = {
         "talk_id": "5f8f3e6e-870d-43ce-a440-ba0f445772ba"
       }
     ],
-    "icrs-p-02197": [
+    "icrs-p-02196": [
       {
         "title": "Five years of coral community change driven by mass bleaching and disease assessed with time-series photogrammetry across The Bahamas",
         "primary": true,
@@ -421724,7 +421870,7 @@ export const SITE_DATA = {
         "talk_id": "c0261435-d28e-4643-9640-d391ccf252d8"
       }
     ],
-    "icrs-p-02199": [
+    "icrs-p-02198": [
       {
         "title": "Live coral cover and recruitment patterns for four years between 2008 and 2024 at a Mauritian reef: implications for resilience to bleaching-induced mortality impacts",
         "primary": true,
@@ -421736,7 +421882,7 @@ export const SITE_DATA = {
         "talk_id": "0aa5660d-aa88-4a4e-ad75-8de831442930"
       }
     ],
-    "icrs-p-02200": [
+    "icrs-p-02199": [
       {
         "title": "Thermal preconditioning modulates the transcriptomic response of Pocillopora damicornis to acute heat stress",
         "primary": true,
@@ -421763,7 +421909,7 @@ export const SITE_DATA = {
         "talk_id": "7fb61d54-9487-4aec-9a33-0073c95fb8b6"
       }
     ],
-    "icrs-p-02202": [
+    "icrs-p-02201": [
       {
         "title": "AI depth estimation of structural complexity delivers photogrammetry-level accuracy from one image",
         "primary": true,
@@ -421775,7 +421921,7 @@ export const SITE_DATA = {
         "talk_id": "045b6a2d-d67b-464b-8a6c-bd60433569e5"
       }
     ],
-    "icrs-p-02203": [
+    "icrs-p-02202": [
       {
         "title": "Coral Probiotics Mitigate Mortality of Reef Life In Situ During a Record Heatwave",
         "primary": true,
@@ -421812,21 +421958,21 @@ export const SITE_DATA = {
         "talk_id": "cea17fda-e2cf-40a2-b46d-9cc7d0a9be07"
       }
     ],
-    "icrs-p-02205": [
+    "icrs-p-02204": [
       {
         "title": "Systems Change in island nations coral reef economy via the scuba diving industry.",
         "primary": true,
         "talk_id": "16aaeef9-e718-4323-a3fb-e179d8662c67"
       }
     ],
-    "icrs-p-02206": [
+    "icrs-p-02205": [
       {
         "title": "KAPOPOSANG ISLAND AND THE CORAL REEFS MOVEMENT A Review of Community Groups Driving Spider Web Conservation",
         "primary": true,
         "talk_id": "867c314f-9ad4-472a-bbfa-07df61f24a8d"
       }
     ],
-    "icrs-p-02207": [
+    "icrs-p-02206": [
       {
         "title": "Spatiotemporal eDNA Monitoring of Marine Biodiversity in a Hyperurbanised Coastal Environment",
         "primary": true,
