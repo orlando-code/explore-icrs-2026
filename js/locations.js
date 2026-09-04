@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-09-03T02:33:20+00:00",
+    "generated_at": "2026-09-04T00:40:01+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -10,9 +10,9 @@ export const SITE_DATA = {
       "lon": 174.7633
     },
     "stats": {
-      "location_count": 626,
-      "mapped_speakers": 1661,
-      "missing_speakers": 82,
+      "location_count": 625,
+      "mapped_speakers": 1832,
+      "missing_speakers": -89,
       "mapped_talks": 1964,
       "missing_talks": 95,
       "total_speakers": 1743,
@@ -308,7 +308,8 @@ export const SITE_DATA = {
       "lat": 18.175723,
       "lon": -76.4232605,
       "speakers": [
-        "Bethany Dean"
+        "Bethany Dean",
+        "Dr Dexter Colquhoun"
       ],
       "speaker_details": [
         {
@@ -333,9 +334,33 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00431",
           "attended": true
+        },
+        {
+          "name": "Dr Dexter Colquhoun",
+          "search_text": "dr dexter colquhoun",
+          "talk_titles": [
+            {
+              "title": "First attempt of restoration based on Coral Sexual Propagation in Jamaica: Successful Experiences and Lessons Learnt",
+              "primary": false,
+              "talk_id": "d15c1dd9-57f9-4107-be8b-15686e92a467"
+            },
+            {
+              "title": "Macrofragmentation and Outplanting Methodology, a strategy to minimize extraction and maximise the outcomes of asexual propagation of Orbicella faveolata",
+              "primary": false,
+              "talk_id": "ee37b51f-719e-4758-a4c9-631525417339"
+            },
+            {
+              "title": "Substrate augmentation strategy to enhance recruitment and survivorship of Orbicella faveolata in East Portland, Jamaica",
+              "primary": false,
+              "talk_id": "77e5c382-a929-45f9-a036-9fa513e1d782"
+            }
+          ],
+          "person_key": "icrs-p-00355",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 12855.3,
@@ -695,7 +720,10 @@ export const SITE_DATA = {
       "speakers": [
         "Aidan Stockley",
         "Graham Hinchliffe",
-        "Sam Gillis"
+        "Sam Gillis",
+        "A.Prof Armagan Sabetian",
+        "Dominic Bravenboer",
+        "Dr Dan Breen"
       ],
       "speaker_details": [
         {
@@ -746,9 +774,71 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00642",
           "attended": true
+        },
+        {
+          "name": "A.Prof Armagan Sabetian",
+          "search_text": "a.prof armagan sabetian",
+          "talk_titles": [
+            {
+              "title": "Environmental drivers of habitat and species composition on a fringing reef in the Solomon Islands",
+              "primary": false,
+              "talk_id": "4a6c174c-44ed-43f9-998d-28881def7112"
+            },
+            {
+              "title": "Georeferencing synchronised drone and underwater video of coral reef benthos",
+              "primary": false,
+              "talk_id": "c9e2bf01-0867-459b-a25a-74f239913033"
+            },
+            {
+              "title": "Unsupervised Behavioural Segmentation as a Scalable Indicator of Functional Stress in Coral Reef Fishes",
+              "primary": false,
+              "talk_id": "cade4653-7424-4602-b054-6d783d9f3e87"
+            }
+          ],
+          "person_key": "icrs-p-01521",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dominic Bravenboer",
+          "search_text": "dominic bravenboer",
+          "talk_titles": [
+            {
+              "title": "Unsupervised Behavioural Segmentation as a Scalable Indicator of Functional Stress in Coral Reef Fishes",
+              "primary": false,
+              "talk_id": "cade4653-7424-4602-b054-6d783d9f3e87"
+            }
+          ],
+          "person_key": "icrs-p-00216",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Dan Breen",
+          "search_text": "dr dan breen",
+          "talk_titles": [
+            {
+              "title": "Environmental drivers of habitat and species composition on a fringing reef in the Solomon Islands",
+              "primary": false,
+              "talk_id": "4a6c174c-44ed-43f9-998d-28881def7112"
+            },
+            {
+              "title": "Georeferencing synchronised drone and underwater video of coral reef benthos",
+              "primary": false,
+              "talk_id": "c9e2bf01-0867-459b-a25a-74f239913033"
+            },
+            {
+              "title": "Unsupervised Behavioural Segmentation as a Scalable Indicator of Functional Stress in Coral Reef Fishes",
+              "primary": false,
+              "talk_id": "cade4653-7424-4602-b054-6d783d9f3e87"
+            }
+          ],
+          "person_key": "icrs-p-00221",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 6,
       "talk_count": 3,
       "geocode_level": "institute",
       "distance_km": 0.6,
@@ -796,7 +886,12 @@ export const SITE_DATA = {
         "Pranali Deore",
         "Rachel Pears",
         "Selina Stead",
-        "Sven Uthicke"
+        "Sven Uthicke",
+        "Dr Bob Muir",
+        "Dr Carly Randall",
+        "Dr Peter Doherty",
+        "Josie Danckaert",
+        "Jason Litwak"
       ],
       "speaker_details": [
         {
@@ -1871,9 +1966,96 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01789",
           "attended": true
+        },
+        {
+          "name": "Dr Bob Muir",
+          "search_text": "dr bob muir",
+          "talk_titles": [
+            {
+              "title": "From policy to practice: strong partnerships on sea Country",
+              "primary": false,
+              "talk_id": "b15a38fc-7cf4-4cf0-b1c4-678e8c6c66a7"
+            }
+          ],
+          "person_key": "icrs-p-01218",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Carly Randall",
+          "search_text": "dr carly randall",
+          "talk_titles": [
+            {
+              "title": "Aerobic physiological plasticity to marine deoxygenation; evidence for resilience or susceptibility in coral?",
+              "primary": false,
+              "talk_id": "56f1354e-7885-474c-b636-93bdda4e2dd1"
+            },
+            {
+              "title": "From micro-scale interactions to community patterns: Informing coral coexistence models with novel empirical data on settlement dynamics",
+              "primary": false,
+              "talk_id": "225f9be6-1ebf-40ed-8d5a-c8fe8f11f9ec"
+            },
+            {
+              "title": "Gametes to gravid colonies: How ocean deoxygenation impacts life history stages and key mechanistic functions of corals",
+              "primary": false,
+              "talk_id": "14c604e9-31ff-41ef-8d1b-b6f466c39825"
+            },
+            {
+              "title": "Industrial-scale coral aquaculture for ecosystem-level reef restoration",
+              "primary": false,
+              "talk_id": "18cca5f5-94f7-4c43-b915-2dcd20cf3a73"
+            },
+            {
+              "title": "Macroalgae–coral interactions in early life stages: implications for seeding-based reef restoration techniques",
+              "primary": false,
+              "talk_id": "f6a1e0b4-bc42-4e86-b888-8d91e97c902e"
+            },
+            {
+              "title": "Quantifying recovery: a blue-print to maximize the potential of coral restoration globally",
+              "primary": false,
+              "talk_id": "39b04311-3f1f-4ba4-b0b0-24e63ad695ee"
+            },
+            {
+              "title": "The Global Coral Technology Transfer Project: Advancing and Adapting Coral-Seeding Innovations from Australia to the Caribbean",
+              "primary": false,
+              "talk_id": "c73dced7-cb36-4571-9d02-c65b46d70a4a"
+            },
+            {
+              "title": "The ReefSeed system: Transferring modular coral seeding technology to remote settings",
+              "primary": false,
+              "talk_id": "5c5f0e5a-0cbb-46c6-8d7f-a620ff4ee77d"
+            }
+          ],
+          "person_key": "icrs-p-01420",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Peter Doherty",
+          "search_text": "dr peter doherty",
+          "talk_titles": [],
+          "person_key": "icrs-p-00477",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Josie Danckaert",
+          "search_text": "josie danckaert",
+          "talk_titles": [],
+          "person_key": "icrs-p-00413",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Jason Litwak",
+          "search_text": "jason litwak",
+          "talk_titles": [],
+          "person_key": "icrs-p-01035",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 36,
+      "speaker_count": 41,
       "talk_count": 43,
       "geocode_level": "institute",
       "distance_km": 3327.6,
@@ -2407,7 +2589,8 @@ export const SITE_DATA = {
       "lat": -6.163,
       "lon": 35.7516,
       "speakers": [
-        "Margot Webster"
+        "Margot Webster",
+        "Dr Angie Brathwaite"
       ],
       "speaker_details": [
         {
@@ -2432,9 +2615,33 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01860",
           "attended": true
+        },
+        {
+          "name": "Dr Angie Brathwaite",
+          "search_text": "dr angie brathwaite",
+          "talk_titles": [
+            {
+              "title": "Daily temperature variability increases thermal tolerance of Pocillopora spp. under acute heat stress in the Verde Island Passage, Philippines",
+              "primary": false,
+              "talk_id": "a0c648c6-ce8c-42a1-b94e-4ebf76f0a222"
+            },
+            {
+              "title": "Fine Scale Variability in Coral Bleaching and Mortality Susceptibility in Pemba, Zanzibar During the 2024 Mass Coral Bleaching Event",
+              "primary": false,
+              "talk_id": "35a01ddd-f5c3-4182-a0e3-a0d3fcd5757a"
+            },
+            {
+              "title": "Integrating Coral Trait Structure and Targeted Fish Responses to Strengthen Assessments of Indo-West Pacific MPAs Recovery",
+              "primary": false,
+              "talk_id": "7fefd973-c715-4719-ad39-24fba5f11437"
+            }
+          ],
+          "person_key": "icrs-p-00215",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 2,
       "geocode_level": "country",
       "distance_km": 13612.9,
@@ -2981,7 +3188,9 @@ export const SITE_DATA = {
       "speakers": [
         "Dr Ale Hernández",
         "Dr Susanne Bähr",
-        "Pim Bongaerts"
+        "Pim Bongaerts",
+        "Dr Luiz Rocha",
+        "Dr Rebecca Albright"
       ],
       "speaker_details": [
         {
@@ -3087,9 +3296,77 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00188",
           "attended": true
+        },
+        {
+          "name": "Dr Luiz Rocha",
+          "search_text": "dr luiz rocha",
+          "talk_titles": [
+            {
+              "title": "Coral bleaching across depths reveals spatial and temporal patterns during the 2023–2024 El Niño Southern Oscillation",
+              "primary": false,
+              "talk_id": "cfe64d40-9908-4868-9805-ae61451b5b92"
+            },
+            {
+              "title": "New records of fishes from the Coral Sea Marine Park, Australia",
+              "primary": false,
+              "talk_id": "e1268d7e-7ecd-4f7d-8c57-c139e445d67d"
+            },
+            {
+              "title": "Patterns of Cryptic Biodiversity in Pacific Mesophotic Coral Ecosystems Revealed by Long-Term ARMS Deployments",
+              "primary": false,
+              "talk_id": "fb6e3302-d022-4525-9138-9a5299a365df"
+            },
+            {
+              "title": "Scale and Process of Coral Reef Fish Assemblages across Longitude, Latitude, and Depth.",
+              "primary": false,
+              "talk_id": "ece293c5-b6da-4619-b50b-b64ba91f4c9b"
+            },
+            {
+              "title": "Vivid Colouration in Mesophotic Reef Fishes: Adaptive Responses to Spectrally Restricted Light Environments",
+              "primary": false,
+              "talk_id": "f16c8b69-71e6-4713-b868-1e60919b9180"
+            }
+          ],
+          "person_key": "icrs-p-01471",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Rebecca Albright",
+          "search_text": "dr rebecca albright",
+          "talk_titles": [
+            {
+              "title": "Cryptic diversity and high morphological plasticity in Pocillopora reef-building corals in the Eastern Tropical Pacific",
+              "primary": false,
+              "talk_id": "99b8d17a-3cb5-42c2-b313-88089abc61b6"
+            },
+            {
+              "title": "Environmental and climatic considerations are needed for sustainable coral reef restoration",
+              "primary": false,
+              "talk_id": "14dde036-de74-4c8c-acc2-223bf3981cc8"
+            },
+            {
+              "title": "Gene Expression Drives Coral Resilience to Thermal Stress",
+              "primary": false,
+              "talk_id": "6d08c8ad-cc2a-44d0-9031-de14ff6a1d0a"
+            },
+            {
+              "title": "Re-evaluating relationships between calcification and production in dynamic coral reef ecosystems",
+              "primary": false,
+              "talk_id": "ec03fb88-52bc-4b10-b3f0-824753bf1776"
+            },
+            {
+              "title": "Variability in reproductive capacity of hermaphroditic corals and the implications for local reef management",
+              "primary": false,
+              "talk_id": "82921d4e-308b-4cd9-8ce6-95beb34bda63"
+            }
+          ],
+          "person_key": "icrs-p-00032",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 5,
       "talk_count": 4,
       "geocode_level": "institute",
       "distance_km": 10504.2,
@@ -3311,7 +3588,9 @@ export const SITE_DATA = {
       "lat": 24.8294798,
       "lon": -76.3281061,
       "speakers": [
-        "Natalia Hurtado Lopez"
+        "Natalia Hurtado Lopez",
+        "Anjleen Hannak",
+        "Silia Woodside"
       ],
       "speaker_details": [
         {
@@ -3326,9 +3605,25 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00801",
           "attended": true
+        },
+        {
+          "name": "Anjleen Hannak",
+          "search_text": "anjleen hannak",
+          "talk_titles": [],
+          "person_key": "icrs-p-00718",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Silia Woodside",
+          "search_text": "silia woodside",
+          "talk_titles": [],
+          "person_key": "icrs-p-01898",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 13249.4,
@@ -4909,7 +5204,8 @@ export const SITE_DATA = {
       "lat": -13.8381329,
       "lon": -171.7680701,
       "speakers": [
-        "Esmay Tanielu-Kobayashi"
+        "Esmay Tanielu-Kobayashi",
+        "Ulusapeti Tiitii"
       ],
       "speaker_details": [
         {
@@ -4924,9 +5220,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01714",
           "attended": true
+        },
+        {
+          "name": "Ulusapeti Tiitii",
+          "search_text": "ulusapeti tiitii",
+          "talk_titles": [
+            {
+              "title": "Culturally Grounded Marine Management: Evidence from KIWA RESTORE Project and Pacific Case Studies",
+              "primary": false,
+              "talk_id": "1a090046-303d-4064-9a7b-6574b949d910"
+            },
+            {
+              "title": "National-Scale Coral Reef Assessment and Rapid Impact Response in Samoa",
+              "primary": false,
+              "talk_id": "2d2b9b01-88c9-4b26-b01d-9f5b72a4082d"
+            }
+          ],
+          "person_key": "icrs-p-01748",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 2887.1,
@@ -4969,7 +5284,8 @@ export const SITE_DATA = {
       "lat": 6.9147,
       "lon": 158.161,
       "speakers": [
-        "Eugene Joseph"
+        "Eugene Joseph",
+        "Jasmine Mendiola"
       ],
       "speaker_details": [
         {
@@ -4999,9 +5315,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00867",
           "attended": true
+        },
+        {
+          "name": "Jasmine Mendiola",
+          "search_text": "jasmine mendiola",
+          "talk_titles": [],
+          "person_key": "icrs-p-01165",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 5164.1,
@@ -5767,7 +6091,8 @@ export const SITE_DATA = {
       "lat": 18.0237,
       "lon": -63.0458,
       "speakers": [
-        "Tadzio Bervoets"
+        "Tadzio Bervoets",
+        "Dr Tali Vardi"
       ],
       "speaker_details": [
         {
@@ -5787,9 +6112,48 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00164",
           "attended": true
+        },
+        {
+          "name": "Dr Tali Vardi",
+          "search_text": "dr tali vardi",
+          "talk_titles": [
+            {
+              "title": "A roadmap to integrating resilience into the practice of coral reef restoration",
+              "primary": false,
+              "talk_id": "2f28580d-339d-450e-964e-c484839f0d74"
+            },
+            {
+              "title": "Designing a Science-Based Emergency Response Framework to Safeguard Caribbean Coral Reefs",
+              "primary": false,
+              "talk_id": "76f5c81b-4e64-4a26-8ad9-b489daea7238"
+            },
+            {
+              "title": "Designing Science-Based Regional Emergency Response Plans to Safeguard Red Sea Coral Reefs under a Changing Climate",
+              "primary": false,
+              "talk_id": "a2fc6c6d-e411-4d60-97f4-4405100652b6"
+            },
+            {
+              "title": "Quantifying recovery: a blue-print to maximize the potential of coral restoration globally",
+              "primary": false,
+              "talk_id": "39b04311-3f1f-4ba4-b0b0-24e63ad695ee"
+            },
+            {
+              "title": "Rebuilding Reefs, Refining Regulations: reviewing national regulatory frameworks",
+              "primary": false,
+              "talk_id": "07ca43d1-8e21-435e-8ab1-bf33ab5f390f"
+            },
+            {
+              "title": "Understanding the impact of international policy frameworks on coral research and restoration in the Caribbean",
+              "primary": false,
+              "talk_id": "2f4fc119-70ba-417b-8ab2-23bfadc6c2ac"
+            }
+          ],
+          "person_key": "icrs-p-01807",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 14035.5,
@@ -5860,7 +6224,9 @@ export const SITE_DATA = {
       "lat": 18.3419,
       "lon": -64.9307,
       "speakers": [
-        "Bailey Thomasson"
+        "Bailey Thomasson",
+        "Alex Neufeld",
+        "Jessica Levy"
       ],
       "speaker_details": [
         {
@@ -5875,9 +6241,67 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01740",
           "attended": true
+        },
+        {
+          "name": "Alex Neufeld",
+          "search_text": "alex neufeld",
+          "talk_titles": [
+            {
+              "title": "AI-Assisted Photomosaic Monitoring Tools Capture Early Post-Bleaching Responses of Massive Corals Across the Florida Keys",
+              "primary": false,
+              "talk_id": "e049d9f8-2016-430d-a49a-4cfd0d70a7a6"
+            },
+            {
+              "title": "Effect of UZELA-enhanced feeding on the key reef-building Caribbean coral Orbicella faveolata",
+              "primary": false,
+              "talk_id": "93e8b70a-c170-4322-bd5e-d1572ffeb19b"
+            },
+            {
+              "title": "From spawn to settlement: assessing the in-situ lifecycle of Florida’s Acropora corals for restoration management",
+              "primary": false,
+              "talk_id": "659a2aa3-4244-4f8c-9726-d0708e076d5b"
+            },
+            {
+              "title": "Quantifying fish-derived nutrient hotspots across reefscapes",
+              "primary": false,
+              "talk_id": "49010e7c-62e0-496c-8061-e6001f98ce4d"
+            },
+            {
+              "title": "Quantifying recovery: a blue-print to maximize the potential of coral restoration globally",
+              "primary": false,
+              "talk_id": "39b04311-3f1f-4ba4-b0b0-24e63ad695ee"
+            },
+            {
+              "title": "Underwater Zooplankton Light Enhancement Array (UZELA) technology as a coral restoration enhancement intervention",
+              "primary": false,
+              "talk_id": "57126ef7-52d4-407e-af2b-89bfc56cca73"
+            }
+          ],
+          "person_key": "icrs-p-01257",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Jessica Levy",
+          "search_text": "jessica levy",
+          "talk_titles": [
+            {
+              "title": "Quantifying recovery: a blue-print to maximize the potential of coral restoration globally",
+              "primary": false,
+              "talk_id": "39b04311-3f1f-4ba4-b0b0-24e63ad695ee"
+            },
+            {
+              "title": "Spatial Competitors in Restoration: Insights from the encrusting algae Ramicrusta spp. effects on restoration in the US Virgin Islands",
+              "primary": false,
+              "talk_id": "b6ec6911-ae9e-493c-88a6-a2543f7086d1"
+            }
+          ],
+          "person_key": "icrs-p-01011",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13887.2,
@@ -5922,7 +6346,8 @@ export const SITE_DATA = {
       "speakers": [
         "Marthen Welly",
         "Purwanto Purwanto",
-        "Wira Sanjaya"
+        "Wira Sanjaya",
+        "Rili Djohani"
       ],
       "speaker_details": [
         {
@@ -5988,9 +6413,33 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01538",
           "attended": true
+        },
+        {
+          "name": "Rili Djohani",
+          "search_text": "rili djohani",
+          "talk_titles": [
+            {
+              "title": "a decade coral reef status in Nusa Penida MPA",
+              "primary": false,
+              "talk_id": "c384f654-988a-43a6-bc4d-f238f5519efa"
+            },
+            {
+              "title": "Achieving Stability in Hard Coral Cover Using a Bottom-up Conservation Approach within the Banda Islands Marine Protected Area Network, Maluku, Indonesia",
+              "primary": false,
+              "talk_id": "7576317a-3e4c-4cbc-abb7-f70f8f746c41"
+            },
+            {
+              "title": "REEF HEALTH STATUS IN THE FIRST TIMOR-LESTE MARINE PROTECTED AREA (MPA), A CASE STUDY FROM ATAURO ISLAND",
+              "primary": false,
+              "talk_id": "c1383663-5854-48bc-9064-5778474f655c"
+            }
+          ],
+          "person_key": "icrs-p-00735",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 4,
       "talk_count": 3,
       "geocode_level": "institute",
       "distance_km": 6729.2,
@@ -6108,7 +6557,9 @@ export const SITE_DATA = {
       "lat": -18.1416,
       "lon": 178.4419,
       "speakers": [
-        "Austin Bowden-Kerby"
+        "Austin Bowden-Kerby",
+        "Susana Tauyavuca",
+        "Wilson Hazelman"
       ],
       "speaker_details": [
         {
@@ -6138,9 +6589,25 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00206",
           "attended": true
+        },
+        {
+          "name": "Susana Tauyavuca",
+          "search_text": "susana tauyavuca",
+          "talk_titles": [],
+          "person_key": "icrs-p-01834",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Wilson Hazelman",
+          "search_text": "wilson hazelman",
+          "talk_titles": [],
+          "person_key": "icrs-p-00739",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 3,
       "geocode_level": "country",
       "distance_km": 2111.0,
@@ -6535,7 +7002,9 @@ export const SITE_DATA = {
       "lat": -20.8823,
       "lon": 55.4504,
       "speakers": [
-        "David Ory"
+        "David Ory",
+        "Dr Emilie Boissin",
+        "Jade Hargous"
       ],
       "speaker_details": [
         {
@@ -6555,9 +7024,51 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01292",
           "attended": true
+        },
+        {
+          "name": "Dr Emilie Boissin",
+          "search_text": "dr emilie boissin",
+          "talk_titles": [
+            {
+              "title": "Extreme Genetic Isolation and Family-Structured Recruitment Highlight Vulnerability of Lagoon Populations to Environmental Change",
+              "primary": false,
+              "talk_id": "81ebf8c8-8b86-45f5-b8ff-8cec70f48347"
+            },
+            {
+              "title": "Field genomics of extreme-environment and bleaching-resistant corals to accelerate reef restoration in Réunion Island",
+              "primary": false,
+              "talk_id": "f0457b87-a5e5-4d19-81e5-6694bca2f6c9"
+            },
+            {
+              "title": "Genetic connectivity among euphotic and mesophotic hydroids (Cnidaria, Hydrozoa) supports the Deep Reef Refuges Hypothesis in the southwestern Indian Ocean",
+              "primary": false,
+              "talk_id": "dc1e24b1-0201-4db0-9804-a233d1085e0d"
+            },
+            {
+              "title": "Host genetics shapes fire coral holobiont structure across distinct reef habitats",
+              "primary": false,
+              "talk_id": "5d2a8e62-8da6-4e9c-b1bb-c97b8d6ad11d"
+            },
+            {
+              "title": "Microbial diversity of Pacific reefs and their stony corals exceeds current estimates of the global prokaryotic diversity",
+              "primary": false,
+              "talk_id": "a6f19320-7d7f-4ac4-9434-36b00f939b0e"
+            }
+          ],
+          "person_key": "icrs-p-00183",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Jade Hargous",
+          "search_text": "jade hargous",
+          "talk_titles": [],
+          "person_key": "icrs-p-00721",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 2,
       "geocode_level": "country",
       "distance_km": 10981.5,
@@ -8350,7 +8861,10 @@ export const SITE_DATA = {
         "Silvana Guzman",
         "Valentina Bautista",
         "W. Ryan James",
-        "William Barriera"
+        "William Barriera",
+        "Dr Rolando Santos",
+        "Harley Erickson",
+        "Love Fire Singh"
       ],
       "speaker_details": [
         {
@@ -8886,9 +9400,76 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00114",
           "attended": true
+        },
+        {
+          "name": "Dr Rolando Santos",
+          "search_text": "dr rolando santos",
+          "talk_titles": [
+            {
+              "title": "A system level assessment of trophic function reveals importance of shallow seagrass beds for coral reef fish",
+              "primary": false,
+              "talk_id": "6196a8a7-0105-44d9-a369-978f62f52091"
+            },
+            {
+              "title": "Declining functional temporal stability across Puerto Rican coral reef depth gradient",
+              "primary": false,
+              "talk_id": "9ef7589f-a88e-4b55-93a1-2afe582d6263"
+            },
+            {
+              "title": "Show me your colors: Evaluating coral population-level spectral trait space as a health indicator across a thermal gradient",
+              "primary": false,
+              "talk_id": "34bf236f-bd3a-49e6-acd6-765b63e6473b"
+            },
+            {
+              "title": "Understanding Multi-Scale Spatial Patterns of Coral Reef-Seagrass Mosaics Using Remote Sensing in the Florida Keys",
+              "primary": false,
+              "talk_id": "15893bab-c766-412a-94d4-94bd60673b2d"
+            },
+            {
+              "title": "Using integral projection models to understand the influence of the 2022 Diadema die-off on coral populations",
+              "primary": false,
+              "talk_id": "84bf4093-6ebc-4599-af8a-6d6b7c1f23c1"
+            },
+            {
+              "title": "What Lies Beyond the Reef: Seagrass Subsidies and Cross-Habitat Trophic Dynamics in Reef Mesoconsumers",
+              "primary": false,
+              "talk_id": "033c85ae-636e-4be1-b43c-d262f7f43cfb"
+            }
+          ],
+          "person_key": "icrs-p-01542",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Harley Erickson",
+          "search_text": "harley erickson",
+          "talk_titles": [
+            {
+              "title": "Chemical and Physical Mechanisms Affecting LSAT Community Composition",
+              "primary": false,
+              "talk_id": "6430cfbd-0f2b-4230-b0db-eb4078ec3cf7"
+            }
+          ],
+          "person_key": "icrs-p-00533",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Love Fire Singh",
+          "search_text": "love fire singh",
+          "talk_titles": [
+            {
+              "title": "Sediment Trapping Mechanisms by Long Sediment-Laden Algal Turf on Coral",
+              "primary": false,
+              "talk_id": "61785800-8600-4596-a93f-9bccc8e1b4cb"
+            }
+          ],
+          "person_key": "icrs-p-01625",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 23,
+      "speaker_count": 26,
       "talk_count": 28,
       "geocode_level": "institute",
       "distance_km": 12948.9,
@@ -9089,7 +9670,8 @@ export const SITE_DATA = {
       "lat": 18.4861,
       "lon": -69.9312,
       "speakers": [
-        "Maria Villalpando"
+        "Maria Villalpando",
+        "Rita Sellares"
       ],
       "speaker_details": [
         {
@@ -9139,9 +9721,58 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01823",
           "attended": true
+        },
+        {
+          "name": "Rita Sellares",
+          "search_text": "rita sellares",
+          "talk_titles": [
+            {
+              "title": "A comprehensive review of the legal Framework for Coral Reef Protection and Restoration in the Dominican Republic",
+              "primary": false,
+              "talk_id": "d683a0d5-07ae-4daf-baf5-fef310bcfbc5"
+            },
+            {
+              "title": "Collective Impact for Coral Futures: Multi-Institutional Coral Spawning Efforts in the Dominican Republic",
+              "primary": false,
+              "talk_id": "b1141090-f9f5-4ca9-9460-459e03aa4584"
+            },
+            {
+              "title": "Coral reef monitoring programs guide coral restoration efforts in the Dominican Republic: a case study from Southeast Marine Sanctuary",
+              "primary": false,
+              "talk_id": "2be2d7a0-65c7-421f-98ed-097cb9a82e06"
+            },
+            {
+              "title": "Critical decline of coral reefs in the Dominican Republic revealed by the national monitoring program MONITOREA",
+              "primary": false,
+              "talk_id": "c3d09f81-54b1-42be-b156-1fe6b3466f75"
+            },
+            {
+              "title": "Testing the effects of feeding during the early life-stages of Diploria labyrinthiformis",
+              "primary": false,
+              "talk_id": "5e6520cd-c68b-4505-a8f1-793e5f95e732"
+            },
+            {
+              "title": "The donor paradox viewed through the lens of Coral Restoration efforts",
+              "primary": false,
+              "talk_id": "68c86d3f-bf48-4233-9640-0120b787a610"
+            },
+            {
+              "title": "The Global Coral Technology Transfer Project: Advancing and Adapting Coral-Seeding Innovations from Australia to the Caribbean",
+              "primary": false,
+              "talk_id": "c73dced7-cb36-4571-9d02-c65b46d70a4a"
+            },
+            {
+              "title": "When Pillars Fall: The Rise, Collapse, and Early Recovery Efforts of Dendrogyra cylindrus in the Dominican Republic",
+              "primary": false,
+              "talk_id": "a3f837e6-1db1-4884-be01-15c9e78f1d38"
+            }
+          ],
+          "person_key": "icrs-p-01581",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 3,
       "geocode_level": "country",
       "distance_km": 13451.0,
@@ -9154,7 +9785,8 @@ export const SITE_DATA = {
       "lat": 24.7136,
       "lon": 46.6753,
       "speakers": [
-        "Alexandra Steckbauer"
+        "Alexandra Steckbauer",
+        "Dr Wojciech Wawrzynski"
       ],
       "speaker_details": [
         {
@@ -9184,9 +9816,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01669",
           "attended": true
+        },
+        {
+          "name": "Dr Wojciech Wawrzynski",
+          "search_text": "dr wojciech wawrzynski",
+          "talk_titles": [],
+          "person_key": "icrs-p-01857",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 14940.0,
@@ -9267,7 +9907,8 @@ export const SITE_DATA = {
         "Cody Clements",
         "Isabelle Osuna",
         "Kelly Lumpkin",
-        "Lauren Speare"
+        "Lauren Speare",
+        "Dr Isaiah Bolden"
       ],
       "speaker_details": [
         {
@@ -9354,9 +9995,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01660",
           "attended": true
+        },
+        {
+          "name": "Dr Isaiah Bolden",
+          "search_text": "dr isaiah bolden",
+          "talk_titles": [
+            {
+              "title": "Increasing Temporal Resolution and Precision of Coral Paleothermometry Proxies through Tandem LA-ICP-MS and ICP-OES Analyses",
+              "primary": false,
+              "talk_id": "c35c06c7-190c-4695-8265-e143d315c5ad"
+            },
+            {
+              "title": "The Micro-Managers: Microbial Communities as Markers of Reef-Scale Resilience Revealed by 16S rRNA Amplicon Sequencing",
+              "primary": false,
+              "talk_id": "9550f006-8897-4ad6-99e1-2c46e3a1d5ab"
+            }
+          ],
+          "person_key": "icrs-p-00185",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 5,
+      "speaker_count": 6,
       "talk_count": 5,
       "geocode_level": "institute",
       "distance_km": 13042.0,
@@ -9771,7 +10431,11 @@ export const SITE_DATA = {
       "lat": -27.481881,
       "lon": 153.0208454,
       "speakers": [
-        "Mary Bonin"
+        "Mary Bonin",
+        "Dr Catalina Reyes",
+        "Dr Petra Lundgren",
+        "Johnny Gaskell",
+        "Miss Paula Piquero"
       ],
       "speaker_details": [
         {
@@ -9796,9 +10460,41 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00190",
           "attended": true
+        },
+        {
+          "name": "Dr Catalina Reyes",
+          "search_text": "dr catalina reyes",
+          "talk_titles": [],
+          "person_key": "icrs-p-01446",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Petra Lundgren",
+          "search_text": "dr petra lundgren",
+          "talk_titles": [],
+          "person_key": "icrs-p-01058",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Johnny Gaskell",
+          "search_text": "johnny gaskell",
+          "talk_titles": [],
+          "person_key": "icrs-p-00624",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Miss Paula Piquero",
+          "search_text": "miss paula piquero",
+          "talk_titles": [],
+          "person_key": "icrs-p-01363",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 5,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 2288.8,
@@ -9812,7 +10508,8 @@ export const SITE_DATA = {
       "lon": 146.8169483,
       "speakers": [
         "David Williamson",
-        "Roger Beeden"
+        "Roger Beeden",
+        "Eve Hinchliffe"
       ],
       "speaker_details": [
         {
@@ -9870,9 +10567,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00136",
           "attended": true
+        },
+        {
+          "name": "Eve Hinchliffe",
+          "search_text": "eve hinchliffe",
+          "talk_titles": [],
+          "person_key": "icrs-p-00759",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 3,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 3347.0,
@@ -9885,7 +10590,8 @@ export const SITE_DATA = {
       "lat": -17.8646479,
       "lon": 146.1083744,
       "speakers": [
-        "Adele Pile"
+        "Adele Pile",
+        "Stuart Alexander"
       ],
       "speaker_details": [
         {
@@ -9900,9 +10606,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01355",
           "attended": true
+        },
+        {
+          "name": "Stuart Alexander",
+          "search_text": "stuart alexander",
+          "talk_titles": [
+            {
+              "title": "Stewardship in a Time of Climate Change: Actions at Immediate, Intermediary and Long Term Time Scales",
+              "primary": false,
+              "talk_id": "2360cf74-46d5-4cab-89a5-552844316889"
+            }
+          ],
+          "person_key": "icrs-p-00035",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 3506.5,
@@ -10364,7 +11084,8 @@ export const SITE_DATA = {
         "Maile Coberly",
         "Maria Angst",
         "Mckenna Allen",
-        "Zack Craig"
+        "Zack Craig",
+        "Charlie Taylor"
       ],
       "speaker_details": [
         {
@@ -10508,9 +11229,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00385",
           "attended": true
+        },
+        {
+          "name": "Charlie Taylor",
+          "search_text": "charlie taylor",
+          "talk_titles": [],
+          "person_key": "icrs-p-01717",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 9,
+      "speaker_count": 10,
       "talk_count": 11,
       "geocode_level": "institute",
       "distance_km": 6991.9,
@@ -10536,7 +11265,9 @@ export const SITE_DATA = {
         "Mykle Hoban",
         "Sophia Rahnke",
         "Van Wishingrad",
-        "ʻAʻaliʻi Kelling"
+        "ʻAʻaliʻi Kelling",
+        "Dr Evelyn Cox",
+        "Dr Megan Donahue"
       ],
       "speaker_details": [
         {
@@ -10955,9 +11686,67 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00902",
           "attended": true
+        },
+        {
+          "name": "Dr Evelyn Cox",
+          "search_text": "dr evelyn cox",
+          "talk_titles": [
+            {
+              "title": "Pathogenesis of Acropora Growth Anomalies in American Samoa",
+              "primary": false,
+              "talk_id": "f7025eaa-616e-4e2e-a8ee-759918098899"
+            }
+          ],
+          "person_key": "icrs-p-00383",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Megan Donahue",
+          "search_text": "dr megan donahue",
+          "talk_titles": [
+            {
+              "title": "Coral metabolism and contaminant loads track human land use",
+              "primary": false,
+              "talk_id": "4b200719-a5d3-442d-a8e0-734c6c0e7f54"
+            },
+            {
+              "title": "From Seabirds to Sewage: Distinct nutrient sources influence coral recovery patterns post-bleaching",
+              "primary": false,
+              "talk_id": "2c3aaaa2-5e18-4c6b-9e38-905d868e072a"
+            },
+            {
+              "title": "Linking Sediment Exposure to Coral Performance at a Priority Reef Restoration Site on Maui",
+              "primary": false,
+              "talk_id": "0dd64012-07f4-4243-8fdc-ab3482dc184f"
+            },
+            {
+              "title": "Restoring Corals from Sediment to Symbionts: A Novel Microbiome Approach in Olowalu, Maui",
+              "primary": false,
+              "talk_id": "dfde48fc-eb19-4c40-a944-5cc2e49ed49c"
+            },
+            {
+              "title": "Review of Contaminant Concentrations in Reef and Pelagic Fishes from the Pacific Islands",
+              "primary": false,
+              "talk_id": "b6062eee-794c-4648-a077-603c15115587"
+            },
+            {
+              "title": "The drivers of fish distribution and localized fish populations in the presence of submarine groundwater discharge in Maunalua Bay, Oʻahu, Hawaiʻi",
+              "primary": false,
+              "talk_id": "61eee72f-2f93-44a7-95bf-1e1138890528"
+            },
+            {
+              "title": "The effect of community diversity on thermal stress tolerance of coral reefs in Okinawa, Japan",
+              "primary": false,
+              "talk_id": "ea808f4e-b011-435a-9cc4-4902a334af42"
+            }
+          ],
+          "person_key": "icrs-p-00482",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 14,
+      "speaker_count": 16,
       "talk_count": 15,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -11432,7 +12221,9 @@ export const SITE_DATA = {
         "Markus Rummel",
         "Sai-Kit Yeung",
         "Yu-De Pei",
-        "Yuk Kwan Wong"
+        "Yuk Kwan Wong",
+        "Dr Ting Xu",
+        "Dr Longjun Wu"
       ],
       "speaker_details": [
         {
@@ -11666,9 +12457,31 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-02201",
           "attended": false
+        },
+        {
+          "name": "Dr Ting Xu",
+          "search_text": "dr ting xu",
+          "talk_titles": [
+            {
+              "title": "Insights into the population resilience of a keystone reef-building coral in China’s Greater Bay Area",
+              "primary": false,
+              "talk_id": "67dfedd3-ff47-4873-8588-902f5d5852ed"
+            }
+          ],
+          "person_key": "icrs-p-01907",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Longjun Wu",
+          "search_text": "dr longjun wu",
+          "talk_titles": [],
+          "person_key": "icrs-p-01900",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 9,
+      "speaker_count": 11,
       "talk_count": 9,
       "geocode_level": "institute",
       "distance_km": 9134.8,
@@ -11776,7 +12589,8 @@ export const SITE_DATA = {
       "lat": 19.5181493,
       "lon": -155.9206778,
       "speakers": [
-        "Akoni Palacat-Nelsen"
+        "Akoni Palacat-Nelsen",
+        "Kainalu Keliʻikuli-Grace"
       ],
       "speaker_details": [
         {
@@ -11791,9 +12605,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01308",
           "attended": true
+        },
+        {
+          "name": "Kainalu Keliʻikuli-Grace",
+          "search_text": "kainalu keliʻikuli-grace",
+          "talk_titles": [
+            {
+              "title": "Kānāwai Kīhoʻihoʻi - The basis of Community-based Conservation Management",
+              "primary": false,
+              "talk_id": "d89c58a3-a926-445b-83dd-3b539ed8573d"
+            }
+          ],
+          "person_key": "icrs-p-00898",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 6981.7,
@@ -12663,7 +13491,8 @@ export const SITE_DATA = {
       "lat": -15.7939,
       "lon": -47.8828,
       "speakers": [
-        "Lucas Nunes"
+        "Lucas Nunes",
+        "Dr Louisi Oliveira"
       ],
       "speaker_details": [
         {
@@ -12688,9 +13517,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01271",
           "attended": true
+        },
+        {
+          "name": "Dr Louisi Oliveira",
+          "search_text": "dr louisi oliveira",
+          "talk_titles": [],
+          "person_key": "icrs-p-01287",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 12651.3,
@@ -13968,7 +14805,14 @@ export const SITE_DATA = {
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Bernhard Riegl Jr."
+        "Bernhard Riegl Jr.",
+        "A.Prof Reniel Cabral",
+        "Gideon Heller-wagner",
+        "Peter Lowley",
+        "Prof Andrew Hoey",
+        "Prof David Bourne",
+        "Prof Jan Strugnell",
+        "Viliami Fatongiatau"
       ],
       "speaker_details": [
         {
@@ -13983,9 +14827,255 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01458",
           "attended": true
+        },
+        {
+          "name": "A.Prof Reniel Cabral",
+          "search_text": "a.prof reniel cabral",
+          "talk_titles": [
+            {
+              "title": "Drivers of willingness to pay among scuba divers of the Great Barrier Reef",
+              "primary": false,
+              "talk_id": "915b7f98-16a6-475f-998e-eb178c3a1266"
+            },
+            {
+              "title": "Linking coral reef community composition to functions and ecosystem service provision: an economic assessment of coral restoration",
+              "primary": false,
+              "talk_id": "86a7b298-dad1-44e8-86b5-c30f8ed4f381"
+            },
+            {
+              "title": "Modeling coral reef restoration outcomes for economic analysis",
+              "primary": false,
+              "talk_id": "6212b40a-089f-4646-91c9-b864471d19e1"
+            },
+            {
+              "title": "Optimising marine protected areas for nature and people",
+              "primary": false,
+              "talk_id": "dc5f9c6d-ca8e-43e4-b8c8-c805481398dc"
+            },
+            {
+              "title": "Stakeholders’ perception of social equity in locally managed marine protected areas of the Philippines",
+              "primary": false,
+              "talk_id": "8e930fb1-0b66-4324-8951-e7d48c45bd6d"
+            }
+          ],
+          "person_key": "icrs-p-00259",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Gideon Heller-wagner",
+          "search_text": "gideon heller-wagner",
+          "talk_titles": [],
+          "person_key": "icrs-p-00746",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Peter Lowley",
+          "search_text": "peter lowley",
+          "talk_titles": [],
+          "person_key": "icrs-p-01049",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof Andrew Hoey",
+          "search_text": "prof andrew hoey",
+          "talk_titles": [
+            {
+              "title": "Behavioural, physiological, and biochemical responses of scleractinian corals to butterflyfish predation",
+              "primary": false,
+              "talk_id": "1ed49685-b56e-4e2c-9625-61e9d5d41c7b"
+            },
+            {
+              "title": "Drivers of butterflyfish corallivory in a coral reef lagoon",
+              "primary": false,
+              "talk_id": "d3a24f63-72cf-4c74-a9fc-99818d61dcd9"
+            },
+            {
+              "title": "Dynamics of tropical macroalgal communities: succession, competition, and facilitation",
+              "primary": false,
+              "talk_id": "a790250b-ebc7-47c3-9273-c50692de3b0f"
+            },
+            {
+              "title": "Ecological impacts of the 2022 Hunga Tonga - Hunga Ha’apai volcanic eruption on Tonga’s coral reefs",
+              "primary": false,
+              "talk_id": "7c9aea6e-17fb-4c8d-b682-36b78a0dccd6"
+            },
+            {
+              "title": "Environment-dependent cooperation in a pair-bonding coral reef rabbitfish",
+              "primary": false,
+              "talk_id": "2a22dcfb-de0c-40ec-9c5b-7852d8aa0ab3"
+            },
+            {
+              "title": "From fish to fisheries: rethinking catchability in a changing world",
+              "primary": false,
+              "talk_id": "39a69741-ee32-4fe1-93fa-022e43dff414"
+            },
+            {
+              "title": "It’s feeding time (and depth): Diurnal- and depth-related feeding patterns of Ctenochaetus binotatus in shallow and upper mesophotic reefs northwestern Philippines",
+              "primary": false,
+              "talk_id": "8fa19df3-29e7-4eac-8eed-a22c1b0517db"
+            },
+            {
+              "title": "Macroalgae–coral interactions in early life stages: implications for seeding-based reef restoration techniques",
+              "primary": false,
+              "talk_id": "f6a1e0b4-bc42-4e86-b888-8d91e97c902e"
+            },
+            {
+              "title": "New records of fishes from the Coral Sea Marine Park, Australia",
+              "primary": false,
+              "talk_id": "e1268d7e-7ecd-4f7d-8c57-c139e445d67d"
+            },
+            {
+              "title": "Predicting multi-species coral genomic vulnerability to a warming ocean",
+              "primary": false,
+              "talk_id": "a6b092a0-2313-43b3-97b1-9dd68e3d1c8f"
+            },
+            {
+              "title": "Spatial and temporal patterns of biodiversity-productivity relationships in reef fish assemblages",
+              "primary": false,
+              "talk_id": "35482980-6b9a-4e63-97be-4f850072cf9d"
+            },
+            {
+              "title": "Towards nutrition-sensitive coral reef food systems",
+              "primary": false,
+              "talk_id": "a1b1052a-f1f5-4ec3-82be-144c1cd94871"
+            },
+            {
+              "title": "Utilisation of macroalgal habitats by juvenile rabbitfishes on an inshore reef",
+              "primary": false,
+              "talk_id": "469875b8-dcb4-46d1-b08e-6a3429122228"
+            }
+          ],
+          "person_key": "icrs-p-00773",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof David Bourne",
+          "search_text": "prof david bourne",
+          "talk_titles": [
+            {
+              "title": "Co-culture with Chromis viridis facilitates a ‘wilder’ Pocillopora verrucosa holobiont in captivity",
+              "primary": false,
+              "talk_id": "08f425a1-fa09-4f5b-8ad0-a3d3859263f5"
+            },
+            {
+              "title": "Common coral cultivation techniques produce abundant chimeras",
+              "primary": false,
+              "talk_id": "543590c3-523f-407a-b185-512c0c7f8ac6"
+            },
+            {
+              "title": "Dynamics of Endozoicomonas colonisation and aggregate formation across early coral life stages",
+              "primary": false,
+              "talk_id": "86fd24d3-747b-433a-b246-29fc7a85b319"
+            },
+            {
+              "title": "From Coral Immunity to Combating Antimicrobial Resistance: A Novel Antimicrobial Peptide from Heliofungia actiniformis",
+              "primary": false,
+              "talk_id": "3c9783ec-f172-46bc-8e1d-0884b63f1efc"
+            },
+            {
+              "title": "Implications of intracolonial genetic variability on fitness of juvenile coral chimeras",
+              "primary": false,
+              "talk_id": "a15b26d0-55c5-4083-a216-ef450289c405"
+            },
+            {
+              "title": "Inbreeding and loss of diversity in a genetically isolated population of Acropora kenti at Magnetic Island on the Great Barrier Reef",
+              "primary": false,
+              "talk_id": "554c5f11-a704-46bf-ab42-65e26b751dda"
+            },
+            {
+              "title": "No-take marine reserves promote oligotrophic reef bacterioplankton communities across the Great Barrier Reef",
+              "primary": false,
+              "talk_id": "b0320960-f7c0-46d8-a880-e7a3a134be66"
+            },
+            {
+              "title": "Reef location and season strongly influence gene expression of reef-associated seawater microbial communities",
+              "primary": false,
+              "talk_id": "8c4d5528-38ed-4527-9731-a3d2cd490916"
+            },
+            {
+              "title": "Reef-associated seawater microbiome responses to sustained marine heatwaves on the Great Barrier Reef: Associations with coral bleaching, mortality and shifting reef community dynamics.",
+              "primary": false,
+              "talk_id": "9035222c-a833-4d3e-b325-1ff7d1adba9f"
+            },
+            {
+              "title": "The planktonic microbiome of the Great Barrier Reef",
+              "primary": false,
+              "talk_id": "3fe51ef8-bc75-4fd7-bb8f-53173540008e"
+            },
+            {
+              "title": "What can we learn from 1000 coral genomes?",
+              "primary": false,
+              "talk_id": "90f1ce5a-326d-4b14-a013-c8a24834d9ba"
+            }
+          ],
+          "person_key": "icrs-p-00202",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof Jan Strugnell",
+          "search_text": "prof jan strugnell",
+          "talk_titles": [
+            {
+              "title": "Integrating eDNA and Visual Sightings to Estimate the Occupancy of the Giant Triton Snail on the Great Barrier Reef",
+              "primary": false,
+              "talk_id": "bb2f0ebf-b310-4fff-8dcf-d116aae881ee"
+            },
+            {
+              "title": "Pangenome graphs give insights into divergence in Acropora kenti",
+              "primary": false,
+              "talk_id": "baa9ab3c-d4ca-4c63-9bfb-47d60ab1d0b6"
+            },
+            {
+              "title": "Predicting multi-species coral genomic vulnerability to a warming ocean",
+              "primary": false,
+              "talk_id": "a6b092a0-2313-43b3-97b1-9dd68e3d1c8f"
+            },
+            {
+              "title": "Timing is Everything: Alternate Spawning and Reproductive allochrony in A. digitifera",
+              "primary": false,
+              "talk_id": "7ac257bd-13d1-4dc4-851b-ab6d2147b680"
+            },
+            {
+              "title": "What can we learn from 1000 coral genomes?",
+              "primary": false,
+              "talk_id": "90f1ce5a-326d-4b14-a013-c8a24834d9ba"
+            }
+          ],
+          "person_key": "icrs-p-01686",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Viliami Fatongiatau",
+          "search_text": "viliami fatongiatau",
+          "talk_titles": [
+            {
+              "title": "A description of Tonga’s coral reef gleaning fishery",
+              "primary": false,
+              "talk_id": "63b42743-8bde-42c6-9ef8-56c802cb9d18"
+            },
+            {
+              "title": "Building long-term monitoring capacity for Tonga’s coral reefs and inshore fisheries",
+              "primary": false,
+              "talk_id": "a55bba6c-86f0-4cac-8797-e53b475f36f6"
+            },
+            {
+              "title": "Ecological impacts of the 2022 Hunga Tonga - Hunga Ha’apai volcanic eruption on Tonga’s coral reefs",
+              "primary": false,
+              "talk_id": "7c9aea6e-17fb-4c8d-b682-36b78a0dccd6"
+            }
+          ],
+          "person_key": "icrs-p-00556",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 8,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -14124,7 +15214,9 @@ export const SITE_DATA = {
       "lon": 145.7461056,
       "speakers": [
         "Alyssa Hobbs",
-        "Lyza Johnston"
+        "Lyza Johnston",
+        "Joseph Nekaifes",
+        "Tony Tenorio"
       ],
       "speaker_details": [
         {
@@ -14162,9 +15254,25 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00858",
           "attended": true
+        },
+        {
+          "name": "Joseph Nekaifes",
+          "search_text": "joseph nekaifes",
+          "talk_titles": [],
+          "person_key": "icrs-p-01254",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Tony Tenorio",
+          "search_text": "tony tenorio",
+          "talk_titles": [],
+          "person_key": "icrs-p-01725",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 4,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 6540.3,
@@ -14177,7 +15285,8 @@ export const SITE_DATA = {
       "lat": 50.5804674,
       "lon": 8.6771403,
       "speakers": [
-        "Reshma Thachara Kunnath"
+        "Reshma Thachara Kunnath",
+        "Vanessa Tirpitz"
       ],
       "speaker_details": [
         {
@@ -14192,9 +15301,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01732",
           "attended": true
+        },
+        {
+          "name": "Vanessa Tirpitz",
+          "search_text": "vanessa tirpitz",
+          "talk_titles": [],
+          "person_key": "icrs-p-01751",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 18129.2,
@@ -14237,7 +15354,8 @@ export const SITE_DATA = {
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Uʻilani Naipo"
+        "Uʻilani Naipo",
+        "Will Mae-Huihui"
       ],
       "speaker_details": [
         {
@@ -14252,9 +15370,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01237",
           "attended": true
+        },
+        {
+          "name": "Will Mae-Huihui",
+          "search_text": "will mae-huihui",
+          "talk_titles": [
+            {
+              "title": "Co-creating intergenerational knowledge about Hawaiian moi (Polydactylus sexfilis) reproductive cycles in a changing climate",
+              "primary": false,
+              "talk_id": "1c33ce6c-590f-4ae6-b998-31f718d153b9"
+            }
+          ],
+          "person_key": "icrs-p-01072",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -14457,7 +15589,11 @@ export const SITE_DATA = {
         "Tadd Truscott",
         "Viktor Peinemann",
         "Yasmin Birch",
-        "Yusuf El-Khaled"
+        "Yusuf El-Khaled",
+        "Dr Francesca Benzoni",
+        "Dr Mahesh Gummalla",
+        "Kristina Hrelja",
+        "Lucia Rodriguez Bravo"
       ],
       "speaker_details": [
         {
@@ -16267,9 +17403,140 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-02202",
           "attended": false
+        },
+        {
+          "name": "Dr Francesca Benzoni",
+          "search_text": "dr francesca benzoni",
+          "talk_titles": [
+            {
+              "title": "Assessing physiological drivers of coral demographic success across reef environments",
+              "primary": false,
+              "talk_id": "33e3c6d5-e89f-4698-ae8d-a283e4ea6965"
+            },
+            {
+              "title": "Beyond Tubipora musica: phylogenomics unveils the overlooked diversity and endemism of the hermatypic octocoral genus Tubipora",
+              "primary": false,
+              "talk_id": "b506fa38-db7f-4194-8e8e-ce3ccf72398c"
+            },
+            {
+              "title": "Characterising the symbiotic bacterial and algal communities associated with the hermatypic octocoral genus Tubipora in the central Saudi Arabian Red Sea",
+              "primary": false,
+              "talk_id": "389682a4-10f2-47ac-9da9-862959486137"
+            },
+            {
+              "title": "COLLAPSE OF CORAL RECRUITMENT ON A CENTRAL RED SEA REEF FOLLOWING A MARINE HEATWAVE",
+              "primary": false,
+              "talk_id": "a45836a1-1e29-4d77-a810-e591b1537d59"
+            },
+            {
+              "title": "Coral color morphs exhibit distinct microbial and proteomic profiles linked to stress and immune mechanisms in a changing ocean",
+              "primary": false,
+              "talk_id": "a079d7df-5f53-448a-bc7b-df389be73a98"
+            },
+            {
+              "title": "CoralBank: A Phylogenomic Repository Illuminating Coral ‘Dark Diversity’ on Indo-Pacific Reefs",
+              "primary": false,
+              "talk_id": "721d5c8b-ff26-47d5-9e1e-42418144d81e"
+            },
+            {
+              "title": "Ecological assessment of coral groups across mesophotic and rariphotic zones in the Gulf of Aqaba using AI-based detection",
+              "primary": false,
+              "talk_id": "bcbbfb27-0184-4044-806d-6996f739d984"
+            },
+            {
+              "title": "Genomic insights into diversification, symbiosis, and depth adaptation in Red Sea Pocilloporidae",
+              "primary": false,
+              "talk_id": "5362ffa1-7a76-44bb-a438-08c67ee86df1"
+            },
+            {
+              "title": "Implications of taxonomic upheaval for the biogeography of Indo-Pacific Acropora",
+              "primary": false,
+              "talk_id": "1a1e17e6-59ec-44da-a14c-0a53a458c9c8"
+            },
+            {
+              "title": "Model but complex: Cryptic lineages in the widely studied coral Galaxea fascicularis (Scleractinia: Euphylliidae) across the Arabian Seas and western Indian Ocean",
+              "primary": false,
+              "talk_id": "90024991-74c2-4aaf-8874-3c58159c0c5c"
+            },
+            {
+              "title": "Phylogenomics reveal a new genus-level lineage of Merulinidae (Scleractinia) from the waters of Salalah, Oman",
+              "primary": false,
+              "talk_id": "652474e5-ce49-4280-987e-d6d493591c5f"
+            },
+            {
+              "title": "Phylogenomics, distribution, and Symbiodiniaceae diversity of Blastomussa (Anthozoa, Scleractinia) across the Indo-Pacific, with description of four new species",
+              "primary": false,
+              "talk_id": "51ba371d-6364-4bb6-a311-d1e4c39bbead"
+            },
+            {
+              "title": "Traditional taxonomy has obscured the diversity and biogeography of Acropora in the Western Indian Ocean",
+              "primary": false,
+              "talk_id": "2f440d75-20df-4aa7-a1d8-de83cd2f58de"
+            },
+            {
+              "title": "Unexpectedly high thermal tolerance of a symbiotic, mesophotic-specialist coral",
+              "primary": false,
+              "talk_id": "0df79bc0-4300-4dd8-aebd-5afa95aaf9fd"
+            }
+          ],
+          "person_key": "icrs-p-00154",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Mahesh Gummalla",
+          "search_text": "dr mahesh gummalla",
+          "talk_titles": [
+            {
+              "title": "Advancing Affordable, Large-Scale Coral Conservation and Restoration in Developing Countries: Updates from the G20 CORDAP Initiative2d",
+              "primary": false,
+              "talk_id": "ba22de96-c8bf-4f59-b823-8c7a9a0aba09"
+            }
+          ],
+          "person_key": "icrs-p-00703",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Kristina Hrelja",
+          "search_text": "kristina hrelja",
+          "talk_titles": [
+            {
+              "title": "No respite at night: Record-high nighttime thermal stress drives mass mortality in a reef flat coral population adapted to extreme daytime temperatures",
+              "primary": false,
+              "talk_id": "1f600b48-55ad-40db-ad1e-8fbdfc08159b"
+            },
+            {
+              "title": "Upwelling Shapes Coral Trophic Strategies and Survival Across Depths During a Marine Heatwave",
+              "primary": false,
+              "talk_id": "ffb29f2c-f32d-4688-97a0-d27f8692b325"
+            }
+          ],
+          "person_key": "icrs-p-00782",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Lucia Rodriguez Bravo",
+          "search_text": "lucia rodriguez bravo",
+          "talk_titles": [
+            {
+              "title": "COLLAPSE OF CORAL RECRUITMENT ON A CENTRAL RED SEA REEF FOLLOWING A MARINE HEATWAVE",
+              "primary": false,
+              "talk_id": "a45836a1-1e29-4d77-a810-e591b1537d59"
+            },
+            {
+              "title": "Development and carbonate accretion of early coral reef communities on coral reefs of Papua New Guinea",
+              "primary": false,
+              "talk_id": "04ef8985-eae0-4d9b-ba39-17bb59162dc7"
+            }
+          ],
+          "person_key": "icrs-p-01477",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 56,
+      "speaker_count": 60,
       "talk_count": 68,
       "geocode_level": "institute",
       "distance_km": 15479.4,
@@ -16441,7 +17708,10 @@ export const SITE_DATA = {
         "Jaeseok Chung",
         "Seonock Woo",
         "Sun Kyeong Choi",
-        "Taihun Kim"
+        "Taihun Kim",
+        "Dr Jae Kyu Lim",
+        "Dr Jimin Lee",
+        "Dr Young Baek Son"
       ],
       "speaker_details": [
         {
@@ -16606,9 +17876,76 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00917",
           "attended": true
+        },
+        {
+          "name": "Dr Jae Kyu Lim",
+          "search_text": "dr jae kyu lim",
+          "talk_titles": [
+            {
+              "title": "Coral holobiont stress response to environmental change and the genetic resources",
+              "primary": false,
+              "talk_id": "70aec075-c347-4d19-b2ec-b30a0a779028"
+            },
+            {
+              "title": "Marine environmental monitoring: benthic biodiversity and habitat mapping, monitoring technology for marine protected area",
+              "primary": false,
+              "talk_id": "938f1643-e678-4ef9-8a7d-f322bb93e23d"
+            }
+          ],
+          "person_key": "icrs-p-01023",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Jimin Lee",
+          "search_text": "dr jimin lee",
+          "talk_titles": [
+            {
+              "title": "Coral holobiont stress response to environmental change and the genetic resources",
+              "primary": false,
+              "talk_id": "70aec075-c347-4d19-b2ec-b30a0a779028"
+            },
+            {
+              "title": "Marine environmental monitoring: benthic biodiversity and habitat mapping, monitoring technology for marine protected area",
+              "primary": false,
+              "talk_id": "938f1643-e678-4ef9-8a7d-f322bb93e23d"
+            }
+          ],
+          "person_key": "icrs-p-00987",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Young Baek Son",
+          "search_text": "dr young baek son",
+          "talk_titles": [
+            {
+              "title": "Bio-physical individual-based model projections of warming-driven shifts in larval chub mackerel (Scomber japonicus) distribution",
+              "primary": false,
+              "talk_id": "7182d93d-a298-477c-ac72-e393a9026966"
+            },
+            {
+              "title": "Depth-Dependent Thermal Tolerance and Refugia of Expanding Hard Corals in a High-Latitude Climatic Transition Zone: Jeju Island, South Korea",
+              "primary": false,
+              "talk_id": "8cd3fd08-5d1a-4ba5-97bf-7d70e6f6b69c"
+            },
+            {
+              "title": "From Kelp Forests to Coral Reefs in Jeju Island, Korea: Competitive, Trophic, and Thermal Drivers of High-Latitude Tropicalization",
+              "primary": false,
+              "talk_id": "ce41018c-2be5-4962-841f-b399fa183f71"
+            },
+            {
+              "title": "The dual crisis of seaweed ecosystems in Jeju Island, Republic of Korea: Driven by climate change and anthropogenic stressors",
+              "primary": false,
+              "talk_id": "458c529b-cb82-478e-80f9-a31eb577bc6e"
+            }
+          ],
+          "person_key": "icrs-p-01651",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 6,
+      "speaker_count": 9,
       "talk_count": 8,
       "geocode_level": "institute",
       "distance_km": 9286.8,
@@ -16730,7 +18067,8 @@ export const SITE_DATA = {
       "lat": 35.6762,
       "lon": 139.6503,
       "speakers": [
-        "Yuta Miura"
+        "Yuta Miura",
+        "Mika Katayama"
       ],
       "speaker_details": [
         {
@@ -16745,9 +18083,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01192",
           "attended": false
+        },
+        {
+          "name": "Mika Katayama",
+          "search_text": "mika katayama",
+          "talk_titles": [
+            {
+              "title": "Advancement of Coral Measurement and Classification Method Using Remote-Controlled Boat and AI",
+              "primary": false,
+              "talk_id": "04ecfe5d-1c4e-4ffd-81d5-4772cf04da64"
+            }
+          ],
+          "person_key": "icrs-p-00881",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 8841.5,
@@ -16849,7 +18201,8 @@ export const SITE_DATA = {
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Alex Connelly"
+        "Alex Connelly",
+        "Kahaku Poepoe"
       ],
       "speaker_details": [
         {
@@ -16864,9 +18217,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00360",
           "attended": true
+        },
+        {
+          "name": "Kahaku Poepoe",
+          "search_text": "kahaku poepoe",
+          "talk_titles": [
+            {
+              "title": "Co-creating intergenerational knowledge about Hawaiian moi (Polydactylus sexfilis) reproductive cycles in a changing climate",
+              "primary": false,
+              "talk_id": "1c33ce6c-590f-4ae6-b998-31f718d153b9"
+            }
+          ],
+          "person_key": "icrs-p-01372",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -16879,7 +18246,8 @@ export const SITE_DATA = {
       "lat": 33.6227811,
       "lon": 130.4253262,
       "speakers": [
-        "Dr May Jandang"
+        "Dr May Jandang",
+        "Dr Hiro Kan"
       ],
       "speaker_details": [
         {
@@ -16894,9 +18262,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00838",
           "attended": true
+        },
+        {
+          "name": "Dr Hiro Kan",
+          "search_text": "dr hiro kan",
+          "talk_titles": [
+            {
+              "title": "Impact of multiple bleaching events on mesophotic coral communities over a decade in Okinawa.",
+              "primary": false,
+              "talk_id": "a483cfc5-4cc4-4588-b834-4f7f85ed21fa"
+            }
+          ],
+          "person_key": "icrs-p-00877",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 9083.5,
@@ -16914,7 +18296,8 @@ export const SITE_DATA = {
         "Khatija Alliji",
         "Laura-Li Jeannot",
         "Lisa Goberdhan",
-        "Nick Graham"
+        "Nick Graham",
+        "James Robinson"
       ],
       "speaker_details": [
         {
@@ -17054,9 +18437,43 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00682",
           "attended": true
+        },
+        {
+          "name": "James Robinson",
+          "search_text": "james robinson",
+          "talk_titles": [
+            {
+              "title": "From colonies to reefs: multi-scale variation in coral trophic strategy in the Maldives",
+              "primary": false,
+              "talk_id": "e1ea67e0-27f7-48fb-9d22-d2674965f125"
+            },
+            {
+              "title": "Plankton subsidies to coral reefs across global scales",
+              "primary": false,
+              "talk_id": "4a95d695-34b2-4d66-a194-4c7f91ee00eb"
+            },
+            {
+              "title": "Revealing patterns of agreement and divergence in reef fish production estimates",
+              "primary": false,
+              "talk_id": "1610b394-88f5-4621-8fe2-5f873a8b4f72"
+            },
+            {
+              "title": "Stable Isotopes reveal intraspecific variation in pelagic – reef connectivity and implications for coral reef functioning",
+              "primary": false,
+              "talk_id": "06b173e6-8c55-4946-9ab6-0c27ceb1c572"
+            },
+            {
+              "title": "Towards nutrition-sensitive coral reef food systems",
+              "primary": false,
+              "talk_id": "a1b1052a-f1f5-4ec3-82be-144c1cd94871"
+            }
+          ],
+          "person_key": "icrs-p-01468",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 6,
+      "speaker_count": 7,
       "talk_count": 6,
       "geocode_level": "institute",
       "distance_km": 18097.5,
@@ -17241,6 +18658,7 @@ export const SITE_DATA = {
       "lon": 113.9830974,
       "speakers": [
         "Emily Chei",
+        "Novia Kayfetz-Vuong",
         "Yingxin Li"
       ],
       "speaker_details": [
@@ -17268,6 +18686,19 @@ export const SITE_DATA = {
           "attended": true
         },
         {
+          "name": "Novia Kayfetz-Vuong",
+          "search_text": "novia kayfetz-vuong calibrating the mixotrophy spectrum: quantifying nutrient inputs in three corals with different trophic strategies reef-building corals are adapted to a stable, low-nutrient environment through mutualism with endosymbiotic symbiodiniaceae algae. this relationship enables mixotrophy, combining heterotrophic feeding and autotrophic photosynthesis. however, coral holobionts are highly sensitive to disturbances such as eutrophication and warming. eutrophication can reduce coral bleaching resistance, and corals more reliant on autotrophy are generally more susceptible to warming, whereas corals that increase heterotrophic feeding during bleaching show greater resilience. in hong kong, the most comprehensive dataset supporting the link between trophic strategy and resilience identified trophic strategies for nine genera by overlapping the coral and algal isotopic niches. corals with greater overlap between partner niches exhibited range contraction near the declining water quality of the pearl river outflow and faster bleaching under experimental warming. however, the mechanism underpinning variation in isotopic niche overlap remains unclear. higher overlap could result from reduced heterotrophy, enhanced nutrient recycling within the holobiont, or greater autotrophic dependence, while greater niche separation may reflect the opposite traits. we hypothesize that variation in isotopic niche overlap reflects trophic diversification along the mixotrophy spectrum: strongly heterotrophic corals rely more on feeding, while strongly autotrophic corals depend more on their symbionts. we measured photosynthesis, respiration, and feeding rates with isotope tracer experiments to quantify heterotrophic and autotrophic nutrients used by three coral species housed in an in situ common garden nursery: 1) platygya carnosa, a heterotroph with minimal overlap, 2) pavona decussata, mixotroph with incomplete overlap, and 3) acropora samoensis, an autotroph with almost complete niche overlap. preliminary data indicate that a. samoensis has the highest photosynthesis-to-respiration ratio, suggesting that variation in autotrophic capacity underpins differences in isotopic niche overlap. our results elucidate the physiological mechanism underlying the mixotrophy spectrum observed across coral genera and improve the use and understanding of isotopic analysis as an efficient method for determining trophic strategy.",
+          "talk_titles": [
+            {
+              "title": "Calibrating the mixotrophy spectrum: quantifying nutrient inputs in three corals with different trophic strategies",
+              "primary": true,
+              "talk_id": "a369db48-4cf0-4eaf-8788-e57ad9667d0f"
+            }
+          ],
+          "person_key": "icrs-p-00891",
+          "attended": true
+        },
+        {
           "name": "Yingxin Li",
           "search_text": "yingxin li bleaching resilience and recovery of hong kong corals: the role of zooxanthellae and microbiota the coral holobiont is vital for coral health and resilience to bleaching events. in subtropical hong kong, considered a safe haven for corals with 84 reef-building species, five significant bleaching events have occurred in the two decades, affecting over 90% of corals at some sites. this situation underscores the urgent need to understand how local corals respond to stress and recover. to address these questions, we conducted a multi-omics study using three main approaches. first, from 2023 to 2024, we performed a quarterly baseline survey focusing on two bleaching-susceptible species, acropora solitaryensis and montipora peltiformis, and two resilient species, pavona decussata and platygyra carnosa, across three contrasting environmental conditions. we measured zooxanthellae density, chlorophyll-a content, and microbial communities using next-generation sequencing (ngs) techniques. second, we compared these corals during the 2022 bleaching event to identify microbial contributors to resilience. third, we monitored bleached acropora corals in an 11-week recovery experiment, integrating physiological metrics, ngs sequencing, and gene expression studies. preliminary findings reveal that acropora, pavona, and platygyra adjust their zooxanthellae types, mainly cladocopium c1 subclades, while montipora associates with c21. notably, durusdinium was found in bleached corals, indicating its temporary presence during stress. non-bleached corals exhibited beneficial microbial enrichment, whereas bleaching disrupted key metabolic processes. during recovery, significant increases in host genes related to stress response were observed. this research provides essential insights into the factors influencing coral resilience in a changing climate.",
           "talk_titles": [
@@ -17281,45 +18712,15 @@ export const SITE_DATA = {
           "attended": true
         }
       ],
-      "speaker_count": 2,
-      "talk_count": 2,
+      "speaker_count": 3,
+      "talk_count": 3,
       "geocode_level": "institute",
       "distance_km": 9160.9,
-      "search_text": "lingnan university emily chei yingxin li emily chei coral trophic plasticity and acclimatization across a water quality gradient as mixotrophic organisms, scleractinian corals rely on autotrophy through their symbiosis with dinoflagellates, but they are also able to use heterotrophy to supplement their energetic and metabolic needs. in particular, the ability to upregulate feeding has been shown to aid coral survival during instances such as bleaching, low light, or ocean acidification. nutritional flexibility across taxa, however, is not well understood, and it is unclear how nutritional dynamics within the symbiosis change under decreased water quality, an increasingly prevalent concern with the rise of urbanization in coastal regions. here, three genera of corals (acropora, porites, and platygyra) were transplanted to sites spanning a water quality gradient to assess coral trophic plasticity and acclimatization. after six months, transplants were collected and processed for bulk tissue δ13c and δ15n stable isotope values, and stable isotope bayesian ellipses in r (siber) was used to determine trophic strategy via separation of paired host and symbiont ellipses. platygyra had the largest overall host and symbiont isotopic niche separation and, along with porites, showed greater heterotrophy correlated with decreased water quality as a likely response to higher turbidity and light attenuation. conversely, acropora exhibited high autotrophic reliance that did not differ consistently across sites. compound specific stable isotope analysis of amino acids (csia-aa) was performed on a subset of samples and further confirmed genus-specific capacities for trophic plasticity, as well as higher coral trophic positions at lower water quality sites. the results of this study emphasize the importance of nutritional flexibility in acclimatization to environmental stressors and provide a framework for understanding coral resilience in an urbanized marine environment. yingxin li bleaching resilience and recovery of hong kong corals: the role of zooxanthellae and microbiota the coral holobiont is vital for coral health and resilience to bleaching events. in subtropical hong kong, considered a safe haven for corals with 84 reef-building species, five significant bleaching events have occurred in the two decades, affecting over 90% of corals at some sites. this situation underscores the urgent need to understand how local corals respond to stress and recover. to address these questions, we conducted a multi-omics study using three main approaches. first, from 2023 to 2024, we performed a quarterly baseline survey focusing on two bleaching-susceptible species, acropora solitaryensis and montipora peltiformis, and two resilient species, pavona decussata and platygyra carnosa, across three contrasting environmental conditions. we measured zooxanthellae density, chlorophyll-a content, and microbial communities using next-generation sequencing (ngs) techniques. second, we compared these corals during the 2022 bleaching event to identify microbial contributors to resilience. third, we monitored bleached acropora corals in an 11-week recovery experiment, integrating physiological metrics, ngs sequencing, and gene expression studies. preliminary findings reveal that acropora, pavona, and platygyra adjust their zooxanthellae types, mainly cladocopium c1 subclades, while montipora associates with c21. notably, durusdinium was found in bleached corals, indicating its temporary presence during stress. non-bleached corals exhibited beneficial microbial enrichment, whereas bleaching disrupted key metabolic processes. during recovery, significant increases in host genes related to stress response were observed. this research provides essential insights into the factors influencing coral resilience in a changing climate.",
-      "connection_count": 2
+      "search_text": "lingnan university emily chei novia kayfetz-vuong yingxin li emily chei coral trophic plasticity and acclimatization across a water quality gradient as mixotrophic organisms, scleractinian corals rely on autotrophy through their symbiosis with dinoflagellates, but they are also able to use heterotrophy to supplement their energetic and metabolic needs. in particular, the ability to upregulate feeding has been shown to aid coral survival during instances such as bleaching, low light, or ocean acidification. nutritional flexibility across taxa, however, is not well understood, and it is unclear how nutritional dynamics within the symbiosis change under decreased water quality, an increasingly prevalent concern with the rise of urbanization in coastal regions. here, three genera of corals (acropora, porites, and platygyra) were transplanted to sites spanning a water quality gradient to assess coral trophic plasticity and acclimatization. after six months, transplants were collected and processed for bulk tissue δ13c and δ15n stable isotope values, and stable isotope bayesian ellipses in r (siber) was used to determine trophic strategy via separation of paired host and symbiont ellipses. platygyra had the largest overall host and symbiont isotopic niche separation and, along with porites, showed greater heterotrophy correlated with decreased water quality as a likely response to higher turbidity and light attenuation. conversely, acropora exhibited high autotrophic reliance that did not differ consistently across sites. compound specific stable isotope analysis of amino acids (csia-aa) was performed on a subset of samples and further confirmed genus-specific capacities for trophic plasticity, as well as higher coral trophic positions at lower water quality sites. the results of this study emphasize the importance of nutritional flexibility in acclimatization to environmental stressors and provide a framework for understanding coral resilience in an urbanized marine environment. novia kayfetz-vuong calibrating the mixotrophy spectrum: quantifying nutrient inputs in three corals with different trophic strategies reef-building corals are adapted to a stable, low-nutrient environment through mutualism with endosymbiotic symbiodiniaceae algae. this relationship enables mixotrophy, combining heterotrophic feeding and autotrophic photosynthesis. however, coral holobionts are highly sensitive to disturbances such as eutrophication and warming. eutrophication can reduce coral bleaching resistance, and corals more reliant on autotrophy are generally more susceptible to warming, whereas corals that increase heterotrophic feeding during bleaching show greater resilience. in hong kong, the most comprehensive dataset supporting the link between trophic strategy and resilience identified trophic strategies for nine genera by overlapping the coral and algal isotopic niches. corals with greater overlap between partner niches exhibited range contraction near the declining water quality of the pearl river outflow and faster bleaching under experimental warming. however, the mechanism underpinning variation in isotopic niche overlap remains unclear. higher overlap could result from reduced heterotrophy, enhanced nutrient recycling within the holobiont, or greater autotrophic dependence, while greater niche separation may reflect the opposite traits. we hypothesize that variation in isotopic niche overlap reflects trophic diversification along the mixotrophy spectrum: strongly heterotrophic corals rely more on feeding, while strongly autotrophic corals depend more on their symbionts. we measured photosynthesis, respiration, and feeding rates with isotope tracer experiments to quantify heterotrophic and autotrophic nutrients used by three coral species housed in an in situ common garden nursery: 1) platygya carnosa, a heterotroph with minimal overlap, 2) pavona decussata, mixotroph with incomplete overlap, and 3) acropora samoensis, an autotroph with almost complete niche overlap. preliminary data indicate that a. samoensis has the highest photosynthesis-to-respiration ratio, suggesting that variation in autotrophic capacity underpins differences in isotopic niche overlap. our results elucidate the physiological mechanism underlying the mixotrophy spectrum observed across coral genera and improve the use and understanding of isotopic analysis as an efficient method for determining trophic strategy. yingxin li bleaching resilience and recovery of hong kong corals: the role of zooxanthellae and microbiota the coral holobiont is vital for coral health and resilience to bleaching events. in subtropical hong kong, considered a safe haven for corals with 84 reef-building species, five significant bleaching events have occurred in the two decades, affecting over 90% of corals at some sites. this situation underscores the urgent need to understand how local corals respond to stress and recover. to address these questions, we conducted a multi-omics study using three main approaches. first, from 2023 to 2024, we performed a quarterly baseline survey focusing on two bleaching-susceptible species, acropora solitaryensis and montipora peltiformis, and two resilient species, pavona decussata and platygyra carnosa, across three contrasting environmental conditions. we measured zooxanthellae density, chlorophyll-a content, and microbial communities using next-generation sequencing (ngs) techniques. second, we compared these corals during the 2022 bleaching event to identify microbial contributors to resilience. third, we monitored bleached acropora corals in an 11-week recovery experiment, integrating physiological metrics, ngs sequencing, and gene expression studies. preliminary findings reveal that acropora, pavona, and platygyra adjust their zooxanthellae types, mainly cladocopium c1 subclades, while montipora associates with c21. notably, durusdinium was found in bleached corals, indicating its temporary presence during stress. non-bleached corals exhibited beneficial microbial enrichment, whereas bleaching disrupted key metabolic processes. during recovery, significant increases in host genes related to stress response were observed. this research provides essential insights into the factors influencing coral resilience in a changing climate.",
+      "connection_count": 3
     },
     {
       "id": "loc-0231",
-      "affiliation": "Lingnan University, United States",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "speakers": [
-        "Novia Kayfetz-Vuong"
-      ],
-      "speaker_details": [
-        {
-          "name": "Novia Kayfetz-Vuong",
-          "search_text": "novia kayfetz-vuong calibrating the mixotrophy spectrum: quantifying nutrient inputs in three corals with different trophic strategies reef-building corals are adapted to a stable, low-nutrient environment through mutualism with endosymbiotic symbiodiniaceae algae. this relationship enables mixotrophy, combining heterotrophic feeding and autotrophic photosynthesis. however, coral holobionts are highly sensitive to disturbances such as eutrophication and warming. eutrophication can reduce coral bleaching resistance, and corals more reliant on autotrophy are generally more susceptible to warming, whereas corals that increase heterotrophic feeding during bleaching show greater resilience. in hong kong, the most comprehensive dataset supporting the link between trophic strategy and resilience identified trophic strategies for nine genera by overlapping the coral and algal isotopic niches. corals with greater overlap between partner niches exhibited range contraction near the declining water quality of the pearl river outflow and faster bleaching under experimental warming. however, the mechanism underpinning variation in isotopic niche overlap remains unclear. higher overlap could result from reduced heterotrophy, enhanced nutrient recycling within the holobiont, or greater autotrophic dependence, while greater niche separation may reflect the opposite traits. we hypothesize that variation in isotopic niche overlap reflects trophic diversification along the mixotrophy spectrum: strongly heterotrophic corals rely more on feeding, while strongly autotrophic corals depend more on their symbionts. we measured photosynthesis, respiration, and feeding rates with isotope tracer experiments to quantify heterotrophic and autotrophic nutrients used by three coral species housed in an in situ common garden nursery: 1) platygya carnosa, a heterotroph with minimal overlap, 2) pavona decussata, mixotroph with incomplete overlap, and 3) acropora samoensis, an autotroph with almost complete niche overlap. preliminary data indicate that a. samoensis has the highest photosynthesis-to-respiration ratio, suggesting that variation in autotrophic capacity underpins differences in isotopic niche overlap. our results elucidate the physiological mechanism underlying the mixotrophy spectrum observed across coral genera and improve the use and understanding of isotopic analysis as an efficient method for determining trophic strategy.",
-          "talk_titles": [
-            {
-              "title": "Calibrating the mixotrophy spectrum: quantifying nutrient inputs in three corals with different trophic strategies",
-              "primary": true,
-              "talk_id": "a369db48-4cf0-4eaf-8788-e57ad9667d0f"
-            }
-          ],
-          "person_key": "icrs-p-00891",
-          "attended": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
-      "search_text": "lingnan university novia kayfetz-vuong novia kayfetz-vuong calibrating the mixotrophy spectrum: quantifying nutrient inputs in three corals with different trophic strategies reef-building corals are adapted to a stable, low-nutrient environment through mutualism with endosymbiotic symbiodiniaceae algae. this relationship enables mixotrophy, combining heterotrophic feeding and autotrophic photosynthesis. however, coral holobionts are highly sensitive to disturbances such as eutrophication and warming. eutrophication can reduce coral bleaching resistance, and corals more reliant on autotrophy are generally more susceptible to warming, whereas corals that increase heterotrophic feeding during bleaching show greater resilience. in hong kong, the most comprehensive dataset supporting the link between trophic strategy and resilience identified trophic strategies for nine genera by overlapping the coral and algal isotopic niches. corals with greater overlap between partner niches exhibited range contraction near the declining water quality of the pearl river outflow and faster bleaching under experimental warming. however, the mechanism underpinning variation in isotopic niche overlap remains unclear. higher overlap could result from reduced heterotrophy, enhanced nutrient recycling within the holobiont, or greater autotrophic dependence, while greater niche separation may reflect the opposite traits. we hypothesize that variation in isotopic niche overlap reflects trophic diversification along the mixotrophy spectrum: strongly heterotrophic corals rely more on feeding, while strongly autotrophic corals depend more on their symbionts. we measured photosynthesis, respiration, and feeding rates with isotope tracer experiments to quantify heterotrophic and autotrophic nutrients used by three coral species housed in an in situ common garden nursery: 1) platygya carnosa, a heterotroph with minimal overlap, 2) pavona decussata, mixotroph with incomplete overlap, and 3) acropora samoensis, an autotroph with almost complete niche overlap. preliminary data indicate that a. samoensis has the highest photosynthesis-to-respiration ratio, suggesting that variation in autotrophic capacity underpins differences in isotopic niche overlap. our results elucidate the physiological mechanism underlying the mixotrophy spectrum observed across coral genera and improve the use and understanding of isotopic analysis as an efficient method for determining trophic strategy.",
-      "connection_count": 1
-    },
-    {
-      "id": "loc-0232",
       "affiliation": "Louisiana State University, United States",
       "lat": 30.4102406,
       "lon": -91.1857059,
@@ -17328,7 +18729,8 @@ export const SITE_DATA = {
         "Dr Ben Farmer",
         "Gaby Carpenter",
         "Gouri A.",
-        "Jackson Ferber"
+        "Jackson Ferber",
+        "Prof Michael Hellberg"
       ],
       "speaker_details": [
         {
@@ -17450,9 +18852,38 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00562",
           "attended": true
+        },
+        {
+          "name": "Prof Michael Hellberg",
+          "search_text": "prof michael hellberg",
+          "talk_titles": [
+            {
+              "title": "Cryptic diversity and high morphological plasticity in Pocillopora reef-building corals in the Eastern Tropical Pacific",
+              "primary": false,
+              "talk_id": "99b8d17a-3cb5-42c2-b313-88089abc61b6"
+            },
+            {
+              "title": "Divergence under high gene flow in two depth adapted coral ecotypes",
+              "primary": false,
+              "talk_id": "51e2d9d2-b149-4a5b-a430-f24f50dd1b5d"
+            },
+            {
+              "title": "Genomic architecture of divergent eco-morphs in sympatric congener corals",
+              "primary": false,
+              "talk_id": "1cf99284-0d8b-4b17-b13d-b2c090f1630d"
+            },
+            {
+              "title": "Marginal seasonality shows greater differentiation in gene expression than extreme hydrothermal vent activity in a reef-building coral",
+              "primary": false,
+              "talk_id": "9627cc2e-f927-479a-bb70-bfd395b1ceec"
+            }
+          ],
+          "person_key": "icrs-p-00745",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 5,
+      "speaker_count": 6,
       "talk_count": 5,
       "geocode_level": "institute",
       "distance_km": 12301.4,
@@ -17460,7 +18891,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0233",
+      "id": "loc-0232",
       "affiliation": "LSCE, France",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -17500,7 +18931,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0234",
+      "id": "loc-0233",
       "affiliation": "Luminocean, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -17608,7 +19039,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0235",
+      "id": "loc-0234",
       "affiliation": "M.M. Bridge Co., Ltd., Japan",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -17643,7 +19074,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0236",
+      "id": "loc-0235",
       "affiliation": "Macquarie University/University of Groningen, Netherlands",
       "lat": 53.2193266,
       "lon": 6.5628301,
@@ -17673,7 +19104,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0237",
+      "id": "loc-0236",
       "affiliation": "Macquarie University, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -17684,7 +19115,8 @@ export const SITE_DATA = {
         "Juan Esquivel-muelbert",
         "Luisa Fontoura",
         "Patrick Buerger",
-        "Remy Oddenyo"
+        "Remy Oddenyo",
+        "Peter Hughes"
       ],
       "speaker_details": [
         {
@@ -17862,9 +19294,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01279",
           "attended": true
+        },
+        {
+          "name": "Peter Hughes",
+          "search_text": "peter hughes",
+          "talk_titles": [
+            {
+              "title": "Fish on the Move: The role of reef fish connectivity in community-based managed area networks in the South Pacific",
+              "primary": false,
+              "talk_id": "ccc9bf6c-e8e7-4be5-9b7c-79ce54d22874"
+            },
+            {
+              "title": "From Larvae to Livelihoods: Connectivity Insights for Fiji Reef Management",
+              "primary": false,
+              "talk_id": "4373db30-b5cf-47dc-bf90-952d9bd9b9fd"
+            }
+          ],
+          "person_key": "icrs-p-00795",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 7,
+      "speaker_count": 8,
       "talk_count": 9,
       "geocode_level": "country",
       "distance_km": 2303.7,
@@ -17872,12 +19323,13 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0238",
+      "id": "loc-0237",
       "affiliation": "Mahonia Na Dari, Papua New Guinea",
       "lat": -9.4438,
       "lon": 147.1803,
       "speakers": [
-        "Zena Good"
+        "Zena Good",
+        "Cecilie Benjamin"
       ],
       "speaker_details": [
         {
@@ -17892,9 +19344,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00671",
           "attended": true
+        },
+        {
+          "name": "Cecilie Benjamin",
+          "search_text": "cecilie benjamin",
+          "talk_titles": [],
+          "person_key": "icrs-p-00146",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 4120.3,
@@ -17902,12 +19362,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0239",
+      "id": "loc-0238",
       "affiliation": "Malama Maunalua, United States",
       "lat": 21.2822026,
       "lon": -157.7973886,
       "speakers": [
-        "Dan Arencibia"
+        "Dan Arencibia",
+        "Mr Doug Harper"
       ],
       "speaker_details": [
         {
@@ -17927,9 +19388,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00062",
           "attended": true
+        },
+        {
+          "name": "Mr Doug Harper",
+          "search_text": "mr doug harper",
+          "talk_titles": [
+            {
+              "title": "Insights from a Community-Led Ridge-to-Reef Restoration Project in Maunalua Bay, O’ahu, Hawaiʻi",
+              "primary": false,
+              "talk_id": "ae556148-bb10-4793-854b-e855358471ff"
+            },
+            {
+              "title": "Restore with Resilience: Community-Driven Coral Restoration",
+              "primary": false,
+              "talk_id": "4942fc36-be37-4615-b2ce-13b7d57f758f"
+            }
+          ],
+          "person_key": "icrs-p-00724",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 7075.8,
@@ -17937,7 +19417,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0240",
+      "id": "loc-0239",
       "affiliation": "MARE, Portugal",
       "lat": 38.7223,
       "lon": -9.1393,
@@ -17996,7 +19476,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0241",
+      "id": "loc-0240",
       "affiliation": "Marine Biological Association, United Kingdom",
       "lat": 50.3641851,
       "lon": -4.1391682,
@@ -18026,7 +19506,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0242",
+      "id": "loc-0241",
       "affiliation": "Marine Conservation International, United Kingdom",
       "lat": 51.5074,
       "lon": -0.1278,
@@ -18061,7 +19541,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0243",
+      "id": "loc-0242",
       "affiliation": "Marine Conservation Society Seychelles, Seychelles",
       "lat": -4.6210967,
       "lon": 55.4277802,
@@ -18091,7 +19571,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0244",
+      "id": "loc-0243",
       "affiliation": "Marine Environment and Resources Foundation, Philippines",
       "lat": 14.650675,
       "lon": 121.06904,
@@ -18160,7 +19640,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0245",
+      "id": "loc-0244",
       "affiliation": "Marine Institute at Maui Ocean Center, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -18219,7 +19699,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0246",
+      "id": "loc-0245",
       "affiliation": "MarineGEO, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -18264,7 +19744,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0247",
+      "id": "loc-0246",
       "affiliation": "Maritime And Marine Science Center Of Excellence Of Pattimura University",
       "lat": -3.6546187,
       "lon": 128.1956754,
@@ -18299,7 +19779,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0248",
+      "id": "loc-0247",
       "affiliation": "Maritime and Marine Science Center of Excellence,, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -18422,7 +19902,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0249",
+      "id": "loc-0248",
       "affiliation": "Maritime and Marine Science Centre of Excellence,, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -18507,7 +19987,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0250",
+      "id": "loc-0249",
       "affiliation": "Max Planck Institute for Chemistry, Germany",
       "lat": 49.9909856,
       "lon": 8.2290347,
@@ -18581,7 +20061,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0251",
+      "id": "loc-0250",
       "affiliation": "Max Planck Institute for Chemsitry, Germany",
       "lat": 49.9909856,
       "lon": 8.2290347,
@@ -18611,7 +20091,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0252",
+      "id": "loc-0251",
       "affiliation": "McGill University, Canada",
       "lat": 45.5060184,
       "lon": -73.5783235,
@@ -18646,7 +20126,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0253",
+      "id": "loc-0252",
       "affiliation": "Meio University, Japan",
       "lat": 26.6244518,
       "lon": 127.9738733,
@@ -18676,7 +20156,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0254",
+      "id": "loc-0253",
       "affiliation": "Memorial University of Newfoundland and Labrador, Canada",
       "lat": 47.5741117,
       "lon": -52.7352094,
@@ -18706,7 +20186,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0255",
+      "id": "loc-0254",
       "affiliation": "Memorial University",
       "lat": 47.5741117,
       "lon": -52.7352094,
@@ -18736,7 +20216,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0256",
+      "id": "loc-0255",
       "affiliation": "Michigan State University, United States",
       "lat": 42.7250725,
       "lon": -84.4790827,
@@ -18766,7 +20246,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0257",
+      "id": "loc-0256",
       "affiliation": "Micronesian Conservation Coalition, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -18796,7 +20276,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0258",
+      "id": "loc-0257",
       "affiliation": "Mindanao State University - Naawan, Philippines",
       "lat": 8.4291313,
       "lon": 124.2880035,
@@ -18864,7 +20344,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0259",
+      "id": "loc-0258",
       "affiliation": "Mindanao State University, Philippines",
       "lat": 7.9976116,
       "lon": 124.2618724,
@@ -18899,12 +20379,13 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0260",
+      "id": "loc-0259",
       "affiliation": "Minderoo Foundation, Australia",
       "lat": -31.9757379,
       "lon": 115.8219527,
       "speakers": [
-        "Kate Quigley"
+        "Kate Quigley",
+        "Kat Murphy"
       ],
       "speaker_details": [
         {
@@ -18959,9 +20440,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01400",
           "attended": true
+        },
+        {
+          "name": "Kat Murphy",
+          "search_text": "kat murphy",
+          "talk_titles": [],
+          "person_key": "icrs-p-01228",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 5348.9,
@@ -18969,7 +20458,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0261",
+      "id": "loc-0260",
       "affiliation": "Ministry of Fisheries, Oceans and Maritime Affairs - Vanuatu, Vanuatu",
       "lat": -17.7333,
       "lon": 168.3273,
@@ -18999,7 +20488,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0262",
+      "id": "loc-0261",
       "affiliation": "MIT-WHOI Joint Program in Oceanography, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -19029,7 +20518,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0263",
+      "id": "loc-0262",
       "affiliation": "MIT-Woods Hole Joint Program, United States",
       "lat": 41.5264977,
       "lon": -70.6730857,
@@ -19064,7 +20553,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0264",
+      "id": "loc-0263",
       "affiliation": "Moews-Asher Art, Imagery and Design, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -19094,7 +20583,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0265",
+      "id": "loc-0264",
       "affiliation": "Montana State University, United States",
       "lat": 45.6673524,
       "lon": -111.0546211,
@@ -19124,7 +20613,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0266",
+      "id": "loc-0265",
       "affiliation": "Mote Marine Laboratory, United States",
       "lat": 27.3331533,
       "lon": -82.5773352,
@@ -19525,7 +21014,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0267",
+      "id": "loc-0266",
       "affiliation": "MP Tropical Marine Consultant, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -19575,7 +21064,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0268",
+      "id": "loc-0267",
       "affiliation": "MPAConnect, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -19605,7 +21094,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0269",
+      "id": "loc-0268",
       "affiliation": "Murdoch University, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -19635,7 +21124,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0270",
+      "id": "loc-0269",
       "affiliation": "Nagoya University, Japan",
       "lat": 35.1538553,
       "lon": 136.9682402,
@@ -19704,7 +21193,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0271",
+      "id": "loc-0270",
       "affiliation": "Nanyang Technological University, Singapore",
       "lat": 1.3483099,
       "lon": 103.6831347,
@@ -19928,7 +21417,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0272",
+      "id": "loc-0271",
       "affiliation": "National Center for Scientific Research - Rāhui Center, French Polynesia",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -19958,12 +21447,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0273",
+      "id": "loc-0272",
       "affiliation": "National Center for Wildlife, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
       "speakers": [
-        "Afrah Alothman"
+        "Afrah Alothman",
+        "Meshal Shawkrah"
       ],
       "speaker_details": [
         {
@@ -19978,9 +21468,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00042",
           "attended": true
+        },
+        {
+          "name": "Meshal Shawkrah",
+          "search_text": "meshal shawkrah",
+          "talk_titles": [],
+          "person_key": "icrs-p-01589",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 14940.0,
@@ -19988,7 +21486,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0274",
+      "id": "loc-0273",
       "affiliation": "National Centre for Biological Sciences, India",
       "lat": 13.0714323,
       "lon": 77.5802103,
@@ -20023,7 +21521,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0275",
+      "id": "loc-0274",
       "affiliation": "National Coral Reef Institute, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -20108,7 +21606,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0276",
+      "id": "loc-0275",
       "affiliation": "National Geographic Society Pristine Seas, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -20153,7 +21651,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0277",
+      "id": "loc-0276",
       "affiliation": "National Institute of Advanced Industrial Science and Technology, Japan",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -20285,7 +21783,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0278",
+      "id": "loc-0277",
       "affiliation": "National Marine Biodiversity Institute of Korea, South Korea",
       "lat": 36.0172458,
       "lon": 126.6699838,
@@ -20315,7 +21813,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0279",
+      "id": "loc-0278",
       "affiliation": "National Marine Sanctuary Foundation, United States",
       "lat": 38.9952752,
       "lon": -77.0296757,
@@ -20345,12 +21843,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0280",
+      "id": "loc-0279",
       "affiliation": "National Museum of Marine Biology and Aquarium, Taiwan",
       "lat": 22.0460159,
       "lon": 120.6989058,
       "speakers": [
-        "Prof Tung-yung Fan"
+        "Prof Tung-yung Fan",
+        "Dr Chao-yang Kuo"
       ],
       "speaker_details": [
         {
@@ -20380,9 +21879,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00551",
           "attended": true
+        },
+        {
+          "name": "Dr Chao-yang Kuo",
+          "search_text": "dr chao-yang kuo",
+          "talk_titles": [
+            {
+              "title": "Molecular adaptation of reef-building coral Leptoria phrygia to localized thermal anomalies",
+              "primary": false,
+              "talk_id": "ac154c51-a758-4fbd-bf36-05e829dc452e"
+            }
+          ],
+          "person_key": "icrs-p-00955",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 8658.3,
@@ -20390,7 +21903,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0281",
+      "id": "loc-0280",
       "affiliation": "National Museum, Brazil",
       "lat": -23.5448646,
       "lon": -46.7853803,
@@ -20445,7 +21958,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0282",
+      "id": "loc-0281",
       "affiliation": "National Natural Parks of Colombia. Utria National Natural Park",
       "lat": 6.0208234,
       "lon": -77.234003,
@@ -20475,7 +21988,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0283",
+      "id": "loc-0282",
       "affiliation": "National Oceanic and Atmospheric Administration - Fisheries, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -20510,7 +22023,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0284",
+      "id": "loc-0283",
       "affiliation": "National Oceanic and Atmospheric Administration - Pacific Islands",
       "lat": -8.783195,
       "lon": -124.508523,
@@ -20560,7 +22073,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0285",
+      "id": "loc-0284",
       "affiliation": "National Oceanic and Atmospheric Administration, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -20572,7 +22085,8 @@ export const SITE_DATA = {
         "Jamison Gove",
         "Rasheeda Alexander",
         "Rebecca Wenker",
-        "Shannon Ruseborn"
+        "Shannon Ruseborn",
+        "Morgan Short"
       ],
       "speaker_details": [
         {
@@ -20813,9 +22327,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01514",
           "attended": true
+        },
+        {
+          "name": "Morgan Short",
+          "search_text": "morgan short",
+          "talk_titles": [
+            {
+              "title": "Active Rubble Stabilization Promotes Early Increases in Coral Recruitment and Fish Diversity in Hawaii2C",
+              "primary": false,
+              "talk_id": "d921efc6-eb22-457d-9abd-a9a05772cef3"
+            },
+            {
+              "title": "Empowering community-based restoration in the Pacific Islands",
+              "primary": false,
+              "talk_id": "558e01f9-91f3-4fc5-927e-51b15d238404"
+            }
+          ],
+          "person_key": "icrs-p-01606",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 8,
+      "speaker_count": 9,
       "talk_count": 9,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -20823,7 +22356,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0286",
+      "id": "loc-0285",
       "affiliation": "National Pingtung University of Science and Technology, Taiwan",
       "lat": 22.6433454,
       "lon": 120.6098266,
@@ -20853,7 +22386,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0287",
+      "id": "loc-0286",
       "affiliation": "National Research and Innovation Agency, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -20932,7 +22465,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0288",
+      "id": "loc-0287",
       "affiliation": "National Sun Yat-sen University, Taiwan",
       "lat": 22.6283384,
       "lon": 120.2647299,
@@ -21010,7 +22543,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0289",
+      "id": "loc-0288",
       "affiliation": "National Taiwan Ocean University, Malaysia",
       "lat": 3.139,
       "lon": 101.6869,
@@ -21045,7 +22578,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0290",
+      "id": "loc-0289",
       "affiliation": "National Taiwan Ocean University, Taiwan",
       "lat": 25.1505447,
       "lon": 121.7757756,
@@ -21099,7 +22632,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0291",
+      "id": "loc-0290",
       "affiliation": "National Technological Institute of Mexico, Mexico",
       "lat": 19.4326,
       "lon": -99.1332,
@@ -21129,7 +22662,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0292",
+      "id": "loc-0291",
       "affiliation": "National University of Colombia - Caribbean Campus, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -21159,7 +22692,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0293",
+      "id": "loc-0292",
       "affiliation": "National University of Singapore, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -21194,7 +22727,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0294",
+      "id": "loc-0293",
       "affiliation": "National University of Singapore, Singapore",
       "lat": 1.2976493,
       "lon": 103.7766916,
@@ -21218,7 +22751,10 @@ export const SITE_DATA = {
         "Stacia Loong",
         "Sze Hui Foo",
         "Tho Duong",
-        "Wen Xin Sng"
+        "Wen Xin Sng",
+        "Dr Danwei Huang",
+        "Georg Flückiger",
+        "Joel Tan"
       ],
       "speaker_details": [
         {
@@ -21675,9 +23211,90 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01646",
           "attended": true
+        },
+        {
+          "name": "Dr Danwei Huang",
+          "search_text": "dr danwei huang",
+          "talk_titles": [
+            {
+              "title": "A global assessment of anthropogenic, climate and biogeographical drivers of eukaryotic diversity in coral reef cryptobenthic communities",
+              "primary": false,
+              "talk_id": "e0a18bc9-c996-46d5-9fe6-5a1808f5e05b"
+            },
+            {
+              "title": "A stinging review of Singapore’s waters: A description of coastal Medusozoa diversity in the Johor and Singapore Straits",
+              "primary": false,
+              "talk_id": "6a8d93ca-c8c8-4dc0-87ef-fcffaefad70f"
+            },
+            {
+              "title": "Comprehensive High-throughput Assessment of Cryptic Macroinvertebrate Communities on Urbanised Reefs with DNA Barcoding",
+              "primary": false,
+              "talk_id": "f85629bd-8b4c-427a-92a6-2945e81fd500"
+            },
+            {
+              "title": "Diet of the urchin Diadema setosum on urbanised reefs established through DNA metabarcoding",
+              "primary": false,
+              "talk_id": "cba08eee-519d-42ce-8c1b-35cd9af97b8f"
+            },
+            {
+              "title": "Harvesting Sargassum for biofuel applications and reef restoration",
+              "primary": false,
+              "talk_id": "ff9989b6-824e-45ba-9667-ce052dece234"
+            },
+            {
+              "title": "Marine Biodiversity of Southeast Asia (MBSSEA): A call to ARMS for building hard-bottom cryptobenthic biodiversity baselines in the region",
+              "primary": false,
+              "talk_id": "60c77fd7-464b-4cdb-a5d4-fb3c0daf1815"
+            },
+            {
+              "title": "Safeguarding Manipulated Holobionts: Microbial Risk Profiling to Prevent Pathogen Exposure in Heat-Resilient Coral Transplants",
+              "primary": false,
+              "talk_id": "8d2b53f0-6dc6-4c08-8dc7-5ff8e6c45d7f"
+            },
+            {
+              "title": "Same ARMS, Different Results? Assessing COI Primer Bias in Cryptobiome Metabarcoding",
+              "primary": false,
+              "talk_id": "f3d70856-0521-4411-8e0c-1a828d2c89b8"
+            },
+            {
+              "title": "Spatiotemporal eDNA Monitoring of Marine Biodiversity in a Hyperurbanised Coastal Environment",
+              "primary": false,
+              "talk_id": "53686a8f-0f28-4f1d-bbaf-1f6ed7ddf920"
+            },
+            {
+              "title": "What’s in the weeds? epibiotic diversity of Sargassum on tropical reefs",
+              "primary": false,
+              "talk_id": "0857e4a6-e008-4ec2-a52b-e23b320a4673"
+            }
+          ],
+          "person_key": "icrs-p-00788",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Georg Flückiger",
+          "search_text": "georg flückiger",
+          "talk_titles": [],
+          "person_key": "icrs-p-00580",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Joel Tan",
+          "search_text": "joel tan",
+          "talk_titles": [
+            {
+              "title": "Visual cover as a double-edged sword: balancing refuge and risk for grazing reef fishes",
+              "primary": false,
+              "talk_id": "6f2d407f-9d11-4921-9a5d-2049b5b86ab2"
+            }
+          ],
+          "person_key": "icrs-p-01713",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 20,
+      "speaker_count": 23,
       "talk_count": 21,
       "geocode_level": "institute",
       "distance_km": 8417.1,
@@ -21685,7 +23302,7 @@ export const SITE_DATA = {
       "connection_count": 21
     },
     {
-      "id": "loc-0295",
+      "id": "loc-0294",
       "affiliation": "National Yang Ming Chiao Tung University, Taiwan",
       "lat": 24.7868862,
       "lon": 120.9974969,
@@ -21715,7 +23332,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0296",
+      "id": "loc-0295",
       "affiliation": "Naturalis Biodiversity Center, Netherlands",
       "lat": 52.164895,
       "lon": 4.47336,
@@ -21755,7 +23372,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0297",
+      "id": "loc-0296",
       "affiliation": "Nature Conservation Foundation, India",
       "lat": 28.6139,
       "lon": 77.209,
@@ -21790,7 +23407,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0298",
+      "id": "loc-0297",
       "affiliation": "Nature Seychelles",
       "lat": -4.6191,
       "lon": 55.4513,
@@ -21820,7 +23437,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0299",
+      "id": "loc-0298",
       "affiliation": "NEOM Nature Reserve, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -21850,14 +23467,16 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0300",
+      "id": "loc-0299",
       "affiliation": "New York University - Abu Dhabi, United Arab Emirates",
       "lat": 24.5263311,
       "lon": 54.4364913,
       "speakers": [
         "Geórgenes Cavalcante",
         "Rita Bento",
-        "Trent Haydon"
+        "Trent Haydon",
+        "Prof John Burt",
+        "Prof Shady Amin"
       ],
       "speaker_details": [
         {
@@ -21913,9 +23532,77 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00737",
           "attended": true
+        },
+        {
+          "name": "Prof John Burt",
+          "search_text": "prof john burt",
+          "talk_titles": [
+            {
+              "title": "COMPARABLE CORAL DECLINE ON ARTIFICIAL AND NATURAL REEFS DEMONSTRATES CHALLENGES OF IN-SITU CORAL RESTORATION (PERSIAN/ARABIAN GULF)",
+              "primary": false,
+              "talk_id": "53f7b05b-5a26-4bdf-8f9d-313e5a360562"
+            },
+            {
+              "title": "Cryptobenthic fish communities of the future: Insights from the world hottest reefs",
+              "primary": false,
+              "talk_id": "9330b151-5181-4d64-83ba-35a001fa7284"
+            },
+            {
+              "title": "From Fragmented Records to Regional Integration: Data Diplomacy for Coral Reef Monitoring in the World’s Hottest Sea",
+              "primary": false,
+              "talk_id": "84949190-bdb5-4305-888e-a5d6e3443bed"
+            },
+            {
+              "title": "Marine heatwaves select for thermal tolerance in a reef-building coral",
+              "primary": false,
+              "talk_id": "349984f0-faad-4e5b-b90a-bbb6063caecf"
+            },
+            {
+              "title": "Signatures of genomic and symbiont selection in the coral Porites harrisoni from the Persian/Arabian Gulf",
+              "primary": false,
+              "talk_id": "c3ed4e98-2cfb-4a6d-a571-68c171986ad6"
+            },
+            {
+              "title": "Stability and Decline: Regional Contrasts in Coral Size Structure Across a Decade of Extreme Thermal Stress",
+              "primary": false,
+              "talk_id": "fceb1e2c-d8ce-4e3f-a045-71ec70ca4a5b"
+            },
+            {
+              "title": "Steroid hormone production by coral-associated Endozoicomonas during thermal stress",
+              "primary": false,
+              "talk_id": "245066e2-5a98-4eb7-b772-1fc318243783"
+            },
+            {
+              "title": "Thermal Stress and Oceanographic Modulation of Coral Bleaching in the Arabian Gulf",
+              "primary": false,
+              "talk_id": "4aae7269-7487-44e3-9448-20f26d3dabda"
+            }
+          ],
+          "person_key": "icrs-p-00250",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof Shady Amin",
+          "search_text": "prof shady amin",
+          "talk_titles": [
+            {
+              "title": "Steroid hormone production by coral-associated Endozoicomonas during thermal stress",
+              "primary": false,
+              "talk_id": "245066e2-5a98-4eb7-b772-1fc318243783"
+            },
+            {
+              "title": "Two decades of Endozoicomonadaceae research: where are we now, and where are we headed?",
+              "primary": false,
+              "talk_id": "77474286-6665-48b7-910f-46ccfacb6fc8"
+            }
+          ],
+          "person_key": "icrs-p-00047",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 5,
       "talk_count": 4,
       "geocode_level": "institute",
       "distance_km": 14240.1,
@@ -21923,7 +23610,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0301",
+      "id": "loc-0300",
       "affiliation": "Newcastle University, United Kingdom",
       "lat": 54.9791871,
       "lon": -1.6146608,
@@ -21935,7 +23622,8 @@ export const SITE_DATA = {
         "John Stratford",
         "Ni Wayan Purnama Sari",
         "Sassa Jordan",
-        "Sophie Carolan"
+        "Sophie Carolan",
+        "Theresa Rueger"
       ],
       "speaker_details": [
         {
@@ -22261,9 +23949,38 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00284",
           "attended": true
+        },
+        {
+          "name": "Theresa Rueger",
+          "search_text": "theresa rueger",
+          "talk_titles": [
+            {
+              "title": "Coral Reproductive Phenology in Malaysia - Contrasting Spawning Patterns on Opposite Coasts",
+              "primary": false,
+              "talk_id": "f6019d86-5e4c-4275-a9db-0c2287d401b9"
+            },
+            {
+              "title": "Drone imaging can accurately assess coral cover, growth form, and coral bleaching for shallow coral reefs",
+              "primary": false,
+              "talk_id": "63cbf3d7-b26a-4e01-876a-8991ab997870"
+            },
+            {
+              "title": "Ecological and Mechanistic Drivers of the Collapse of the Iconic Anemone-Anemonefish Mutualism",
+              "primary": false,
+              "talk_id": "6eff5b55-b512-44e3-8b0f-246f045a21ac"
+            },
+            {
+              "title": "The impact of light levels on coral cover during the fourth global bleaching event: a case study from Kimbe Bay, Papua New Guinea",
+              "primary": false,
+              "talk_id": "4a0d33a1-9155-45ff-a13c-857056f36f59"
+            }
+          ],
+          "person_key": "icrs-p-02323",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 8,
+      "speaker_count": 9,
       "talk_count": 14,
       "geocode_level": "institute",
       "distance_km": 17980.3,
@@ -22271,7 +23988,7 @@ export const SITE_DATA = {
       "connection_count": 14
     },
     {
-      "id": "loc-0302",
+      "id": "loc-0301",
       "affiliation": "North Carolina State University, El Salvador",
       "lat": 13.6929,
       "lon": -89.2182,
@@ -22301,7 +24018,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0303",
+      "id": "loc-0302",
       "affiliation": "North Carolina State University, United States",
       "lat": 35.7850744,
       "lon": -78.6812824,
@@ -22359,7 +24076,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0304",
+      "id": "loc-0303",
       "affiliation": "Northeastern University Marine Science Center, United States",
       "lat": 42.4185262,
       "lon": -70.9073684,
@@ -22399,7 +24116,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0305",
+      "id": "loc-0304",
       "affiliation": "Northeastern University, United States",
       "lat": 42.3398067,
       "lon": -71.0891717,
@@ -22429,7 +24146,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0306",
+      "id": "loc-0305",
       "affiliation": "Northwestern University - Marcelino Lab, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -22459,12 +24176,14 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0307",
+      "id": "loc-0306",
       "affiliation": "Northwestern University, United States",
       "lat": 42.0564594,
       "lon": -87.675267,
       "speakers": [
-        "Shanna Davidson"
+        "Shanna Davidson",
+        "Dr Luisa Marcelino",
+        "Dr Vadim Backman"
       ],
       "speaker_details": [
         {
@@ -22484,9 +24203,42 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00419",
           "attended": true
+        },
+        {
+          "name": "Dr Luisa Marcelino",
+          "search_text": "dr luisa marcelino",
+          "talk_titles": [
+            {
+              "title": "CoralChromSTEM: Deciphering the Nanoscale Chromatin 3D Organization of Transcriptional Plasticity in the reef-building corals Montipora digitata and Pocillopora damicornis",
+              "primary": false,
+              "talk_id": "5e3b190b-58e7-46f4-a259-be47b3228b31"
+            },
+            {
+              "title": "Uncovering Coral Epigenetics: Optimizing ChIP-seq to Map Histone Modifications in Reef-Building Corals",
+              "primary": false,
+              "talk_id": "78b43b83-211c-456c-9e74-c54d1f6ebebe"
+            }
+          ],
+          "person_key": "icrs-p-01091",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Vadim Backman",
+          "search_text": "dr vadim backman",
+          "talk_titles": [
+            {
+              "title": "CoralChromSTEM: Deciphering the Nanoscale Chromatin 3D Organization of Transcriptional Plasticity in the reef-building corals Montipora digitata and Pocillopora damicornis",
+              "primary": false,
+              "talk_id": "5e3b190b-58e7-46f4-a259-be47b3228b31"
+            }
+          ],
+          "person_key": "icrs-p-00081",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 13196.5,
@@ -22494,7 +24246,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0308",
+      "id": "loc-0307",
       "affiliation": "Nova Southeastern University",
       "lat": 26.0791417,
       "lon": -80.2465466,
@@ -22533,7 +24285,10 @@ export const SITE_DATA = {
         "Sasha Wheeler",
         "Tristan Buckell",
         "Whitney Schwab",
-        "Zach Niedermaier"
+        "Zach Niedermaier",
+        "Hope Wilson",
+        "Samantha Cook",
+        "Stephanie Ball"
       ],
       "speaker_details": [
         {
@@ -23250,9 +25005,44 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01264",
           "attended": true
+        },
+        {
+          "name": "Hope Wilson",
+          "search_text": "hope wilson",
+          "talk_titles": [
+            {
+              "title": "From Establishment to in situ Gamete Collection: Coral Spawning Hubs in Southeast Florida",
+              "primary": false,
+              "talk_id": "72a1e200-0f0e-41f2-b548-f8e4b2bb7838"
+            },
+            {
+              "title": "Incipient Pocillopora reef formation at Devil’s Crown – A glimmer of hope from the Galápagos Islands",
+              "primary": false,
+              "talk_id": "5fffb0bf-956d-4ec8-8e7d-0d329854cfeb"
+            }
+          ],
+          "person_key": "icrs-p-01892",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Samantha Cook",
+          "search_text": "samantha cook",
+          "talk_titles": [],
+          "person_key": "icrs-p-00366",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Stephanie Ball",
+          "search_text": "stephanie ball",
+          "talk_titles": [],
+          "person_key": "icrs-p-00092",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 35,
+      "speaker_count": 38,
       "talk_count": 41,
       "geocode_level": "institute",
       "distance_km": 12978.0,
@@ -23260,7 +25050,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0309",
+      "id": "loc-0308",
       "affiliation": "Nā Kai ʻEwalu, United States",
       "lat": 20.8923243,
       "lon": -156.4687726,
@@ -23314,7 +25104,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0310",
+      "id": "loc-0309",
       "affiliation": "Observatoire Océanologique De Banyuls-sur-mer",
       "lat": 42.4802804,
       "lon": 3.1366067,
@@ -23349,7 +25139,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0311",
+      "id": "loc-0310",
       "affiliation": "Ocean Rescue Alliance International, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -23379,7 +25169,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0312",
+      "id": "loc-0311",
       "affiliation": "Ocean University of Sri Lanka, Sri Lanka",
       "lat": 6.9749431,
       "lon": 79.8721717,
@@ -23414,7 +25204,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0313",
+      "id": "loc-0312",
       "affiliation": "Oceanographic Institute, Brazil",
       "lat": -23.5609893,
       "lon": -46.7320137,
@@ -23454,7 +25244,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0314",
+      "id": "loc-0313",
       "affiliation": "Ochanomizu University, Japan",
       "lat": 35.7188353,
       "lon": 139.7315093,
@@ -23484,7 +25274,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0315",
+      "id": "loc-0314",
       "affiliation": "Ohio State University, United States",
       "lat": 40.0060889,
       "lon": -83.0282624,
@@ -23641,7 +25431,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0316",
+      "id": "loc-0315",
       "affiliation": "Okinawa Institute of Science and Technology, Japan",
       "lat": 26.4649533,
       "lon": 127.8301187,
@@ -23695,7 +25485,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0317",
+      "id": "loc-0316",
       "affiliation": "Old Dominion University, United States",
       "lat": 36.8853217,
       "lon": -76.3058786,
@@ -23872,7 +25662,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0318",
+      "id": "loc-0317",
       "affiliation": "One People One Reef, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -23926,7 +25716,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0319",
+      "id": "loc-0318",
       "affiliation": "OneReef Worldwide Stewardship, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -23956,7 +25746,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0320",
+      "id": "loc-0319",
       "affiliation": "Oregon State University, United States",
       "lat": 44.5618097,
       "lon": -123.2822671,
@@ -24053,7 +25843,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0321",
+      "id": "loc-0320",
       "affiliation": "Oswaldo Cruz Foundation, Brazil",
       "lat": -22.8772312,
       "lon": -43.243633,
@@ -24083,12 +25873,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0322",
+      "id": "loc-0321",
       "affiliation": "Pacific Blue Foundation, United States",
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Dr David Kline"
+        "Dr David Kline",
+        "Alexandra Dempsey"
       ],
       "speaker_details": [
         {
@@ -24128,9 +25919,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00935",
           "attended": true
+        },
+        {
+          "name": "Alexandra Dempsey",
+          "search_text": "alexandra dempsey",
+          "talk_titles": [
+            {
+              "title": "Assessing changes in benthic reef communities between 2017 and 2023 in Beqa Lagoon, Fiji using CoralNet",
+              "primary": false,
+              "talk_id": "d62a1c7b-1219-4ba4-ad41-f167f294d7c9"
+            }
+          ],
+          "person_key": "icrs-p-00443",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -24138,7 +25943,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0323",
+      "id": "loc-0322",
       "affiliation": "Pacific Community, New Caledonia",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -24168,7 +25973,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0324",
+      "id": "loc-0323",
       "affiliation": "Pacific Islands Fisheries Science Center",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -24257,7 +26062,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0325",
+      "id": "loc-0324",
       "affiliation": "Palau International Coral Reef Center, Palau",
       "lat": 7.3385949,
       "lon": 134.4663622,
@@ -24269,7 +26074,9 @@ export const SITE_DATA = {
         "Marie-Lauren Piot",
         "Piera Biondi",
         "Uly Olsudong",
-        "Victor Nestor"
+        "Victor Nestor",
+        "Geraldine Rengiil",
+        "Roxanne Siual Blesam"
       ],
       "speaker_details": [
         {
@@ -24500,9 +26307,47 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01256",
           "attended": true
+        },
+        {
+          "name": "Geraldine Rengiil",
+          "search_text": "geraldine rengiil",
+          "talk_titles": [
+            {
+              "title": "Palau eDNA Project: Integrating accessible and innovative technologies to understand biodiversity across large ocean space and the interconnection between coral reef and pelagic ecosystems",
+              "primary": false,
+              "talk_id": "74ab712a-e27a-4cbc-a193-6ca37069039c"
+            },
+            {
+              "title": "Palau’s coral reefs: 22 years of monitoring reveal reef changes, disturbance, and recovery potential",
+              "primary": false,
+              "talk_id": "d2b2136b-c498-4550-a146-3c7801d502cf"
+            },
+            {
+              "title": "The impact of Allee effects on coral reef futures",
+              "primary": false,
+              "talk_id": "cf4d7f71-9259-4571-8562-3bf81e0f6516"
+            }
+          ],
+          "person_key": "icrs-p-01440",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Roxanne Siual Blesam",
+          "search_text": "roxanne siual blesam",
+          "talk_titles": [
+            {
+              "title": "Integrating evolutionary adaptation into reef rehabilitation to build climate change resilience",
+              "primary": false,
+              "talk_id": "ad6ea5e8-0df8-4a30-8c60-9fab61ef1f8f"
+            }
+          ],
+          "person_key": "icrs-p-00179",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 8,
+      "speaker_count": 10,
       "talk_count": 10,
       "geocode_level": "institute",
       "distance_km": 6458.2,
@@ -24510,7 +26355,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0326",
+      "id": "loc-0325",
       "affiliation": "Pauahi Bishop Museum, United States",
       "lat": 21.3329195,
       "lon": -157.8706127,
@@ -24545,7 +26390,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0327",
+      "id": "loc-0326",
       "affiliation": "Pelita Bangsa University, Indonesia",
       "lat": -6.3241085,
       "lon": 107.1696207,
@@ -24585,7 +26430,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0328",
+      "id": "loc-0327",
       "affiliation": "Pennsylvania State University, United States",
       "lat": 40.7982133,
       "lon": -77.8599084,
@@ -24692,7 +26537,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0329",
+      "id": "loc-0328",
       "affiliation": "Perry Institute for Marine Science, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -24761,7 +26606,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0330",
+      "id": "loc-0329",
       "affiliation": "Perry Institute for Marine Science, United States",
       "lat": 26.9584999,
       "lon": -80.0876701,
@@ -24821,7 +26666,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0331",
+      "id": "loc-0330",
       "affiliation": "Pondicherry University, India",
       "lat": 12.0182619,
       "lon": 79.8568461,
@@ -24851,7 +26696,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0332",
+      "id": "loc-0331",
       "affiliation": "Posgrado en Ciencias del Mar y Limnología, Mexico",
       "lat": 19.3289134,
       "lon": -99.1788894,
@@ -24881,7 +26726,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0333",
+      "id": "loc-0332",
       "affiliation": "Positive Ripple Consulting, France",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -24911,7 +26756,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0334",
+      "id": "loc-0333",
       "affiliation": "Princeton University, United States",
       "lat": 40.3430942,
       "lon": -74.6550739,
@@ -24941,7 +26786,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0335",
+      "id": "loc-0334",
       "affiliation": "Projeto Costão Rochoso, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -24986,12 +26831,14 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0336",
+      "id": "loc-0335",
       "affiliation": "PT Pupuk Kalimantan Timur, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
       "speakers": [
-        "Astri Agustina"
+        "Astri Agustina",
+        "Dimas Prasetyo",
+        "Misbakhul Bait"
       ],
       "speaker_details": [
         {
@@ -25011,9 +26858,47 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00024",
           "attended": true
+        },
+        {
+          "name": "Dimas Prasetyo",
+          "search_text": "dimas prasetyo",
+          "talk_titles": [
+            {
+              "title": "Integration Coral Restoration through Long-term Stakeholder Engagement and its Independence Governance",
+              "primary": false,
+              "talk_id": "9b7a0aa8-d21f-4f77-972e-51151fccd24e"
+            },
+            {
+              "title": "Quindecennial Consecutively Collaborative Coral Restoration in Tebok Batang, Bontang, East Kalimantan, Indonesia.",
+              "primary": false,
+              "talk_id": "c638b3bf-06b0-430a-a80b-3979f1d658f2"
+            }
+          ],
+          "person_key": "icrs-p-01389",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Misbakhul Bait",
+          "search_text": "misbakhul bait",
+          "talk_titles": [
+            {
+              "title": "Integration Coral Restoration through Long-term Stakeholder Engagement and its Independence Governance",
+              "primary": false,
+              "talk_id": "9b7a0aa8-d21f-4f77-972e-51151fccd24e"
+            },
+            {
+              "title": "Quindecennial Consecutively Collaborative Coral Restoration in Tebok Batang, Bontang, East Kalimantan, Indonesia.",
+              "primary": false,
+              "talk_id": "c638b3bf-06b0-430a-a80b-3979f1d658f2"
+            }
+          ],
+          "person_key": "icrs-p-00087",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 2,
       "geocode_level": "country",
       "distance_km": 7634.5,
@@ -25021,7 +26906,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0337",
+      "id": "loc-0336",
       "affiliation": "Qatar University, Qatar",
       "lat": 25.376139,
       "lon": 51.4830739,
@@ -25056,7 +26941,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0338",
+      "id": "loc-0337",
       "affiliation": "Queensland Museum, Australia",
       "lat": -27.473109,
       "lon": 153.0181887,
@@ -25155,7 +27040,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0339",
+      "id": "loc-0338",
       "affiliation": "Queensland University of Technology, Australia",
       "lat": -27.4778241,
       "lon": 153.0274859,
@@ -25281,7 +27166,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0340",
+      "id": "loc-0339",
       "affiliation": "Raising Coral Costa Rica, Costa Rica",
       "lat": 8.5388525,
       "lon": -83.3067291,
@@ -25321,7 +27206,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0341",
+      "id": "loc-0340",
       "affiliation": "Ramkhamhaeng University, Thailand",
       "lat": 13.7587013,
       "lon": 100.6181488,
@@ -25724,7 +27609,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0342",
+      "id": "loc-0341",
       "affiliation": "Randolph-Macon College, United States",
       "lat": 37.7631796,
       "lon": -77.4773666,
@@ -25754,7 +27639,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0343",
+      "id": "loc-0342",
       "affiliation": "Rare - Indonesia, Indonesia",
       "lat": -6.5853769,
       "lon": 106.8010277,
@@ -25789,7 +27674,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0344",
+      "id": "loc-0343",
       "affiliation": "Rebuilding with Nature, Japan",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -25819,7 +27704,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0345",
+      "id": "loc-0344",
       "affiliation": "Red Sea Global, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -25849,7 +27734,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0346",
+      "id": "loc-0345",
       "affiliation": "Reef and Rainforest Research Centre, Australia",
       "lat": -16.9246983,
       "lon": 145.7789583,
@@ -25923,12 +27808,13 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0347",
+      "id": "loc-0346",
       "affiliation": "Reef Check Indonesia, Indonesia",
       "lat": -8.6848473,
       "lon": 115.2425564,
       "speakers": [
-        "Derta Prabuning"
+        "Derta Prabuning",
+        "Fawzia Nasoetion"
       ],
       "speaker_details": [
         {
@@ -25958,9 +27844,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01384",
           "attended": true
+        },
+        {
+          "name": "Fawzia Nasoetion",
+          "search_text": "fawzia nasoetion",
+          "talk_titles": [
+            {
+              "title": "How Locals Make Their Voices Heard through an Inclusive System in Indonesian Coral Reef HUB",
+              "primary": false,
+              "talk_id": "73f2e8d1-1213-4c74-bacf-17ddc93e418d"
+            },
+            {
+              "title": "Near-real-time Data and Intervention during Hot Season in the Archipelago Nation: A Case of Indonesian Coral Reef Hub",
+              "primary": false,
+              "talk_id": "9c58a1d1-de9c-4438-89d7-3a2e68e0ad70"
+            }
+          ],
+          "person_key": "icrs-p-01244",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 6731.9,
@@ -25968,13 +27873,14 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0348",
+      "id": "loc-0347",
       "affiliation": "Reef Conservation, Mauritius",
       "lat": -19.9902655,
       "lon": 57.5991267,
       "speakers": [
         "Melanie Ricot",
-        "Sruti Jeetun"
+        "Sruti Jeetun",
+        "Kathy Young"
       ],
       "speaker_details": [
         {
@@ -26072,9 +27978,33 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00845",
           "attended": true
+        },
+        {
+          "name": "Kathy Young",
+          "search_text": "kathy young",
+          "talk_titles": [
+            {
+              "title": "Assessing bleaching and early recovery of nursery-grown corals in Mauritius: species and size effects.",
+              "primary": false,
+              "talk_id": "12c2a8f6-6802-4771-a280-a6a4da0da63c"
+            },
+            {
+              "title": "Building Local Capacity for Coral Restoration in Mauritius",
+              "primary": false,
+              "talk_id": "953876f8-e5ee-45f7-9d3f-c48878546b13"
+            },
+            {
+              "title": "Regenerative reef tourism for biodiversity recovery: Baseline assessment of rare corals to support Land-based coral propagation in Mauritius",
+              "primary": false,
+              "talk_id": "a76064ca-7e54-403d-b980-d07bc159d167"
+            }
+          ],
+          "person_key": "icrs-p-01925",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 3,
       "talk_count": 6,
       "geocode_level": "institute",
       "distance_km": 10891.6,
@@ -26082,7 +28012,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0349",
+      "id": "loc-0348",
       "affiliation": "Reef Explorer - Fiji, Fiji",
       "lat": -18.1416,
       "lon": 178.4419,
@@ -26172,7 +28102,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0350",
+      "id": "loc-0349",
       "affiliation": "Reef Support, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -26202,7 +28132,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0351",
+      "id": "loc-0350",
       "affiliation": "Rekam Nusantara Foundation, Indonesia",
       "lat": -6.5888352,
       "lon": 106.7982128,
@@ -26256,7 +28186,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0352",
+      "id": "loc-0351",
       "affiliation": "Research Center for Biota System, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -26296,7 +28226,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0353",
+      "id": "loc-0352",
       "affiliation": "Resiliensea Immersive, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -26326,7 +28256,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0354",
+      "id": "loc-0353",
       "affiliation": "Rethinking, Rebuilding, Regenerating Coral Reefs, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -26356,7 +28286,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0355",
+      "id": "loc-0354",
       "affiliation": "Reva Atea, French Polynesia",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -26401,7 +28331,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0356",
+      "id": "loc-0355",
       "affiliation": "Rosenstiel School of Marine, Atmospheric and Earth, United States",
       "lat": 25.7324169,
       "lon": -80.1636566,
@@ -26481,7 +28411,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0357",
+      "id": "loc-0356",
       "affiliation": "Rosenstiel School of Marine, Atmospheric, and Earth, United States",
       "lat": 25.7324169,
       "lon": -80.1636566,
@@ -26525,7 +28455,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0358",
+      "id": "loc-0357",
       "affiliation": "Royal Netherlands Institute for Sea Research, Netherlands",
       "lat": 51.4887209,
       "lon": 4.0568124,
@@ -26570,7 +28500,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0359",
+      "id": "loc-0358",
       "affiliation": "RPI under contract to NOAA National Ocean Service",
       "lat": 42.7297628,
       "lon": -73.6788884,
@@ -26625,7 +28555,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0360",
+      "id": "loc-0359",
       "affiliation": "Ruhr University - Bochum, Germany",
       "lat": 51.444419,
       "lon": 7.2613027,
@@ -26680,7 +28610,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0361",
+      "id": "loc-0360",
       "affiliation": "Ruhuna University, Sri Lanka",
       "lat": 5.9383232,
       "lon": 80.5764962,
@@ -26715,7 +28645,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0362",
+      "id": "loc-0361",
       "affiliation": "Sail for Reefs, Puerto Rico",
       "lat": 18.4655,
       "lon": -66.1057,
@@ -26750,7 +28680,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0363",
+      "id": "loc-0362",
       "affiliation": "San Diego State University, United States",
       "lat": 32.7754647,
       "lon": -117.0711887,
@@ -26804,7 +28734,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0364",
+      "id": "loc-0363",
       "affiliation": "Saudi Aramco, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -26834,7 +28764,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0365",
+      "id": "loc-0364",
       "affiliation": "Scripps Institution of Oceanography",
       "lat": 32.8681401,
       "lon": -117.2503233,
@@ -27229,7 +29159,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0366",
+      "id": "loc-0365",
       "affiliation": "Sea Education Association, United States",
       "lat": 41.5486144,
       "lon": -70.6453534,
@@ -27259,7 +29189,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0367",
+      "id": "loc-0366",
       "affiliation": "Sea Ventures Marine Response Unit, Puerto Rico",
       "lat": 18.3401286,
       "lon": -65.6401996,
@@ -27294,7 +29224,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0368",
+      "id": "loc-0367",
       "affiliation": "Sea Women of Melanesia Inc, Papua New Guinea",
       "lat": -9.4438,
       "lon": 147.1803,
@@ -27324,12 +29254,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0369",
+      "id": "loc-0368",
       "affiliation": "Seatrees, United States",
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Orion Mccarthy"
+        "Orion Mccarthy",
+        "Leah Hays"
       ],
       "speaker_details": [
         {
@@ -27364,9 +29295,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01130",
           "attended": true
+        },
+        {
+          "name": "Leah Hays",
+          "search_text": "leah hays",
+          "talk_titles": [
+            {
+              "title": "Coral in Focus: Leveraging Samsung technology to democratize coral reef restoration",
+              "primary": false,
+              "talk_id": "35c21235-fb73-4de6-8532-4e7b9d6c74f8"
+            }
+          ],
+          "person_key": "icrs-p-00738",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 4,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -27374,7 +29319,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0370",
+      "id": "loc-0369",
       "affiliation": "SECORE International, Mauritius",
       "lat": -20.1609,
       "lon": 57.5012,
@@ -27409,7 +29354,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0371",
+      "id": "loc-0370",
       "affiliation": "SECORE International, Mexico",
       "lat": 19.4326,
       "lon": -99.1332,
@@ -27449,13 +29394,14 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0372",
+      "id": "loc-0371",
       "affiliation": "SECORE International, United States",
       "lat": 40.037692,
       "lon": -83.142082,
       "speakers": [
         "Aric Bickel",
-        "Margaret Miller"
+        "Margaret Miller",
+        "Marie Anielle Espiegle"
       ],
       "speaker_details": [
         {
@@ -27528,9 +29474,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01177",
           "attended": true
+        },
+        {
+          "name": "Marie Anielle Espiegle",
+          "search_text": "marie anielle espiegle",
+          "talk_titles": [
+            {
+              "title": "Ecological Transformation and Recovery Limits on a Remote Indian Ocean Reef: Insights from a Decade of Community-Led Monitoring and Restoration in Rodrigues",
+              "primary": false,
+              "talk_id": "3f47dab4-a0c6-4578-a8a7-1999acb674ad"
+            },
+            {
+              "title": "From Spawning to Seeding: Advancing Larval-Based Coral Restoration in a Changing Indian Ocean",
+              "primary": false,
+              "talk_id": "b7b309f5-9054-479c-823a-7546d4d5245d"
+            }
+          ],
+          "person_key": "icrs-p-00538",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 3,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 13448.0,
@@ -27538,7 +29503,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0373",
+      "id": "loc-0372",
       "affiliation": "Senckenberg Nature Museum - Frankfurt, Germany",
       "lat": 50.1175579,
       "lon": 8.6522363,
@@ -27593,7 +29558,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0374",
+      "id": "loc-0373",
       "affiliation": "Senckenberg Research Institute",
       "lat": 50.9837258,
       "lon": 11.3278793,
@@ -27623,7 +29588,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0375",
+      "id": "loc-0374",
       "affiliation": "Settide, LLC, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -27668,12 +29633,13 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0376",
+      "id": "loc-0375",
       "affiliation": "Seychelles Islands Foundation, Seychelles",
       "lat": -4.5833333,
       "lon": 55.6666667,
       "speakers": [
-        "Anna Koester"
+        "Anna Koester",
+        "Noah Dine"
       ],
       "speaker_details": [
         {
@@ -27698,9 +29664,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00942",
           "attended": true
+        },
+        {
+          "name": "Noah Dine",
+          "search_text": "noah dine",
+          "talk_titles": [
+            {
+              "title": "Impacts and recovery trajectories from the third and fourth global coral bleaching events at Aldabra Atoll, Seychelles",
+              "primary": false,
+              "talk_id": "85d6d031-f675-4f6f-bfbb-cdf9a8260e3e"
+            }
+          ],
+          "person_key": "icrs-p-00464",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 12217.5,
@@ -27708,7 +29688,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0377",
+      "id": "loc-0376",
       "affiliation": "Shahid Beheshti University Of Tehran",
       "lat": 35.7999202,
       "lon": 51.3938048,
@@ -27738,7 +29718,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0378",
+      "id": "loc-0377",
       "affiliation": "Shantou University, China",
       "lat": 23.409312,
       "lon": 116.63429,
@@ -27768,7 +29748,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0379",
+      "id": "loc-0378",
       "affiliation": "Shenzhen MSU-BIT University, China",
       "lat": 22.6826092,
       "lon": 114.2056483,
@@ -27803,7 +29783,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0380",
+      "id": "loc-0379",
       "affiliation": "Shoals Rodrigues, Mauritius",
       "lat": -19.6827533,
       "lon": 63.4176398,
@@ -27833,7 +29813,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0381",
+      "id": "loc-0380",
       "affiliation": "Silliiman University, Philippines",
       "lat": 9.311631,
       "lon": 123.3073105,
@@ -27868,7 +29848,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0382",
+      "id": "loc-0381",
       "affiliation": "Silliman University, Philippines",
       "lat": 9.311631,
       "lon": 123.3073105,
@@ -27970,7 +29950,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0383",
+      "id": "loc-0382",
       "affiliation": "Smithsonian Environmental Research Center, United States",
       "lat": 38.9015623,
       "lon": -76.5564251,
@@ -28038,7 +30018,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0384",
+      "id": "loc-0383",
       "affiliation": "Smithsonian Institution, United States",
       "lat": 38.8860146,
       "lon": -77.0213921,
@@ -28127,7 +30107,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0385",
+      "id": "loc-0384",
       "affiliation": "Smithsonian Marine Station, United States",
       "lat": 27.4600815,
       "lon": -80.311461,
@@ -28167,7 +30147,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0386",
+      "id": "loc-0385",
       "affiliation": "Smithsonian Tropical Research Center, Panama",
       "lat": 8.9621166,
       "lon": -79.5445144,
@@ -28197,7 +30177,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0387",
+      "id": "loc-0386",
       "affiliation": "Smithsonian Tropical Research Institute - Panama, Panama",
       "lat": 8.9824,
       "lon": -79.5199,
@@ -28232,7 +30212,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0388",
+      "id": "loc-0387",
       "affiliation": "Smithsonian Tropical Research Institute, Finland",
       "lat": 60.1699,
       "lon": 24.9384,
@@ -28262,7 +30242,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0389",
+      "id": "loc-0388",
       "affiliation": "Smithsonian Tropical Research Institute, Panama",
       "lat": 8.9824,
       "lon": -79.5199,
@@ -28438,7 +30418,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0390",
+      "id": "loc-0389",
       "affiliation": "Smithsonian Tropical Research Institute, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -28468,7 +30448,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0391",
+      "id": "loc-0390",
       "affiliation": "Soneva Conservation and Sustainability Maldives, Maldives",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -28498,7 +30478,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0392",
+      "id": "loc-0391",
       "affiliation": "South China Sea Institute of Oceanology, China",
       "lat": 15.488092,
       "lon": 114.404754,
@@ -28651,7 +30631,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0393",
+      "id": "loc-0392",
       "affiliation": "Southeast Fisheries Science Center, United States",
       "lat": 25.7337025,
       "lon": -80.1605119,
@@ -28726,7 +30706,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0394",
+      "id": "loc-0393",
       "affiliation": "Southern Cross University, Australia",
       "lat": -28.8193845,
       "lon": 153.2994738,
@@ -29056,7 +31036,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0395",
+      "id": "loc-0394",
       "affiliation": "Southern Cross University, Maldives",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -29086,7 +31066,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0396",
+      "id": "loc-0395",
       "affiliation": "Southern Cross University, New Caledonia",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -29136,12 +31116,13 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0397",
+      "id": "loc-0396",
       "affiliation": "Southern Cross University, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
       "speakers": [
-        "Lon Ligson"
+        "Lon Ligson",
+        "Lauren Hasson"
       ],
       "speaker_details": [
         {
@@ -29171,9 +31152,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01020",
           "attended": true
+        },
+        {
+          "name": "Lauren Hasson",
+          "search_text": "lauren hasson",
+          "talk_titles": [],
+          "person_key": "icrs-p-00731",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 8023.4,
@@ -29181,7 +31170,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0398",
+      "id": "loc-0397",
       "affiliation": "Southern Marine Science and Engineering Guangdong Laboratory",
       "lat": 39.9042,
       "lon": 116.4074,
@@ -29211,7 +31200,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0399",
+      "id": "loc-0398",
       "affiliation": "Spanish National Research Council, Spain",
       "lat": 40.4168,
       "lon": -3.7038,
@@ -29246,7 +31235,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0400",
+      "id": "loc-0399",
       "affiliation": "Stanford University",
       "lat": 37.42766,
       "lon": -122.17006,
@@ -29381,12 +31370,14 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0401",
+      "id": "loc-0400",
       "affiliation": "Stantec GS, United States",
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Angelica Demers"
+        "Angelica Demers",
+        "Ben Berridge",
+        "Bert Weeks"
       ],
       "speaker_details": [
         {
@@ -29401,9 +31392,37 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00442",
           "attended": true
+        },
+        {
+          "name": "Ben Berridge",
+          "search_text": "ben berridge",
+          "talk_titles": [
+            {
+              "title": "Optimized Coral Translocation for Emergency Breakwater Repairs",
+              "primary": false,
+              "talk_id": "576d28d2-fe99-4f38-84fe-f5a7247f1ed3"
+            }
+          ],
+          "person_key": "icrs-p-00162",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Bert Weeks",
+          "search_text": "bert weeks",
+          "talk_titles": [
+            {
+              "title": "Optimized Coral Translocation for Emergency Breakwater Repairs",
+              "primary": false,
+              "talk_id": "576d28d2-fe99-4f38-84fe-f5a7247f1ed3"
+            }
+          ],
+          "person_key": "icrs-p-01864",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -29411,13 +31430,15 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0402",
+      "id": "loc-0401",
       "affiliation": "State of Hawai'i, United States",
       "lat": 21.3069,
       "lon": -157.8583,
       "speakers": [
         "Christina Jayne",
-        "Kira Hughes"
+        "Kira Hughes",
+        "Brian Neilson",
+        "Kealiʻi Sagum"
       ],
       "speaker_details": [
         {
@@ -29485,9 +31506,42 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00794",
           "attended": true
+        },
+        {
+          "name": "Brian Neilson",
+          "search_text": "brian neilson",
+          "talk_titles": [
+            {
+              "title": "Grounding marine management in Native Hawaiian traditional practices and values",
+              "primary": false,
+              "talk_id": "fddbf910-975e-4437-ba2b-cd5495c8196b"
+            },
+            {
+              "title": "Shifting agency approach to management in Hawai‘i: leveraging community-led participatory governance and inclusive partnerships for more effective coral reef conservation outcomes",
+              "primary": false,
+              "talk_id": "4b25346f-e363-44ba-b3ae-68565550bb68"
+            }
+          ],
+          "person_key": "icrs-p-01253",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Kealiʻi Sagum",
+          "search_text": "kealiʻi sagum",
+          "talk_titles": [
+            {
+              "title": "Community Co-management: Preserving the Integrity of Native Hawaiian Traditional Ecological Knowledge by Honoring Those that Perpetuate the Practices of Place",
+              "primary": false,
+              "talk_id": "b3a28934-8a68-408b-b216-3b4b66e1f896"
+            }
+          ],
+          "person_key": "icrs-p-01524",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 4,
       "talk_count": 2,
       "geocode_level": "country",
       "distance_km": 7075.7,
@@ -29495,7 +31549,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0403",
+      "id": "loc-0402",
       "affiliation": "State University of New York, United States",
       "lat": 40.7127753,
       "lon": -74.0059728,
@@ -29530,7 +31584,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0404",
+      "id": "loc-0403",
       "affiliation": "Stazione Zoologica Anton Dohrn, Italy",
       "lat": 40.8327613,
       "lon": 14.2352737,
@@ -29560,14 +31614,15 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0405",
+      "id": "loc-0404",
       "affiliation": "Stony Brook University, United States",
       "lat": 40.9132244,
       "lon": -73.1261091,
       "speakers": [
         "Anushka Rajagopalan",
         "Dr Alex Good",
-        "Sheila Kitchen"
+        "Sheila Kitchen",
+        "Dr Aki Ohdera"
       ],
       "speaker_details": [
         {
@@ -29633,9 +31688,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00928",
           "attended": true
+        },
+        {
+          "name": "Dr Aki Ohdera",
+          "search_text": "dr aki ohdera",
+          "talk_titles": [
+            {
+              "title": "Environmental and transcriptomic factors impacting reproductive behavior in the Orbicella species complex.",
+              "primary": false,
+              "talk_id": "9cef74cc-77c1-456e-8ceb-848b3d6646b6"
+            }
+          ],
+          "person_key": "icrs-p-01282",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 4,
       "talk_count": 3,
       "geocode_level": "institute",
       "distance_km": 14271.1,
@@ -29643,7 +31712,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0406",
+      "id": "loc-0405",
       "affiliation": "Suganthi Devadason Marine Research Institute, India",
       "lat": 8.8000266,
       "lon": 78.1571198,
@@ -29726,7 +31795,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0407",
+      "id": "loc-0406",
       "affiliation": "Sultan Qaboos University, Oman",
       "lat": 23.5912214,
       "lon": 58.1721266,
@@ -29756,7 +31825,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0408",
+      "id": "loc-0407",
       "affiliation": "Sulubaai Environmental Foundation, Philippines",
       "lat": 11.0870065,
       "lon": 119.5630652,
@@ -29786,7 +31855,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0409",
+      "id": "loc-0408",
       "affiliation": "Sustainable Environment and Livelihood Solutions, Tuvalu",
       "lat": -8.52,
       "lon": 179.1981,
@@ -29821,7 +31890,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0410",
+      "id": "loc-0409",
       "affiliation": "Swedish University of Agricultural Sciences, Sweden",
       "lat": 59.8163458,
       "lon": 17.6594849,
@@ -29856,7 +31925,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0411",
+      "id": "loc-0410",
       "affiliation": "Talanoa Consulting Fiji, Fiji",
       "lat": -18.1441605,
       "lon": 178.4306091,
@@ -29896,7 +31965,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0412",
+      "id": "loc-0411",
       "affiliation": "Talanoa Consulting, Fiji",
       "lat": -18.1441605,
       "lon": 178.4306091,
@@ -29931,7 +32000,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0413",
+      "id": "loc-0412",
       "affiliation": "Tamil Nadu Coastal Restoration Mission",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -29971,7 +32040,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0414",
+      "id": "loc-0413",
       "affiliation": "Tanzania Marine Parks and Reserves Unit, Tanzania, United Republic of",
       "lat": -6.163,
       "lon": 35.7516,
@@ -30001,7 +32070,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0415",
+      "id": "loc-0414",
       "affiliation": "Technical University of Denmark, Denmark",
       "lat": 55.7860512,
       "lon": 12.5233698,
@@ -30031,7 +32100,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0416",
+      "id": "loc-0415",
       "affiliation": "Technion",
       "lat": 32.7767783,
       "lon": 35.0231271,
@@ -30086,7 +32155,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0417",
+      "id": "loc-0416",
       "affiliation": "Tel Aviv University, Israel",
       "lat": 32.113496,
       "lon": 34.803609,
@@ -30305,7 +32374,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0418",
+      "id": "loc-0417",
       "affiliation": "Texas A&M University - Corpus Christi",
       "lat": 27.7123121,
       "lon": -97.3245739,
@@ -30335,7 +32404,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0419",
+      "id": "loc-0418",
       "affiliation": "Texas A&M University - Galveston, United States",
       "lat": 29.3154967,
       "lon": -94.8182868,
@@ -30375,7 +32444,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0420",
+      "id": "loc-0419",
       "affiliation": "Texas A&M University, United States",
       "lat": 30.6186625,
       "lon": -96.3364251,
@@ -30438,7 +32507,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0421",
+      "id": "loc-0420",
       "affiliation": "Texas State University, United States",
       "lat": 29.888411,
       "lon": -97.938351,
@@ -30541,7 +32610,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0422",
+      "id": "loc-0421",
       "affiliation": "The Florida Aquarium, United States",
       "lat": 27.943972,
       "lon": -82.4448747,
@@ -30640,7 +32709,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0423",
+      "id": "loc-0422",
       "affiliation": "The International Seakeepers Society, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -30670,12 +32739,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0424",
+      "id": "loc-0423",
       "affiliation": "The Nature Conservancy - Jamaica, Jamaica",
       "lat": 18.0179,
       "lon": -76.8099,
       "speakers": [
-        "Gina-marie Maddix"
+        "Gina-marie Maddix",
+        "Anna Ebanks-Chin"
       ],
       "speaker_details": [
         {
@@ -30700,9 +32770,33 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01070",
           "attended": true
+        },
+        {
+          "name": "Anna Ebanks-Chin",
+          "search_text": "anna ebanks-chin",
+          "talk_titles": [
+            {
+              "title": "First attempt of restoration based on Coral Sexual Propagation in Jamaica: Successful Experiences and Lessons Learnt",
+              "primary": false,
+              "talk_id": "d15c1dd9-57f9-4107-be8b-15686e92a467"
+            },
+            {
+              "title": "Macrofragmentation and Outplanting Methodology, a strategy to minimize extraction and maximise the outcomes of asexual propagation of Orbicella faveolata",
+              "primary": false,
+              "talk_id": "ee37b51f-719e-4758-a4c9-631525417339"
+            },
+            {
+              "title": "Substrate augmentation strategy to enhance recruitment and survivorship of Orbicella faveolata in East Portland, Jamaica",
+              "primary": false,
+              "talk_id": "77e5c382-a929-45f9-a036-9fa513e1d782"
+            }
+          ],
+          "person_key": "icrs-p-00515",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 12811.5,
@@ -30710,7 +32804,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0425",
+      "id": "loc-0424",
       "affiliation": "The Nature Conservancy - Micronesia & Polynesia, Palau",
       "lat": 7.5004,
       "lon": 134.6242,
@@ -30790,7 +32884,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0426",
+      "id": "loc-0425",
       "affiliation": "The Nature Conservancy, Guam",
       "lat": 13.476,
       "lon": 144.7502,
@@ -30820,7 +32914,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0427",
+      "id": "loc-0426",
       "affiliation": "The Nature Conservancy, United States",
       "lat": 37.2933496,
       "lon": -75.9315222,
@@ -30828,7 +32922,12 @@ export const SITE_DATA = {
         "Bryant Grady",
         "Dr Steve Schill",
         "Elizabeth Shaver",
-        "Tiara Stark"
+        "Tiara Stark",
+        "Dr Annick Cros",
+        "Dr Eva Salas",
+        "Heather Silver",
+        "Kristen Maize",
+        "Petra Macgowan"
       ],
       "speaker_details": [
         {
@@ -30897,9 +32996,61 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01666",
           "attended": true
+        },
+        {
+          "name": "Dr Annick Cros",
+          "search_text": "dr annick cros",
+          "talk_titles": [
+            {
+              "title": "Order or Chaos? Variable Responses of Stony Coral Symbioses to Future Ocean Conditions",
+              "primary": false,
+              "talk_id": "05a588be-38d3-451a-a597-ea4261748fec"
+            }
+          ],
+          "person_key": "icrs-p-00393",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Eva Salas",
+          "search_text": "dr eva salas",
+          "talk_titles": [
+            {
+              "title": "The donor paradox viewed through the lens of Coral Restoration efforts",
+              "primary": false,
+              "talk_id": "68c86d3f-bf48-4233-9640-0120b787a610"
+            }
+          ],
+          "person_key": "icrs-p-01527",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Heather Silver",
+          "search_text": "heather silver",
+          "talk_titles": [],
+          "person_key": "icrs-p-01618",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Kristen Maize",
+          "search_text": "kristen maize",
+          "talk_titles": [],
+          "person_key": "icrs-p-01076",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Petra Macgowan",
+          "search_text": "petra macgowan",
+          "talk_titles": [],
+          "person_key": "icrs-p-01064",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 4,
+      "speaker_count": 9,
       "talk_count": 5,
       "geocode_level": "institute",
       "distance_km": 13901.3,
@@ -30907,7 +33058,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0428",
+      "id": "loc-0427",
       "affiliation": "The Nature Conservancy, United States Virgin Islands",
       "lat": 17.7571918,
       "lon": -64.7256192,
@@ -30942,7 +33093,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0429",
+      "id": "loc-0428",
       "affiliation": "The Nature Conservancy, Venezuela, Bolivarian Republic of",
       "lat": 10.4806,
       "lon": -66.9036,
@@ -31022,7 +33173,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0430",
+      "id": "loc-0429",
       "affiliation": "The Two Frontiers Project, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -31067,7 +33218,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0431",
+      "id": "loc-0430",
       "affiliation": "Tohoku University, Japan",
       "lat": 38.253834,
       "lon": 140.874074,
@@ -31122,7 +33273,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0432",
+      "id": "loc-0431",
       "affiliation": "Tokyo Metroplolitan University, Japan",
       "lat": 35.6172487,
       "lon": 139.3771559,
@@ -31152,7 +33303,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0433",
+      "id": "loc-0432",
       "affiliation": "Tokyo Metropolitan University, Japan",
       "lat": 35.6172487,
       "lon": 139.3771559,
@@ -31201,7 +33352,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0434",
+      "id": "loc-0433",
       "affiliation": "Transformations Community, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -31236,7 +33387,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0435",
+      "id": "loc-0434",
       "affiliation": "Trent University",
       "lat": 45.4215,
       "lon": -75.6972,
@@ -31266,7 +33417,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0436",
+      "id": "loc-0435",
       "affiliation": "Tulane University, United States",
       "lat": 29.9407282,
       "lon": -90.1203167,
@@ -31296,7 +33447,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0437",
+      "id": "loc-0436",
       "affiliation": "Turks and Caicos Reef Foundation, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -31341,7 +33492,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0438",
+      "id": "loc-0437",
       "affiliation": "Turks and Caicos Reef Fund, United Kingdom",
       "lat": 51.5074,
       "lon": -0.1278,
@@ -31391,7 +33542,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0439",
+      "id": "loc-0438",
       "affiliation": "Tuvalu Meteorological Service, Tuvalu",
       "lat": -8.52,
       "lon": 179.1981,
@@ -31421,7 +33572,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0440",
+      "id": "loc-0439",
       "affiliation": "UCLouvain, Belgium",
       "lat": 50.6696767,
       "lon": 4.615875,
@@ -31471,7 +33622,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0441",
+      "id": "loc-0440",
       "affiliation": "UCSD",
       "lat": 32.881168,
       "lon": -117.2343605,
@@ -31506,7 +33657,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0442",
+      "id": "loc-0441",
       "affiliation": "Umeå Univeristy, Sweden",
       "lat": 63.8201671,
       "lon": 20.3006649,
@@ -31570,12 +33721,13 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0443",
+      "id": "loc-0442",
       "affiliation": "United States Geological Survey, United States",
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Ilsa Kuffner"
+        "Ilsa Kuffner",
+        "Dr Mark Mccauley"
       ],
       "speaker_details": [
         {
@@ -31595,9 +33747,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00952",
           "attended": true
+        },
+        {
+          "name": "Dr Mark Mccauley",
+          "search_text": "dr mark mccauley",
+          "talk_titles": [
+            {
+              "title": "Co-designing a future for Caribbean reefs: Recommendations for implementing advanced coral restoration interventions",
+              "primary": false,
+              "talk_id": "f9d67253-fd39-4a97-913c-9573ebfa30a4"
+            }
+          ],
+          "person_key": "icrs-p-01131",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -31605,7 +33771,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0444",
+      "id": "loc-0443",
       "affiliation": "Universidad Autonoma de Baja California Sur, Mexico",
       "lat": 19.4326,
       "lon": -99.1332,
@@ -31673,7 +33839,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0445",
+      "id": "loc-0444",
       "affiliation": "Universidad Autónoma Del Estado de Quintana Roo, Mexico",
       "lat": 18.5230649,
       "lon": -88.2709592,
@@ -31703,7 +33869,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0446",
+      "id": "loc-0445",
       "affiliation": "Universidad Central de Venezuela, Venezuela, Bolivarian Republic of",
       "lat": 10.4869942,
       "lon": -66.894094,
@@ -31743,7 +33909,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0447",
+      "id": "loc-0446",
       "affiliation": "Universidad Del Magdalena, Colombia",
       "lat": 11.2262461,
       "lon": -74.1873608,
@@ -31773,7 +33939,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0448",
+      "id": "loc-0447",
       "affiliation": "Universidad del Valle, Colombia",
       "lat": 3.3767679,
       "lon": -76.5343197,
@@ -31803,7 +33969,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0449",
+      "id": "loc-0448",
       "affiliation": "Universidad Nacional Autónoma de México, Mexico",
       "lat": 19.3188895,
       "lon": -99.1843676,
@@ -31962,7 +34128,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0450",
+      "id": "loc-0449",
       "affiliation": "Universidade do Estado do Rio de Janeiro, Brazil",
       "lat": -22.9111739,
       "lon": -43.2361323,
@@ -32041,7 +34207,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0451",
+      "id": "loc-0450",
       "affiliation": "Universidade Estadual Do Norte Fluminense, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -32076,7 +34242,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0452",
+      "id": "loc-0451",
       "affiliation": "Universidade Federal de Santa Catarina, Brazil",
       "lat": -27.5999578,
       "lon": -48.5194134,
@@ -32121,7 +34287,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0453",
+      "id": "loc-0452",
       "affiliation": "Universidade Federal do Rio de Janeiro, Brazil",
       "lat": -22.8674532,
       "lon": -43.2151914,
@@ -32184,7 +34350,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0454",
+      "id": "loc-0453",
       "affiliation": "Universidade Federal do Rio Grande do Norte, Brazil",
       "lat": -5.839721,
       "lon": -35.2016966,
@@ -32275,12 +34441,13 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0455",
+      "id": "loc-0454",
       "affiliation": "Universidade Federal Fluminense, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
       "speakers": [
-        "Carlos Ferreira"
+        "Carlos Ferreira",
+        "Dr Natalia Roos"
       ],
       "speaker_details": [
         {
@@ -32315,9 +34482,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00565",
           "attended": true
+        },
+        {
+          "name": "Dr Natalia Roos",
+          "search_text": "dr natalia roos",
+          "talk_titles": [],
+          "person_key": "icrs-p-01493",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 12651.3,
@@ -32325,7 +34500,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0456",
+      "id": "loc-0455",
       "affiliation": "Universidade Lúrio, Mozambique",
       "lat": -15.1187942,
       "lon": 39.1992777,
@@ -32360,7 +34535,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0457",
+      "id": "loc-0456",
       "affiliation": "Universitat de Barcelona",
       "lat": 41.3866724,
       "lon": 2.1638661,
@@ -32395,7 +34570,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0458",
+      "id": "loc-0457",
       "affiliation": "Universiti Kebangsaan Malaysia, Malaysia",
       "lat": 2.9289681,
       "lon": 101.7800927,
@@ -32425,7 +34600,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0459",
+      "id": "loc-0458",
       "affiliation": "Universiti Malaysia Terengganu, Malaysia",
       "lat": 5.4053119,
       "lon": 103.087693,
@@ -32479,7 +34654,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0460",
+      "id": "loc-0459",
       "affiliation": "Universiti Sains Malaysia, Malaysia",
       "lat": 5.3555943,
       "lon": 100.3025455,
@@ -32509,7 +34684,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0461",
+      "id": "loc-0460",
       "affiliation": "University College London, United Kingdom",
       "lat": 51.5245592,
       "lon": -0.1340401,
@@ -32568,7 +34743,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0462",
+      "id": "loc-0461",
       "affiliation": "University Heidelberg, Germany",
       "lat": 49.3987524,
       "lon": 8.6724335,
@@ -32603,7 +34778,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0463",
+      "id": "loc-0462",
       "affiliation": "University of Alabama at Birmingham, United States",
       "lat": 32.3668,
       "lon": -86.3,
@@ -32658,7 +34833,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0464",
+      "id": "loc-0463",
       "affiliation": "University of Alabama, United States",
       "lat": 33.2114385,
       "lon": -87.5401002,
@@ -32666,7 +34841,8 @@ export const SITE_DATA = {
         "Christopher Grant",
         "Dr Catheline Froehlich",
         "Raymond Banister",
-        "Sophie Wong"
+        "Sophie Wong",
+        "Kenneth Hoadley"
       ],
       "speaker_details": [
         {
@@ -32780,9 +34956,58 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01896",
           "attended": true
+        },
+        {
+          "name": "Kenneth Hoadley",
+          "search_text": "kenneth hoadley",
+          "talk_titles": [
+            {
+              "title": "Evaluating species-specific photobiological responses as predictors of coral thermal resistance and resilience",
+              "primary": false,
+              "talk_id": "3d081878-2a97-4c65-aeb3-7c40d0a238a6"
+            },
+            {
+              "title": "Feeling the Heat! Symbiont Thermal Tolerance and Growth Trade-offs: Implications for Acropora cervicornis Restoration",
+              "primary": false,
+              "talk_id": "802b8357-79ba-432c-ae2a-0393be7bf93f"
+            },
+            {
+              "title": "Fluorescent proteins in corals interact with symbiont photophysiology and holobiont bleaching response",
+              "primary": false,
+              "talk_id": "84335e8c-28d1-4cf8-982a-09b6ad61f842"
+            },
+            {
+              "title": "Global MAPPing of coral stress response: Enhancing coral restoration through predictive thermal tolerance modeling",
+              "primary": false,
+              "talk_id": "1487b4db-f83e-4b25-97fa-fe85e4fb8b32"
+            },
+            {
+              "title": "Informing reef restoration using photophysiological and quantitative cell phenotypes to understand thermal resilience of Symbiodiniaceae",
+              "primary": false,
+              "talk_id": "8dfdd6d8-dc31-4525-a8a9-53bd3f2a2fec"
+            },
+            {
+              "title": "Linking Functional Variation to Thermal Resilience in Orbicella faveolata Using Novel Instrumentation",
+              "primary": false,
+              "talk_id": "45776a55-055e-4ed9-a9ce-41ff8032e574"
+            },
+            {
+              "title": "Linking Phenomics to Resilience: Identification of Heat-Tolerant Coral Genotypes for Restoration in Fiji",
+              "primary": false,
+              "talk_id": "ebff1bdd-cf25-48d7-9f82-a3d9dbba5a56"
+            },
+            {
+              "title": "Symbiont Composition Drives Genotypic Variation in Climate Resilience of Restoration-Sourced Colpophyllia natans",
+              "primary": false,
+              "talk_id": "6f9dfae9-1474-4816-aae6-90a0e365e2d1"
+            }
+          ],
+          "person_key": "icrs-p-00767",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 4,
+      "speaker_count": 5,
       "talk_count": 5,
       "geocode_level": "institute",
       "distance_km": 12756.0,
@@ -32790,7 +35015,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0465",
+      "id": "loc-0464",
       "affiliation": "University of Alberta, Canada",
       "lat": 53.5232189,
       "lon": -113.5263186,
@@ -32892,7 +35117,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0466",
+      "id": "loc-0465",
       "affiliation": "University of Amsterdam, Netherlands",
       "lat": 52.3558182,
       "lon": 4.9557263,
@@ -32986,7 +35211,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0467",
+      "id": "loc-0466",
       "affiliation": "University of Antsiranana, Madagascar",
       "lat": -12.2819627,
       "lon": 49.3064147,
@@ -33016,7 +35241,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0468",
+      "id": "loc-0467",
       "affiliation": "University of Arizona, United States",
       "lat": 32.2338693,
       "lon": -110.9481326,
@@ -33138,7 +35363,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0469",
+      "id": "loc-0468",
       "affiliation": "University of Auckland, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -33168,7 +35393,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0470",
+      "id": "loc-0469",
       "affiliation": "University of Auckland, New Zealand",
       "lat": -36.8519361,
       "lon": 174.7689482,
@@ -33178,7 +35403,8 @@ export const SITE_DATA = {
         "Dennis van Hulten",
         "Emma Ryan",
         "Phaedra Hernández",
-        "Therese Miller"
+        "Therese Miller",
+        "Monica Lafon Riojas"
       ],
       "speaker_details": [
         {
@@ -33283,9 +35509,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01181",
           "attended": true
+        },
+        {
+          "name": "Monica Lafon Riojas",
+          "search_text": "monica lafon riojas",
+          "talk_titles": [],
+          "person_key": "icrs-p-00963",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 6,
+      "speaker_count": 7,
       "talk_count": 6,
       "geocode_level": "institute",
       "distance_km": 0.6,
@@ -33293,7 +35527,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0471",
+      "id": "loc-0470",
       "affiliation": "University of Basel, Switzerland",
       "lat": 47.5585281,
       "lon": 7.5838692,
@@ -33323,7 +35557,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0472",
+      "id": "loc-0471",
       "affiliation": "University of Belize, Belize",
       "lat": 17.243049,
       "lon": -88.7605919,
@@ -33363,12 +35597,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0473",
+      "id": "loc-0472",
       "affiliation": "University of Bologna, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
       "speakers": [
-        "Ivonne Rojas"
+        "Ivonne Rojas",
+        "Prof Stefano Goffredo"
       ],
       "speaker_details": [
         {
@@ -33383,9 +35618,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01484",
           "attended": true
+        },
+        {
+          "name": "Prof Stefano Goffredo",
+          "search_text": "prof stefano goffredo",
+          "talk_titles": [
+            {
+              "title": "First evidence of trace elements bioaccumulation in the Mediterranean coral Balanophyllia europaea (Scleractinia, Dendrophylliidae)",
+              "primary": false,
+              "talk_id": "3cf759f0-7108-4a55-aa4e-11c6e21febc6"
+            }
+          ],
+          "person_key": "icrs-p-00653",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 12198.8,
@@ -33393,7 +35642,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0474",
+      "id": "loc-0473",
       "affiliation": "University of Bremen, Germany",
       "lat": 53.1065412,
       "lon": 8.8553306,
@@ -33423,7 +35672,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0475",
+      "id": "loc-0474",
       "affiliation": "University of Bristol, United Kingdom",
       "lat": 51.4585376,
       "lon": -2.6021758,
@@ -33510,7 +35759,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0476",
+      "id": "loc-0475",
       "affiliation": "University of British Columbia, Canada",
       "lat": 49.2593121,
       "lon": -123.2474966,
@@ -33559,7 +35808,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0477",
+      "id": "loc-0476",
       "affiliation": "University of California - Berkeley",
       "lat": 37.8712141,
       "lon": -122.255463,
@@ -33589,7 +35838,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0478",
+      "id": "loc-0477",
       "affiliation": "University of California - Berkeley, India",
       "lat": 28.6139,
       "lon": 77.209,
@@ -33624,7 +35873,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0479",
+      "id": "loc-0478",
       "affiliation": "University of California - Berkeley, United States",
       "lat": 37.8712141,
       "lon": -122.255463,
@@ -33749,7 +35998,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0480",
+      "id": "loc-0479",
       "affiliation": "University of California - Davis, United States",
       "lat": 38.539095,
       "lon": -121.7608193,
@@ -33832,7 +36081,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0481",
+      "id": "loc-0480",
       "affiliation": "University of California - Los Angeles, United States",
       "lat": 34.0699182,
       "lon": -118.4438495,
@@ -34012,7 +36261,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0482",
+      "id": "loc-0481",
       "affiliation": "University of California - Merced, United States",
       "lat": 37.3647584,
       "lon": -120.4260375,
@@ -34061,7 +36310,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0483",
+      "id": "loc-0482",
       "affiliation": "University of California - Riverside, United States",
       "lat": 33.9737055,
       "lon": -117.3280644,
@@ -34091,7 +36340,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0484",
+      "id": "loc-0483",
       "affiliation": "University of California - San Diego, United States",
       "lat": 32.881168,
       "lon": -117.2343605,
@@ -34323,7 +36572,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0485",
+      "id": "loc-0484",
       "affiliation": "University of California - Santa Barbara",
       "lat": 34.4153601,
       "lon": -119.8514162,
@@ -34341,7 +36590,8 @@ export const SITE_DATA = {
         "Rebecca Vega Thurber",
         "Sadie Cwikiel",
         "Scott Miller",
-        "Sibelle O'donnell"
+        "Sibelle O'donnell",
+        "Charlie Braman"
       ],
       "speaker_details": [
         {
@@ -34635,9 +36885,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01281",
           "attended": true
+        },
+        {
+          "name": "Charlie Braman",
+          "search_text": "charlie braman",
+          "talk_titles": [],
+          "person_key": "icrs-p-00210",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 14,
+      "speaker_count": 15,
       "talk_count": 16,
       "geocode_level": "institute",
       "distance_km": 10415.4,
@@ -34645,13 +36903,15 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0486",
+      "id": "loc-0485",
       "affiliation": "University of California - Santa Cruz, United States",
       "lat": 36.9905322,
       "lon": -122.0584354,
       "speakers": [
         "Jaelyn Bos",
-        "Zan Stremler"
+        "Zan Stremler",
+        "Arianna Agostini",
+        "Eden Hughes"
       ],
       "speaker_details": [
         {
@@ -34684,9 +36944,31 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01684",
           "attended": true
+        },
+        {
+          "name": "Arianna Agostini",
+          "search_text": "arianna agostini",
+          "talk_titles": [
+            {
+              "title": "Strengthening Belize’s Coral Reef Resilience Plan Through Co-Developed, Community-Centered Restoration Priorities",
+              "primary": false,
+              "talk_id": "58a86005-cfaa-48be-b341-42c491d6aa03"
+            }
+          ],
+          "person_key": "icrs-p-00023",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Eden Hughes",
+          "search_text": "eden hughes",
+          "talk_titles": [],
+          "person_key": "icrs-p-00793",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 4,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 10469.4,
@@ -34694,7 +36976,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0487",
+      "id": "loc-0486",
       "affiliation": "University of Cambridge, United Kingdom",
       "lat": 52.205356,
       "lon": 0.113168,
@@ -34786,7 +37068,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0488",
+      "id": "loc-0487",
       "affiliation": "University of Chicago, United States",
       "lat": 41.7904484,
       "lon": -87.6003953,
@@ -34821,7 +37103,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0489",
+      "id": "loc-0488",
       "affiliation": "University of Copenhagen, Denmark",
       "lat": 55.6801409,
       "lon": 12.5715182,
@@ -34851,7 +37133,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0490",
+      "id": "loc-0489",
       "affiliation": "Molecular Invertebrate Systematics & Ecology, Japan",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -34891,7 +37173,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0491",
+      "id": "loc-0490",
       "affiliation": "University of Dar Es Salaam, Tanzania, United Republic of",
       "lat": -6.7791817,
       "lon": 39.204323,
@@ -34921,14 +37203,15 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0492",
+      "id": "loc-0491",
       "affiliation": "University of Delaware, United States",
       "lat": 39.6809151,
       "lon": -75.7523313,
       "speakers": [
         "Aleksandra Crossman",
         "Isabella Orrantia",
-        "Serena Hackerott"
+        "Serena Hackerott",
+        "Dr Mark Warner"
       ],
       "speaker_details": [
         {
@@ -35029,9 +37312,53 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00708",
           "attended": true
+        },
+        {
+          "name": "Dr Mark Warner",
+          "search_text": "dr mark warner",
+          "talk_titles": [
+            {
+              "title": "Evaluating species-specific photobiological responses as predictors of coral thermal resistance and resilience",
+              "primary": false,
+              "talk_id": "3d081878-2a97-4c65-aeb3-7c40d0a238a6"
+            },
+            {
+              "title": "Feeling the Heat! Symbiont Thermal Tolerance and Growth Trade-offs: Implications for Acropora cervicornis Restoration",
+              "primary": false,
+              "talk_id": "802b8357-79ba-432c-ae2a-0393be7bf93f"
+            },
+            {
+              "title": "Fluorescent proteins in corals interact with symbiont photophysiology and holobiont bleaching response",
+              "primary": false,
+              "talk_id": "84335e8c-28d1-4cf8-982a-09b6ad61f842"
+            },
+            {
+              "title": "Global MAPPing of coral stress response: Enhancing coral restoration through predictive thermal tolerance modeling",
+              "primary": false,
+              "talk_id": "1487b4db-f83e-4b25-97fa-fe85e4fb8b32"
+            },
+            {
+              "title": "Linking Functional Variation to Thermal Resilience in Orbicella faveolata Using Novel Instrumentation",
+              "primary": false,
+              "talk_id": "45776a55-055e-4ed9-a9ce-41ff8032e574"
+            },
+            {
+              "title": "Linking Phenomics to Resilience: Identification of Heat-Tolerant Coral Genotypes for Restoration in Fiji",
+              "primary": false,
+              "talk_id": "ebff1bdd-cf25-48d7-9f82-a3d9dbba5a56"
+            },
+            {
+              "title": "Using trends in photochemical phenotypes and growth of Acropora humilis transplanted to variable reef sites in Fiji to help inform restoration success",
+              "primary": false,
+              "talk_id": "6181cccd-6b03-4ae6-8fe3-47648b8d05cc"
+            }
+          ],
+          "person_key": "icrs-p-01851",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 4,
       "talk_count": 4,
       "geocode_level": "institute",
       "distance_km": 14014.9,
@@ -35039,7 +37366,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0493",
+      "id": "loc-0492",
       "affiliation": "University of Derby, United Kingdom",
       "lat": 52.9379632,
       "lon": -1.497392,
@@ -35156,7 +37483,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0494",
+      "id": "loc-0493",
       "affiliation": "University of Exeter, United Kingdom",
       "lat": 50.7371369,
       "lon": -3.5351475,
@@ -35200,13 +37527,14 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0495",
+      "id": "loc-0494",
       "affiliation": "University of Florida, United States",
       "lat": 29.6465428,
       "lon": -82.3533266,
       "speakers": [
         "Andrew Altieri",
-        "Andrew McInnis"
+        "Andrew McInnis",
+        "Prof Dail Laughinghouse"
       ],
       "speaker_details": [
         {
@@ -35259,9 +37587,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01141",
           "attended": true
+        },
+        {
+          "name": "Prof Dail Laughinghouse",
+          "search_text": "prof dail laughinghouse",
+          "talk_titles": [
+            {
+              "title": "Benthic Cyanobacterial Mats on Curaçaon Reefs: Abundance, Nitrogen Fixation, and Toxicity on Changing Reefs",
+              "primary": false,
+              "talk_id": "aa91a062-1d20-4752-945c-13d160937458"
+            }
+          ],
+          "person_key": "icrs-p-00976",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 3,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 12993.5,
@@ -35269,7 +37611,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0496",
+      "id": "loc-0495",
       "affiliation": "University of Georgia, United States",
       "lat": 33.9423394,
       "lon": -83.3724242,
@@ -35318,7 +37660,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0497",
+      "id": "loc-0496",
       "affiliation": "University of Guam, Guam",
       "lat": 13.4322112,
       "lon": 144.8033219,
@@ -35743,14 +38085,16 @@ export const SITE_DATA = {
       "connection_count": 16
     },
     {
-      "id": "loc-0498",
+      "id": "loc-0497",
       "affiliation": "University of Guam, United States",
       "lat": 13.476,
       "lon": 144.7502,
       "speakers": [
         "Bastian Bentlage",
         "Lily Borema",
-        "Maria Andersen"
+        "Maria Andersen",
+        "Fran Castro",
+        "Prof Terry Donaldson"
       ],
       "speaker_details": [
         {
@@ -35851,9 +38195,25 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00049",
           "attended": true
+        },
+        {
+          "name": "Fran Castro",
+          "search_text": "fran castro",
+          "talk_titles": [],
+          "person_key": "icrs-p-00295",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof Terry Donaldson",
+          "search_text": "prof terry donaldson",
+          "talk_titles": [],
+          "person_key": "icrs-p-00483",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 5,
       "talk_count": 3,
       "geocode_level": "country",
       "distance_km": 6417.9,
@@ -35861,7 +38221,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0499",
+      "id": "loc-0498",
       "affiliation": "University of Haifa, Israel",
       "lat": 32.7614296,
       "lon": 35.0195184,
@@ -35915,7 +38275,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0500",
+      "id": "loc-0499",
       "affiliation": "University of Hawaiʻi - Hilo",
       "lat": 19.6997798,
       "lon": -155.0848929,
@@ -35945,14 +38305,15 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0501",
+      "id": "loc-0500",
       "affiliation": "University of Hawai'i - Hilo, United States",
       "lat": 19.6997798,
       "lon": -155.0848929,
       "speakers": [
         "John Burns",
         "Matlyn Ua",
-        "Megan Carney"
+        "Megan Carney",
+        "A/Prof Steve Doo"
       ],
       "speaker_details": [
         {
@@ -36018,9 +38379,38 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00283",
           "attended": true
+        },
+        {
+          "name": "A/Prof Steve Doo",
+          "search_text": "a/prof steve doo",
+          "talk_titles": [
+            {
+              "title": "A Comparison of Thermal Stress Responses of Porites lobata to heterogeneous thermal regimes",
+              "primary": false,
+              "talk_id": "f868a614-125d-4162-b045-6148d32b3c02"
+            },
+            {
+              "title": "He Pūkoʻa Kani ʻĀina",
+              "primary": false,
+              "talk_id": "c306ccaa-95b1-4ab3-a546-de357d36a47a"
+            },
+            {
+              "title": "Metabolic depression of Mo’orea’s coral reefs from a multidecadal time-series",
+              "primary": false,
+              "talk_id": "bb5e2afc-293c-4f2e-8b42-4ac4be7ab7e0"
+            },
+            {
+              "title": "Quantifying Direct and Indirect Effects of Cryptic Macrofauna on Hawaiian Coral Calcification Rates in a Heating Ocean",
+              "primary": false,
+              "talk_id": "8930af80-2c15-451a-8e19-6fbe2da26226"
+            }
+          ],
+          "person_key": "icrs-p-00486",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 4,
       "talk_count": 3,
       "geocode_level": "institute",
       "distance_km": 7038.8,
@@ -36028,7 +38418,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0502",
+      "id": "loc-0501",
       "affiliation": "University of Hawai'i - Mānoa, Palau",
       "lat": 21.315643,
       "lon": -157.8039891,
@@ -36058,7 +38448,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0503",
+      "id": "loc-0502",
       "affiliation": "University of Hawai'i - Mānoa, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -36088,7 +38478,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0504",
+      "id": "loc-0503",
       "affiliation": "University of Hawai'i - Mānoa, United States",
       "lat": 21.2968676,
       "lon": -157.8174491,
@@ -36125,7 +38515,10 @@ export const SITE_DATA = {
         "Prof Bob Richmond",
         "Rayna Mcclintock",
         "Samantha Shedd",
-        "Zach Quinlan"
+        "Zach Quinlan",
+        "Alessandra Shea",
+        "Dr Andrea Kealoha",
+        "Dr Angela Richards Donà"
       ],
       "speaker_details": [
         {
@@ -36861,9 +39254,64 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01401",
           "attended": true
+        },
+        {
+          "name": "Alessandra Shea",
+          "search_text": "alessandra shea",
+          "talk_titles": [],
+          "person_key": "icrs-p-01590",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Andrea Kealoha",
+          "search_text": "dr andrea kealoha",
+          "talk_titles": [
+            {
+              "title": "Heterotrophic plasticity of corals under a nutrient and SGD gradient in Kahekili, Maui, Hawaiʻi",
+              "primary": false,
+              "talk_id": "0f2b8fc6-5c5a-490e-afe7-5e940eaa7279"
+            },
+            {
+              "title": "Revisiting the Darwin Point 40 years later: spatial patterns and temporal change in coral reef carbonate production across the Hawaiian Archipelago",
+              "primary": false,
+              "talk_id": "457cd1dd-5403-43bd-ac1a-bb48a9a4f11b"
+            },
+            {
+              "title": "Short-term Improvements in Coastal Acidification and Eutrophication along a Maui Coral Reef during the COVID-19 Pandemic",
+              "primary": false,
+              "talk_id": "06e748a5-6df7-48d6-b956-542bd5cccb16"
+            },
+            {
+              "title": "Tissue nutrients and biomass of the red algal invader Chondria tumulosa in the Papahānaumokuākea Marine National Monument, Hawaiʻi",
+              "primary": false,
+              "talk_id": "b4708616-f130-484f-b0e1-53cb83d6aef3"
+            },
+            {
+              "title": "Understanding variability in carbonate accretion rates across the Hawaiian Islands",
+              "primary": false,
+              "talk_id": "c09ff4aa-88b2-4b07-bd1d-1482f5ffcc44"
+            },
+            {
+              "title": "Using carbonate chemistry to evaluate coral reef metabolism following the Lahaina urban wildfire",
+              "primary": false,
+              "talk_id": "2d95c373-579e-4651-9673-5c6568081237"
+            }
+          ],
+          "person_key": "icrs-p-00892",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Angela Richards Donà",
+          "search_text": "dr angela richards donà",
+          "talk_titles": [],
+          "person_key": "icrs-p-01451",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 33,
+      "speaker_count": 36,
       "talk_count": 36,
       "geocode_level": "institute",
       "distance_km": 7076.5,
@@ -36871,7 +39319,7 @@ export const SITE_DATA = {
       "connection_count": 34
     },
     {
-      "id": "loc-0505",
+      "id": "loc-0504",
       "affiliation": "University of Hawai'i, United States",
       "lat": 21.2973159,
       "lon": -157.8199094,
@@ -36883,7 +39331,12 @@ export const SITE_DATA = {
         "Erik Franklin",
         "Keanu Rochette",
         "Keolohilani Lopes Jr",
-        "Mariana Rocha De Souza"
+        "Mariana Rocha De Souza",
+        "Dr Frank Stanton",
+        "Maya Olin",
+        "Prof Celia Smith",
+        "Sharon Ziegler-Chong",
+        "Suzanne Case"
       ],
       "speaker_details": [
         {
@@ -37034,9 +39487,55 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01472",
           "attended": true
+        },
+        {
+          "name": "Dr Frank Stanton",
+          "search_text": "dr frank stanton",
+          "talk_titles": [],
+          "person_key": "icrs-p-01665",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Maya Olin",
+          "search_text": "maya olin",
+          "talk_titles": [
+            {
+              "title": "Automated Census of Hawaiian Coral Reef Fish: Developing a Region-Specific Computer Vision Pipeline for Detection, Classification, and Tracking",
+              "primary": false,
+              "talk_id": "597540f0-b99e-4df6-87e6-16e3f9a8553b"
+            }
+          ],
+          "person_key": "icrs-p-01284",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof Celia Smith",
+          "search_text": "prof celia smith",
+          "talk_titles": [],
+          "person_key": "icrs-p-01638",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Sharon Ziegler-Chong",
+          "search_text": "sharon ziegler-chong",
+          "talk_titles": [],
+          "person_key": "icrs-p-01948",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Suzanne Case",
+          "search_text": "suzanne case",
+          "talk_titles": [],
+          "person_key": "icrs-p-00291",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 8,
+      "speaker_count": 13,
       "talk_count": 10,
       "geocode_level": "institute",
       "distance_km": 7076.4,
@@ -37044,7 +39543,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0506",
+      "id": "loc-0505",
       "affiliation": "University of Hong Kong, Hong Kong",
       "lat": 22.2830891,
       "lon": 114.1365621,
@@ -37301,7 +39800,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0507",
+      "id": "loc-0506",
       "affiliation": "University of Konstanz, Cuba",
       "lat": 23.1136,
       "lon": -82.3666,
@@ -37331,7 +39830,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0508",
+      "id": "loc-0507",
       "affiliation": "University of Konstanz, Germany",
       "lat": 47.6898803,
       "lon": 9.1879442,
@@ -37556,7 +40055,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0509",
+      "id": "loc-0508",
       "affiliation": "University of Leeds, United Kingdom",
       "lat": 53.8079743,
       "lon": -1.5533339,
@@ -37992,12 +40491,13 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0510",
+      "id": "loc-0509",
       "affiliation": "University of Leicester, United Kingdom",
       "lat": 52.6219231,
       "lon": -1.1246117,
       "speakers": [
-        "Vanessa Neo"
+        "Vanessa Neo",
+        "Prof Jens Zinke"
       ],
       "speaker_details": [
         {
@@ -38012,9 +40512,28 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01255",
           "attended": true
+        },
+        {
+          "name": "Prof Jens Zinke",
+          "search_text": "prof jens zinke",
+          "talk_titles": [
+            {
+              "title": "Effectiveness of remote sensing and logger-derived SST in measuring reef scale coral cover changes over 30 years in Zanzibar Western reefs",
+              "primary": false,
+              "talk_id": "e60fd9c0-a981-4d9a-b906-c6f7b8195c56"
+            },
+            {
+              "title": "Expansion of the Indian Ocean Subtropical Gyre over the 20th Century",
+              "primary": false,
+              "talk_id": "5a119289-1686-4ebd-b701-b1ca68d74e44"
+            }
+          ],
+          "person_key": "icrs-p-01949",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 18232.1,
@@ -38022,7 +40541,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0511",
+      "id": "loc-0510",
       "affiliation": "University of Lisbon, Portugal",
       "lat": 38.7526578,
       "lon": -9.158245,
@@ -38242,7 +40761,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0512",
+      "id": "loc-0511",
       "affiliation": "University of Liège, Belgium",
       "lat": 50.6408274,
       "lon": 5.5760585,
@@ -38286,7 +40805,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0513",
+      "id": "loc-0512",
       "affiliation": "University Of Maine, Presque Isle; University of Southern California, Los Angeles, United States",
       "lat": 46.681153,
       "lon": -68.0158615,
@@ -38326,7 +40845,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0514",
+      "id": "loc-0513",
       "affiliation": "University of Maryland Center for Environmental Sciences- Institute of Marine and Environmental Technology",
       "lat": 38.9869183,
       "lon": -76.9425543,
@@ -38356,7 +40875,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0515",
+      "id": "loc-0514",
       "affiliation": "University of Maryland, United States",
       "lat": 38.9869183,
       "lon": -76.9425543,
@@ -38464,7 +40983,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0516",
+      "id": "loc-0515",
       "affiliation": "University of Massachusetts - Boston, United States",
       "lat": 42.3141992,
       "lon": -71.0419953,
@@ -38564,7 +41083,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0517",
+      "id": "loc-0516",
       "affiliation": "University of Massachusetts Lowell, United States",
       "lat": 42.6552587,
       "lon": -71.3247164,
@@ -38594,7 +41113,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0518",
+      "id": "loc-0517",
       "affiliation": "University of Mataram, Indonesia",
       "lat": -8.5872326,
       "lon": 116.092239,
@@ -38624,7 +41143,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0519",
+      "id": "loc-0518",
       "affiliation": "University Of Mauritius",
       "lat": -20.2349416,
       "lon": 57.4962994,
@@ -38967,7 +41486,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0520",
+      "id": "loc-0519",
       "affiliation": "University of Melbourne, Australia",
       "lat": -37.7983459,
       "lon": 144.960974,
@@ -38979,7 +41498,8 @@ export const SITE_DATA = {
         "Prof Madeleine van Oppen",
         "Robert Streit",
         "Vinzenz Hofferek",
-        "Wing Yan Chan"
+        "Wing Yan Chan",
+        "Dr Mishal Gudka"
       ],
       "speaker_details": [
         {
@@ -39175,9 +41695,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00308",
           "attended": true
+        },
+        {
+          "name": "Dr Mishal Gudka",
+          "search_text": "dr mishal gudka",
+          "talk_titles": [
+            {
+              "title": "Applying a Global Framework for National Coral Reef Assessments to Guide Local Action and Biodiversity Reporting in the WIO",
+              "primary": false,
+              "talk_id": "03ea75a8-1909-4907-8a7f-938872d11b12"
+            }
+          ],
+          "person_key": "icrs-p-00696",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 8,
+      "speaker_count": 9,
       "talk_count": 8,
       "geocode_level": "institute",
       "distance_km": 2626.2,
@@ -39185,7 +41719,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0521",
+      "id": "loc-0520",
       "affiliation": "University of Miami / NOAA, United States",
       "lat": 25.7169568,
       "lon": -80.2798198,
@@ -39230,7 +41764,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0522",
+      "id": "loc-0521",
       "affiliation": "University Of Miami Rosenstiel School of Marine,, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -39280,7 +41814,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0523",
+      "id": "loc-0522",
       "affiliation": "University Of Miami, CIMAS, United States",
       "lat": 25.7321908,
       "lon": -80.1637945,
@@ -39310,7 +41844,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0524",
+      "id": "loc-0523",
       "affiliation": "University Of Miami, United States",
       "lat": 25.7216374,
       "lon": -80.2792805,
@@ -39343,7 +41877,9 @@ export const SITE_DATA = {
         "Patrick Kiel",
         "Rebecca Lacy",
         "Shouraseni Roy",
-        "Sophia Lee"
+        "Sophia Lee",
+        "Ambar Condori Boughton",
+        "Katie Eaton"
       ],
       "speaker_details": [
         {
@@ -40042,9 +42578,42 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-02168",
           "attended": false
+        },
+        {
+          "name": "Ambar Condori Boughton",
+          "search_text": "ambar condori boughton",
+          "talk_titles": [
+            {
+              "title": "Quantifying Coral Morphology and Turbulence to Understand Microenvironment Carbonate Chemistry Variability",
+              "primary": false,
+              "talk_id": "2821769e-8e67-46a1-a7b0-4aedcb523971"
+            }
+          ],
+          "person_key": "icrs-p-00358",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Katie Eaton",
+          "search_text": "katie eaton",
+          "talk_titles": [
+            {
+              "title": "Resilience of five Caribbean coral species as determined by six phenotypic responses and seven years of ocean warming and acidification experiments",
+              "primary": false,
+              "talk_id": "115b02cd-8e6d-483a-8981-48e40b1aabd6"
+            },
+            {
+              "title": "The Coral Holobiont's Gene Expression Response to SCTLD Transmission",
+              "primary": false,
+              "talk_id": "d799e2fd-a41e-42ba-8ef5-b58f2749c51a"
+            }
+          ],
+          "person_key": "icrs-p-00514",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 29,
+      "speaker_count": 31,
       "talk_count": 30,
       "geocode_level": "institute",
       "distance_km": 12955.2,
@@ -40052,7 +42621,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0525",
+      "id": "loc-0524",
       "affiliation": "University of Michigan, United States",
       "lat": 42.277145,
       "lon": -83.7382071,
@@ -40159,7 +42728,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0526",
+      "id": "loc-0525",
       "affiliation": "University of Milano - Bicocca",
       "lat": 45.5182898,
       "lon": 9.2137614,
@@ -40209,7 +42778,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0527",
+      "id": "loc-0526",
       "affiliation": "University of Milano-Bicocca, Italy",
       "lat": 45.5182898,
       "lon": 9.2137614,
@@ -40221,7 +42790,8 @@ export const SITE_DATA = {
         "Lorenzo Massimo Toniolo",
         "Marco Contardi",
         "Simone Montano",
-        "Vittoria Calabretta"
+        "Vittoria Calabretta",
+        "Prof Paolo Galli"
       ],
       "speaker_details": [
         {
@@ -40487,9 +43057,78 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00265",
           "attended": true
+        },
+        {
+          "name": "Prof Paolo Galli",
+          "search_text": "prof paolo galli",
+          "talk_titles": [
+            {
+              "title": "A multi-biomarker approach for analyzing coral thermal preconditioning molecular pathways",
+              "primary": false,
+              "talk_id": "bb307cbf-5ee0-4310-953b-370f86b69912"
+            },
+            {
+              "title": "Advancing histopathological insights into coral tissue loss and growth anomalies across tropical and temperate reef systems",
+              "primary": false,
+              "talk_id": "8fd2f753-bf9a-4b70-8bd0-20085397748b"
+            },
+            {
+              "title": "Eco-Friendly Active Film and Sealant for Underwater Drug Delivery to Diseased Corals",
+              "primary": false,
+              "talk_id": "33b75147-ad34-4949-aafe-7340c1c539d9"
+            },
+            {
+              "title": "ENGINEERING SILK MICROPARTICLES IN CORAL BLEACHING TREATMENT: BIOINSPIRED UNDERWATER VEHICLES FOR CURCUMIN DELIVERY",
+              "primary": false,
+              "talk_id": "52fd6bf6-0c94-43be-b041-ae31c080f16d"
+            },
+            {
+              "title": "Functional materials for Coral Restoration",
+              "primary": false,
+              "talk_id": "38170b63-b096-4fce-8ecd-35a1c325dbd1"
+            },
+            {
+              "title": "Investigating the two-year transcriptomic response of outplanted colonies of 𝘈𝘤𝘳𝘰𝘱𝘰𝘳𝘢 𝘮𝘶𝘳𝘪𝘤𝘢𝘵𝘢",
+              "primary": false,
+              "talk_id": "bb1dbb33-36df-4b6d-948a-9cf94fe768e4"
+            },
+            {
+              "title": "Learning from the 4th global coral bleaching event in the Maldives: unravelling microbial and symbiont shifts in 𝘈𝘤𝘳𝘰𝘱𝘰𝘳𝘢 𝘮𝘶𝘳𝘪𝘤𝘢𝘵𝘢 and 𝘗𝘰𝘳𝘪𝘵𝘦𝘴 𝘭𝘶𝘵𝘦𝘢",
+              "primary": false,
+              "talk_id": "b6fefe5e-b7ac-4479-a5f6-13e22e89e0da"
+            },
+            {
+              "title": "MONUMENTAL CORALS AS KEY OF CLIMATE RESILIENCE: THE MAP THE GIANTS INITIATIVE",
+              "primary": false,
+              "talk_id": "6521d83a-3932-46d2-ab0f-665f9a1c75f7"
+            },
+            {
+              "title": "Playing with Corals: football as a gateway towards climate action and marine awareness",
+              "primary": false,
+              "talk_id": "47a1a22f-dfd4-4f25-b007-9e624b876874"
+            },
+            {
+              "title": "Thermal preconditioning modulates the transcriptomic response of Pocillopora damicornis to acute heat stress",
+              "primary": false,
+              "talk_id": "28e158dd-b3c9-4169-86ca-9bd69bd7a9df"
+            },
+            {
+              "title": "Thermal Stress-Induced Metabolic Reprogramming in Two Hard Coral Species",
+              "primary": false,
+              "talk_id": "7fb61d54-9487-4aec-9a33-0073c95fb8b6"
+            },
+            {
+              "title": "Towards Underwater Probiotic Delivery for Corals",
+              "primary": false,
+              "talk_id": "a7bb545b-5dc0-4c7f-bb9d-38c13b26cf43"
+            }
+          ],
+          "person_key": "icrs-p-00611",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 8,
+      "speaker_count": 9,
       "talk_count": 12,
       "geocode_level": "institute",
       "distance_km": 18472.6,
@@ -40497,12 +43136,13 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0528",
+      "id": "loc-0527",
       "affiliation": "University of Mississippi, United States",
       "lat": 34.3662492,
       "lon": -89.5379687,
       "speakers": [
-        "Tamar Goulet"
+        "Tamar Goulet",
+        "Dr Deb Gochfeld"
       ],
       "speaker_details": [
         {
@@ -40517,9 +43157,23 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00676",
           "attended": true
+        },
+        {
+          "name": "Dr Deb Gochfeld",
+          "search_text": "dr deb gochfeld",
+          "talk_titles": [
+            {
+              "title": "Lavender Rope Sponges Niphates erecta and N. amorpha: Cryptic species, Morphotypes, or Hybrids?",
+              "primary": false,
+              "talk_id": "f53485b4-06ce-4a8a-a6cd-cc69f5d68626"
+            }
+          ],
+          "person_key": "icrs-p-00648",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 12657.9,
@@ -40527,7 +43181,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0529",
+      "id": "loc-0528",
       "affiliation": "University of Miyazaki, Japan",
       "lat": 31.8295664,
       "lon": 131.4141929,
@@ -40557,7 +43211,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0530",
+      "id": "loc-0529",
       "affiliation": "University Of Mons, Belgium, Belgium",
       "lat": 50.4516865,
       "lon": 3.9589928,
@@ -40592,7 +43246,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0531",
+      "id": "loc-0530",
       "affiliation": "University of Moratuwa, Sri Lanka",
       "lat": 6.7951276,
       "lon": 79.900867,
@@ -40622,7 +43276,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0532",
+      "id": "loc-0531",
       "affiliation": "University of New Caledonia, New Caledonia",
       "lat": -22.2628981,
       "lon": 166.4032454,
@@ -40666,7 +43320,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0533",
+      "id": "loc-0532",
       "affiliation": "University of New Hampshire, United States",
       "lat": 43.138948,
       "lon": -70.9370252,
@@ -40696,7 +43350,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0534",
+      "id": "loc-0533",
       "affiliation": "University of New South Wales - Sydney, Australia",
       "lat": -33.917347,
       "lon": 151.2312675,
@@ -40766,7 +43420,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0535",
+      "id": "loc-0534",
       "affiliation": "University of New South Wales, Australia",
       "lat": -33.917347,
       "lon": 151.2312675,
@@ -40853,7 +43507,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0536",
+      "id": "loc-0535",
       "affiliation": "University of Newcastle, Australia",
       "lat": -32.8927718,
       "lon": 151.7041775,
@@ -40951,7 +43605,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0537",
+      "id": "loc-0536",
       "affiliation": "University of North Carolina - Wilmington, United States",
       "lat": 34.224675,
       "lon": -77.8678426,
@@ -41310,7 +43964,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0538",
+      "id": "loc-0537",
       "affiliation": "University of Oldenburg, Germany",
       "lat": 53.1467333,
       "lon": 8.183124,
@@ -41388,14 +44042,15 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0539",
+      "id": "loc-0538",
       "affiliation": "Otago University, New Zealand",
       "lat": -45.8646835,
       "lon": 170.5144227,
       "speakers": [
         "Kathryn Scafidi",
         "Robin Hartley",
-        "Thomas Johnstone"
+        "Thomas Johnstone",
+        "A/Prof Candida Savage"
       ],
       "speaker_details": [
         {
@@ -41446,9 +44101,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00859",
           "attended": true
+        },
+        {
+          "name": "A/Prof Candida Savage",
+          "search_text": "a/prof candida savage",
+          "talk_titles": [],
+          "person_key": "icrs-p-01550",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 4,
       "talk_count": 3,
       "geocode_level": "institute",
       "distance_km": 1063.0,
@@ -41456,7 +44119,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0540",
+      "id": "loc-0539",
       "affiliation": "University of Oxford, United Kingdom",
       "lat": 51.7570429,
       "lon": -1.2545179,
@@ -41510,7 +44173,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0541",
+      "id": "loc-0540",
       "affiliation": "Pattimura University, Indonesia",
       "lat": -3.6546187,
       "lon": 128.1956754,
@@ -41693,7 +44356,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0542",
+      "id": "loc-0541",
       "affiliation": "University of Pennsylvania, United States",
       "lat": 39.9515013,
       "lon": -75.1910161,
@@ -41786,7 +44449,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0543",
+      "id": "loc-0542",
       "affiliation": "University of Perpignan - Domitia, France",
       "lat": 42.6820471,
       "lon": 2.8988581,
@@ -41870,7 +44533,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0544",
+      "id": "loc-0543",
       "affiliation": "University of Plymouth, United Kingdom",
       "lat": 50.3758892,
       "lon": -4.1395842,
@@ -41996,12 +44659,14 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0545",
+      "id": "loc-0544",
       "affiliation": "University of Porto, Portugal",
       "lat": 41.1465479,
       "lon": -8.6156998,
       "speakers": [
-        "Dr Ilse Valenzuela Matus"
+        "Dr Ilse Valenzuela Matus",
+        "Prof Joaquim Góis",
+        "Prof Jorge Lino"
       ],
       "speaker_details": [
         {
@@ -42016,9 +44681,37 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01791",
           "attended": true
+        },
+        {
+          "name": "Prof Joaquim Góis",
+          "search_text": "prof joaquim góis",
+          "talk_titles": [
+            {
+              "title": "DEVELOPMENT OF ARTIFICIAL REEFS USING ADDITIVE MANUFACTURING AND WASTE MATERIALS. PROMOTION OF ECOLOGICAL RESTORATION TECHNIQUES THROUGH AN EDUCATIONAL PLATFORM",
+              "primary": false,
+              "talk_id": "9503c546-6272-4034-b905-ce8280d397a9"
+            }
+          ],
+          "person_key": "icrs-p-00654",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof Jorge Lino",
+          "search_text": "prof jorge lino",
+          "talk_titles": [
+            {
+              "title": "DEVELOPMENT OF ARTIFICIAL REEFS USING ADDITIVE MANUFACTURING AND WASTE MATERIALS. PROMOTION OF ECOLOGICAL RESTORATION TECHNIQUES THROUGH AN EDUCATIONAL PLATFORM",
+              "primary": false,
+              "talk_id": "9503c546-6272-4034-b905-ce8280d397a9"
+            }
+          ],
+          "person_key": "icrs-p-01032",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 19455.1,
@@ -42026,7 +44719,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0546",
+      "id": "loc-0545",
       "affiliation": "University of Puerto Rico at Mayagüez",
       "lat": 18.2108895,
       "lon": -67.1409025,
@@ -42056,7 +44749,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0547",
+      "id": "loc-0546",
       "affiliation": "University of Puerto Rico - Mayagüez, Puerto Rico",
       "lat": 18.2108895,
       "lon": -67.1409025,
@@ -42091,7 +44784,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0548",
+      "id": "loc-0547",
       "affiliation": "University of Puerto Rico at Mayaguez, United States",
       "lat": 18.4655,
       "lon": -66.1057,
@@ -42121,7 +44814,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0549",
+      "id": "loc-0548",
       "affiliation": "University of Queensland, Australia",
       "lat": -27.4976696,
       "lon": 153.0128661,
@@ -43062,7 +45755,7 @@ export const SITE_DATA = {
       "connection_count": 30
     },
     {
-      "id": "loc-0550",
+      "id": "loc-0549",
       "affiliation": "University of Queensland, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -43112,7 +45805,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0551",
+      "id": "loc-0550",
       "affiliation": "University of Queensland, Malaysia",
       "lat": 3.139,
       "lon": 101.6869,
@@ -43142,12 +45835,17 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0552",
+      "id": "loc-0551",
       "affiliation": "University of Queensland, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
       "speakers": [
-        "Kris Jypson Esturas"
+        "Kris Jypson Esturas",
+        "Dr Jess Kilroy",
+        "Dr Selina Ward",
+        "Jennifer Dunn",
+        "Liana van Woesik",
+        "Prof John Pandolfi"
       ],
       "speaker_details": [
         {
@@ -43167,9 +45865,106 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00541",
           "attended": true
+        },
+        {
+          "name": "Dr Jess Kilroy",
+          "search_text": "dr jess kilroy",
+          "talk_titles": [],
+          "person_key": "icrs-p-00913",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Selina Ward",
+          "search_text": "dr selina ward",
+          "talk_titles": [],
+          "person_key": "icrs-p-01848",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Jennifer Dunn",
+          "search_text": "jennifer dunn",
+          "talk_titles": [
+            {
+              "title": "How Locals Make Their Voices Heard through an Inclusive System in Indonesian Coral Reef HUB",
+              "primary": false,
+              "talk_id": "73f2e8d1-1213-4c74-bacf-17ddc93e418d"
+            },
+            {
+              "title": "Near-real-time Data and Intervention during Hot Season in the Archipelago Nation: A Case of Indonesian Coral Reef Hub",
+              "primary": false,
+              "talk_id": "9c58a1d1-de9c-4438-89d7-3a2e68e0ad70"
+            },
+            {
+              "title": "Resilient Reefs, Resilient Communities: Advancing Marine Conservation Through Education & Innovation",
+              "primary": false,
+              "talk_id": "3568ea71-ea27-4d8f-94bb-bca261edc02a"
+            }
+          ],
+          "person_key": "icrs-p-00506",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Liana van Woesik",
+          "search_text": "liana van woesik",
+          "talk_titles": [],
+          "person_key": "icrs-p-01804",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof John Pandolfi",
+          "search_text": "prof john pandolfi",
+          "talk_titles": [
+            {
+              "title": "A portfolio approach to climate hazard modelling on coral reefs",
+              "primary": false,
+              "talk_id": "7a227e0f-e294-4135-95c3-bb2061727862"
+            },
+            {
+              "title": "Beyond Refugia: Predictability, Unpredictability, and Coral Persistence from High-Latitude Shallows to Mesophotic Depths",
+              "primary": false,
+              "talk_id": "51b881fd-ddc9-4f1b-ad50-30fd08dcfe9c"
+            },
+            {
+              "title": "Climate-smart spatial prioritisation of reef habitats in the Indian Ocean",
+              "primary": false,
+              "talk_id": "f3b32b11-d961-4e1a-b5b7-ac736f12c81c"
+            },
+            {
+              "title": "Decadal demographic shifts and size‐dependent disturbance responses of corals in a subtropical warming hotspot",
+              "primary": false,
+              "talk_id": "395af6cc-3064-4796-8738-f9f01896b365"
+            },
+            {
+              "title": "Detecting ecological novelty in modern reef coral communities",
+              "primary": false,
+              "talk_id": "d969a36c-5034-4430-a5e5-535975f2a317"
+            },
+            {
+              "title": "Mesophotic refugia for reef corals under past climatic changes",
+              "primary": false,
+              "talk_id": "8880b0ba-96e5-4927-8f1c-7abbe883c77a"
+            },
+            {
+              "title": "Tropical to subtropical transitions in biodiversity of marine symbioses",
+              "primary": false,
+              "talk_id": "f9d47639-359d-4392-9c0a-559cdb533224"
+            },
+            {
+              "title": "Utilising U-Th dating to assess past reef growth, future reef potential and acute mortality events",
+              "primary": false,
+              "talk_id": "327def02-510e-4731-be74-4ac824640e40"
+            }
+          ],
+          "person_key": "icrs-p-01311",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 6,
       "talk_count": 2,
       "geocode_level": "country",
       "distance_km": 8023.4,
@@ -43177,7 +45972,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0553",
+      "id": "loc-0552",
       "affiliation": "University of Rhode Island, United States",
       "lat": 41.824,
       "lon": -71.4128,
@@ -43358,7 +46153,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0554",
+      "id": "loc-0553",
       "affiliation": "University of Salento, Italy",
       "lat": 40.34956,
       "lon": 18.1672671,
@@ -43412,7 +46207,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0555",
+      "id": "loc-0554",
       "affiliation": "University of San Diego, United States",
       "lat": 32.7721681,
       "lon": -117.1888625,
@@ -43466,7 +46261,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0556",
+      "id": "loc-0555",
       "affiliation": "University of South Carolina - Chapel Hill, United States",
       "lat": 35.9049122,
       "lon": -79.0469134,
@@ -43501,13 +46296,14 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0557",
+      "id": "loc-0556",
       "affiliation": "University of South Florida, United States",
       "lat": 28.0622334,
       "lon": -82.4135057,
       "speakers": [
         "John Parkinson",
-        "Kris-an Hinds"
+        "Kris-an Hinds",
+        "Erica Lauer Vose"
       ],
       "speaker_details": [
         {
@@ -43565,9 +46361,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00761",
           "attended": true
+        },
+        {
+          "name": "Erica Lauer Vose",
+          "search_text": "erica lauer vose",
+          "talk_titles": [],
+          "person_key": "icrs-p-00975",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 3,
       "talk_count": 4,
       "geocode_level": "institute",
       "distance_km": 12902.0,
@@ -43575,7 +46379,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0558",
+      "id": "loc-0557",
       "affiliation": "University of Southampton, United Kingdom",
       "lat": 50.935742,
       "lon": -1.3966381,
@@ -43619,7 +46423,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0559",
+      "id": "loc-0558",
       "affiliation": "University of Southern California, United States",
       "lat": 34.0223519,
       "lon": -118.285117,
@@ -43630,7 +46434,9 @@ export const SITE_DATA = {
         "Maya Gomez",
         "Natalie Villafranca",
         "Paige Duffin",
-        "Ruiqi Li"
+        "Ruiqi Li",
+        "Ashley Halim",
+        "Isabelle Chiang"
       ],
       "speaker_details": [
         {
@@ -43753,9 +46559,25 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01015",
           "attended": true
+        },
+        {
+          "name": "Ashley Halim",
+          "search_text": "ashley halim",
+          "talk_titles": [],
+          "person_key": "icrs-p-00711",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Isabelle Chiang",
+          "search_text": "isabelle chiang",
+          "talk_titles": [],
+          "person_key": "icrs-p-00330",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 7,
+      "speaker_count": 9,
       "talk_count": 8,
       "geocode_level": "institute",
       "distance_km": 10491.4,
@@ -43763,7 +46585,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0560",
+      "id": "loc-0559",
       "affiliation": "University of St Andrews, Netherlands",
       "lat": 52.3676,
       "lon": 4.9041,
@@ -43808,7 +46630,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0561",
+      "id": "loc-0560",
       "affiliation": "University of Sydney, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -43833,7 +46655,8 @@ export const SITE_DATA = {
         "Natalia Rivas",
         "Shawna Foo",
         "Tony Hsu",
-        "Will Figueira"
+        "Will Figueira",
+        "Ka'ohinani Kawahigashi"
       ],
       "speaker_details": [
         {
@@ -44428,9 +47251,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00573",
           "attended": true
+        },
+        {
+          "name": "Ka'ohinani Kawahigashi",
+          "search_text": "ka'ohinani kawahigashi",
+          "talk_titles": [],
+          "person_key": "icrs-p-00889",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 21,
+      "speaker_count": 22,
       "talk_count": 27,
       "geocode_level": "country",
       "distance_km": 2303.7,
@@ -44438,7 +47269,7 @@ export const SITE_DATA = {
       "connection_count": 26
     },
     {
-      "id": "loc-0562",
+      "id": "loc-0561",
       "affiliation": "University of São Paulo, Brazil",
       "lat": -23.5613991,
       "lon": -46.7307891,
@@ -44838,7 +47669,7 @@ export const SITE_DATA = {
       "connection_count": 20
     },
     {
-      "id": "loc-0563",
+      "id": "loc-0562",
       "affiliation": "University of Tasmania, Australia",
       "lat": -42.9041118,
       "lon": 147.3247503,
@@ -44907,7 +47738,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0564",
+      "id": "loc-0563",
       "affiliation": "University of Technology Sydney, Australia",
       "lat": -33.8836537,
       "lon": 151.2006119,
@@ -45509,7 +48340,7 @@ export const SITE_DATA = {
       "connection_count": 22
     },
     {
-      "id": "loc-0565",
+      "id": "loc-0564",
       "affiliation": "University of Texas - Arlington, United States",
       "lat": 32.7292117,
       "lon": -97.1151971,
@@ -45676,7 +48507,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0566",
+      "id": "loc-0565",
       "affiliation": "University of Texas - Austin, United States",
       "lat": 30.2850284,
       "lon": -97.7335226,
@@ -45688,7 +48519,8 @@ export const SITE_DATA = {
         "Karim Primov",
         "Melman Neill",
         "Prof Misha Matz",
-        "Rowan Martindale"
+        "Rowan Martindale",
+        "Caitlin Neill"
       ],
       "speaker_details": [
         {
@@ -45899,9 +48731,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01102",
           "attended": true
+        },
+        {
+          "name": "Caitlin Neill",
+          "search_text": "caitlin neill",
+          "talk_titles": [],
+          "person_key": "icrs-p-01251",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 8,
+      "speaker_count": 9,
       "talk_count": 13,
       "geocode_level": "institute",
       "distance_km": 11764.7,
@@ -45909,7 +48749,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0567",
+      "id": "loc-0566",
       "affiliation": "University of Texas - Tyler",
       "lat": 32.3150044,
       "lon": -95.2519974,
@@ -45939,7 +48779,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0568",
+      "id": "loc-0567",
       "affiliation": "University of the Philippines - Cebu",
       "lat": 10.3222907,
       "lon": 123.8981953,
@@ -45969,7 +48809,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0569",
+      "id": "loc-0568",
       "affiliation": "University of the Philippines - Diliman, Philippines",
       "lat": 14.6538783,
       "lon": 121.0684573,
@@ -45991,7 +48831,9 @@ export const SITE_DATA = {
         "Rhea Luciano",
         "Ryan De Juan",
         "Serafin Iii Geson",
-        "VL Madariaga"
+        "VL Madariaga",
+        "Dr Michael Atrigenio",
+        "JD Banogon"
       ],
       "speaker_details": [
         {
@@ -46547,9 +49389,77 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01069",
           "attended": true
+        },
+        {
+          "name": "Dr Michael Atrigenio",
+          "search_text": "dr michael atrigenio",
+          "talk_titles": [
+            {
+              "title": "Assessing the resilience of coral reefs in the Philippines and Indonesia",
+              "primary": false,
+              "talk_id": "857ab496-86f6-4867-ac96-06d30ec192d6"
+            },
+            {
+              "title": "Does habitat heterogeneity predict high ecological diversity? A comparative analysis from Indonesia and the Philippines",
+              "primary": false,
+              "talk_id": "8caf47eb-3c23-4491-a033-1604d49b2c02"
+            },
+            {
+              "title": "Gaps in the Puzzle: The Current State of Coral Genetic Engineering Research and Checkboxes for the Future",
+              "primary": false,
+              "talk_id": "952872c8-2940-4032-9775-96ca1e4b3571"
+            },
+            {
+              "title": "History Lessons: What past GMO interventions teach us about how to move forward with genetically modified corals",
+              "primary": false,
+              "talk_id": "750b3067-9180-490d-b3e6-04d550e59044"
+            },
+            {
+              "title": "Identification of heat-responsive genes and regulatory motifs in Acropora digitifera larvae",
+              "primary": false,
+              "talk_id": "aa90195b-e44e-4ceb-80ab-49038b5a7b09"
+            },
+            {
+              "title": "Optimising marine protected areas for nature and people",
+              "primary": false,
+              "talk_id": "dc5f9c6d-ca8e-43e4-b8c8-c805481398dc"
+            },
+            {
+              "title": "Stakeholders’ perception of social equity in locally managed marine protected areas of the Philippines",
+              "primary": false,
+              "talk_id": "8e930fb1-0b66-4324-8951-e7d48c45bd6d"
+            }
+          ],
+          "person_key": "icrs-p-00075",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "JD Banogon",
+          "search_text": "jd banogon",
+          "talk_titles": [
+            {
+              "title": "Gaps in the Puzzle: The Current State of Coral Genetic Engineering Research and Checkboxes for the Future",
+              "primary": false,
+              "talk_id": "952872c8-2940-4032-9775-96ca1e4b3571"
+            },
+            {
+              "title": "History Lessons: What past GMO interventions teach us about how to move forward with genetically modified corals",
+              "primary": false,
+              "talk_id": "750b3067-9180-490d-b3e6-04d550e59044"
+            },
+            {
+              "title": "Identification of heat-responsive genes and regulatory motifs in Acropora digitifera larvae",
+              "primary": false,
+              "talk_id": "aa90195b-e44e-4ceb-80ab-49038b5a7b09"
+            }
+          ],
+          "person_key": "icrs-p-00099",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 18,
+      "speaker_count": 20,
       "talk_count": 20,
       "geocode_level": "institute",
       "distance_km": 8021.7,
@@ -46557,7 +49467,7 @@ export const SITE_DATA = {
       "connection_count": 14
     },
     {
-      "id": "loc-0570",
+      "id": "loc-0569",
       "affiliation": "University of the Philippines, Philippines",
       "lat": 14.6538783,
       "lon": 121.0684573,
@@ -46572,7 +49482,10 @@ export const SITE_DATA = {
         "Laurice Dagum",
         "Miya Isabelle Mcglone",
         "Prince Federe",
-        "Sophia Diane Gaton"
+        "Sophia Diane Gaton",
+        "Dr Cecilia Conaco",
+        "Dr Patrick Cabaitan",
+        "Dr Pros Naval"
       ],
       "speaker_details": [
         {
@@ -46822,9 +49735,171 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00625",
           "attended": true
+        },
+        {
+          "name": "Dr Cecilia Conaco",
+          "search_text": "dr cecilia conaco",
+          "talk_titles": [
+            {
+              "title": "Assessing the Potential of Habitat Heterogeneity and Species Diversity as Proxies for Genetic Diversity",
+              "primary": false,
+              "talk_id": "a463e987-8182-4d29-8f5d-b3838054124e"
+            },
+            {
+              "title": "Comparative transcriptome analysis across developmental stages of the blue coral, Heliopora coerulea",
+              "primary": false,
+              "talk_id": "1560b88e-8bc8-4030-872f-7a0f85870f95"
+            },
+            {
+              "title": "Coral spawning patterns in the Philippines: a multiregional observation",
+              "primary": false,
+              "talk_id": "f815cc06-5bc1-4549-a46d-85fce9bbed3c"
+            },
+            {
+              "title": "Detecting Signatures of Selection in the Genome of Pachyseris Exposed to Heatwaves and Typhoons in the Indo-Pacific Region",
+              "primary": false,
+              "talk_id": "0ed985c4-b642-4542-bc9f-c2dc9d86489f"
+            },
+            {
+              "title": "Effects of Artificial Light at Night on gene expression in the coral, Acropora digitifera",
+              "primary": false,
+              "talk_id": "81854840-7247-4022-be61-f7d899d5d076"
+            },
+            {
+              "title": "Fine-Scale Patterns of Coral Diversity Across the Shallow–Upper Mesophotic Depth Gradient",
+              "primary": false,
+              "talk_id": "ba60c5b6-175c-48fb-915c-3d15202d56c1"
+            },
+            {
+              "title": "Gaps in the Puzzle: The Current State of Coral Genetic Engineering Research and Checkboxes for the Future",
+              "primary": false,
+              "talk_id": "952872c8-2940-4032-9775-96ca1e4b3571"
+            },
+            {
+              "title": "Gene expression responses of Leptoseris corals to reciprocal transplantation between shallow and upper mesophotic depths",
+              "primary": false,
+              "talk_id": "73300a87-bd8e-4089-8c2f-f38dcf929130"
+            },
+            {
+              "title": "Historical isolation and contemporary gene flow shape genomic divergence in Pachyseris speciosa",
+              "primary": false,
+              "talk_id": "fdc354e4-0869-45b8-a815-3fe938ca3362"
+            },
+            {
+              "title": "History Lessons: What past GMO interventions teach us about how to move forward with genetically modified corals",
+              "primary": false,
+              "talk_id": "750b3067-9180-490d-b3e6-04d550e59044"
+            },
+            {
+              "title": "Identification of heat-responsive genes and regulatory motifs in Acropora digitifera larvae",
+              "primary": false,
+              "talk_id": "aa90195b-e44e-4ceb-80ab-49038b5a7b09"
+            },
+            {
+              "title": "Identifying signatures of adaptation in Pachyseris microbiomes across reefs with varied complexity",
+              "primary": false,
+              "talk_id": "88b5e1ba-2c56-4908-a63d-11db2e4256a8"
+            },
+            {
+              "title": "Imprints of Low Sea-level Stands on Tropical Coral Diversification",
+              "primary": false,
+              "talk_id": "e36a3f8d-62e9-4fa3-981c-2ccfadba4dad"
+            },
+            {
+              "title": "Reef microbiome patterns across regions and habitats in the Coral Triangle",
+              "primary": false,
+              "talk_id": "0c5c9f57-52e6-4bda-aa70-b287336f0ba6"
+            },
+            {
+              "title": "Variation in fish community composition along shallow-to-upper mesophotic depth gradients across contrasting reef profiles in the Philippines",
+              "primary": false,
+              "talk_id": "7c1ec9d4-3ae9-4c7b-841c-cf566ede6026"
+            }
+          ],
+          "person_key": "icrs-p-00357",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Patrick Cabaitan",
+          "search_text": "dr patrick cabaitan",
+          "talk_titles": [
+            {
+              "title": "Comparative transcriptome analysis across developmental stages of the blue coral, Heliopora coerulea",
+              "primary": false,
+              "talk_id": "1560b88e-8bc8-4030-872f-7a0f85870f95"
+            },
+            {
+              "title": "Coral bleaching across depths reveals spatial and temporal patterns during the 2023–2024 El Niño Southern Oscillation",
+              "primary": false,
+              "talk_id": "cfe64d40-9908-4868-9805-ae61451b5b92"
+            },
+            {
+              "title": "Coral spawning patterns in the Philippines: a multiregional observation",
+              "primary": false,
+              "talk_id": "f815cc06-5bc1-4549-a46d-85fce9bbed3c"
+            },
+            {
+              "title": "Effects of Artificial Light at Night on gene expression in the coral, Acropora digitifera",
+              "primary": false,
+              "talk_id": "81854840-7247-4022-be61-f7d899d5d076"
+            },
+            {
+              "title": "Fine-Scale Patterns of Coral Diversity Across the Shallow–Upper Mesophotic Depth Gradient",
+              "primary": false,
+              "talk_id": "ba60c5b6-175c-48fb-915c-3d15202d56c1"
+            },
+            {
+              "title": "Gene expression responses of Leptoseris corals to reciprocal transplantation between shallow and upper mesophotic depths",
+              "primary": false,
+              "talk_id": "73300a87-bd8e-4089-8c2f-f38dcf929130"
+            },
+            {
+              "title": "It’s feeding time (and depth): Diurnal- and depth-related feeding patterns of Ctenochaetus binotatus in shallow and upper mesophotic reefs northwestern Philippines",
+              "primary": false,
+              "talk_id": "8fa19df3-29e7-4eac-8eed-a22c1b0517db"
+            },
+            {
+              "title": "Long-term monitoring demonstrates increased coral and reef fish on larval enhancement sites in Magsaysay Reef, Northwestern Philippines",
+              "primary": false,
+              "talk_id": "cc092d97-8ff4-42d4-9339-9715cc063a48"
+            },
+            {
+              "title": "Mass settlement of reef-cultured coral larvae established reproductively viable and persisting coral communities despite multiple disturbances",
+              "primary": false,
+              "talk_id": "52676906-d81e-4f5c-a874-5a92bb732324"
+            },
+            {
+              "title": "Survival and growth of Acropora spp. and massive coral recruits one year after larval reseeding in artificial reefs in Lobo, Batangas, Philippines",
+              "primary": false,
+              "talk_id": "bc6c2e1f-1c84-43c7-b94f-78b38ec9d30f"
+            },
+            {
+              "title": "Variation in fish community composition along shallow-to-upper mesophotic depth gradients across contrasting reef profiles in the Philippines",
+              "primary": false,
+              "talk_id": "7c1ec9d4-3ae9-4c7b-841c-cf566ede6026"
+            }
+          ],
+          "person_key": "icrs-p-00258",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Dr Pros Naval",
+          "search_text": "dr pros naval",
+          "talk_titles": [
+            {
+              "title": "Scaling Smarter, Surveying Further: Global Applications of Fish-i from the Coral Triangle to the Red Sea",
+              "primary": false,
+              "talk_id": "c0575696-3d55-4dca-98dd-4707e2117640"
+            }
+          ],
+          "person_key": "icrs-p-01246",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 11,
+      "speaker_count": 14,
       "talk_count": 13,
       "geocode_level": "institute",
       "distance_km": 8021.7,
@@ -46832,7 +49907,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0571",
+      "id": "loc-0570",
       "affiliation": "University of the Ryukyus, Japan",
       "lat": 26.2516868,
       "lon": 127.7684078,
@@ -47348,7 +50423,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0572",
+      "id": "loc-0571",
       "affiliation": "University Of The Ryukyus, Maldives",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -47383,7 +50458,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0573",
+      "id": "loc-0572",
       "affiliation": "University Of The Ryukyus, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -47413,7 +50488,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0574",
+      "id": "loc-0573",
       "affiliation": "University of the South Pacific, Fiji",
       "lat": -18.1480462,
       "lon": 178.4476007,
@@ -47640,12 +50715,14 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0575",
+      "id": "loc-0574",
       "affiliation": "University Of The South Pacific",
       "lat": -17.7334258,
       "lon": 168.3234765,
       "speakers": [
-        "Zahidah Afrin"
+        "Zahidah Afrin",
+        "Fulori Waqairagata",
+        "Melody Salesa"
       ],
       "speaker_details": [
         {
@@ -47660,9 +50737,25 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-02204",
           "attended": false
+        },
+        {
+          "name": "Fulori Waqairagata",
+          "search_text": "fulori waqairagata",
+          "talk_titles": [],
+          "person_key": "icrs-p-01846",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Melody Salesa",
+          "search_text": "melody salesa",
+          "talk_titles": [],
+          "person_key": "icrs-p-01529",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 3,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 2217.2,
@@ -47670,7 +50763,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0576",
+      "id": "loc-0575",
       "affiliation": "Institute of Science - Tokyo, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -47710,7 +50803,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0577",
+      "id": "loc-0576",
       "affiliation": "Department of Conservation - New Zealand, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -47760,7 +50853,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0578",
+      "id": "loc-0577",
       "affiliation": "Bigelow Laboratory for Ocean Sciences, United States",
       "lat": 43.8597347,
       "lon": -69.5800368,
@@ -48043,7 +51136,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0579",
+      "id": "loc-0578",
       "affiliation": "University of the Virgin Islands, United States Virgin Islands",
       "lat": 18.3398655,
       "lon": -64.9762924,
@@ -48814,7 +51907,7 @@ export const SITE_DATA = {
       "connection_count": 20
     },
     {
-      "id": "loc-0580",
+      "id": "loc-0579",
       "affiliation": "University of the West Indies, Antigua and Barbuda",
       "lat": 17.1185361,
       "lon": -61.8320473,
@@ -48844,7 +51937,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0581",
+      "id": "loc-0580",
       "affiliation": "University of Tokyo, Japan",
       "lat": 35.7147555,
       "lon": 139.761332,
@@ -49062,7 +52155,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0582",
+      "id": "loc-0581",
       "affiliation": "University of Toronto, Canada",
       "lat": 43.663487,
       "lon": -79.3958273,
@@ -49092,7 +52185,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0583",
+      "id": "loc-0582",
       "affiliation": "University of Victoria, Canada",
       "lat": 48.4631345,
       "lon": -123.3121763,
@@ -49194,14 +52287,15 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0584",
+      "id": "loc-0583",
       "affiliation": "University of Waikato, New Zealand",
       "lat": -37.7866707,
       "lon": 175.3182658,
       "speakers": [
         "Bonnie Lewis",
         "Fiona Chabbey",
-        "Paul Kench"
+        "Paul Kench",
+        "Hanna Erwardt"
       ],
       "speaker_details": [
         {
@@ -49257,9 +52351,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00907",
           "attended": true
+        },
+        {
+          "name": "Hanna Erwardt",
+          "search_text": "hanna erwardt",
+          "talk_titles": [],
+          "person_key": "icrs-p-00535",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 4,
       "talk_count": 3,
       "geocode_level": "institute",
       "distance_km": 115.3,
@@ -49267,7 +52369,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0585",
+      "id": "loc-0584",
       "affiliation": "University of Warsaw, Poland",
       "lat": 52.2403463,
       "lon": 21.0186012,
@@ -49307,7 +52409,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0586",
+      "id": "loc-0585",
       "affiliation": "University of Warwick, United Kingdom",
       "lat": 52.3792525,
       "lon": -1.5614704,
@@ -49351,7 +52453,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0587",
+      "id": "loc-0586",
       "affiliation": "University of Washington, United States",
       "lat": 47.6516448,
       "lon": -122.3081762,
@@ -49405,7 +52507,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0588",
+      "id": "loc-0587",
       "affiliation": "University of Western Australia, Australia",
       "lat": -31.9789061,
       "lon": 115.8180721,
@@ -49629,12 +52731,13 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0589",
+      "id": "loc-0588",
       "affiliation": "University of Western Australia, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
       "speakers": [
-        "Natalie Rosser"
+        "Natalie Rosser",
+        "Dean Tysdale"
       ],
       "speaker_details": [
         {
@@ -49659,9 +52762,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01497",
           "attended": true
+        },
+        {
+          "name": "Dean Tysdale",
+          "search_text": "dean tysdale",
+          "talk_titles": [],
+          "person_key": "icrs-p-01783",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 493.5,
@@ -49669,7 +52780,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0590",
+      "id": "loc-0589",
       "affiliation": "University of Wisconsin - Green Bay, United States",
       "lat": 44.5313196,
       "lon": -87.9210482,
@@ -49699,7 +52810,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0591",
+      "id": "loc-0590",
       "affiliation": "University of Wisconsin - Madison, United States",
       "lat": 43.0755143,
       "lon": -89.4154526,
@@ -49739,7 +52850,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0592",
+      "id": "loc-0591",
       "affiliation": "University of Wollongong, Australia",
       "lat": -34.4053396,
       "lon": 150.8778394,
@@ -49851,7 +52962,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0593",
+      "id": "loc-0592",
       "affiliation": "University of York, United Kingdom",
       "lat": 53.9461089,
       "lon": -1.0517718,
@@ -49881,7 +52992,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0594",
+      "id": "loc-0593",
       "affiliation": "University Wuppertal, Germany",
       "lat": 51.2445542,
       "lon": 7.1501244,
@@ -49911,7 +53022,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0595",
+      "id": "loc-0594",
       "affiliation": "Université Côte d'azur, France",
       "lat": 43.7168559,
       "lon": 7.2679621,
@@ -49946,7 +53057,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0596",
+      "id": "loc-0595",
       "affiliation": "Institut de Recherche pour le Développement/Université, France",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -49976,13 +53087,14 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0597",
+      "id": "loc-0596",
       "affiliation": "Universite de la Polynesie Francaise, French Polynesia",
       "lat": -17.5516,
       "lon": -149.5585,
       "speakers": [
         "Chloé Pozas-Schacre",
-        "Damien Carrasquet"
+        "Damien Carrasquet",
+        "Dr Caroline Dubé"
       ],
       "speaker_details": [
         {
@@ -50015,9 +53127,33 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00287",
           "attended": true
+        },
+        {
+          "name": "Dr Caroline Dubé",
+          "search_text": "dr caroline dubé",
+          "talk_titles": [
+            {
+              "title": "Host genetics shapes fire coral holobiont structure across distinct reef habitats",
+              "primary": false,
+              "talk_id": "5d2a8e62-8da6-4e9c-b1bb-c97b8d6ad11d"
+            },
+            {
+              "title": "Long-term decline of long-spined sea urchins in Moorea: spatially heterogeneous collapse and benthic consequences",
+              "primary": false,
+              "talk_id": "9fa00b47-6d04-4e0e-9660-e7d0bbe644f4"
+            },
+            {
+              "title": "Microbiome and genomic signatures of Acropora hyacinthus across recurring bleaching events",
+              "primary": false,
+              "talk_id": "ae0a4d7c-a5a8-43f6-b558-0b101d024224"
+            }
+          ],
+          "person_key": "icrs-p-00501",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 3,
       "talk_count": 2,
       "geocode_level": "country",
       "distance_km": 4093.2,
@@ -50025,7 +53161,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0598",
+      "id": "loc-0597",
       "affiliation": "Univeristé De Mayotte, Mayotte",
       "lat": -12.8454787,
       "lon": 45.1874796,
@@ -50060,7 +53196,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0599",
+      "id": "loc-0598",
       "affiliation": "Université Libre de Bruxelles, Belgium",
       "lat": 50.8132068,
       "lon": 4.3822222,
@@ -50100,7 +53236,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0600",
+      "id": "loc-0599",
       "affiliation": "Ursinus College, United States",
       "lat": 40.1939677,
       "lon": -75.4563232,
@@ -50135,7 +53271,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0601",
+      "id": "loc-0600",
       "affiliation": "Vava'u Environmental Protection Association, Tonga",
       "lat": -18.622756,
       "lon": -173.9902982,
@@ -50170,7 +53306,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0602",
+      "id": "loc-0601",
       "affiliation": "Victoria University of Wellington, New Zealand",
       "lat": -41.2901075,
       "lon": 174.7678789,
@@ -50190,7 +53326,13 @@ export const SITE_DATA = {
         "Jade Shivak",
         "Jeff Shima",
         "Miriam Pierotti",
-        "Rianna Collins"
+        "Rianna Collins",
+        "Dr Ohad Peleg",
+        "Lisa Wolf",
+        "Liz Thomson",
+        "Prof James Bell",
+        "Prof Simon Davy",
+        "Marcie Bamber"
       ],
       "speaker_details": [
         {
@@ -50555,9 +53697,124 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00354",
           "attended": true
+        },
+        {
+          "name": "Dr Ohad Peleg",
+          "search_text": "dr ohad peleg",
+          "talk_titles": [],
+          "person_key": "icrs-p-01337",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Lisa Wolf",
+          "search_text": "lisa wolf",
+          "talk_titles": [],
+          "person_key": "icrs-p-01894",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Liz Thomson",
+          "search_text": "liz thomson",
+          "talk_titles": [],
+          "person_key": "icrs-p-01742",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof James Bell",
+          "search_text": "prof james bell",
+          "talk_titles": [
+            {
+              "title": "Genomic Insights into Population Structure and Connectivity of the New Zealand Black Coral Antipathella fiordensis",
+              "primary": false,
+              "talk_id": "b39812cf-6cd7-4d0d-a95f-55486a8ac5f3"
+            },
+            {
+              "title": "High thermotolerance to extreme marine heatwaves for four New Caledonian sponges and their symbionts",
+              "primary": false,
+              "talk_id": "79ef1ccf-58f5-46ce-81e0-f4f512cafc8b"
+            },
+            {
+              "title": "RSP: A Reef Stereo Photogrammetry Toolkit for Time and Cost-Effective Underwater 3D Reconstruction",
+              "primary": false,
+              "talk_id": "ba4c816d-7eef-4ce9-bc6c-7f023c33a686"
+            },
+            {
+              "title": "Thermal sensitivity and microbial responses of Fiordland’s black coral Antipathella fiordensis to a simulated marine heatwave",
+              "primary": false,
+              "talk_id": "7d880cd8-4987-4660-b6f3-64bd25a1ec6f"
+            }
+          ],
+          "person_key": "icrs-p-00140",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Prof Simon Davy",
+          "search_text": "prof simon davy",
+          "talk_titles": [
+            {
+              "title": "Bleaching response of Seriatopora from mesophotic refugium in a shallow reef: field transplantation and proteomics approaches",
+              "primary": false,
+              "talk_id": "e1ada13e-d41b-4c77-9fc7-a8f2097361fa"
+            },
+            {
+              "title": "Cladocopium-Durusdinium co-occurrence patterns and disturbance-driven shifts: insights into the microecology of coral photosymbionts",
+              "primary": false,
+              "talk_id": "39171e3e-98c5-43a4-9004-d8f7850bfd93"
+            },
+            {
+              "title": "High thermotolerance to extreme marine heatwaves for four New Caledonian sponges and their symbionts",
+              "primary": false,
+              "talk_id": "79ef1ccf-58f5-46ce-81e0-f4f512cafc8b"
+            },
+            {
+              "title": "Impact of thermal stress on the secretome of the coral Acropora millepora",
+              "primary": false,
+              "talk_id": "b543613e-783a-46b9-bd06-8ed4139844d2"
+            },
+            {
+              "title": "Irradiance-dependent oxidative mechanisms of bleaching in Exaiptasia diaphana hosting Breviolum minutum or Durusdinium trenchii",
+              "primary": false,
+              "talk_id": "53f67a50-ecab-41c3-b008-380b7a1e8d2a"
+            },
+            {
+              "title": "Lipid signaling molecular pathways and the elucidation of a new HOPE for coral reefs survival under warmer oceans",
+              "primary": false,
+              "talk_id": "1778c028-0034-41f5-acd2-e9a2309c9680"
+            },
+            {
+              "title": "Symbiont Digestion and Nutrient Limitation: Mechanistic Insights from Starvation Experiments in Aiptasia",
+              "primary": false,
+              "talk_id": "0a0cd65d-3b4a-47b7-8636-73580034ab9a"
+            },
+            {
+              "title": "Thermal sensitivity and microbial responses of Fiordland’s black coral Antipathella fiordensis to a simulated marine heatwave",
+              "primary": false,
+              "talk_id": "7d880cd8-4987-4660-b6f3-64bd25a1ec6f"
+            },
+            {
+              "title": "Using oxidative proteomics to unravel eventual molecular regulation of coral bleaching in the model organism Exaiptasia diaphana",
+              "primary": false,
+              "talk_id": "26c3f43c-f3bf-494e-b9a9-0f15a15c0002"
+            }
+          ],
+          "person_key": "icrs-p-00423",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Marcie Bamber",
+          "search_text": "marcie bamber",
+          "talk_titles": [],
+          "person_key": "icrs-p-00094",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 16,
+      "speaker_count": 22,
       "talk_count": 18,
       "geocode_level": "institute",
       "distance_km": 493.9,
@@ -50565,7 +53822,7 @@ export const SITE_DATA = {
       "connection_count": 18
     },
     {
-      "id": "loc-0603",
+      "id": "loc-0602",
       "affiliation": "Villanova University, United States",
       "lat": 40.0368926,
       "lon": -75.3425785,
@@ -50595,14 +53852,15 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0604",
+      "id": "loc-0603",
       "affiliation": "Wageningen University, Netherlands",
       "lat": 51.9863475,
       "lon": 5.6680189,
       "speakers": [
         "Agustin Capriati",
         "Ronald Osinga",
-        "Thomas Kemenes"
+        "Thomas Kemenes",
+        "Jack Griffin"
       ],
       "speaker_details": [
         {
@@ -50658,9 +53916,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00905",
           "attended": true
+        },
+        {
+          "name": "Jack Griffin",
+          "search_text": "jack griffin",
+          "talk_titles": [],
+          "person_key": "icrs-p-00689",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 3,
+      "speaker_count": 4,
       "talk_count": 4,
       "geocode_level": "institute",
       "distance_km": 18126.9,
@@ -50668,7 +53934,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0605",
+      "id": "loc-0604",
       "affiliation": "Washington and Lee University, United States",
       "lat": 37.7898776,
       "lon": -79.4458935,
@@ -50703,7 +53969,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0606",
+      "id": "loc-0605",
       "affiliation": "Wayamba University of Sri Lanka, Sri Lanka",
       "lat": 7.4645435,
       "lon": 80.0216286,
@@ -50738,12 +54004,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0607",
+      "id": "loc-0606",
       "affiliation": "Western Australian Museum, Australia",
       "lat": -31.9495403,
       "lon": 115.8618542,
       "speakers": [
-        "Meggan Miller"
+        "Meggan Miller",
+        "Dr Tahlia Bassett"
       ],
       "speaker_details": [
         {
@@ -50763,9 +54030,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01178",
           "attended": true
+        },
+        {
+          "name": "Dr Tahlia Bassett",
+          "search_text": "dr tahlia bassett",
+          "talk_titles": [],
+          "person_key": "icrs-p-00118",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 5346.6,
@@ -50773,7 +54048,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0608",
+      "id": "loc-0607",
       "affiliation": "Wildflow, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -50803,7 +54078,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0609",
+      "id": "loc-0608",
       "affiliation": "Wildlife Conservation Society - Malaysia, Malaysia",
       "lat": 1.5277613,
       "lon": 110.3490123,
@@ -50838,7 +54113,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0610",
+      "id": "loc-0609",
       "affiliation": "Wildlife Conservation Society - Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -50873,7 +54148,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0611",
+      "id": "loc-0610",
       "affiliation": "Wildlife Conservation Society, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -50938,7 +54213,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0612",
+      "id": "loc-0611",
       "affiliation": "Wildlife Conservation Society, Fiji",
       "lat": -18.1477602,
       "lon": 178.4320004,
@@ -50987,7 +54262,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0613",
+      "id": "loc-0612",
       "affiliation": "Wildlife Conservation Society, Indonesia",
       "lat": -6.595105,
       "lon": 106.8056102,
@@ -51031,12 +54306,17 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0614",
+      "id": "loc-0613",
       "affiliation": "Wildlife Conservation Society, United States",
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Iain Caldwell"
+        "Iain Caldwell",
+        "Dr Meira Mizrahi",
+        "Kinisimere Batibasaga",
+        "Diwigdi Valiente",
+        "Tracey Boslogo",
+        "Haley Williams"
       ],
       "speaker_details": [
         {
@@ -51061,9 +54341,55 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00269",
           "attended": true
+        },
+        {
+          "name": "Dr Meira Mizrahi",
+          "search_text": "dr meira mizrahi",
+          "talk_titles": [],
+          "person_key": "icrs-p-01193",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Kinisimere Batibasaga",
+          "search_text": "kinisimere batibasaga",
+          "talk_titles": [],
+          "person_key": "icrs-p-00120",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Diwigdi Valiente",
+          "search_text": "diwigdi valiente",
+          "talk_titles": [],
+          "person_key": "icrs-p-01793",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Tracey Boslogo",
+          "search_text": "tracey boslogo",
+          "talk_titles": [],
+          "person_key": "icrs-p-00197",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Haley Williams",
+          "search_text": "haley williams",
+          "talk_titles": [
+            {
+              "title": "Why human rights matter for coral reef conservation",
+              "primary": false,
+              "talk_id": "dbca165b-2a02-43de-b8db-bfe4702c62d7"
+            }
+          ],
+          "person_key": "icrs-p-01886",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 6,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
@@ -51071,13 +54397,15 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0615",
+      "id": "loc-0614",
       "affiliation": "Woods Hole Oceanographic Institution, United States",
       "lat": 41.5245291,
       "lon": -70.6683781,
       "speakers": [
         "Amy Apprill",
-        "Mallory Kastner"
+        "Mallory Kastner",
+        "Dr Cynthia Becker",
+        "Trevor Milliken"
       ],
       "speaker_details": [
         {
@@ -51170,9 +54498,31 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00880",
           "attended": true
+        },
+        {
+          "name": "Dr Cynthia Becker",
+          "search_text": "dr cynthia becker",
+          "talk_titles": [],
+          "person_key": "icrs-p-00132",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
+          "name": "Trevor Milliken",
+          "search_text": "trevor milliken",
+          "talk_titles": [
+            {
+              "title": "Ecological insights into the persistent Porites astreoides coral-Endozoicomonas bacteria association",
+              "primary": false,
+              "talk_id": "56bdfb3f-c625-4786-9d9b-a5252705b427"
+            }
+          ],
+          "person_key": "icrs-p-01182",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 2,
+      "speaker_count": 4,
       "talk_count": 2,
       "geocode_level": "institute",
       "distance_km": 14487.6,
@@ -51180,7 +54530,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0616",
+      "id": "loc-0615",
       "affiliation": "World Conservation Monitoring Centre, United Kingdom",
       "lat": 52.2211821,
       "lon": 0.0955676,
@@ -51215,7 +54565,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0617",
+      "id": "loc-0616",
       "affiliation": "World Wide Fund for Nature - Indonesia, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -51274,7 +54624,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0618",
+      "id": "loc-0617",
       "affiliation": "World Wide Fund for Nature - Malaysia, Malaysia",
       "lat": 3.139,
       "lon": 101.6869,
@@ -51323,7 +54673,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0619",
+      "id": "loc-0618",
       "affiliation": "Wwf - Id",
       "lat": -6.2965706,
       "lon": 106.8301646,
@@ -51358,7 +54708,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0620",
+      "id": "loc-0619",
       "affiliation": "Yamaguchi University, Japan",
       "lat": 34.1488153,
       "lon": 131.4701034,
@@ -51393,7 +54743,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0621",
+      "id": "loc-0620",
       "affiliation": "Yas Seaworld Research and Rescue Center, United Arab Emirates",
       "lat": 24.4871483,
       "lon": 54.6174899,
@@ -51428,7 +54778,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0622",
+      "id": "loc-0621",
       "affiliation": "Yayasan Konservasi Alam Nusantara, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -51703,7 +55053,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0623",
+      "id": "loc-0622",
       "affiliation": "Yayasan WWF Indonesia, Indonesia",
       "lat": 2.1376851,
       "lon": 117.481067,
@@ -51733,7 +55083,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0624",
+      "id": "loc-0623",
       "affiliation": "Zhejiang University, China",
       "lat": 30.3086844,
       "lon": 120.0864995,
@@ -51768,7 +55118,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0625",
+      "id": "loc-0624",
       "affiliation": "Zoological Society of London, Egypt",
       "lat": 30.0444,
       "lon": 31.2357,
@@ -51798,7 +55148,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0626",
+      "id": "loc-0625",
       "affiliation": "Zoological Survey of India, India",
       "lat": 28.6139,
       "lon": 77.209,
@@ -53693,7 +57043,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0116",
+      "id": "delegate-export-0117",
       "affiliation": "Nortek Instruments Australia Pty Ltd, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -53720,7 +57070,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0119",
+      "id": "delegate-export-0120",
       "affiliation": "Ocean Futures Group, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -53747,7 +57097,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0120",
+      "id": "delegate-export-0121",
       "affiliation": "Ocean Gardener, Indonesia",
       "lat": -8.5152518,
       "lon": 115.5808483,
@@ -53774,7 +57124,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0121",
+      "id": "delegate-export-0122",
       "affiliation": "Ocean Toa, Cook Islands",
       "lat": -21.2660389,
       "lon": -159.780294,
@@ -53801,7 +57151,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0122",
+      "id": "delegate-export-0123",
       "affiliation": "Oceanis International, Australia",
       "lat": -31.9423772,
       "lon": 115.8237043,
@@ -53828,7 +57178,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0123",
+      "id": "delegate-export-0124",
       "affiliation": "Olohana Foundation, United States",
       "lat": 21.2838312,
       "lon": -157.8304677,
@@ -53855,7 +57205,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0125",
+      "id": "delegate-export-0126",
       "affiliation": "Palau Governors Association, Palau",
       "lat": 7.5004,
       "lon": 134.6242,
@@ -53882,7 +57232,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0128",
+      "id": "delegate-export-0129",
       "affiliation": "Puerto Rico Department of Natural and Environmental, Puerto Rico",
       "lat": 18.4655,
       "lon": -66.1057,
@@ -53909,7 +57259,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0129",
+      "id": "delegate-export-0130",
       "affiliation": "Qubit Systems Inc., Canada",
       "lat": 44.2592656,
       "lon": -76.5254426,
@@ -53936,7 +57286,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0130",
+      "id": "delegate-export-0131",
       "affiliation": "Rare, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -53963,7 +57313,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0133",
+      "id": "delegate-export-0134",
       "affiliation": "Reef Renewal Foundation - Curacao, Curaçao",
       "lat": 12.0851416,
       "lon": -68.8966315,
@@ -53990,7 +57340,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0134",
+      "id": "delegate-export-0135",
       "affiliation": "Reef Song, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -54017,7 +57367,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0135",
+      "id": "delegate-export-0136",
       "affiliation": "Rockefeller University, United States",
       "lat": 40.7624872,
       "lon": -73.9556762,
@@ -54044,7 +57394,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0136",
+      "id": "delegate-export-0137",
       "affiliation": "Saba Conservation Foundation, Netherlands",
       "lat": 52.3676,
       "lon": 4.9041,
@@ -54071,7 +57421,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0137",
+      "id": "delegate-export-0138",
       "affiliation": "Sea Grant, American Samoa",
       "lat": -14.2756,
       "lon": -170.702,
@@ -54098,7 +57448,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0140",
+      "id": "delegate-export-0141",
       "affiliation": "Secretariat of the Pacific Regional Environment, Samoa",
       "lat": -13.8333,
       "lon": -171.7667,
@@ -54125,7 +57475,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0141",
+      "id": "delegate-export-0142",
       "affiliation": "Seokyeong University, South Korea",
       "lat": 37.6148855,
       "lon": 127.0133508,
@@ -54152,7 +57502,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0144",
+      "id": "delegate-export-0145",
       "affiliation": "Southern Environmental Association, Belize",
       "lat": 16.519986,
       "lon": -88.3706087,
@@ -54179,7 +57529,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0145",
+      "id": "delegate-export-0146",
       "affiliation": "Southern University of Science and Technology, China",
       "lat": 22.593969,
       "lon": 113.99894,
@@ -54206,7 +57556,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0149",
+      "id": "delegate-export-0150",
       "affiliation": "Taupulega Fakaofo, Tokelau",
       "lat": -9.3802555,
       "lon": -171.2188355,
@@ -54233,7 +57583,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0150",
+      "id": "delegate-export-0151",
       "affiliation": "TerraCarbon LLC, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -54260,7 +57610,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0151",
+      "id": "delegate-export-0152",
       "affiliation": "Tetra Tech Coffey, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -54287,7 +57637,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0152",
+      "id": "delegate-export-0153",
       "affiliation": "The Nature Conservancy - Reef Resilience Network, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -54314,7 +57664,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0154",
+      "id": "delegate-export-0155",
       "affiliation": "The Nature Conservancy, Micronesia, Federated States of",
       "lat": 6.9147,
       "lon": 158.161,
@@ -54341,7 +57691,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0155",
+      "id": "delegate-export-0156",
       "affiliation": "The Nature Conservancy, Papua New Guinea",
       "lat": -9.445802,
       "lon": 147.1882966,
@@ -54368,7 +57718,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0157",
+      "id": "delegate-export-0158",
       "affiliation": "Tokelau Ministry of Climate, Ocean and Resilience, Tokelau",
       "lat": -8.554,
       "lon": -172.5156,
@@ -54395,7 +57745,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0158",
+      "id": "delegate-export-0159",
       "affiliation": "Tonga Ministry of Fisheries, Tonga",
       "lat": -21.1393,
       "lon": -175.2049,
@@ -54422,7 +57772,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0159",
+      "id": "delegate-export-0160",
       "affiliation": "Tubbataha Reefs Natural Park and World Heritage Site, Philippines",
       "lat": 8.85,
       "lon": 119.9333333,
@@ -54449,7 +57799,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0160",
+      "id": "delegate-export-0161",
       "affiliation": "United Nations Capital Development Funds, Switzerland",
       "lat": 46.948,
       "lon": 7.4474,
@@ -54476,7 +57826,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0161",
+      "id": "delegate-export-0162",
       "affiliation": "United Nations Development Programme, Seychelles",
       "lat": -4.6191,
       "lon": 55.4513,
@@ -54503,7 +57853,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0162",
+      "id": "delegate-export-0163",
       "affiliation": "United Nations Environment Programme, Kenya",
       "lat": -1.2921,
       "lon": 36.8219,
@@ -54530,7 +57880,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0165",
+      "id": "delegate-export-0166",
       "affiliation": "Universitas Indonesia, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -54557,7 +57907,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0171",
+      "id": "delegate-export-0172",
       "affiliation": "University of Canterbury, New Zealand",
       "lat": -43.5224809,
       "lon": 172.5812338,
@@ -54593,7 +57943,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0176",
+      "id": "delegate-export-0177",
       "affiliation": "University of Hawai'i - Maui College, United States",
       "lat": 20.8903364,
       "lon": -156.4794948,
@@ -54620,7 +57970,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0184",
+      "id": "delegate-export-0185",
       "affiliation": "University Of Newcastle, Australia",
       "lat": -32.8927718,
       "lon": 151.7041775,
@@ -54656,7 +58006,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0188",
+      "id": "delegate-export-0189",
       "affiliation": "University of Salzburg, Bolivia, Plurinational State of",
       "lat": -19.0196,
       "lon": -65.262,
@@ -54683,7 +58033,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0189",
+      "id": "delegate-export-0190",
       "affiliation": "University of South Carolina - Beaufort, United States",
       "lat": 32.4315813,
       "lon": -80.6698286,
@@ -54719,7 +58069,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0201",
+      "id": "delegate-export-0202",
       "affiliation": "Université Laval, Canada",
       "lat": 46.7817463,
       "lon": -71.2747424,
@@ -54746,7 +58096,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0205",
+      "id": "delegate-export-0206",
       "affiliation": "Waitt Institute, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -54782,7 +58132,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0206",
+      "id": "delegate-export-0207",
       "affiliation": "Waseda University, Japan",
       "lat": 35.7087334,
       "lon": 139.7196485,
@@ -54809,7 +58159,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0208",
+      "id": "delegate-export-0209",
       "affiliation": "Wholome Arks, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -54836,7 +58186,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0209",
+      "id": "delegate-export-0210",
       "affiliation": "Wholome, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -54863,7 +58213,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0210",
+      "id": "delegate-export-0211",
       "affiliation": "Wilderlab, Australia",
       "lat": -33.8913574,
       "lon": 151.2506962,
@@ -54899,7 +58249,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0216",
+      "id": "delegate-export-0217",
       "affiliation": "Windward Community College, United States",
       "lat": 21.4079179,
       "lon": -157.8122219,
@@ -54926,7 +58276,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0217",
+      "id": "delegate-export-0218",
       "affiliation": "Wofford College, United States",
       "lat": 34.9590202,
       "lon": -81.9351358,
@@ -54953,7 +58303,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0219",
+      "id": "delegate-export-0220",
       "affiliation": "World Wildlife Fund - Australia, Australia",
       "lat": -33.8645595,
       "lon": 151.2044663,
@@ -54980,7 +58330,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0220",
+      "id": "delegate-export-0221",
       "affiliation": "World Wildlife Fund - Indonesia, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -55016,7 +58366,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0221",
+      "id": "delegate-export-0222",
       "affiliation": "World Wildlife Fund, Australia",
       "lat": -33.8645595,
       "lon": 151.2044663,
@@ -55043,7 +58393,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0222",
+      "id": "delegate-export-0223",
       "affiliation": "Yayasan Almanustra, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -55070,7 +58420,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0223",
+      "id": "delegate-export-0224",
       "affiliation": "Yirrganydji Gurabana Aboriginal Corporation, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -66100,6 +69450,23 @@ export const SITE_DATA = {
           "distance_km": 12198.8
         },
         {
+          "id": "person:icrs-p-02323",
+          "label": "Theresa Rueger",
+          "person_key": "icrs-p-02323",
+          "kind": "individual",
+          "affiliation": "Boston University",
+          "author_role": "co_author",
+          "affiliation_explicit": false,
+          "affiliation_mapped": false,
+          "attended": true,
+          "on_programme": false,
+          "external_coauthor": false,
+          "connections": 4,
+          "lat": 42.3504997,
+          "lon": -71.1053991,
+          "distance_km": 14480.2
+        },
+        {
           "id": "author:aden nagree",
           "label": "Aden Nagree",
           "person_key": "",
@@ -67819,23 +71186,6 @@ export const SITE_DATA = {
         {
           "id": "author:teresa alcoverro",
           "label": "Teresa Alcoverro",
-          "person_key": "",
-          "kind": "individual",
-          "affiliation": "",
-          "author_role": "co_author",
-          "affiliation_explicit": false,
-          "affiliation_mapped": false,
-          "attended": false,
-          "on_programme": false,
-          "external_coauthor": true,
-          "connections": 4,
-          "lat": null,
-          "lon": null,
-          "distance_km": null
-        },
-        {
-          "id": "author:theresa rueger",
-          "label": "Theresa Rueger",
           "person_key": "",
           "kind": "individual",
           "affiliation": "",
@@ -169950,7 +173300,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00148",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -170009,8 +173359,8 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:helena villela",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:helena villela",
           "weight": 1
         },
         {
@@ -170065,7 +173415,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00870",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -170114,8 +173464,8 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:sophia martorana",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:sophia martorana",
           "weight": 1
         },
         {
@@ -170159,8 +173509,8 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:joseph yoon",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:joseph yoon",
           "weight": 1
         },
         {
@@ -170200,7 +173550,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01336",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -170235,7 +173585,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00163",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -170260,7 +173610,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00290",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -170274,8 +173624,8 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:neus garcias bonet",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:neus garcias bonet",
           "weight": 1
         },
         {
@@ -170289,8 +173639,8 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:francisca garcia",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:francisca garcia",
           "weight": 1
         },
         {
@@ -170299,8 +173649,8 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:melissa versteeg",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:melissa versteeg",
           "weight": 2
         },
         {
@@ -170314,13 +173664,13 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:raquel s peixoto",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:raquel s peixoto",
           "weight": 1
         },
         {
-          "source": "author:peter buston",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:peter buston",
           "weight": 1
         },
         {
@@ -171025,7 +174375,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00866",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -171050,7 +174400,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01711",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -171074,23 +174424,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:evelyn jensen",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:evelyn jensen",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00988",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
-          "source": "author:po teen lim",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:po teen lim",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00699",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -201685,7 +205035,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00557",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -201714,8 +205064,8 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "author:kenneth johnson",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:kenneth johnson",
           "weight": 1
         },
         {
@@ -201729,13 +205079,13 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "author:erin saupe",
-          "target": "author:theresa rueger",
+          "source": "person:icrs-p-02323",
+          "target": "author:erin saupe",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01539",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -316420,7 +319770,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-02093",
-          "target": "author:theresa rueger",
+          "target": "person:icrs-p-02323",
           "weight": 1
         },
         {
@@ -357550,6 +360900,15 @@ export const SITE_DATA = {
           "distance_km": 15479.4
         },
         {
+          "id": "aff:Lingnan University, Hong Kong",
+          "label": "Lingnan University, Hong Kong",
+          "kind": "affiliation",
+          "connections": 3,
+          "lat": 22.4109705,
+          "lon": 113.9830974,
+          "distance_km": 9160.9
+        },
+        {
           "id": "aff:Macquarie University",
           "label": "Macquarie University",
           "kind": "affiliation",
@@ -358448,15 +361807,6 @@ export const SITE_DATA = {
           "lat": 51.4958874,
           "lon": 11.9438817,
           "distance_km": 17897.5
-        },
-        {
-          "id": "aff:Lingnan University, Hong Kong",
-          "label": "Lingnan University, Hong Kong",
-          "kind": "affiliation",
-          "connections": 2,
-          "lat": 22.4109705,
-          "lon": 113.9830974,
-          "distance_km": 9160.9
         },
         {
           "id": "aff:MARE, Portugal",
@@ -360761,15 +364111,6 @@ export const SITE_DATA = {
           "lat": -41.2865,
           "lon": 174.7762,
           "distance_km": 493.5
-        },
-        {
-          "id": "aff:Lingnan University, United States",
-          "label": "Lingnan University, United States",
-          "kind": "affiliation",
-          "connections": 1,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
         },
         {
           "id": "aff:LSCE, France",
@@ -363326,6 +366667,11 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
+          "source": "aff:Boston University, United States",
+          "target": "aff:Newcastle University, United Kingdom",
+          "weight": 1
+        },
+        {
           "source": "aff:Helmholtz Institute for Functional Marine Biodiversity, Germany",
           "target": "aff:University of Konstanz, Germany",
           "weight": 8
@@ -364381,6 +367727,16 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
+          "source": "aff:Boston University, United States",
+          "target": "aff:Geomar Helmholtz Centre for Ocean Research",
+          "weight": 1
+        },
+        {
+          "source": "aff:Boston University, United States",
+          "target": "aff:University of Oxford, United Kingdom",
+          "weight": 1
+        },
+        {
           "source": "aff:Geomar Helmholtz Centre for Ocean Research",
           "target": "aff:University of Oxford, United Kingdom",
           "weight": 1
@@ -364649,11 +368005,6 @@ export const SITE_DATA = {
           "source": "aff:CSS-INC., Under Contract to NOAA-NCCOS, United States",
           "target": "aff:KAUST, Saudi Arabia",
           "weight": 4
-        },
-        {
-          "source": "aff:Lingnan University, Hong Kong",
-          "target": "aff:Lingnan University, United States",
-          "weight": 1
         },
         {
           "source": "aff:Hasanuddin University",
@@ -370024,6 +373375,11 @@ export const SITE_DATA = {
           "source": "aff:Australian Institute Of Marine Science, Australia",
           "target": "aff:Australian Institute of Marine Science, Australia",
           "weight": 2
+        },
+        {
+          "source": "aff:Boston University, United States",
+          "target": "aff:Mahonia Na Dari",
+          "weight": 1
         },
         {
           "source": "aff:University of Hawai'i",
@@ -421904,6 +425260,28 @@ export const SITE_DATA = {
         "talk_id": "53686a8f-0f28-4f1d-bbaf-1f6ed7ddf920"
       }
     ],
+    "icrs-p-02323": [
+      {
+        "title": "Coral Reproductive Phenology in Malaysia - Contrasting Spawning Patterns on Opposite Coasts",
+        "primary": false,
+        "talk_id": "f6019d86-5e4c-4275-a9db-0c2287d401b9"
+      },
+      {
+        "title": "Drone imaging can accurately assess coral cover, growth form, and coral bleaching for shallow coral reefs",
+        "primary": false,
+        "talk_id": "63cbf3d7-b26a-4e01-876a-8991ab997870"
+      },
+      {
+        "title": "Ecological and Mechanistic Drivers of the Collapse of the Iconic Anemone-Anemonefish Mutualism",
+        "primary": false,
+        "talk_id": "6eff5b55-b512-44e3-8b0f-246f045a21ac"
+      },
+      {
+        "title": "The impact of light levels on coral cover during the fourth global bleaching event: a case study from Kimbe Bay, Papua New Guinea",
+        "primary": false,
+        "talk_id": "4a0d33a1-9155-45ff-a13c-857056f36f59"
+      }
+    ],
     "ida schatz": [
       {
         "title": "Submarine Groundwater Discharge Drives Sea-Level Signatures in Coral δ234U",
@@ -443453,28 +446831,6 @@ export const SITE_DATA = {
         "title": "Variation in fossil coral assemblages over the past 500,000 years around Hawai’i, based on IODP Expedition 389 cores",
         "primary": false,
         "talk_id": "d3e3b578-e291-494a-8b76-d20d09e8d480"
-      }
-    ],
-    "theresa rueger": [
-      {
-        "title": "Coral Reproductive Phenology in Malaysia - Contrasting Spawning Patterns on Opposite Coasts",
-        "primary": false,
-        "talk_id": "f6019d86-5e4c-4275-a9db-0c2287d401b9"
-      },
-      {
-        "title": "Drone imaging can accurately assess coral cover, growth form, and coral bleaching for shallow coral reefs",
-        "primary": false,
-        "talk_id": "63cbf3d7-b26a-4e01-876a-8991ab997870"
-      },
-      {
-        "title": "Ecological and Mechanistic Drivers of the Collapse of the Iconic Anemone-Anemonefish Mutualism",
-        "primary": false,
-        "talk_id": "6eff5b55-b512-44e3-8b0f-246f045a21ac"
-      },
-      {
-        "title": "The impact of light levels on coral cover during the fourth global bleaching event: a case study from Kimbe Bay, Papua New Guinea",
-        "primary": false,
-        "talk_id": "4a0d33a1-9155-45ff-a13c-857056f36f59"
       }
     ],
     "thiago oliveira": [
