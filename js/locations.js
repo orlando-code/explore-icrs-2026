@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-09-04T01:33:01+00:00",
+    "generated_at": "2026-09-04T01:48:15+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -5551,6 +5551,51 @@ export const SITE_DATA = {
     },
     {
       "id": "loc-0067",
+      "affiliation": "Bigelow Laboratory for Ocean Sciences, United States",
+      "lat": 43.8597347,
+      "lon": -69.5800368,
+      "speakers": [
+        "Sara Swaminathan"
+      ],
+      "speaker_details": [
+        {
+          "name": "Sara Swaminathan",
+          "search_text": "sara swaminathan trophic niche partitioning among herbivorous fishes across gradients of reef health herbivorous coral reef fishes are a diverse guild that evolved specialized traits and behaviors, creating “trophic niches” that enable coexistence in resource-limited environments. on many present‐day reefs, however, coral loss, algal overgrowth, and reductions in herbivore biomass have altered the ecological backdrop against which these species interact. as such, it remains unclear whether the feeding behaviors of reef herbivores change as coral reefs degrade. if evolved, competition‑driven behaviors remain rigid, herbivores may continue to specialize on distinct prey, thereby maintaining extensive, efficient grazing that supports reef recovery. conversely, an abundance of basal resources could erode competition, leading to generalized feeding on a few highly preferred items and a loss of grazing efficacy. to test these scenarios, we surveyed feeding behavior and diet composition of the ten most common caribbean herbivorous fishes, across both healthy and degraded reefs in panama, belize, and the dominican republic. using dna metabarcoding of three distinct gene markers (16s, 23s, and coi), we (a) defined discrete dietary signatures for each species, independent of location or reef health, (b) documented intraspecific dietary shifts across locations and gradients of reef degradation, and (c) quantified interspecific trophic niche partitioning and overlap. finally, we integrated dietary and behavioral data to identify mechanisms underlying trophic niche partitioning. our results reveal that evolved feeding specializations persist even in resource‑rich settings, yet new patterns of herbivore functioning emerge under altered reef states. these findings highlight both the roles of evolutionary history and ecological flexibility in shaping modern reef herbivory. further, they offer insights into how herbivores may respond to future coral reef degradation, as well as the potential for herbivores to reverse state shifts and facilitate reef recovery.",
+          "talk_titles": [
+            {
+              "title": "Trophic niche partitioning among herbivorous fishes across gradients of reef health",
+              "primary": true,
+              "talk_id": "d99e7e61-05e1-451d-aafa-1b2557e4fc04"
+            },
+            {
+              "title": "Deoxygenation and thermal stress impair biological functioning in the reef building Caribbean corals Acropora cervicornis and Orbicella faveolata",
+              "primary": false,
+              "talk_id": "b309d77a-dda7-4684-b60d-82f62f868285"
+            },
+            {
+              "title": "Deoxygenation triggers a shift in the microbiome of Caribbean corals when combined with ocean warming",
+              "primary": false,
+              "talk_id": "1b200a5e-16f8-4aee-a4cd-49d5668a2fcc"
+            },
+            {
+              "title": "Dietary partitioning of herbivorous fishes differs across coral to algal gradients",
+              "primary": false,
+              "talk_id": "03678681-6c39-476c-bd59-e9ef6adacc1d"
+            }
+          ],
+          "person_key": "icrs-p-01700",
+          "attended": true
+        }
+      ],
+      "speaker_count": 1,
+      "talk_count": 1,
+      "geocode_level": "institute",
+      "distance_km": 14645.4,
+      "search_text": "bigelow laboratory for ocean sciences sara swaminathan sara swaminathan trophic niche partitioning among herbivorous fishes across gradients of reef health herbivorous coral reef fishes are a diverse guild that evolved specialized traits and behaviors, creating “trophic niches” that enable coexistence in resource-limited environments. on many present‐day reefs, however, coral loss, algal overgrowth, and reductions in herbivore biomass have altered the ecological backdrop against which these species interact. as such, it remains unclear whether the feeding behaviors of reef herbivores change as coral reefs degrade. if evolved, competition‑driven behaviors remain rigid, herbivores may continue to specialize on distinct prey, thereby maintaining extensive, efficient grazing that supports reef recovery. conversely, an abundance of basal resources could erode competition, leading to generalized feeding on a few highly preferred items and a loss of grazing efficacy. to test these scenarios, we surveyed feeding behavior and diet composition of the ten most common caribbean herbivorous fishes, across both healthy and degraded reefs in panama, belize, and the dominican republic. using dna metabarcoding of three distinct gene markers (16s, 23s, and coi), we (a) defined discrete dietary signatures for each species, independent of location or reef health, (b) documented intraspecific dietary shifts across locations and gradients of reef degradation, and (c) quantified interspecific trophic niche partitioning and overlap. finally, we integrated dietary and behavioral data to identify mechanisms underlying trophic niche partitioning. our results reveal that evolved feeding specializations persist even in resource‑rich settings, yet new patterns of herbivore functioning emerge under altered reef states. these findings highlight both the roles of evolutionary history and ecological flexibility in shaping modern reef herbivory. further, they offer insights into how herbivores may respond to future coral reef degradation, as well as the potential for herbivores to reverse state shifts and facilitate reef recovery.",
+      "connection_count": 1
+    },
+    {
+      "id": "loc-0068",
       "affiliation": "Biodiversity Research Center,  Academia Sinica",
       "lat": 25.0450536,
       "lon": 121.6139221,
@@ -5585,7 +5630,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0068",
+      "id": "loc-0069",
       "affiliation": "Blue Alliance, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -5620,7 +5665,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0069",
+      "id": "loc-0070",
       "affiliation": "Blue Alliance, Tanzania, United Republic of",
       "lat": -6.163,
       "lon": 35.7516,
@@ -5685,7 +5730,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0070",
+      "id": "loc-0071",
       "affiliation": "Blue Corner Marine Research, Indonesia",
       "lat": -8.666393,
       "lon": 115.4488612,
@@ -5725,7 +5770,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0071",
+      "id": "loc-0072",
       "affiliation": "Boston College, United States",
       "lat": 42.3355488,
       "lon": -71.1684945,
@@ -5770,7 +5815,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0072",
+      "id": "loc-0073",
       "affiliation": "Boston University, United States",
       "lat": 42.3504997,
       "lon": -71.1053991,
@@ -6107,7 +6152,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0073",
+      "id": "loc-0074",
       "affiliation": "Brin, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -6137,7 +6182,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0074",
+      "id": "loc-0075",
       "affiliation": "Bureau of Meteorology, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -6172,7 +6217,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0075",
+      "id": "loc-0076",
       "affiliation": "California Academy of Sciences, United States",
       "lat": 37.7698646,
       "lon": -122.4660947,
@@ -6394,7 +6439,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0076",
+      "id": "loc-0077",
       "affiliation": "California State University Monterey Bay, United States",
       "lat": 36.653712,
       "lon": -121.7989787,
@@ -6468,7 +6513,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0077",
+      "id": "loc-0078",
       "affiliation": "California State University Northridge, United States",
       "lat": 34.2425448,
       "lon": -118.5290922,
@@ -6503,7 +6548,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0078",
+      "id": "loc-0079",
       "affiliation": "California State University, United States",
       "lat": 38.5816,
       "lon": -121.4944,
@@ -6538,7 +6583,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0079",
+      "id": "loc-0080",
       "affiliation": "Cape Eleuthera Institute, Bahamas",
       "lat": 24.8294798,
       "lon": -76.3281061,
@@ -6586,7 +6631,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0080",
+      "id": "loc-0081",
       "affiliation": "Carl Von Ossietzky University of Oldenburg, Germany",
       "lat": 53.1467333,
       "lon": 8.183124,
@@ -6636,7 +6681,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0081",
+      "id": "loc-0082",
       "affiliation": "Carl-von-Ossietzky University of Oldenburg, Germany",
       "lat": 53.1467333,
       "lon": 8.183124,
@@ -6686,7 +6731,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0082",
+      "id": "loc-0083",
       "affiliation": "Cawthron Institute",
       "lat": -41.271457,
       "lon": 173.2933615,
@@ -6721,7 +6766,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0083",
+      "id": "loc-0084",
       "affiliation": "Cefas, United Kingdom",
       "lat": 51.5074,
       "lon": -0.1278,
@@ -6785,7 +6830,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0084",
+      "id": "loc-0085",
       "affiliation": "Center For Research And Advanced Studies Ipn-mérida Unit, Mexico",
       "lat": 19.4326,
       "lon": -99.1332,
@@ -6815,7 +6860,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0085",
+      "id": "loc-0086",
       "affiliation": "Central Queensland University, Australia",
       "lat": -23.3242441,
       "lon": 150.5189056,
@@ -6850,7 +6895,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0086",
+      "id": "loc-0087",
       "affiliation": "Centre de Recherches Insulaires et Observatoire de l'Environnement de Moorea, French Polynesia",
       "lat": -17.5388435,
       "lon": -149.8295234,
@@ -6885,7 +6930,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0087",
+      "id": "loc-0088",
       "affiliation": "Centre for Scientific Research and Higher Education of Ensenada, Mexico",
       "lat": 31.8675086,
       "lon": -116.6652197,
@@ -6929,7 +6974,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0088",
+      "id": "loc-0089",
       "affiliation": "Centre Scientifique de Monaco, France",
       "lat": 43.7328381,
       "lon": 7.4252867,
@@ -6992,7 +7037,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0089",
+      "id": "loc-0090",
       "affiliation": "Centre Scientifique de Monaco, Monaco",
       "lat": 43.7328381,
       "lon": 7.4252867,
@@ -7084,7 +7129,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0090",
+      "id": "loc-0091",
       "affiliation": "Centro de Ciências do Mar do Algarve, Portugal",
       "lat": 37.0435555,
       "lon": -7.9697642,
@@ -7114,7 +7159,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0091",
+      "id": "loc-0092",
       "affiliation": "Centro de Investigaciones Biológicas del Noroeste, Mexico",
       "lat": 24.1357979,
       "lon": -110.4262387,
@@ -7154,7 +7199,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0092",
+      "id": "loc-0093",
       "affiliation": "Centro Interdisciplinario de Ciencias marinas, Mexico",
       "lat": 24.140896,
       "lon": -110.3509768,
@@ -7189,7 +7234,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0093",
+      "id": "loc-0094",
       "affiliation": "Charles Darwin Foundation, Ecuador",
       "lat": -0.7424663,
       "lon": -90.3041677,
@@ -7224,7 +7269,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0094",
+      "id": "loc-0095",
       "affiliation": "Chinese University of Hong Kong, Hong Kong",
       "lat": 22.419625,
       "lon": 114.2067606,
@@ -7361,7 +7406,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0095",
+      "id": "loc-0096",
       "affiliation": "Chulalongkorn University, Thailand",
       "lat": 13.7385647,
       "lon": 100.5321342,
@@ -7449,7 +7494,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0096",
+      "id": "loc-0097",
       "affiliation": "Chungnam National University, South Korea",
       "lat": 36.3669174,
       "lon": 127.346504,
@@ -7479,7 +7524,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0097",
+      "id": "loc-0098",
       "affiliation": "Cinvestav Mérida, Mexico",
       "lat": 21.0215277,
       "lon": -89.6263545,
@@ -7509,7 +7554,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0098",
+      "id": "loc-0099",
       "affiliation": "Citizens of the Reef, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -7549,7 +7594,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0099",
+      "id": "loc-0100",
       "affiliation": "Clemson University, United States",
       "lat": 34.6749926,
       "lon": -82.8406184,
@@ -7579,7 +7624,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0100",
+      "id": "loc-0101",
       "affiliation": "CMOANA Consulting, French Polynesia",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -7619,7 +7664,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0101",
+      "id": "loc-0102",
       "affiliation": "CNRS/UPVD, France",
       "lat": 42.6820471,
       "lon": 2.8988581,
@@ -7654,7 +7699,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0102",
+      "id": "loc-0103",
       "affiliation": "CNRS, France",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -7698,7 +7743,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0103",
+      "id": "loc-0104",
       "affiliation": "CNRS, French Polynesia",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -7768,7 +7813,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0104",
+      "id": "loc-0105",
       "affiliation": "College of Charleston, United States",
       "lat": 32.7834441,
       "lon": -79.9370018,
@@ -7817,7 +7862,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0105",
+      "id": "loc-0106",
       "affiliation": "Colorado State University, United States",
       "lat": 40.5729432,
       "lon": -105.0848391,
@@ -7857,7 +7902,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0106",
+      "id": "loc-0107",
       "affiliation": "Columbia University, United States",
       "lat": 40.8075355,
       "lon": -73.9625727,
@@ -7892,7 +7937,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0107",
+      "id": "loc-0108",
       "affiliation": "Connecticut College, United States",
       "lat": 41.3797568,
       "lon": -72.1043429,
@@ -7922,7 +7967,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0108",
+      "id": "loc-0109",
       "affiliation": "Conservation International, New Caledonia",
       "lat": -22.2658388,
       "lon": 166.4607968,
@@ -7957,7 +8002,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0109",
+      "id": "loc-0110",
       "affiliation": "Conservation International, Samoa",
       "lat": -13.8381329,
       "lon": -171.7680701,
@@ -8007,7 +8052,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0110",
+      "id": "loc-0111",
       "affiliation": "Conservation Metrics, United States",
       "lat": 36.9530536,
       "lon": -122.0654221,
@@ -8034,41 +8079,6 @@ export const SITE_DATA = {
       "geocode_level": "institute",
       "distance_km": 10466.0,
       "search_text": "conservation metrics kerry dunleavy kerry dunleavy bioacoustics and machine learning as key tools in coral reef conservation and restoration coral reef ecosystems are under threat globally from anthropogenic activities, prompting efforts to manage and restore these vital habitats. evaluating the success of such efforts requires rigorous, scalable, and repeatable monitoring methods. advances in acoustic recorders and ai now make passive acoustic surveys a promising tool for large-scale reef monitoring. here, we present results of passive acoustic surveys we conducted to expand monitoring duration at coral research sites and measure effectiveness of reef restoration efforts.  we deployed marine automated recording (aru) units from august 2023 to november 2024 at six sites around mo’orea, with one aru in each site across reef habitat: fore reef, fringing reef, and back reef.  additional arus were placed at a coral outplanting restoration site and a nearby unmanipulated control site.  we developed a convolutional neural network model to detect and classify reef-related sounds.  we present data from four ecologically important signals: ‘parrotfish grazing’ and ‘damselfish calls’,  a ‘knock’ signal produced by unknown fish species, and a metric of phonic richness for signals generated by fish.  we present differences in acoustic detection rates between three coral and three algal dominated sites. preliminary results between coral and algal sites were not significant for any metric.   we also compared the detection rates at the experimental coral restoration and control sites for the four metrics, but with sample size n=1, these results are anecdotal.  we found all four metrics to be different between reef types. this study shows the potential for passive acoustic monitoring of coral reef communities, highlights some of the challenges that still need to be addressed to improve on species detection and classification, and provides practical examples of ways to efficiently measure outcomes of coral reef restoration efforts.",
-      "connection_count": 1
-    },
-    {
-      "id": "loc-0111",
-      "affiliation": "Newcastle University, Germany",
-      "lat": 52.52,
-      "lon": 13.405,
-      "speakers": [
-        "Sassa Jordan"
-      ],
-      "speaker_details": [
-        {
-          "name": "Sassa Jordan",
-          "search_text": "alexandra jordan coral reproductive phenology in malaysia - contrasting spawning patterns on opposite coasts successful coral reproduction is critical to the persistence of coral reefs. variation in spawning timing among species and locations is well documented but the underlying drivers across environmental gradients are still not fully understood.\r\n\r\npeninsular malaysia offers a remarkable opportunity to examine how spawning seasonalities are linked to contrasting environmental conditions. bi-annual multi-specific spawning events have been observed in march/april and september/october. the region holds an extraordinary species diversity and is exposed to two contrasting monsoonal influences on the west and east coast. the peninsula acts as a land barrier between the andaman sea and the south china sea, coral populations are reproductively isolated and potentially on different evolutionary trajectories. \r\n\r\nhere, we investigated differences in coral spawning timing of acropora bifurcata and acropora intermedia on both coasts of peninsular malaysia. we first confirmed species identity through phylogenetic analysis, morphological metrics and reproductive traits. we then evaluated timing of spawning based on maturity assessment of 70 tagged colonies and in-situ maturity checks. finally, we explored how variations in sea temperature, insolation, turbidity, wind, and rainfall are associated with spawning behaviour. data were collected over two years (2024/2025) with two sampling periods per annum in the inter-monsoonal seasons. \r\n\r\nour results show alternating spawning seasons between the two coasts. the main spawning time for both species is in march on the west coast and september on the east coast. there is a strong influence of environmental factors related to monsoon cycles. phylogenetics revealed differences between taxa on both coasts but within an expected range of intraspecific variation. morphological differences were significant for single traits suggesting environmental plasticity.\r\n\r\nour study is an opportunity to disentangle drivers of seasonal variations in coral reproductive phenology, particularly temperature and insolation. these insights can help us identify impacts on fertilisation success due to climate change.",
-          "talk_titles": [
-            {
-              "title": "Coral Reproductive Phenology in Malaysia - Contrasting Spawning Patterns on Opposite Coasts",
-              "primary": true,
-              "talk_id": "f6019d86-5e4c-4275-a9db-0c2287d401b9"
-            },
-            {
-              "title": "Tracking Acropora Coral Reproduction Under Extreme 2024 Heatwave Conditions at Pulau Bidong, Terengganu, Malaysia",
-              "primary": false,
-              "talk_id": "334085a5-366c-44ec-af64-b059ca9e382e"
-            }
-          ],
-          "person_key": "icrs-p-00866",
-          "attended": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 17746.7,
-      "search_text": "newcastle university sassa jordan alexandra jordan coral reproductive phenology in malaysia - contrasting spawning patterns on opposite coasts successful coral reproduction is critical to the persistence of coral reefs. variation in spawning timing among species and locations is well documented but the underlying drivers across environmental gradients are still not fully understood.\r\n\r\npeninsular malaysia offers a remarkable opportunity to examine how spawning seasonalities are linked to contrasting environmental conditions. bi-annual multi-specific spawning events have been observed in march/april and september/october. the region holds an extraordinary species diversity and is exposed to two contrasting monsoonal influences on the west and east coast. the peninsula acts as a land barrier between the andaman sea and the south china sea, coral populations are reproductively isolated and potentially on different evolutionary trajectories. \r\n\r\nhere, we investigated differences in coral spawning timing of acropora bifurcata and acropora intermedia on both coasts of peninsular malaysia. we first confirmed species identity through phylogenetic analysis, morphological metrics and reproductive traits. we then evaluated timing of spawning based on maturity assessment of 70 tagged colonies and in-situ maturity checks. finally, we explored how variations in sea temperature, insolation, turbidity, wind, and rainfall are associated with spawning behaviour. data were collected over two years (2024/2025) with two sampling periods per annum in the inter-monsoonal seasons. \r\n\r\nour results show alternating spawning seasons between the two coasts. the main spawning time for both species is in march on the west coast and september on the east coast. there is a strong influence of environmental factors related to monsoon cycles. phylogenetics revealed differences between taxa on both coasts but within an expected range of intraspecific variation. morphological differences were significant for single traits suggesting environmental plasticity.\r\n\r\nour study is an opportunity to disentangle drivers of seasonal variations in coral reproductive phenology, particularly temperature and insolation. these insights can help us identify impacts on fertilisation success due to climate change.",
       "connection_count": 1
     },
     {
@@ -9991,6 +10001,56 @@ export const SITE_DATA = {
     },
     {
       "id": "loc-0140",
+      "affiliation": "Department of Conservation - New Zealand, New Zealand",
+      "lat": -41.2865,
+      "lon": 174.7762,
+      "speakers": [
+        "Lyndsey Holland"
+      ],
+      "speaker_details": [
+        {
+          "name": "Lyndsey Holland",
+          "search_text": "lyndsey holland new zealand’s conservation services programme: advancing understanding and mitigation of commercial fishing impacts on protected corals in aquarium observations on reproduction of goniocorella dumosa, a deep-sea coral from the aotearoa new zealand region the coral biota of aotearoa new zealand is remarkably rich and diverse, encompassing more than 300 legally protected species. many corals thrive offshore in deeper waters and numerous research surveys and biodiversity inventories have greatly expanded our knowledge of their distribution and diversity. these voyages have also built a national collection of catalogued specimens, which provides an invaluable resource for ongoing research. our understanding of deep-sea corals has also advanced through the work of government fisheries observers, who collect data and specimens from commercial vessels. as corals frequently occur as bycatch in new zealand’s deep-sea trawl fisheries, their observations continually underpin critical insights into coral ecology and anthropogenic impacts. \r\n\r\nthe department of conservation, the government agency responsible for wildlife management, administers the conservation services programme (csp). csp supports research into bycatch and the broader environmental impacts of fishing through the administration of cost-recovered levies from quota owners of commercial fish stocks. since these impacts include direct effects on protected species, csp runs a dedicated scientific programme to better understand and mitigate fishing pressures on marine fauna. this includes corals in four taxonomic groups as described in legislation: all species in the octocorallia, scleractinia, antipatharia, and the stylasteridae.\r\n\r\nfunding through conservation service levies is legally entrenched, providing ongoing csp support for research relevant to managing the impacts of commercial fishing. research has spanned diverse themes–connectivity, species distribution modelling, reproduction, genetics, and biodiversity. this talk highlights the breadth of coral research undertaken through csp, now in its 30th year, and explores the programme’s distinctive model, its scientific contributions, ongoing challenges, and future directions for both research and coral conservation in new zealand. little is known of the reproductive traits and dispersal potential of many deep-sea corals, and in-aquarium spawning has been observed for very few species globally. here, we present in-aquarium observations of the reproduction of goniocorella dumosa, a habitat-forming deep-sea scleractinian stony coral found in the new zealand region. in contrast to previous understanding that g. dumosa were broadcast spawners, colonies of g. dumosa held in an aquarium released large (approx. 1.1 mm x 0.8 mm) free-swimming planula larvae. we describe the observed larval behaviour, settlement preferences and post-larval growth and development of g. dumosa. the more limited dispersal potential of larvae from a brooding species compared to a broadcast spawning coral has significant implications for both population connectivity, and for the potential recovery of this species from disturbance by human activities. this in turn could influence management and protection strategies for g. dumosa and their habitat.",
+          "talk_titles": [
+            {
+              "title": "In aquarium observations on reproduction of Goniocorella dumosa, a deep-sea coral from the Aotearoa New Zealand region",
+              "primary": true,
+              "talk_id": "a492fe95-48d0-44ac-aa04-7761c76371d9"
+            },
+            {
+              "title": "New Zealand’s Conservation Services Programme: advancing understanding and mitigation of commercial fishing impacts on protected corals",
+              "primary": true,
+              "talk_id": "983ae10b-d383-4e0c-ab8c-5481c8b73b7c"
+            },
+            {
+              "title": "Commercial fishing bycatch provides insights into deep-sea octocoral diversity in Aotearoa New Zealand",
+              "primary": false,
+              "talk_id": "75ec2858-60d2-4c4f-b5f6-acbebaeda079"
+            },
+            {
+              "title": "Deep-sea coral communities of Aotearoa New Zealand and observing recovery potential from disturbance",
+              "primary": false,
+              "talk_id": "8aaf4a57-276d-4b2f-ba2a-7fbb8150ac1a"
+            },
+            {
+              "title": "Exploring Aotearoa’s coral diversity across 10,000 metres depth: Insights from the Earth Sciences New Zealand Invertebrate Collection",
+              "primary": false,
+              "talk_id": "aea98f49-5b66-442c-a24b-dd9fc011a180"
+            }
+          ],
+          "person_key": "icrs-p-00776",
+          "attended": true
+        }
+      ],
+      "speaker_count": 1,
+      "talk_count": 2,
+      "geocode_level": "country",
+      "distance_km": 493.5,
+      "search_text": "department of conservation - new zealand lyndsey holland lyndsey holland new zealand’s conservation services programme: advancing understanding and mitigation of commercial fishing impacts on protected corals in aquarium observations on reproduction of goniocorella dumosa, a deep-sea coral from the aotearoa new zealand region the coral biota of aotearoa new zealand is remarkably rich and diverse, encompassing more than 300 legally protected species. many corals thrive offshore in deeper waters and numerous research surveys and biodiversity inventories have greatly expanded our knowledge of their distribution and diversity. these voyages have also built a national collection of catalogued specimens, which provides an invaluable resource for ongoing research. our understanding of deep-sea corals has also advanced through the work of government fisheries observers, who collect data and specimens from commercial vessels. as corals frequently occur as bycatch in new zealand’s deep-sea trawl fisheries, their observations continually underpin critical insights into coral ecology and anthropogenic impacts. \r\n\r\nthe department of conservation, the government agency responsible for wildlife management, administers the conservation services programme (csp). csp supports research into bycatch and the broader environmental impacts of fishing through the administration of cost-recovered levies from quota owners of commercial fish stocks. since these impacts include direct effects on protected species, csp runs a dedicated scientific programme to better understand and mitigate fishing pressures on marine fauna. this includes corals in four taxonomic groups as described in legislation: all species in the octocorallia, scleractinia, antipatharia, and the stylasteridae.\r\n\r\nfunding through conservation service levies is legally entrenched, providing ongoing csp support for research relevant to managing the impacts of commercial fishing. research has spanned diverse themes–connectivity, species distribution modelling, reproduction, genetics, and biodiversity. this talk highlights the breadth of coral research undertaken through csp, now in its 30th year, and explores the programme’s distinctive model, its scientific contributions, ongoing challenges, and future directions for both research and coral conservation in new zealand. little is known of the reproductive traits and dispersal potential of many deep-sea corals, and in-aquarium spawning has been observed for very few species globally. here, we present in-aquarium observations of the reproduction of goniocorella dumosa, a habitat-forming deep-sea scleractinian stony coral found in the new zealand region. in contrast to previous understanding that g. dumosa were broadcast spawners, colonies of g. dumosa held in an aquarium released large (approx. 1.1 mm x 0.8 mm) free-swimming planula larvae. we describe the observed larval behaviour, settlement preferences and post-larval growth and development of g. dumosa. the more limited dispersal potential of larvae from a brooding species compared to a broadcast spawning coral has significant implications for both population connectivity, and for the potential recovery of this species from disturbance by human activities. this in turn could influence management and protection strategies for g. dumosa and their habitat.",
+      "connection_count": 2
+    },
+    {
+      "id": "loc-0141",
       "affiliation": "Department of Planning and Natural Resources - Virgin Islands",
       "lat": 18.336764,
       "lon": -64.8900747,
@@ -10025,7 +10085,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0141",
+      "id": "loc-0142",
       "affiliation": "DHI Water and Environment, Singapore",
       "lat": 1.3122028,
       "lon": 103.7525406,
@@ -10055,7 +10115,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0142",
+      "id": "loc-0143",
       "affiliation": "Division of Aquatic and Wildlife Resources - Guam, Guam",
       "lat": 13.476,
       "lon": 144.7502,
@@ -10100,7 +10160,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0143",
+      "id": "loc-0144",
       "affiliation": "Duke University, United States",
       "lat": 36.0014258,
       "lon": -78.9382286,
@@ -10135,7 +10195,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0144",
+      "id": "loc-0145",
       "affiliation": "Durrell Institute of Conservation and Ecology, United Kingdom",
       "lat": 51.2972507,
       "lon": 1.0674462,
@@ -10165,7 +10225,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0145",
+      "id": "loc-0146",
       "affiliation": "Earth and Life Institute",
       "lat": 50.6666064,
       "lon": 4.6211687,
@@ -10200,7 +10260,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0146",
+      "id": "loc-0147",
       "affiliation": "Earth Observatory of Singapore, Singapore",
       "lat": 1.3466116,
       "lon": 103.6804897,
@@ -10245,7 +10305,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0147",
+      "id": "loc-0148",
       "affiliation": "Earth Sciences New Zealand, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -10333,7 +10393,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0148",
+      "id": "loc-0149",
       "affiliation": "East Carolina University, United States",
       "lat": 35.6068806,
       "lon": -77.3665364,
@@ -10368,7 +10428,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0149",
+      "id": "loc-0150",
       "affiliation": "Eco Marine Consultants Ltd, Mauritius",
       "lat": -20.1609,
       "lon": 57.5012,
@@ -10403,7 +10463,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0150",
+      "id": "loc-0151",
       "affiliation": "Eco-Sud, Mauritius",
       "lat": -20.4403208,
       "lon": 57.719198,
@@ -10438,7 +10498,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0151",
+      "id": "loc-0152",
       "affiliation": "Edith Cowan University, Australia",
       "lat": -31.7522505,
       "lon": 115.7728829,
@@ -10517,7 +10577,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0152",
+      "id": "loc-0153",
       "affiliation": "Ehime University, Japan",
       "lat": 33.8526386,
       "lon": 132.7743413,
@@ -10552,7 +10612,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0153",
+      "id": "loc-0154",
       "affiliation": "ENTROPIE, Réunion",
       "lat": -20.8823,
       "lon": 55.4504,
@@ -10592,7 +10652,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0154",
+      "id": "loc-0155",
       "affiliation": "EPHE-Paris PSL-CRIOBE, French Polynesia",
       "lat": 48.8575475,
       "lon": 2.3513765,
@@ -10627,7 +10687,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0155",
+      "id": "loc-0156",
       "affiliation": "Eveline Kolijn Studio, Canada",
       "lat": 45.4215,
       "lon": -75.6972,
@@ -10657,7 +10717,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0156",
+      "id": "loc-0157",
       "affiliation": "Experience Co, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -10702,7 +10762,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0157",
+      "id": "loc-0158",
       "affiliation": "Experimental Marine Ecology Lab, Singapore",
       "lat": 1.3521,
       "lon": 103.8198,
@@ -10732,7 +10792,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0158",
+      "id": "loc-0159",
       "affiliation": "Federal University of Paraná, Brazil",
       "lat": -25.4268323,
       "lon": -49.2619041,
@@ -10767,7 +10827,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0159",
+      "id": "loc-0160",
       "affiliation": "Federal University of Pernambuco, Brazil",
       "lat": -8.0507245,
       "lon": -34.9508812,
@@ -10807,7 +10867,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0160",
+      "id": "loc-0161",
       "affiliation": "Federal University of Santa Maria, Brazil",
       "lat": -29.7208878,
       "lon": -53.7147551,
@@ -10866,7 +10926,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0161",
+      "id": "loc-0162",
       "affiliation": "Fish-i Inc, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -10901,7 +10961,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0162",
+      "id": "loc-0163",
       "affiliation": "Fisheries Infrastructure Development Center, Japan",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -10946,7 +11006,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0163",
+      "id": "loc-0164",
       "affiliation": "Fisheries Research Institute",
       "lat": 25.154645,
       "lon": 121.7631776,
@@ -10976,7 +11036,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0164",
+      "id": "loc-0165",
       "affiliation": "Fisheries Technology Institute, Japan",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -11026,7 +11086,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0165",
+      "id": "loc-0166",
       "affiliation": "Florida Atlantic University - Harbor Branch, United States",
       "lat": 27.534486,
       "lon": -80.3578591,
@@ -11094,7 +11154,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0166",
+      "id": "loc-0167",
       "affiliation": "Florida Atlantic University, United States",
       "lat": 26.3737473,
       "lon": -80.1019023,
@@ -11289,7 +11349,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0167",
+      "id": "loc-0168",
       "affiliation": "Florida Fish and Wildlife Conservation Commission, United States",
       "lat": 30.4383,
       "lon": -84.2807,
@@ -11353,7 +11413,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0168",
+      "id": "loc-0169",
       "affiliation": "Florida Fish and Wildlife Research Institute, United States",
       "lat": 27.7615125,
       "lon": -82.6335279,
@@ -11412,7 +11472,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0169",
+      "id": "loc-0170",
       "affiliation": "Florida International University, United States",
       "lat": 25.7562465,
       "lon": -80.3755401,
@@ -12055,7 +12115,7 @@ export const SITE_DATA = {
       "connection_count": 25
     },
     {
-      "id": "loc-0170",
+      "id": "loc-0171",
       "affiliation": "Florida Keys National Marine Sanctuary, United States",
       "lat": 24.4269857,
       "lon": -83.1112798,
@@ -12119,7 +12179,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0171",
+      "id": "loc-0172",
       "affiliation": "Florida State University, United States",
       "lat": 30.442087,
       "lon": -84.2979579,
@@ -12163,7 +12223,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0172",
+      "id": "loc-0173",
       "affiliation": "Fluoresci Research, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -12198,7 +12258,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0173",
+      "id": "loc-0174",
       "affiliation": "Fundacion Puntacana, Dominican Republic",
       "lat": 18.2855138,
       "lon": -71.1842119,
@@ -12243,7 +12303,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0174",
+      "id": "loc-0175",
       "affiliation": "Fundación Dominicana de Estudios Marinos, Dominican Republic",
       "lat": 18.3678788,
       "lon": -68.8390587,
@@ -12358,7 +12418,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0175",
+      "id": "loc-0176",
       "affiliation": "General Organization for Conservation of Coral Reefs in the Red Sea, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -12422,7 +12482,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0176",
+      "id": "loc-0177",
       "affiliation": "Georgia Institute of Technology",
       "lat": 33.7783046,
       "lon": -84.3991657,
@@ -12548,7 +12608,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0177",
+      "id": "loc-0178",
       "affiliation": "Georgia Southern University, United States",
       "lat": 32.4206845,
       "lon": -81.7869734,
@@ -12636,7 +12696,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0178",
+      "id": "loc-0179",
       "affiliation": "GG Biotech Design, Germany",
       "lat": 52.52,
       "lon": 13.405,
@@ -12671,7 +12731,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0179",
+      "id": "loc-0180",
       "affiliation": "Global Discovery and Conservation Science, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -12746,7 +12806,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0180",
+      "id": "loc-0181",
       "affiliation": "Global Island Partnership, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -12776,7 +12836,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0181",
+      "id": "loc-0182",
       "affiliation": "Global Reef, Thailand",
       "lat": 10.0672089,
       "lon": 99.8258651,
@@ -12816,7 +12876,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0182",
+      "id": "loc-0183",
       "affiliation": "Global Science and Technology, LLC",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -12920,7 +12980,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0183",
+      "id": "loc-0184",
       "affiliation": "Goethe-Universität, Germany",
       "lat": 50.1270675,
       "lon": 8.6677635,
@@ -12950,7 +13010,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0184",
+      "id": "loc-0185",
       "affiliation": "Great Barrier Reef Foundation, Australia",
       "lat": -27.481881,
       "lon": 153.0208454,
@@ -13026,7 +13086,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0185",
+      "id": "loc-0186",
       "affiliation": "Great Barrier Reef Marine Park Authority, Australia",
       "lat": -19.2589635,
       "lon": 146.8169483,
@@ -13109,7 +13169,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0186",
+      "id": "loc-0187",
       "affiliation": "Great Barrier Reef Safaris, Australia",
       "lat": -17.8646479,
       "lon": 146.1083744,
@@ -13154,7 +13214,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0187",
+      "id": "loc-0188",
       "affiliation": "Griffith University, Australia",
       "lat": -27.5530181,
       "lon": 153.0510796,
@@ -13257,7 +13317,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0188",
+      "id": "loc-0189",
       "affiliation": "Guam Coral Reef Initiative, Guam",
       "lat": 13.476,
       "lon": 144.7502,
@@ -13311,7 +13371,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0189",
+      "id": "loc-0190",
       "affiliation": "Hamburg University, Germany",
       "lat": 53.5659703,
       "lon": 9.9849977,
@@ -13341,7 +13401,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0190",
+      "id": "loc-0191",
       "affiliation": "Hampton University, United States",
       "lat": 37.0298687,
       "lon": -76.3452218,
@@ -13371,7 +13431,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0191",
+      "id": "loc-0192",
       "affiliation": "Harbor Branch Oceanographic Institute, United States",
       "lat": 27.5340658,
       "lon": -80.355442,
@@ -13406,7 +13466,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0192",
+      "id": "loc-0193",
       "affiliation": "Harvey Mudd College, United States",
       "lat": 34.1060906,
       "lon": -117.7086431,
@@ -13461,7 +13521,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0193",
+      "id": "loc-0194",
       "affiliation": "Hawai'i Pacific University, United States",
       "lat": 21.3066648,
       "lon": -157.8653303,
@@ -13525,7 +13585,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0194",
+      "id": "loc-0195",
       "affiliation": "Division of Aquatic Resources - Hawai'i, United States",
       "lat": 19.66812,
       "lon": -156.0245959,
@@ -13654,7 +13714,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0195",
+      "id": "loc-0196",
       "affiliation": "Hawaii Institute of Marine Biology, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -13751,7 +13811,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0196",
+      "id": "loc-0197",
       "affiliation": "Healthy Reefs for Healthy People, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -13801,7 +13861,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0197",
+      "id": "loc-0198",
       "affiliation": "Helmholtz Institute for Functional Marine Biodiversity, Germany",
       "lat": 53.1539129,
       "lon": 8.1753942,
@@ -14110,7 +14170,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0198",
+      "id": "loc-0199",
       "affiliation": "HI-LEX CORPORATION, Japan",
       "lat": 34.9295845,
       "lon": 135.1634461,
@@ -14145,7 +14205,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0199",
+      "id": "loc-0200",
       "affiliation": "Hiroshima University, Japan",
       "lat": 34.3991292,
       "lon": 132.7140406,
@@ -14175,7 +14235,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0200",
+      "id": "loc-0201",
       "affiliation": "Hong Kong Polytechnic University, Hong Kong",
       "lat": 22.3045633,
       "lon": 114.1795767,
@@ -14205,7 +14265,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0201",
+      "id": "loc-0202",
       "affiliation": "Hong Kong University of Science and Technology",
       "lat": 22.3374847,
       "lon": 114.2633989,
@@ -14452,7 +14512,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0202",
+      "id": "loc-0203",
       "affiliation": "Hopkins Marine Station of Stanford University, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -14487,7 +14547,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0203",
+      "id": "loc-0204",
       "affiliation": "Horniman Museum and Gardens, United Kingdom",
       "lat": 51.4419283,
       "lon": -0.0619967,
@@ -14547,7 +14607,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0204",
+      "id": "loc-0205",
       "affiliation": "I.CARE, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -14596,7 +14656,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0205",
+      "id": "loc-0206",
       "affiliation": "IATS/CSIC, Spain",
       "lat": 40.4168,
       "lon": -3.7038,
@@ -14631,7 +14691,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0206",
+      "id": "loc-0207",
       "affiliation": "ICML/UNAM, Mexico",
       "lat": 19.3289134,
       "lon": -99.1788894,
@@ -14661,7 +14721,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0207",
+      "id": "loc-0208",
       "affiliation": "Ifremer, New Caledonia",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -14691,7 +14751,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0208",
+      "id": "loc-0209",
       "affiliation": "IHPE, France",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -14842,7 +14902,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0209",
+      "id": "loc-0210",
       "affiliation": "Imperial College London, United Kingdom",
       "lat": 51.4988222,
       "lon": -0.1748735,
@@ -14896,7 +14956,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0210",
+      "id": "loc-0211",
       "affiliation": "Independent Consultant/Researcher, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -14926,7 +14986,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0211",
+      "id": "loc-0212",
       "affiliation": "Independent Scientist, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -14961,7 +15021,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0212",
+      "id": "loc-0213",
       "affiliation": "Indo Ocean Foundation, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -14991,7 +15051,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0213",
+      "id": "loc-0214",
       "affiliation": "Indonesian Librarian Association of South Sulawesi",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -15021,7 +15081,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0214",
+      "id": "loc-0215",
       "affiliation": "Institut de Recherche pour le Développement/Université de Bretagne Occidentale, France",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -15051,7 +15111,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0215",
+      "id": "loc-0216",
       "affiliation": "Institut de Recherche pour le Développement, New Caledonia",
       "lat": -22.3018746,
       "lon": 166.4442774,
@@ -15110,7 +15170,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0216",
+      "id": "loc-0217",
       "affiliation": "Institut Halieutique et des Sciences Marines, Madagascar",
       "lat": -23.3681539,
       "lon": 43.6733576,
@@ -15140,7 +15200,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0217",
+      "id": "loc-0218",
       "affiliation": "Institut Teknologi Bandung, Indonesia",
       "lat": -6.8903617,
       "lon": 107.6101912,
@@ -15170,7 +15230,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0218",
+      "id": "loc-0219",
       "affiliation": "Institute for Research and Development, Mayotte",
       "lat": -12.7806,
       "lon": 45.2278,
@@ -15240,7 +15300,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0219",
+      "id": "loc-0220",
       "affiliation": "Institute for Systems Biology, United States",
       "lat": 47.6226441,
       "lon": -122.337512,
@@ -15275,7 +15335,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0220",
+      "id": "loc-0221",
       "affiliation": "Institute of Marine and Antarctic Studies, Australia",
       "lat": -42.8861888,
       "lon": 147.3353521,
@@ -15305,7 +15365,47 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0221",
+      "id": "loc-0222",
+      "affiliation": "Institute of Science - Tokyo, Brazil",
+      "lat": -15.7939,
+      "lon": -47.8828,
+      "speakers": [
+        "Gabriel Silva"
+      ],
+      "speaker_details": [
+        {
+          "name": "Gabriel Silva",
+          "search_text": "gabriel lucas xavier da silva can reef connectivity explain coral heat tolerance across the red sea gradient? ocean warming driven by climate change poses a growing threat to the long-term resilience of coral reefs. the persistence of coral populations under rising temperatures depends partly on their ability to adapt to new thermal regimes. reef connectivity may facilitate the spread of adaptive traits, such as enhanced heat tolerance, through larval exchange between environmentally distinct reefs. the red sea provides an ideal natural system to test this hypothesis, as its fringing reefs span a pronounced latitudinal gradient with substantial variation in temperature conditions. here, we simulated larval dispersal among 3,150 reefs across the red sea in 2019 using a biophysical connectivity model to assess how larval exchange affects thermal stress thresholds (tsts) and consequent bleaching susceptibility. we examined whether connectivity can enhance thermal resistance, and connectivity-modulated bleaching metrics can improve bleaching prediction patterns along the basin. our results show that incorporating connectivity into tst calculations virtually increased thermal tolerance in northern red sea sites (max. δtst = +0.5 °c), while decreasing it in many central and southern sites (max. δtst = –0.4 °c). these changes translated into an 86% and 54% reduction in bleaching alerts per reef site, based on degree heating week (dhw) values, for reefs in the gulfs of aqaba and suez, respectively. these findings suggest that connectivity from warmer to cooler reefs can modestly enhance tst estimates, particularly in the northern red sea, a region often considered a potential climate refugium. however, connectivity-modulated predictions were not able to fully explain the spatial patterns of bleaching observed across the red sea system. therefore, our findings suggest that larval connectivity can potentially enhance coral resistance, but this effect may operate over longer ecological and evolutionary timescales than those captured within our simulation framework.",
+          "talk_titles": [
+            {
+              "title": "Can reef connectivity explain coral heat tolerance across the Red Sea gradient?",
+              "primary": true,
+              "talk_id": "89a7362e-5d66-4b3a-8328-9018d9a1695e"
+            },
+            {
+              "title": "An Integrated Modeling System for Projecting Coral Community Succession Induced by Future Climate Change",
+              "primary": false,
+              "talk_id": "bdb28a7d-1bd6-4e8c-ab0b-f6b1021d8dd0"
+            },
+            {
+              "title": "Projected climate scenarios may disrupt key coral dispersal pathways in Japan by 2100",
+              "primary": false,
+              "talk_id": "35601138-fbf4-49d4-ba3e-221c1396306d"
+            }
+          ],
+          "person_key": "icrs-p-00404",
+          "attended": true
+        }
+      ],
+      "speaker_count": 1,
+      "talk_count": 1,
+      "geocode_level": "country",
+      "distance_km": 12651.3,
+      "search_text": "institute of science - tokyo gabriel silva gabriel lucas xavier da silva can reef connectivity explain coral heat tolerance across the red sea gradient? ocean warming driven by climate change poses a growing threat to the long-term resilience of coral reefs. the persistence of coral populations under rising temperatures depends partly on their ability to adapt to new thermal regimes. reef connectivity may facilitate the spread of adaptive traits, such as enhanced heat tolerance, through larval exchange between environmentally distinct reefs. the red sea provides an ideal natural system to test this hypothesis, as its fringing reefs span a pronounced latitudinal gradient with substantial variation in temperature conditions. here, we simulated larval dispersal among 3,150 reefs across the red sea in 2019 using a biophysical connectivity model to assess how larval exchange affects thermal stress thresholds (tsts) and consequent bleaching susceptibility. we examined whether connectivity can enhance thermal resistance, and connectivity-modulated bleaching metrics can improve bleaching prediction patterns along the basin. our results show that incorporating connectivity into tst calculations virtually increased thermal tolerance in northern red sea sites (max. δtst = +0.5 °c), while decreasing it in many central and southern sites (max. δtst = –0.4 °c). these changes translated into an 86% and 54% reduction in bleaching alerts per reef site, based on degree heating week (dhw) values, for reefs in the gulfs of aqaba and suez, respectively. these findings suggest that connectivity from warmer to cooler reefs can modestly enhance tst estimates, particularly in the northern red sea, a region often considered a potential climate refugium. however, connectivity-modulated predictions were not able to fully explain the spatial patterns of bleaching observed across the red sea system. therefore, our findings suggest that larval connectivity can potentially enhance coral resistance, but this effect may operate over longer ecological and evolutionary timescales than those captured within our simulation framework.",
+      "connection_count": 1
+    },
+    {
+      "id": "loc-0223",
       "affiliation": "Institute of Science - Tokyo, Japan",
       "lat": 35.6059021,
       "lon": 139.6835601,
@@ -15369,7 +15469,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0222",
+      "id": "loc-0224",
       "affiliation": "Institute of Zoology, United Kingdom",
       "lat": 51.5351446,
       "lon": -0.1580143,
@@ -15404,7 +15504,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0223",
+      "id": "loc-0225",
       "affiliation": "Instituto de Estudos do Mar Almirante Paulo Moreira, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -15453,7 +15553,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0224",
+      "id": "loc-0226",
       "affiliation": "Instituto de Zoología y Ecología Tropical, Venezuela",
       "lat": 10.4806,
       "lon": -66.9036,
@@ -15488,7 +15588,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0225",
+      "id": "loc-0227",
       "affiliation": "Instituto Politecnico Nacional, Mexico",
       "lat": 19.501738,
       "lon": -99.1401352,
@@ -15523,7 +15623,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0226",
+      "id": "loc-0228",
       "affiliation": "Instituto Recifes Costeiros, Brazil",
       "lat": -8.7601598,
       "lon": -35.1012707,
@@ -15558,7 +15658,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0227",
+      "id": "loc-0229",
       "affiliation": "Instituto Superior Técnico, Portugal",
       "lat": 38.7368192,
       "lon": -9.138705,
@@ -15608,7 +15708,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0228",
+      "id": "loc-0230",
       "affiliation": "Instituto Tecnológico de Bahía de Banderas, Mexico",
       "lat": 20.7645779,
       "lon": -105.3711023,
@@ -15662,7 +15762,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0229",
+      "id": "loc-0231",
       "affiliation": "International Islamic University Malaysia, Malaysia",
       "lat": 3.2503254,
       "lon": 101.7345347,
@@ -15706,7 +15806,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0230",
+      "id": "loc-0232",
       "affiliation": "Iranian National Institute for Oceanography and Atmospheric Science",
       "lat": 35.7137763,
       "lon": 51.3847796,
@@ -15736,7 +15836,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0231",
+      "id": "loc-0233",
       "affiliation": "Island Conservation, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -15781,7 +15881,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0232",
+      "id": "loc-0234",
       "affiliation": "Istituto Italiano Di Tecnologia, Italy",
       "lat": 44.4749312,
       "lon": 8.9064299,
@@ -15811,7 +15911,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0233",
+      "id": "loc-0235",
       "affiliation": "James Cook University, Australia",
       "lat": -19.3254243,
       "lon": 146.7597646,
@@ -16692,7 +16792,7 @@ export const SITE_DATA = {
       "connection_count": 49
     },
     {
-      "id": "loc-0234",
+      "id": "loc-0236",
       "affiliation": "James Cook University, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -16732,7 +16832,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0235",
+      "id": "loc-0237",
       "affiliation": "James Cook University, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -17015,7 +17115,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0236",
+      "id": "loc-0238",
       "affiliation": "John G. Shedd Aquarium, United States",
       "lat": 41.8675726,
       "lon": -87.614038,
@@ -17075,7 +17175,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0237",
+      "id": "loc-0239",
       "affiliation": "Johnston Applied Marine Sciences/University of Amsterdam, Northern Mariana Islands",
       "lat": 15.1778,
       "lon": 145.7508,
@@ -17105,7 +17205,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0238",
+      "id": "loc-0240",
       "affiliation": "Johnston Applied Marine Sciences, Northern Mariana Islands",
       "lat": 15.2227121,
       "lon": 145.7461056,
@@ -17177,7 +17277,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0239",
+      "id": "loc-0241",
       "affiliation": "Justus Liebig University Giessen, Germany",
       "lat": 50.5804674,
       "lon": 8.6771403,
@@ -17216,7 +17316,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0240",
+      "id": "loc-0242",
       "affiliation": "Kagoshima University, Japan",
       "lat": 31.5699425,
       "lon": 130.5442848,
@@ -17246,7 +17346,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0241",
+      "id": "loc-0243",
       "affiliation": "Kalanihale, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -17291,7 +17391,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0242",
+      "id": "loc-0244",
       "affiliation": "Kansai University, Japan",
       "lat": 34.7732731,
       "lon": 135.5107369,
@@ -17326,7 +17426,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0243",
+      "id": "loc-0245",
       "affiliation": "Karolinska Institute, Sweden",
       "lat": 59.3485413,
       "lon": 18.0275982,
@@ -17361,7 +17461,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0244",
+      "id": "loc-0246",
       "affiliation": "KAUST Coral Restoration Initiative, Saudi Arabia",
       "lat": 22.309465,
       "lon": 39.104697,
@@ -17426,7 +17526,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0245",
+      "id": "loc-0247",
       "affiliation": "KAUST, Saudi Arabia",
       "lat": 22.313251,
       "lon": 39.1094336,
@@ -19426,7 +19526,7 @@ export const SITE_DATA = {
       "connection_count": 63
     },
     {
-      "id": "loc-0246",
+      "id": "loc-0248",
       "affiliation": "Kikai Institute for Coral Reef Science, Thailand",
       "lat": 13.7563,
       "lon": 100.5018,
@@ -19469,66 +19569,6 @@ export const SITE_DATA = {
       "distance_km": 9572.5,
       "search_text": "kikai institute for coral reef science dr samuel kahng sam kahng the trophic ecology of photosymbiotic corals in the lower photic zone using bulk tissue carbon and nitrogen stable isotope analysis to infer the trophic ecology of photosymbiotic organisms photosymbiotic corals create the structural foundation of coral reef ecosystems, which support high biodiversity and productivity in oligotrophic waters throughout tropical and subtropical oceans. these light-dependent corals can exhibit high abundance at depths >100 m and their distribution extends to extreme depths (>190 m). however, knowledge about coral reef ecosystems is primarily gleaned from shallow water studies using coral taxa restricted to the upper half of the photic zone (<80 m). in oligotrophic waters, the lower half of the vertical habitat for photosymbiotic corals receives <3.2% of surface par, and the photosymbiotic coral community is dominated by depth-specialist species typically within the family agariicidae. for example, species of the genus leptoseris are consistently the deepest taxa found throughout indo-pacific locations where the full depth range has been explored. with few exceptions, very little reliable information exists about the physiological function and ecology of photosymbiotic corals in the lower half of their depth range. despite ample contradictory evidence, photosymbiotic corals have long been assumed to increase their reliance on heterotrophy with depths as light exponentially attenuates and the potential for photosynthesis declines. to definitively address the knowledge gap on the trophic ecology of photosymbiotic corals in the lower photic zone, deep-water leptoseris spp. (≥100 m) were sampled from three disparate locations (red sea, east china sea, and south pacific) and analyzed via δ15n csia-aa to determine their trophic position. results of this unprecedented analysis will be presented at the conference and placed within the context of the known physiology and ecology of leptoseris spp. important implications of these results will be discussed, including a long-overdue paradigm shift in the role of heterotrophy in photosymbiotic corals. while carbon and nitrogen bulk tissue stable isotope analysis (sia) has revolutionized food web studies, their specific application to photosymbiotic organisms in coral reef ecosystems involves significant complexities which are not present in nonsymbiotic organisms or most terrestrial ecosystems. the use of bulk tissue carbon and nitrogen sia metrics to infer relative contribution of autotrophy versus heterotrophy in photosymbiotic organisms (i.e., δ13c(host), δ13c(host-symbiont), δ15n(host), δ15n(host-symbiont), siber, mixsiar) has proliferated in recent years due in part to their convenience and low cost. however, a comprehensive review of the literature reveals that the theoretical foundations and assumptions underlying their validity can be quite tenuous, especially for natural studies spanning significant spatial scales. to date, the available empirical evidence does not support the efficacy of these bulk tissue sia trophic metrics as several factors can exert a dominant influence on them independent of an organism’s trophic status. a review of previously published datasets reveals a lack of correlation between these metrics and with higher resolution trophic analyses (i.e., compound specific stable isotope analysis and lipid analysis) confirming that they are primarily influenced by distinct factors. these findings have important implications for a large body of literature on photosymbiotic organisms, their previous conclusions, and the prevailing generalizations based on these studies. specifically, historical assumptions about the energetics of photosymbiotic corals have long assumed that they must increase their reliance on heterotrophic feeding as light attenuates due to increasing depth or turbidity. in the absence of a commensurate reduction in metabolic demand, this assumption of increased reliance on heterotrophy appears reasonable. based on context-limited interpretations of select bulk tissue sia data, this generalization has become widely accepted as dogma and is routinely repeated in contemporary primary literature. however, a holistic reassessment of available data, including data from higher-resolution tools, now unambiguously refutes this generalization.",
       "connection_count": 2
-    },
-    {
-      "id": "loc-0247",
-      "affiliation": "United Nations Development Programme - Mauritius & Seychelles, Mauritius",
-      "lat": -20.1609,
-      "lon": 57.5012,
-      "speakers": [
-        "Pramod Chumun"
-      ],
-      "speaker_details": [
-        {
-          "name": "Pramod Chumun",
-          "search_text": "pramod chumun scaling coral reef interventions across diverse environments: lessons from multi-site restoration in seychelles and mauritius the undp-supported, adaptation fund–financed project restoring marine ecosystem services by rehabilitating coral reefs to meet a changing climate future is being implemented in seychelles and mauritius to improve reef resilience through targeted, context-specific interventions. the project aims to reduce climate-related impacts on local communities and reef-dependent economies by restoring reef structure and function across six marine protected areas using diverse, scalable approaches.\r\n\r\nnearly 6 hectares of degraded reef habitat are being rehabilitated using a multi-method strategy that reflects the practical realities, constraints, and opportunities at different spatial scales. in seychelles, partners are refining mid-water rope nurseries and trialing multiple outplanting techniques–including cement stabilisation and modular frames–to improve survival and efficiency under heat stress and high-energy conditions. in mauritius and rodrigues, teams are implementing seabed-mounted rope and table nurseries suited to shallow, cyclone-prone lagoons where intervention design must prioritise structural stability and maintenance feasibility. across all sites, partners are documenting operational challenges, environmental limitations, and cost–effort considerations that influence intervention success.\r\n\r\nto expand intervention capacity, the project is also establishing three land-based nurseries (one operational in seychelles and two in development in mauritius), enabling the use of both sexual and asexual propagation and ensuring a more reliable and resilient coral supply. community participation is central to implementation: more than 100 beneficiaries from the community have been trained and employed in nursery construction, propagation, and outplanting, strengthening stewardship and long-term maintenance potential.\r\n\r\nrunning from 2020 to 2026, the project provides practical, evidence-based insights into how different restoration interventions perform in diverse ecological and disturbance regimes–and what is required to scale them effectively. lessons learned across the western indian ocean highlight opportunities to improve efficiency, cost-effectiveness, and transferability of interventions, supporting managers and practitioners seeking to strengthen reef resilience at small, medium, and large scales.",
-          "talk_titles": [
-            {
-              "title": "Scaling Coral Reef Interventions Across Diverse Environments: Lessons from Multi-Site Restoration in Seychelles and Mauritius",
-              "primary": true,
-              "talk_id": "0517348c-d418-4bf3-844e-76c031f86800"
-            }
-          ],
-          "person_key": "icrs-p-00339",
-          "attended": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 10885.7,
-      "search_text": "united nations development programme - mauritius & seychelles pramod chumun pramod chumun scaling coral reef interventions across diverse environments: lessons from multi-site restoration in seychelles and mauritius the undp-supported, adaptation fund–financed project restoring marine ecosystem services by rehabilitating coral reefs to meet a changing climate future is being implemented in seychelles and mauritius to improve reef resilience through targeted, context-specific interventions. the project aims to reduce climate-related impacts on local communities and reef-dependent economies by restoring reef structure and function across six marine protected areas using diverse, scalable approaches.\r\n\r\nnearly 6 hectares of degraded reef habitat are being rehabilitated using a multi-method strategy that reflects the practical realities, constraints, and opportunities at different spatial scales. in seychelles, partners are refining mid-water rope nurseries and trialing multiple outplanting techniques–including cement stabilisation and modular frames–to improve survival and efficiency under heat stress and high-energy conditions. in mauritius and rodrigues, teams are implementing seabed-mounted rope and table nurseries suited to shallow, cyclone-prone lagoons where intervention design must prioritise structural stability and maintenance feasibility. across all sites, partners are documenting operational challenges, environmental limitations, and cost–effort considerations that influence intervention success.\r\n\r\nto expand intervention capacity, the project is also establishing three land-based nurseries (one operational in seychelles and two in development in mauritius), enabling the use of both sexual and asexual propagation and ensuring a more reliable and resilient coral supply. community participation is central to implementation: more than 100 beneficiaries from the community have been trained and employed in nursery construction, propagation, and outplanting, strengthening stewardship and long-term maintenance potential.\r\n\r\nrunning from 2020 to 2026, the project provides practical, evidence-based insights into how different restoration interventions perform in diverse ecological and disturbance regimes–and what is required to scale them effectively. lessons learned across the western indian ocean highlight opportunities to improve efficiency, cost-effectiveness, and transferability of interventions, supporting managers and practitioners seeking to strengthen reef resilience at small, medium, and large scales.",
-      "connection_count": 1
-    },
-    {
-      "id": "loc-0248",
-      "affiliation": "University of Alabama",
-      "lat": 33.2114385,
-      "lon": -87.5401002,
-      "speakers": [
-        "Krystle-blue Pahl"
-      ],
-      "speaker_details": [
-        {
-          "name": "Krystle-blue Pahl",
-          "search_text": "krystle-blue pahl linking phenomics to resilience: identification of heat-tolerant coral genotypes for restoration in fiji close associations of reef building corals with photo-symbionts can modulate the resilience of coral reefs to environmental perturbations such as thermal stress. while genetic diversity among coral photo-symbionts has been well documented, the link to physiological and functional trait differences remains less clear. this study used a custom-built fluorometer to capture the algal symbiont’s photo-physiological response to rapid changes in light, allowing for a more nuanced and highly parameterized assessment of physiological differences across coral colonies. these light response profiles were recorded from individual colonies for four different coral species commonly found along the fijian coastline. based on light response profiles alone, our samples largely clustered in concordance with the underlying genetic identity of the dominant photo-symbiont species within each coral colony. for example, cladocopium c3, c1, and c50 dominated colonies were functionally distinct from those dominated by durusdinium d1 symbionts. additionally, light response profiles for cladocopium c15 dominated corals formed a distinct cluster separate from all other cladocopium and durusdinium dominated colonies, highlighting the unique physiological differences that separate c15 from other species. next, coral colony tolerance to high temperature was evaluated with an acute thermal stress test. corals dominated by cladocopium c15 or durusdinium d1 photo-symbionts tolerated heating better than those harboring other cladocopium species. the link between coral photo-physiology and thermal response was further explored with a predictive model developed by coupling light response measurements prior to heating with results from the acute heating experiments. the resulting model accounted for almost 80% of the variance in bleaching responses across all coral species. we show how non-invasive light response profiles capture critical functional trait differences that align with photo-symbiotic algal genotype and coral thermal response. phenomic methods that capture these relationships may provide a rapid and scalable method for assessment of coral colonies in restoration and conservation practices.",
-          "talk_titles": [
-            {
-              "title": "Linking Phenomics to Resilience: Identification of Heat-Tolerant Coral Genotypes for Restoration in Fiji",
-              "primary": true,
-              "talk_id": "ebff1bdd-cf25-48d7-9f82-a3d9dbba5a56"
-            }
-          ],
-          "person_key": "icrs-p-02082",
-          "attended": false
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 1,
-      "geocode_level": "institute",
-      "distance_km": 12756.0,
-      "search_text": "university of alabama krystle-blue pahl krystle-blue pahl linking phenomics to resilience: identification of heat-tolerant coral genotypes for restoration in fiji close associations of reef building corals with photo-symbionts can modulate the resilience of coral reefs to environmental perturbations such as thermal stress. while genetic diversity among coral photo-symbionts has been well documented, the link to physiological and functional trait differences remains less clear. this study used a custom-built fluorometer to capture the algal symbiont’s photo-physiological response to rapid changes in light, allowing for a more nuanced and highly parameterized assessment of physiological differences across coral colonies. these light response profiles were recorded from individual colonies for four different coral species commonly found along the fijian coastline. based on light response profiles alone, our samples largely clustered in concordance with the underlying genetic identity of the dominant photo-symbiont species within each coral colony. for example, cladocopium c3, c1, and c50 dominated colonies were functionally distinct from those dominated by durusdinium d1 symbionts. additionally, light response profiles for cladocopium c15 dominated corals formed a distinct cluster separate from all other cladocopium and durusdinium dominated colonies, highlighting the unique physiological differences that separate c15 from other species. next, coral colony tolerance to high temperature was evaluated with an acute thermal stress test. corals dominated by cladocopium c15 or durusdinium d1 photo-symbionts tolerated heating better than those harboring other cladocopium species. the link between coral photo-physiology and thermal response was further explored with a predictive model developed by coupling light response measurements prior to heating with results from the acute heating experiments. the resulting model accounted for almost 80% of the variance in bleaching responses across all coral species. we show how non-invasive light response profiles capture critical functional trait differences that align with photo-symbiotic algal genotype and coral thermal response. phenomic methods that capture these relationships may provide a rapid and scalable method for assessment of coral colonies in restoration and conservation practices.",
-      "connection_count": 1
     },
     {
       "id": "loc-0249",
@@ -23620,19 +23660,51 @@ export const SITE_DATA = {
     },
     {
       "id": "loc-0310",
-      "affiliation": "National Oceanic and Atmospheric Administration, United States",
+      "affiliation": "National Oceanic and Atmospheric Administration",
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
+        "Alexis Sturm",
         "Brian Beck",
         "Danielle Jayewardene",
         "Erica Towle",
         "Gang Liu",
         "Jamison Gove",
         "Rasheeda Alexander",
-        "Rebecca Wenker"
+        "Rebecca Wenker",
+        "Sarah O'Connor",
+        "Shay Viehman",
+        "Thomas Oliver"
       ],
       "speaker_details": [
+        {
+          "name": "Alexis Sturm",
+          "search_text": "alexis sturm more than just counting corals: what the u.s. national coral reef monitoring program can tell atlantic reef managers about benthic community status and trends the u.s. national coral reef monitoring program (ncrmp) atlantic benthic team conducts biennial biological monitoring across florida, puerto rico, the u.s. virgin islands, and flower garden banks national marine sanctuary. in addition to scleractinian coral cover and demographic metrics, ncrmp collects crucial, often overlooked, datastreams that provide a holistic understanding of coral reef ecosystem function. ncrmp collects cover data of other benthic sessile invertebrates, such as sponges and gorgonians. once thought to be “ecological winners,” these taxa were significantly impacted by the 2023–2024 record heat stress in the atlantic, similar to corals. data is also collected across various algal functional groups (e.g., sediment-bound turf algae, cyanobacteria, invasive encrusting red algae: ramicrusta), which act as competitors and inhibitors of coral settlement and growth. furthermore, density data is collected for critical mobile invertebrates. these include the ecologically important herbivore, the long-spined sea urchin (diadema antillarum); caribbean spiny lobster (panulirus argus), a valuable fishery species; and queen conch (aliger gigas), an important fishery species recently listed as “threatened” under the u.s. endangered species act, making monitoring critical. ncrmp employs a stratified random sampling approach that generates greater spatial variation, serving an important \"eyes of the reef\" function that provides valuable context to local monitoring programs. crucially, ncrmp continually interfaces with reef managers to ensure we collect data on what is most critical, including novel threats. in response to manager requests, we have recently integrated monitoring of diadema mortality events, xestospongia disease outbreaks, and the presence of invasive octocorals, and developed gis platforms to rapidly report this data. with over a decade of continuous data, ncrmp uniquely provides reef managers with a comprehensive suite of indicators, capturing temporal trends of diverse benthic taxonomies beyond scleractinian corals, and enabling data-informed decision-making for management and policy in a rapidly changing environment.",
+          "talk_titles": [
+            {
+              "title": "More than just counting corals: What the U.S. National Coral Reef Monitoring Program can tell Atlantic reef managers about benthic community status and trends",
+              "primary": true,
+              "talk_id": "497278fe-b0fc-4165-bd93-6104965a2793"
+            },
+            {
+              "title": "Endangered, Threatened, and Stressed Out: What the U.S. National Coral Reef Monitoring Program Reveals about ESA-Listed Caribbean Coral Populations",
+              "primary": false,
+              "talk_id": "1fd14174-d7dc-4cd6-9d14-9f0b6cc7b53b"
+            },
+            {
+              "title": "More than a Decade of Rapid Coral Community Change on U.S. Atlantic Coral Reefs from Mass Bleaching and Disease - Insights from the National Coral Reef Monitoring Program",
+              "primary": false,
+              "talk_id": "cef9570c-9594-485b-b526-9dc1a64d7067"
+            },
+            {
+              "title": "Population genetic structuring varies across depth and region in corals and sponges in marine protected areas of the Gulf of Mexico and Florida",
+              "primary": false,
+              "talk_id": "11c66692-4523-4cd0-b1cc-1c552a1624d2"
+            }
+          ],
+          "person_key": "icrs-p-01964",
+          "attended": false
+        },
         {
           "name": "Brian Beck",
           "search_text": "brian beck the us coral reef resilience strategy and its impact on coral restoration in the united states despite the rapid expansion of coral reef restoration projects globally, few explicitly incorporate the principles of resilience-based management (rbm) to effectively adapt to and mitigate the impacts of changing ocean conditions. the newly released us national coral reef resilience strategy establishes a multidisciplinary framework where restoration is positioned not as an end in itself, but as a key strategic tool within a broader rbm approach. this presentation will offer a detailed overview of the strategy’s restoration focus area, outlining its role in catalyzing collaborative action across federal agencies, state governments, academic institutions, and non-governmental organizations to meet the evolving needs of resource managers. we will specifically examine the objectives to \"enhance population resilience,\" which places high priority on targeted research into the mechanisms of thermal tolerance and the systematic application of genetic management in restoration planning and implementation. the talk will also demonstrate how the strategy effectively links high-level conservation goals–such as restoring diverse, reproductively viable coral populations –with concrete, practical objectives. these objectives include scaling up national capacity for sexual propagation techniques and accelerating the deployment of \"stress-hardening\" interventions. by aligning local action plans with this robust national strategy, practitioners can significantly improve their ability to secure sustained funding and vital support necessary for executing rbm restoration efforts.",
@@ -23848,14 +23920,163 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01875",
           "attended": true
+        },
+        {
+          "name": "Sarah O'Connor",
+          "search_text": "sarah o'connor coral data access evolution - adapting large-scale program data management to meet community needs the fair guiding principles, published in 2016, significantly boosted data sharing (findability and accessibility) in the scientific community, yet achieving true interoperability and reusability remains a persistent challenge.the national oceanic and atmospheric administration's coral reef conservation program (crcp) mirrored this open data movement, shifting from offline to online data access. however, despite making data accessible, crcp found that stakeholder needs were not met because the program was not producing the desired data products. a major hurdle to interoperability within crcp is integrating data from multiple sources to gain a cohesive regional perspective on reef health. even when using the same methodology, data collected by different offices often varies in formatting, such as column names, units of measurement, or granularity. these inconsistencies complicate national-scale data integration, analysis, and reporting. historically, this has led to reports taking years to produce due to the extensive time required for data translation, and the lack of data consistency has hindered the development of data visualization tools. we will detail the evolution of crcp's data management, including the shift from offline to online data distribution, and share key lessons learned. increased data sharing initially exposed quality control concerns, prompting workflow improvements and additional data access points. discussions with stakeholders captured further issues and identified the need for aggregated data summaries to answer managers’ questions. recognizing this demand led to a redesign of the crcp website and the development of the national coral reef monitoring program data visualization tool. this tool allows users to graph and download summarized fish, benthic, sea water chemistry, and socioeconomic data variables across various geographic scales. the effort to make the underlying raw data for the ncrmp tool accessible has driven significant quality improvements across the entire data life cycle and established a solid foundation for data management across all funded projects.",
+          "talk_titles": [
+            {
+              "title": "Coral Data Access Evolution - Adapting Large-Scale Program Data Management to Meet Community Needs",
+              "primary": true,
+              "talk_id": "361115d6-ebc7-4f36-a97a-d2b738fce7b4"
+            },
+            {
+              "title": "Give the people what they want: optimizing the accessibility of information most requested by coral reef managers",
+              "primary": false,
+              "talk_id": "f42a1117-7fdf-4577-88d4-cbb3ce03d4f1"
+            },
+            {
+              "title": "Integrating U.S. Coral Reef Data: Building a Comprehensive Visualization Tool from Multiple National Data Streams",
+              "primary": false,
+              "talk_id": "aed50f47-708d-452b-ab0c-96d671c93806"
+            }
+          ],
+          "person_key": "icrs-p-02159",
+          "attended": false
+        },
+        {
+          "name": "Shay Viehman",
+          "search_text": "shay viehman more than a decade of rapid coral community change on u.s. atlantic coral reefs from mass bleaching and disease - insights from the national coral reef monitoring program coral reef ecosystems throughout the u.s. atlantic have continued to decline in the face of persistent chronic and increasingly frequent acute stressors. repetitive heat stress events, including the record-breaking fourth global coral bleaching event in 2023-2024, and widespread coral disease, particularly stony coral tissue loss disease (sctld), have driven significant coral mortality across u.s. atlantic coral reefs. assessments of the impact of these stressors on coral populations and communities used coral demographic data from 2013 to 2025 from noaa’s national coral reef monitoring program (ncrmp), the largest coral reef survey in the u.s.. in the u.s. atlantic, ncrmp uses a stratified random sampling design with in situ surveys to biennially survey hardbottom coral populations in florida, flower garden banks, the u.s. virgin islands, and puerto rico. results show severe declines in hard coral cover across all jurisdictions, with the exception of flower garden banks. overall disease prevalence peaked in southeast florida in 2023, florida keys in 2019, dry tortugas in 2022, and in the usvi in 2021, mostly corresponding with sctld introduction and spread to those areas, which are now all considered to be sctld-endemic. ncrmp data have captured signals of increasingly frequent and severe bleaching, with the highest bleaching prevalence in 2023 or 2024 across all surveyed jurisdictions. coral species that experienced the greatest (>75%) relative declines in density across the ncrmp survey history were dendrogyra cylindrus, meandrina meandrites, dichocoenia stokesii, and diplora labyrinthiformis and the greatest absolute declines were siderastrea siderea, porites astreoides, and orbicella franksi. declines of most species underscore the interacting impact of widespread disease outbreaks and persistent heat stress events to jointly reduce both species density and species diversity, reshaping coral community dynamics and threatening the long-term stability of reef ecosystems across the u.s. atlantic coral reef jurisdictions.",
+          "talk_titles": [
+            {
+              "title": "More than a Decade of Rapid Coral Community Change on U.S. Atlantic Coral Reefs from Mass Bleaching and Disease - Insights from the National Coral Reef Monitoring Program",
+              "primary": true,
+              "talk_id": "cef9570c-9594-485b-b526-9dc1a64d7067"
+            },
+            {
+              "title": "Biophysical drivers of corallivorous fish hotspots across reefscapes",
+              "primary": false,
+              "talk_id": "dbb17011-e789-41b0-a9b6-afb02eedce66"
+            },
+            {
+              "title": "Comprehensive physical and biological monitoring informs restoration progress and adaptive management for Mission: Iconic Reefs",
+              "primary": false,
+              "talk_id": "440c4767-2359-4107-a0f7-87ecbe4cf512"
+            },
+            {
+              "title": "Endangered, Threatened, and Stressed Out: What the U.S. National Coral Reef Monitoring Program Reveals about ESA-Listed Caribbean Coral Populations",
+              "primary": false,
+              "talk_id": "1fd14174-d7dc-4cd6-9d14-9f0b6cc7b53b"
+            },
+            {
+              "title": "Give the people what they want: optimizing the accessibility of information most requested by coral reef managers",
+              "primary": false,
+              "talk_id": "f42a1117-7fdf-4577-88d4-cbb3ce03d4f1"
+            },
+            {
+              "title": "Mapping and modeling coral metacommunities to aid understanding of a severe epizootic disease",
+              "primary": false,
+              "talk_id": "aa92b0db-ab81-41ba-a3a2-82c02586ab07"
+            },
+            {
+              "title": "Monitoring mass bleaching impacts to U.S. coral reefs of the Atlantic and Caribbean via photogrammetry",
+              "primary": false,
+              "talk_id": "5ea79b6f-5fb2-4c76-8bdf-e79981d95f24"
+            },
+            {
+              "title": "More than just counting corals: What the U.S. National Coral Reef Monitoring Program can tell Atlantic reef managers about benthic community status and trends",
+              "primary": false,
+              "talk_id": "497278fe-b0fc-4165-bd93-6104965a2793"
+            },
+            {
+              "title": "Newly refined habitat maps to improve fishery-independent reef fish and coral surveys in the U.S. Caribbean.",
+              "primary": false,
+              "talk_id": "c947a82e-0399-472b-a0cf-a6fafaa2c6cc"
+            },
+            {
+              "title": "Quantifying recovery: a blue-print to maximize the potential of coral restoration globally",
+              "primary": false,
+              "talk_id": "39b04311-3f1f-4ba4-b0b0-24e63ad695ee"
+            },
+            {
+              "title": "Scaling large-area imagery annotation: a multi-view approach to semi-automated percent cover estimation",
+              "primary": false,
+              "talk_id": "2daa5b89-c1ba-4b01-9fee-91f7a2d15dc4"
+            },
+            {
+              "title": "Variation in radial growth and survivorship among reef-building corals in the Florida Keys: informing restoration efforts for Mission: Iconic Reefs",
+              "primary": false,
+              "talk_id": "46784c16-6c7e-4670-9237-803079a858c9"
+            }
+          ],
+          "person_key": "icrs-p-02164",
+          "attended": false
+        },
+        {
+          "name": "Thomas Oliver",
+          "search_text": "thomas oliver species distribution models of esa-listed corals highlight niche differences among taxa that may guide recovery planning decadal reef-scale data reveal mosaic of coral resilience understanding the biogeography of living marine resources is essential for informed resource management, particularly in data-limited environments. here, we demonstrate how ecological niche models, paired with open-access environmental data, can enhance the utility of existing survey programs and support monitoring of species listed under the u.s. endangered species act (esa). we developed ensemble models for two esa-listed indo-pacific corals, acropora globiceps and isopora crateriformis using a maximum entropy (maxent) framework and multi-source occurrence records collected around tutuila, american samoa. environmental predictors were derived from temporally summarized, high-resolution, open-source satellite and other gridded datasets capturing heat stress, turbidity, and seafloor complexity. the models revealed distinct ecological preferences: a. globiceps was associated with intermediate depths and structural complexity, and sites with longer recovery intervals since major thermal events, while i. crateriformis showed broader environmental tolerance but greater sensitivity to recent heat stress. to evaluate real-world applicability, we designed a retrospective forecasting experiment, training models on data through 2024 and testing predictions against independent 2025 observations. ensemble models achieved reliable discrimination (auc = 0.71-0.74), with true skill statistics of 0.47 for a. globiceps and 0.28 for i. crateriformis, indicating useful forecast skill for both species under independent conditions. this approach provides a scalable, reproducible framework for forecasting habitat suitability, guiding targeted monitoring, and informing adaptive management of esa-listed corals under changing reef conditions. here we synthesize large-scale, long-term monitoring data to highlight patterns of differential resilience in the wild and to explore associations that set resilient coral reefs apart. we synthesize two specific datasets from noaa’s national coral reef monitoring program - (1): live coral cover trends from 8,745 surveys spanning 2010-2024 from 37 central and western pacific islands, and (2) demographic models including growth, survival and recruitment of over 10,000 coral colonies (over 15,000 unique colony-level transitions) for four dominant genera at 41 sites spanning 2013 to 2024. for the cover data (1), we first minimize the size of survey reporting zones by applying a novel hierarchical contiguous clustering technique, resulting in 181 sub-island zones. this analysis shows a mosaic of resilient and declining reefs, in which 38% of zones show favorable coral cover trends (i.e. either increasing or maintaining high cover) and 35% show adverse trends (declining or maintaining low cover). given these fine-scale differential reef outcomes, we applied boosted regression tree models (brt) to assess potential associations of zones favorable to coral cover with 20 environmental and ecological variables. for the demographic models (2), we developed site-specific growth, mortality and recruitment models into integral projection models capable of predicting rates of coral population growth. we then repeated our brt modeling to assess associations with 20 potential correlates, highlighting environmental and ecological patterns associated with robust population growth. in a decade and region characterized by severe marine heat wave disturbances, these models show robust associations with drivers more relevant to recovery than to those relevant to refuge from or resistance to disturbance. these associations suggest that a management focus on recovery processes may be critical to maintain these resilient remnants.",
+          "talk_titles": [
+            {
+              "title": "Decadal Reef-Scale Data Reveal Mosaic of Coral Resilience",
+              "primary": true,
+              "talk_id": "a21965e4-1114-4403-b443-e660eff1029a"
+            },
+            {
+              "title": "Species Distribution Models of ESA-Listed Corals Highlight Niche Differences Among Taxa That May Guide Recovery Planning",
+              "primary": true,
+              "talk_id": "b468608e-9837-4807-b087-0379fd006997"
+            },
+            {
+              "title": "Can benthic metabolism locally resist an acidifying ocean? Modeling the sensitivity of flowshed-scale carbonate chemistry to benthic habitat change in the Florida Keys",
+              "primary": false,
+              "talk_id": "f6900aac-4cf8-4189-894e-413c15feea79"
+            },
+            {
+              "title": "From Settlement to Survival: disentangling the roles of reef structure and adult coral cover on juvenile corals",
+              "primary": false,
+              "talk_id": "b11e2e43-55aa-4ff6-a4ae-5a40ea165a2c"
+            },
+            {
+              "title": "Impacts of Timing and Level of Stratospheric Aerosol Injection on Coral Thermal Bleaching",
+              "primary": false,
+              "talk_id": "f95fd2ec-e8bd-47f9-a795-b9d5669f0c3e"
+            },
+            {
+              "title": "Integrating Monitoring, Modeling, and Heat Stress Tolerance to Inform Conservation and Management of ESA-Listed Corals in U.S. Tropical Pacific",
+              "primary": false,
+              "talk_id": "25100627-ac65-4f3b-b123-920e353a877a"
+            },
+            {
+              "title": "Maximizing Impact: Enhancing NOAA's Coral Reef Monitoring for Pacific Islands Management",
+              "primary": false,
+              "talk_id": "e5a79890-70ca-4bba-aeb9-aaa32e84b025"
+            },
+            {
+              "title": "Pathways to Recovery: An Integrated Framework for Indo-Pacific Threatened Corals",
+              "primary": false,
+              "talk_id": "ee1056aa-c287-4834-b283-622e1faa60bc"
+            },
+            {
+              "title": "Revisiting the Darwin Point 40 years later: spatial patterns and temporal change in coral reef carbonate production across the Hawaiian Archipelago",
+              "primary": false,
+              "talk_id": "457cd1dd-5403-43bd-ac1a-bb48a9a4f11b"
+            },
+            {
+              "title": "Temporal Assessment of Coral Reef Resilience in Tutuila, American Samoa",
+              "primary": false,
+              "talk_id": "69677ef7-c86c-4495-b525-98790d0877bf"
+            }
+          ],
+          "person_key": "icrs-p-02180",
+          "attended": false
         }
       ],
-      "speaker_count": 7,
-      "talk_count": 7,
+      "speaker_count": 11,
+      "talk_count": 12,
       "geocode_level": "country",
       "distance_km": 13880.4,
-      "search_text": "national oceanic and atmospheric administration brian beck danielle jayewardene erica towle gang liu jamison gove rasheeda alexander rebecca wenker brian beck the us coral reef resilience strategy and its impact on coral restoration in the united states despite the rapid expansion of coral reef restoration projects globally, few explicitly incorporate the principles of resilience-based management (rbm) to effectively adapt to and mitigate the impacts of changing ocean conditions. the newly released us national coral reef resilience strategy establishes a multidisciplinary framework where restoration is positioned not as an end in itself, but as a key strategic tool within a broader rbm approach. this presentation will offer a detailed overview of the strategy’s restoration focus area, outlining its role in catalyzing collaborative action across federal agencies, state governments, academic institutions, and non-governmental organizations to meet the evolving needs of resource managers. we will specifically examine the objectives to \"enhance population resilience,\" which places high priority on targeted research into the mechanisms of thermal tolerance and the systematic application of genetic management in restoration planning and implementation. the talk will also demonstrate how the strategy effectively links high-level conservation goals–such as restoring diverse, reproductively viable coral populations –with concrete, practical objectives. these objectives include scaling up national capacity for sexual propagation techniques and accelerating the deployment of \"stress-hardening\" interventions. by aligning local action plans with this robust national strategy, practitioners can significantly improve their ability to secure sustained funding and vital support necessary for executing rbm restoration efforts. danielle jayewardene pathways to recovery: an integrated framework for indo-pacific threatened corals at this critical juncture for the world’s coral reefs, it is essential that organizations, practitioners, and the public recognize that reversing reef decline and recovering imperiled species remain achievable goals supported by actionable pathways. the u.s. national oceanic and atmospheric administration’s national marine fisheries service (noaa fisheries) is developing a recovery plan for 15 indo-pacific reef-building coral species listed as threatened under the u.s. endangered species act. noaa fisheries is working to support, coordinate, and catalyze conservation efforts across the region, and, where appropriate, implement actions directly. effective coral recovery requires addressing both global and local threats while advancing innovative biological and environmental interventions that reduce extinction risk, enhance resilience, and buy time until global threats are mitigated. in alignment with u.s. priorities, this work integrates ecological recovery with the socio-economic well-being of coastal communities, recognizing that healthy reefs sustain livelihoods, food security, and local economies. to guide decision-making, we apply scenario planning and portfolio efficiency analysis to identify priority activities under multiple plausible futures, highlight spatial priorities across ecoregions, and elevate emerging research, management approaches, and intervention strategies. this approach aims to provide a cohesive framework that blends innovation, practical conservation expertise, and socio-economic considerations to drive systemic change to enable the recovery of threatened indo-pacific corals, promote ecosystem and coastal community resilience, and advance sustainable fisheries and economies. erica towle give the people what they want: optimizing the accessibility of information most requested by coral reef managers the national oceanic and atmospheric administration’s national coral reef monitoring program conducts long-term, large-scale observations of benthic, fish, environmental, and socioeconomic indicators in coral reef ecosystems in u.s. states and territories. the linked datasets span more than a decade across the atlantic and pacific ocean basins. because of the extensive spatial and temporal coverage, the resulting raw data are valuable and support science-based management decisions. managers across jurisdictions have requested a user-friendly tool to quickly visualize trends, aggregate data of interest, and download it quickly for subsequent analysis and utilization. in order to accommodate these needs, the program developed a geographic information system-based tool for data querying and visualization. the tool offers customizable, place-based indicator and species selection, instantaneous generation of simple figures, and the ability to download data in an analysis-ready format. the tool allows a user to visualize interdisciplinary data streams in one place, including benthic cover, bleaching and disease prevalence, coral density, key reef fish species abundance and biomass, and seawater carbonate chemistry. additionally, human connections have become increasingly important for decision-making, and the tool offers access to human usage and social science data which is unique among global coral reef monitoring programs. the tool has seen high engagement rates since its release, especially with managers in capacity and resource-limited areas, highlighting the utility of optimizing accessibility for management-relevant datasets. while primarily designed for managers, the tool is beneficial for a diverse user base like the general public and decision makers that may be interested to see results that are not overly scientific or difficult to interpret. the tool is one of many web-based products like web stories, social media, and highly synthesized glossy trifold reports used to engage the public in today’s increasingly digital world where scientific publications and technical reports alone are not sufficient. gang liu tracking daily spatial and temporal evolutions of mass coral bleaching heat stress at global coral reef locations over the satellite data record of 1985-2025 following the 3rd global coral bleaching event, the world has experienced a multi-year period of regional mass coral bleaching events, culminating with the declared multi-year 4th global coral bleaching event. this global event led to record-setting coral bleaching in florida and the caribbean across 2023 and 2024 due to extreme temperatures, with greatly expanded temporal and spatial coverages, rapid intensification, and increased accumulation of bleaching heat stress. this new paradigm of active and rapidly developing marine heatwaves has prompted the need for a new, near real-time monitoring and assessment tool for coral reef management. this tool must quantitatively monitor the daily change in reef exposure to heat stress and assess spatial and temporal evolutions of heat stress at all relevant scales (daily to annual and local to global) as well as provide concise and easy-to-read summary information for any given day in a historical context. here, we examine temporal and spatial expansions of reef areas exposed to severe bleaching-level heat stress on a daily basis using noaa coral reef watch’s (crw) satellite data record of 1985–2025. a daily climatology documenting which coral reef grids have been exposed to select levels of bleaching level heat stress since 1985 (at degree heating week thresholds of 4, 8, 12, 16, and 20 °c -weeks, a key index of the crw satellite product suite) was developed as the baseline for near real-time tracking of the daily exposure of reef grids. the numbers of reef grids exposed to high stress levels on many individual days of year have dramatically increased over the years, indicating these reef grids now start to experience high stress much earlier and/or stress dissipates later than in the past. this tool will more effectively and efficiently provide coral reef managers and scientists with near real-time bleaching heat stress information. jamison gove mapping productivity hotspots reveals hidden pelagic–reef connections across an entire island chain coral reef ecosystems depend on exchanges of energy and material with surrounding oceanic waters, especially around islands and atolls in the tropical oligotrophic ocean. however, satellites cannot resolve shallow nearshore waters, and ship-based surveys are costly, sparse, and typically avoid coastal waters and near-island slopes. as a result, the magnitude, variability, and pathways of pelagic subsidies to reefs remain poorly quantified. to address this knowledge gap, we deployed wave-propelled autonomous surface vehicles (wave gliders) to conduct repeated, island-scale surveys of ocean conditions across the hawaiian islands. over three missions from late 2023 to mid-2025, three vehicles operated in tandem at fixed distances from shore (1.5, 3, and 6 km), completing a full circumnavigation of all eight main hawaiian islands. the surveys covered 31,083 km of trackline (equivalent to four-fifths of the earth’s circumference) and collected over 3,000 vertical profiles to 150 m depth, spanning contrasting seasonal cycles and enso phases. our surveys provide the first high-resolution, three-dimensional observations of near-island ocean conditions across an entire archipelago, closing a critical data gap in the very areas that link pelagic processes to nearshore ecology. in particular, they quantified the depth, strength, and vertical structure of chlorophyll (a proxy for phytoplankton biomass), revealing both surface and subsurface productivity hotspots and the oceanographic processes that create them. this presentation will highlight emergent patterns in ocean-reef connections from these surveys and demonstrate how these data can improve our predictions of reef ecosystem responses to changing ocean conditions. we will also discuss their integration into ecosystem and fisheries models to support ecosystem-based management across tropical archipelagos. rasheeda alexander beyond biological monitoring: developing a real-time dashboard for public sentiment on coral reef disturbances coral reefs provide economic goods and services worth about $375 billion each year, yet their protection often relies on public support during crisis events. while agencies like noaa have strong systems for monitoring the biological health of reefs, there are few tools available to track social sentiment and how the public feels and reacts during these disturbances. this project fills that gap by using python-based web scraping to track public attention on social media.\r\n\r\nusing a dataset of reddit post titles from 2010 to 2025, we tracked how often people posted about coral reefs during major storm seasons. to ensure we captured actual public conversation rather than academic discussions, we tracked the everyday words people use to talk about storms, like \"hurricane damage\" and \"storm surge\", rather than complex scientific terms. results show that public attention spikes immediately after events like hurricane maria, but these spikes are often very short.\r\n\r\nbuilding on these findings, this project is evolving into an interactive dashboard for resource managers. this tool will allow users to filter data by specific hurricanes or regions to see real-time shifts in public concern. we are also expanding the work to include professional networks like linkedin to compare how the general public reacts versus how professionals respond. this social monitoring tool will help managers time their outreach and funding requests to match the moments when the public is paying the most attention. rebecca wenker integrating u.s. coral reef data: building a comprehensive visualization tool from multiple national data streams the noaa national coral reef monitoring program (ncrmp) data visualization tool functions as a centralized information hub to access, visualize, and understand u.s. coral reef ecosystem trends across specific timescales and locations. the tool currently houses over 463,000 benthic, fish, sea water chemistry, and socioeconomic data records from 2013-2025, with additional monitoring data added as they become available. the diversity of available datasets stems from ncrmp’s matrix structure, with staff spread across 4 noaa offices, 7 programs and labs within those offices, and 7 states and territories across both the atlantic and pacific oceans. this organizational complexity, coupled with variations in survey methodology and data types collected between basins, presented the development team with unique challenges when constructing a unified tool. these can be grouped into four general categories: 1) which ncrmp data streams can be accurately summarized and visualized with this tool?; 2) how can we aggregate non-geospatial, site level data into new area of interest (aoi) geographies, with boundaries of varying size and shape depending on the data stream?;  3) how should each data type be visualized?; 4) what is the best format and method for data delivery for incorporation into the tool, and subsequent database management? these questions were answered through regular meetings over the course of two years with ncrmp data leads, and through multiple rounds of testing of beta versions of the tool where we engaged both the data leads as well as staff from other programs to provide input on the design, validity, and ease of use of the tool dashboards themselves. this extensive, collaborative effort ultimately resulted in a first-of-its-kind tool, enabling the access and sharing of summarized ncrmp data in a manner easily used and understood by both new and existing audiences.",
-      "connection_count": 7
+      "search_text": "national oceanic and atmospheric administration alexis sturm brian beck danielle jayewardene erica towle gang liu jamison gove rasheeda alexander rebecca wenker sarah o'connor shay viehman thomas oliver alexis sturm more than just counting corals: what the u.s. national coral reef monitoring program can tell atlantic reef managers about benthic community status and trends the u.s. national coral reef monitoring program (ncrmp) atlantic benthic team conducts biennial biological monitoring across florida, puerto rico, the u.s. virgin islands, and flower garden banks national marine sanctuary. in addition to scleractinian coral cover and demographic metrics, ncrmp collects crucial, often overlooked, datastreams that provide a holistic understanding of coral reef ecosystem function. ncrmp collects cover data of other benthic sessile invertebrates, such as sponges and gorgonians. once thought to be “ecological winners,” these taxa were significantly impacted by the 2023–2024 record heat stress in the atlantic, similar to corals. data is also collected across various algal functional groups (e.g., sediment-bound turf algae, cyanobacteria, invasive encrusting red algae: ramicrusta), which act as competitors and inhibitors of coral settlement and growth. furthermore, density data is collected for critical mobile invertebrates. these include the ecologically important herbivore, the long-spined sea urchin (diadema antillarum); caribbean spiny lobster (panulirus argus), a valuable fishery species; and queen conch (aliger gigas), an important fishery species recently listed as “threatened” under the u.s. endangered species act, making monitoring critical. ncrmp employs a stratified random sampling approach that generates greater spatial variation, serving an important \"eyes of the reef\" function that provides valuable context to local monitoring programs. crucially, ncrmp continually interfaces with reef managers to ensure we collect data on what is most critical, including novel threats. in response to manager requests, we have recently integrated monitoring of diadema mortality events, xestospongia disease outbreaks, and the presence of invasive octocorals, and developed gis platforms to rapidly report this data. with over a decade of continuous data, ncrmp uniquely provides reef managers with a comprehensive suite of indicators, capturing temporal trends of diverse benthic taxonomies beyond scleractinian corals, and enabling data-informed decision-making for management and policy in a rapidly changing environment. brian beck the us coral reef resilience strategy and its impact on coral restoration in the united states despite the rapid expansion of coral reef restoration projects globally, few explicitly incorporate the principles of resilience-based management (rbm) to effectively adapt to and mitigate the impacts of changing ocean conditions. the newly released us national coral reef resilience strategy establishes a multidisciplinary framework where restoration is positioned not as an end in itself, but as a key strategic tool within a broader rbm approach. this presentation will offer a detailed overview of the strategy’s restoration focus area, outlining its role in catalyzing collaborative action across federal agencies, state governments, academic institutions, and non-governmental organizations to meet the evolving needs of resource managers. we will specifically examine the objectives to \"enhance population resilience,\" which places high priority on targeted research into the mechanisms of thermal tolerance and the systematic application of genetic management in restoration planning and implementation. the talk will also demonstrate how the strategy effectively links high-level conservation goals–such as restoring diverse, reproductively viable coral populations –with concrete, practical objectives. these objectives include scaling up national capacity for sexual propagation techniques and accelerating the deployment of \"stress-hardening\" interventions. by aligning local action plans with this robust national strategy, practitioners can significantly improve their ability to secure sustained funding and vital support necessary for executing rbm restoration efforts. danielle jayewardene pathways to recovery: an integrated framework for indo-pacific threatened corals at this critical juncture for the world’s coral reefs, it is essential that organizations, practitioners, and the public recognize that reversing reef decline and recovering imperiled species remain achievable goals supported by actionable pathways. the u.s. national oceanic and atmospheric administration’s national marine fisheries service (noaa fisheries) is developing a recovery plan for 15 indo-pacific reef-building coral species listed as threatened under the u.s. endangered species act. noaa fisheries is working to support, coordinate, and catalyze conservation efforts across the region, and, where appropriate, implement actions directly. effective coral recovery requires addressing both global and local threats while advancing innovative biological and environmental interventions that reduce extinction risk, enhance resilience, and buy time until global threats are mitigated. in alignment with u.s. priorities, this work integrates ecological recovery with the socio-economic well-being of coastal communities, recognizing that healthy reefs sustain livelihoods, food security, and local economies. to guide decision-making, we apply scenario planning and portfolio efficiency analysis to identify priority activities under multiple plausible futures, highlight spatial priorities across ecoregions, and elevate emerging research, management approaches, and intervention strategies. this approach aims to provide a cohesive framework that blends innovation, practical conservation expertise, and socio-economic considerations to drive systemic change to enable the recovery of threatened indo-pacific corals, promote ecosystem and coastal community resilience, and advance sustainable fisheries and economies. erica towle give the people what they want: optimizing the accessibility of information most requested by coral reef managers the national oceanic and atmospheric administration’s national coral reef monitoring program conducts long-term, large-scale observations of benthic, fish, environmental, and socioeconomic indicators in coral reef ecosystems in u.s. states and territories. the linked datasets span more than a decade across the atlantic and pacific ocean basins. because of the extensive spatial and temporal coverage, the resulting raw data are valuable and support science-based management decisions. managers across jurisdictions have requested a user-friendly tool to quickly visualize trends, aggregate data of interest, and download it quickly for subsequent analysis and utilization. in order to accommodate these needs, the program developed a geographic information system-based tool for data querying and visualization. the tool offers customizable, place-based indicator and species selection, instantaneous generation of simple figures, and the ability to download data in an analysis-ready format. the tool allows a user to visualize interdisciplinary data streams in one place, including benthic cover, bleaching and disease prevalence, coral density, key reef fish species abundance and biomass, and seawater carbonate chemistry. additionally, human connections have become increasingly important for decision-making, and the tool offers access to human usage and social science data which is unique among global coral reef monitoring programs. the tool has seen high engagement rates since its release, especially with managers in capacity and resource-limited areas, highlighting the utility of optimizing accessibility for management-relevant datasets. while primarily designed for managers, the tool is beneficial for a diverse user base like the general public and decision makers that may be interested to see results that are not overly scientific or difficult to interpret. the tool is one of many web-based products like web stories, social media, and highly synthesized glossy trifold reports used to engage the public in today’s increasingly digital world where scientific publications and technical reports alone are not sufficient. gang liu tracking daily spatial and temporal evolutions of mass coral bleaching heat stress at global coral reef locations over the satellite data record of 1985-2025 following the 3rd global coral bleaching event, the world has experienced a multi-year period of regional mass coral bleaching events, culminating with the declared multi-year 4th global coral bleaching event. this global event led to record-setting coral bleaching in florida and the caribbean across 2023 and 2024 due to extreme temperatures, with greatly expanded temporal and spatial coverages, rapid intensification, and increased accumulation of bleaching heat stress. this new paradigm of active and rapidly developing marine heatwaves has prompted the need for a new, near real-time monitoring and assessment tool for coral reef management. this tool must quantitatively monitor the daily change in reef exposure to heat stress and assess spatial and temporal evolutions of heat stress at all relevant scales (daily to annual and local to global) as well as provide concise and easy-to-read summary information for any given day in a historical context. here, we examine temporal and spatial expansions of reef areas exposed to severe bleaching-level heat stress on a daily basis using noaa coral reef watch’s (crw) satellite data record of 1985–2025. a daily climatology documenting which coral reef grids have been exposed to select levels of bleaching level heat stress since 1985 (at degree heating week thresholds of 4, 8, 12, 16, and 20 °c -weeks, a key index of the crw satellite product suite) was developed as the baseline for near real-time tracking of the daily exposure of reef grids. the numbers of reef grids exposed to high stress levels on many individual days of year have dramatically increased over the years, indicating these reef grids now start to experience high stress much earlier and/or stress dissipates later than in the past. this tool will more effectively and efficiently provide coral reef managers and scientists with near real-time bleaching heat stress information. jamison gove mapping productivity hotspots reveals hidden pelagic–reef connections across an entire island chain coral reef ecosystems depend on exchanges of energy and material with surrounding oceanic waters, especially around islands and atolls in the tropical oligotrophic ocean. however, satellites cannot resolve shallow nearshore waters, and ship-based surveys are costly, sparse, and typically avoid coastal waters and near-island slopes. as a result, the magnitude, variability, and pathways of pelagic subsidies to reefs remain poorly quantified. to address this knowledge gap, we deployed wave-propelled autonomous surface vehicles (wave gliders) to conduct repeated, island-scale surveys of ocean conditions across the hawaiian islands. over three missions from late 2023 to mid-2025, three vehicles operated in tandem at fixed distances from shore (1.5, 3, and 6 km), completing a full circumnavigation of all eight main hawaiian islands. the surveys covered 31,083 km of trackline (equivalent to four-fifths of the earth’s circumference) and collected over 3,000 vertical profiles to 150 m depth, spanning contrasting seasonal cycles and enso phases. our surveys provide the first high-resolution, three-dimensional observations of near-island ocean conditions across an entire archipelago, closing a critical data gap in the very areas that link pelagic processes to nearshore ecology. in particular, they quantified the depth, strength, and vertical structure of chlorophyll (a proxy for phytoplankton biomass), revealing both surface and subsurface productivity hotspots and the oceanographic processes that create them. this presentation will highlight emergent patterns in ocean-reef connections from these surveys and demonstrate how these data can improve our predictions of reef ecosystem responses to changing ocean conditions. we will also discuss their integration into ecosystem and fisheries models to support ecosystem-based management across tropical archipelagos. rasheeda alexander beyond biological monitoring: developing a real-time dashboard for public sentiment on coral reef disturbances coral reefs provide economic goods and services worth about $375 billion each year, yet their protection often relies on public support during crisis events. while agencies like noaa have strong systems for monitoring the biological health of reefs, there are few tools available to track social sentiment and how the public feels and reacts during these disturbances. this project fills that gap by using python-based web scraping to track public attention on social media.\r\n\r\nusing a dataset of reddit post titles from 2010 to 2025, we tracked how often people posted about coral reefs during major storm seasons. to ensure we captured actual public conversation rather than academic discussions, we tracked the everyday words people use to talk about storms, like \"hurricane damage\" and \"storm surge\", rather than complex scientific terms. results show that public attention spikes immediately after events like hurricane maria, but these spikes are often very short.\r\n\r\nbuilding on these findings, this project is evolving into an interactive dashboard for resource managers. this tool will allow users to filter data by specific hurricanes or regions to see real-time shifts in public concern. we are also expanding the work to include professional networks like linkedin to compare how the general public reacts versus how professionals respond. this social monitoring tool will help managers time their outreach and funding requests to match the moments when the public is paying the most attention. rebecca wenker integrating u.s. coral reef data: building a comprehensive visualization tool from multiple national data streams the noaa national coral reef monitoring program (ncrmp) data visualization tool functions as a centralized information hub to access, visualize, and understand u.s. coral reef ecosystem trends across specific timescales and locations. the tool currently houses over 463,000 benthic, fish, sea water chemistry, and socioeconomic data records from 2013-2025, with additional monitoring data added as they become available. the diversity of available datasets stems from ncrmp’s matrix structure, with staff spread across 4 noaa offices, 7 programs and labs within those offices, and 7 states and territories across both the atlantic and pacific oceans. this organizational complexity, coupled with variations in survey methodology and data types collected between basins, presented the development team with unique challenges when constructing a unified tool. these can be grouped into four general categories: 1) which ncrmp data streams can be accurately summarized and visualized with this tool?; 2) how can we aggregate non-geospatial, site level data into new area of interest (aoi) geographies, with boundaries of varying size and shape depending on the data stream?;  3) how should each data type be visualized?; 4) what is the best format and method for data delivery for incorporation into the tool, and subsequent database management? these questions were answered through regular meetings over the course of two years with ncrmp data leads, and through multiple rounds of testing of beta versions of the tool where we engaged both the data leads as well as staff from other programs to provide input on the design, validity, and ease of use of the tool dashboards themselves. this extensive, collaborative effort ultimately resulted in a first-of-its-kind tool, enabling the access and sharing of summarized ncrmp data in a manner easily used and understood by both new and existing audiences. sarah o'connor coral data access evolution - adapting large-scale program data management to meet community needs the fair guiding principles, published in 2016, significantly boosted data sharing (findability and accessibility) in the scientific community, yet achieving true interoperability and reusability remains a persistent challenge.the national oceanic and atmospheric administration's coral reef conservation program (crcp) mirrored this open data movement, shifting from offline to online data access. however, despite making data accessible, crcp found that stakeholder needs were not met because the program was not producing the desired data products. a major hurdle to interoperability within crcp is integrating data from multiple sources to gain a cohesive regional perspective on reef health. even when using the same methodology, data collected by different offices often varies in formatting, such as column names, units of measurement, or granularity. these inconsistencies complicate national-scale data integration, analysis, and reporting. historically, this has led to reports taking years to produce due to the extensive time required for data translation, and the lack of data consistency has hindered the development of data visualization tools. we will detail the evolution of crcp's data management, including the shift from offline to online data distribution, and share key lessons learned. increased data sharing initially exposed quality control concerns, prompting workflow improvements and additional data access points. discussions with stakeholders captured further issues and identified the need for aggregated data summaries to answer managers’ questions. recognizing this demand led to a redesign of the crcp website and the development of the national coral reef monitoring program data visualization tool. this tool allows users to graph and download summarized fish, benthic, sea water chemistry, and socioeconomic data variables across various geographic scales. the effort to make the underlying raw data for the ncrmp tool accessible has driven significant quality improvements across the entire data life cycle and established a solid foundation for data management across all funded projects. shay viehman more than a decade of rapid coral community change on u.s. atlantic coral reefs from mass bleaching and disease - insights from the national coral reef monitoring program coral reef ecosystems throughout the u.s. atlantic have continued to decline in the face of persistent chronic and increasingly frequent acute stressors. repetitive heat stress events, including the record-breaking fourth global coral bleaching event in 2023-2024, and widespread coral disease, particularly stony coral tissue loss disease (sctld), have driven significant coral mortality across u.s. atlantic coral reefs. assessments of the impact of these stressors on coral populations and communities used coral demographic data from 2013 to 2025 from noaa’s national coral reef monitoring program (ncrmp), the largest coral reef survey in the u.s.. in the u.s. atlantic, ncrmp uses a stratified random sampling design with in situ surveys to biennially survey hardbottom coral populations in florida, flower garden banks, the u.s. virgin islands, and puerto rico. results show severe declines in hard coral cover across all jurisdictions, with the exception of flower garden banks. overall disease prevalence peaked in southeast florida in 2023, florida keys in 2019, dry tortugas in 2022, and in the usvi in 2021, mostly corresponding with sctld introduction and spread to those areas, which are now all considered to be sctld-endemic. ncrmp data have captured signals of increasingly frequent and severe bleaching, with the highest bleaching prevalence in 2023 or 2024 across all surveyed jurisdictions. coral species that experienced the greatest (>75%) relative declines in density across the ncrmp survey history were dendrogyra cylindrus, meandrina meandrites, dichocoenia stokesii, and diplora labyrinthiformis and the greatest absolute declines were siderastrea siderea, porites astreoides, and orbicella franksi. declines of most species underscore the interacting impact of widespread disease outbreaks and persistent heat stress events to jointly reduce both species density and species diversity, reshaping coral community dynamics and threatening the long-term stability of reef ecosystems across the u.s. atlantic coral reef jurisdictions. thomas oliver species distribution models of esa-listed corals highlight niche differences among taxa that may guide recovery planning decadal reef-scale data reveal mosaic of coral resilience understanding the biogeography of living marine resources is essential for informed resource management, particularly in data-limited environments. here, we demonstrate how ecological niche models, paired with open-access environmental data, can enhance the utility of existing survey programs and support monitoring of species listed under the u.s. endangered species act (esa). we developed ensemble models for two esa-listed indo-pacific corals, acropora globiceps and isopora crateriformis using a maximum entropy (maxent) framework and multi-source occurrence records collected around tutuila, american samoa. environmental predictors were derived from temporally summarized, high-resolution, open-source satellite and other gridded datasets capturing heat stress, turbidity, and seafloor complexity. the models revealed distinct ecological preferences: a. globiceps was associated with intermediate depths and structural complexity, and sites with longer recovery intervals since major thermal events, while i. crateriformis showed broader environmental tolerance but greater sensitivity to recent heat stress. to evaluate real-world applicability, we designed a retrospective forecasting experiment, training models on data through 2024 and testing predictions against independent 2025 observations. ensemble models achieved reliable discrimination (auc = 0.71-0.74), with true skill statistics of 0.47 for a. globiceps and 0.28 for i. crateriformis, indicating useful forecast skill for both species under independent conditions. this approach provides a scalable, reproducible framework for forecasting habitat suitability, guiding targeted monitoring, and informing adaptive management of esa-listed corals under changing reef conditions. here we synthesize large-scale, long-term monitoring data to highlight patterns of differential resilience in the wild and to explore associations that set resilient coral reefs apart. we synthesize two specific datasets from noaa’s national coral reef monitoring program - (1): live coral cover trends from 8,745 surveys spanning 2010-2024 from 37 central and western pacific islands, and (2) demographic models including growth, survival and recruitment of over 10,000 coral colonies (over 15,000 unique colony-level transitions) for four dominant genera at 41 sites spanning 2013 to 2024. for the cover data (1), we first minimize the size of survey reporting zones by applying a novel hierarchical contiguous clustering technique, resulting in 181 sub-island zones. this analysis shows a mosaic of resilient and declining reefs, in which 38% of zones show favorable coral cover trends (i.e. either increasing or maintaining high cover) and 35% show adverse trends (declining or maintaining low cover). given these fine-scale differential reef outcomes, we applied boosted regression tree models (brt) to assess potential associations of zones favorable to coral cover with 20 environmental and ecological variables. for the demographic models (2), we developed site-specific growth, mortality and recruitment models into integral projection models capable of predicting rates of coral population growth. we then repeated our brt modeling to assess associations with 20 potential correlates, highlighting environmental and ecological patterns associated with robust population growth. in a decade and region characterized by severe marine heat wave disturbances, these models show robust associations with drivers more relevant to recovery than to those relevant to refuge from or resistance to disturbance. these associations suggest that a management focus on recovery processes may be critical to maintain these resilient remnants.",
+      "connection_count": 5
     },
     {
       "id": "loc-0311",
@@ -25113,6 +25334,41 @@ export const SITE_DATA = {
     },
     {
       "id": "loc-0326",
+      "affiliation": "Newcastle University, Germany",
+      "lat": 52.52,
+      "lon": 13.405,
+      "speakers": [
+        "Sassa Jordan"
+      ],
+      "speaker_details": [
+        {
+          "name": "Sassa Jordan",
+          "search_text": "alexandra jordan coral reproductive phenology in malaysia - contrasting spawning patterns on opposite coasts successful coral reproduction is critical to the persistence of coral reefs. variation in spawning timing among species and locations is well documented but the underlying drivers across environmental gradients are still not fully understood.\r\n\r\npeninsular malaysia offers a remarkable opportunity to examine how spawning seasonalities are linked to contrasting environmental conditions. bi-annual multi-specific spawning events have been observed in march/april and september/october. the region holds an extraordinary species diversity and is exposed to two contrasting monsoonal influences on the west and east coast. the peninsula acts as a land barrier between the andaman sea and the south china sea, coral populations are reproductively isolated and potentially on different evolutionary trajectories. \r\n\r\nhere, we investigated differences in coral spawning timing of acropora bifurcata and acropora intermedia on both coasts of peninsular malaysia. we first confirmed species identity through phylogenetic analysis, morphological metrics and reproductive traits. we then evaluated timing of spawning based on maturity assessment of 70 tagged colonies and in-situ maturity checks. finally, we explored how variations in sea temperature, insolation, turbidity, wind, and rainfall are associated with spawning behaviour. data were collected over two years (2024/2025) with two sampling periods per annum in the inter-monsoonal seasons. \r\n\r\nour results show alternating spawning seasons between the two coasts. the main spawning time for both species is in march on the west coast and september on the east coast. there is a strong influence of environmental factors related to monsoon cycles. phylogenetics revealed differences between taxa on both coasts but within an expected range of intraspecific variation. morphological differences were significant for single traits suggesting environmental plasticity.\r\n\r\nour study is an opportunity to disentangle drivers of seasonal variations in coral reproductive phenology, particularly temperature and insolation. these insights can help us identify impacts on fertilisation success due to climate change.",
+          "talk_titles": [
+            {
+              "title": "Coral Reproductive Phenology in Malaysia - Contrasting Spawning Patterns on Opposite Coasts",
+              "primary": true,
+              "talk_id": "f6019d86-5e4c-4275-a9db-0c2287d401b9"
+            },
+            {
+              "title": "Tracking Acropora Coral Reproduction Under Extreme 2024 Heatwave Conditions at Pulau Bidong, Terengganu, Malaysia",
+              "primary": false,
+              "talk_id": "334085a5-366c-44ec-af64-b059ca9e382e"
+            }
+          ],
+          "person_key": "icrs-p-00866",
+          "attended": true
+        }
+      ],
+      "speaker_count": 1,
+      "talk_count": 1,
+      "geocode_level": "country",
+      "distance_km": 17746.7,
+      "search_text": "newcastle university sassa jordan alexandra jordan coral reproductive phenology in malaysia - contrasting spawning patterns on opposite coasts successful coral reproduction is critical to the persistence of coral reefs. variation in spawning timing among species and locations is well documented but the underlying drivers across environmental gradients are still not fully understood.\r\n\r\npeninsular malaysia offers a remarkable opportunity to examine how spawning seasonalities are linked to contrasting environmental conditions. bi-annual multi-specific spawning events have been observed in march/april and september/october. the region holds an extraordinary species diversity and is exposed to two contrasting monsoonal influences on the west and east coast. the peninsula acts as a land barrier between the andaman sea and the south china sea, coral populations are reproductively isolated and potentially on different evolutionary trajectories. \r\n\r\nhere, we investigated differences in coral spawning timing of acropora bifurcata and acropora intermedia on both coasts of peninsular malaysia. we first confirmed species identity through phylogenetic analysis, morphological metrics and reproductive traits. we then evaluated timing of spawning based on maturity assessment of 70 tagged colonies and in-situ maturity checks. finally, we explored how variations in sea temperature, insolation, turbidity, wind, and rainfall are associated with spawning behaviour. data were collected over two years (2024/2025) with two sampling periods per annum in the inter-monsoonal seasons. \r\n\r\nour results show alternating spawning seasons between the two coasts. the main spawning time for both species is in march on the west coast and september on the east coast. there is a strong influence of environmental factors related to monsoon cycles. phylogenetics revealed differences between taxa on both coasts but within an expected range of intraspecific variation. morphological differences were significant for single traits suggesting environmental plasticity.\r\n\r\nour study is an opportunity to disentangle drivers of seasonal variations in coral reproductive phenology, particularly temperature and insolation. these insights can help us identify impacts on fertilisation success due to climate change.",
+      "connection_count": 1
+    },
+    {
+      "id": "loc-0327",
       "affiliation": "Newcastle University, United Kingdom",
       "lat": 54.9791871,
       "lon": -1.6146608,
@@ -25471,7 +25727,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0327",
+      "id": "loc-0328",
       "affiliation": "North Carolina State University, El Salvador",
       "lat": 13.6929,
       "lon": -89.2182,
@@ -25501,7 +25757,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0328",
+      "id": "loc-0329",
       "affiliation": "North Carolina State University, United States",
       "lat": 35.7850744,
       "lon": -78.6812824,
@@ -25559,7 +25815,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0329",
+      "id": "loc-0330",
       "affiliation": "Northeastern University Marine Science Center, United States",
       "lat": 42.4185262,
       "lon": -70.9073684,
@@ -25599,7 +25855,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0330",
+      "id": "loc-0331",
       "affiliation": "Northeastern University, United States",
       "lat": 42.3398067,
       "lon": -71.0891717,
@@ -25629,7 +25885,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0331",
+      "id": "loc-0332",
       "affiliation": "Northwestern University - Marcelino Lab, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -25659,7 +25915,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0332",
+      "id": "loc-0333",
       "affiliation": "Northwestern University, United States",
       "lat": 42.0564594,
       "lon": -87.675267,
@@ -25729,7 +25985,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0333",
+      "id": "loc-0334",
       "affiliation": "Nova Southeastern University",
       "lat": 26.0791417,
       "lon": -80.2465466,
@@ -26533,7 +26789,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0334",
+      "id": "loc-0335",
       "affiliation": "Observatoire Océanologique De Banyuls-sur-mer",
       "lat": 42.4802804,
       "lon": 3.1366067,
@@ -26568,7 +26824,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0335",
+      "id": "loc-0336",
       "affiliation": "Ocean Rescue Alliance International, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -26598,7 +26854,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0336",
+      "id": "loc-0337",
       "affiliation": "Ocean University of Sri Lanka, Sri Lanka",
       "lat": 6.9749431,
       "lon": 79.8721717,
@@ -26633,7 +26889,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0337",
+      "id": "loc-0338",
       "affiliation": "Oceanographic Institute, Brazil",
       "lat": -23.5609893,
       "lon": -46.7320137,
@@ -26673,7 +26929,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0338",
+      "id": "loc-0339",
       "affiliation": "Ochanomizu University, Japan",
       "lat": 35.7188353,
       "lon": 139.7315093,
@@ -26703,7 +26959,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0339",
+      "id": "loc-0340",
       "affiliation": "Ohio State University, United States",
       "lat": 40.0060889,
       "lon": -83.0282624,
@@ -26860,7 +27116,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0340",
+      "id": "loc-0341",
       "affiliation": "Okinawa Institute of Science and Technology, Japan",
       "lat": 26.4649533,
       "lon": 127.8301187,
@@ -26914,7 +27170,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0341",
+      "id": "loc-0342",
       "affiliation": "Old Dominion University, United States",
       "lat": 36.8853217,
       "lon": -76.3058786,
@@ -27091,7 +27347,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0342",
+      "id": "loc-0343",
       "affiliation": "One People One Reef, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -27145,7 +27401,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0343",
+      "id": "loc-0344",
       "affiliation": "OneReef Worldwide Stewardship, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -27175,7 +27431,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0344",
+      "id": "loc-0345",
       "affiliation": "Oregon State University, United States",
       "lat": 44.5618097,
       "lon": -123.2822671,
@@ -27272,7 +27528,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0345",
+      "id": "loc-0346",
       "affiliation": "Oswaldo Cruz Foundation, Brazil",
       "lat": -22.8772312,
       "lon": -43.243633,
@@ -27302,7 +27558,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0346",
+      "id": "loc-0347",
       "affiliation": "Pacific Blue Foundation & Scripps Inst. of Oceanography, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -27357,7 +27613,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0347",
+      "id": "loc-0348",
       "affiliation": "Pacific Community, New Caledonia",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -27387,7 +27643,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0348",
+      "id": "loc-0349",
       "affiliation": "Pacific Islands Fisheries Science Center",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -27476,7 +27732,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0349",
+      "id": "loc-0350",
       "affiliation": "Palau International Coral Reef Center, Palau",
       "lat": 7.3385949,
       "lon": 134.4663622,
@@ -27769,7 +28025,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0350",
+      "id": "loc-0351",
       "affiliation": "Pelita Bangsa University, Indonesia",
       "lat": -6.3241085,
       "lon": 107.1696207,
@@ -27809,7 +28065,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0351",
+      "id": "loc-0352",
       "affiliation": "Pennsylvania State University, United States",
       "lat": 40.7982133,
       "lon": -77.8599084,
@@ -27916,7 +28172,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0352",
+      "id": "loc-0353",
       "affiliation": "Perry Institute for Marine Science, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -27985,7 +28241,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0353",
+      "id": "loc-0354",
       "affiliation": "Perry Institute for Marine Science, United States",
       "lat": 26.9584999,
       "lon": -80.0876701,
@@ -28045,7 +28301,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0354",
+      "id": "loc-0355",
       "affiliation": "Pondicherry University, India",
       "lat": 12.0182619,
       "lon": 79.8568461,
@@ -28075,7 +28331,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0355",
+      "id": "loc-0356",
       "affiliation": "Posgrado en Ciencias del Mar y Limnología, Mexico",
       "lat": 19.3289134,
       "lon": -99.1788894,
@@ -28105,7 +28361,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0356",
+      "id": "loc-0357",
       "affiliation": "Positive Ripple Consulting, France",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -28135,7 +28391,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0357",
+      "id": "loc-0358",
       "affiliation": "Princeton University, United States",
       "lat": 40.3430942,
       "lon": -74.6550739,
@@ -28165,7 +28421,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0358",
+      "id": "loc-0359",
       "affiliation": "Projeto Costão Rochoso, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -28210,7 +28466,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0359",
+      "id": "loc-0360",
       "affiliation": "PT Pupuk Kalimantan Timur, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -28285,7 +28541,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0360",
+      "id": "loc-0361",
       "affiliation": "Qatar University, Qatar",
       "lat": 25.376139,
       "lon": 51.4830739,
@@ -28320,7 +28576,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0361",
+      "id": "loc-0362",
       "affiliation": "Queensland Museum, Australia",
       "lat": -27.473109,
       "lon": 153.0181887,
@@ -28375,7 +28631,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0362",
+      "id": "loc-0363",
       "affiliation": "Queensland University of Technology, Australia",
       "lat": -27.4778241,
       "lon": 153.0274859,
@@ -28501,7 +28757,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0363",
+      "id": "loc-0364",
       "affiliation": "Raising Coral Costa Rica, Costa Rica",
       "lat": 8.5388525,
       "lon": -83.3067291,
@@ -28541,7 +28797,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0364",
+      "id": "loc-0365",
       "affiliation": "Ramkhamhaeng University, Thailand",
       "lat": 13.7587013,
       "lon": 100.6181488,
@@ -28944,7 +29200,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0365",
+      "id": "loc-0366",
       "affiliation": "Randolph-Macon College, United States",
       "lat": 37.7631796,
       "lon": -77.4773666,
@@ -28974,7 +29230,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0366",
+      "id": "loc-0367",
       "affiliation": "Rare - Indonesia, Indonesia",
       "lat": -6.5853769,
       "lon": 106.8010277,
@@ -29009,7 +29265,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0367",
+      "id": "loc-0368",
       "affiliation": "Rebuilding with Nature, Japan",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -29039,7 +29295,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0368",
+      "id": "loc-0369",
       "affiliation": "Red Sea Global, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -29069,7 +29325,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0369",
+      "id": "loc-0370",
       "affiliation": "Reef and Rainforest Research Centre, Australia",
       "lat": -16.9246983,
       "lon": 145.7789583,
@@ -29143,7 +29399,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0370",
+      "id": "loc-0371",
       "affiliation": "Reef Check Indonesia, Indonesia",
       "lat": -8.6848473,
       "lon": 115.2425564,
@@ -29208,7 +29464,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0371",
+      "id": "loc-0372",
       "affiliation": "Reef Conservation, Mauritius",
       "lat": -19.9902655,
       "lon": 57.5991267,
@@ -29347,7 +29603,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0372",
+      "id": "loc-0373",
       "affiliation": "Reef Explorer - Fiji, Fiji",
       "lat": -18.1416,
       "lon": 178.4419,
@@ -29437,7 +29693,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0373",
+      "id": "loc-0374",
       "affiliation": "Reef Support, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -29467,7 +29723,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0374",
+      "id": "loc-0375",
       "affiliation": "Rekam Nusantara Foundation, Indonesia",
       "lat": -6.5888352,
       "lon": 106.7982128,
@@ -29521,7 +29777,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0375",
+      "id": "loc-0376",
       "affiliation": "Research Center for Biota System, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -29561,7 +29817,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0376",
+      "id": "loc-0377",
       "affiliation": "Resiliensea Immersive, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -29591,7 +29847,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0377",
+      "id": "loc-0378",
       "affiliation": "Rethinking, Rebuilding, Regenerating Coral Reefs, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -29621,7 +29877,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0378",
+      "id": "loc-0379",
       "affiliation": "Reva Atea, French Polynesia",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -29666,7 +29922,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0379",
+      "id": "loc-0380",
       "affiliation": "Rosenstiel School of Marine, Atmospheric and Earth Science, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -29774,7 +30030,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0380",
+      "id": "loc-0381",
       "affiliation": "Royal Netherlands Institute for Sea Research, Netherlands",
       "lat": 51.4887209,
       "lon": 4.0568124,
@@ -29819,7 +30075,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0381",
+      "id": "loc-0382",
       "affiliation": "RPI under contract to NOAA National Ocean Service",
       "lat": 42.7297628,
       "lon": -73.6788884,
@@ -29874,7 +30130,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0382",
+      "id": "loc-0383",
       "affiliation": "Ruhr University - Bochum, Germany",
       "lat": 51.444419,
       "lon": 7.2613027,
@@ -29929,7 +30185,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0383",
+      "id": "loc-0384",
       "affiliation": "Ruhuna University, Sri Lanka",
       "lat": 5.9383232,
       "lon": 80.5764962,
@@ -29964,7 +30220,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0384",
+      "id": "loc-0385",
       "affiliation": "Sail for Reefs, Puerto Rico",
       "lat": 18.4655,
       "lon": -66.1057,
@@ -29999,7 +30255,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0385",
+      "id": "loc-0386",
       "affiliation": "San Diego State University, United States",
       "lat": 32.7754647,
       "lon": -117.0711887,
@@ -30053,7 +30309,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0386",
+      "id": "loc-0387",
       "affiliation": "Saudi Aramco, Saudi Arabia",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -30083,7 +30339,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0387",
+      "id": "loc-0388",
       "affiliation": "Scripps Institution of Oceanography",
       "lat": 32.8681401,
       "lon": -117.2503233,
@@ -30478,7 +30734,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0388",
+      "id": "loc-0389",
       "affiliation": "Sea Education Association, United States",
       "lat": 41.5486144,
       "lon": -70.6453534,
@@ -30508,7 +30764,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0389",
+      "id": "loc-0390",
       "affiliation": "Sea Ventures Marine Response Unit, Puerto Rico",
       "lat": 18.3401286,
       "lon": -65.6401996,
@@ -30543,7 +30799,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0390",
+      "id": "loc-0391",
       "affiliation": "Sea Women of Melanesia Inc, Papua New Guinea",
       "lat": -9.4438,
       "lon": 147.1803,
@@ -30573,7 +30829,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0391",
+      "id": "loc-0392",
       "affiliation": "Seatrees, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -30638,7 +30894,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0392",
+      "id": "loc-0393",
       "affiliation": "SECORE International, Mauritius",
       "lat": -20.1609,
       "lon": 57.5012,
@@ -30673,7 +30929,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0393",
+      "id": "loc-0394",
       "affiliation": "SECORE International, Mexico",
       "lat": 19.4326,
       "lon": -99.1332,
@@ -30713,7 +30969,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0394",
+      "id": "loc-0395",
       "affiliation": "SECORE International, United States",
       "lat": 40.037692,
       "lon": -83.142082,
@@ -30822,7 +31078,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0395",
+      "id": "loc-0396",
       "affiliation": "Senckenberg Nature Museum - Frankfurt, Germany",
       "lat": 50.1175579,
       "lon": 8.6522363,
@@ -30877,7 +31133,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0396",
+      "id": "loc-0397",
       "affiliation": "Senckenberg Research Institute",
       "lat": 50.9837258,
       "lon": 11.3278793,
@@ -30907,7 +31163,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0397",
+      "id": "loc-0398",
       "affiliation": "Settide, LLC, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -30952,7 +31208,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0398",
+      "id": "loc-0399",
       "affiliation": "Seychelles Islands Foundation, Seychelles",
       "lat": -4.5833333,
       "lon": 55.6666667,
@@ -31007,7 +31263,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0399",
+      "id": "loc-0400",
       "affiliation": "Shahid Beheshti University Of Tehran",
       "lat": 35.7999202,
       "lon": 51.3938048,
@@ -31037,7 +31293,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0400",
+      "id": "loc-0401",
       "affiliation": "Shantou University, China",
       "lat": 23.409312,
       "lon": 116.63429,
@@ -31067,7 +31323,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0401",
+      "id": "loc-0402",
       "affiliation": "Shenzhen MSU-BIT University, China",
       "lat": 22.6826092,
       "lon": 114.2056483,
@@ -31102,7 +31358,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0402",
+      "id": "loc-0403",
       "affiliation": "Shoals Rodrigues, Mauritius",
       "lat": -19.6827533,
       "lon": 63.4176398,
@@ -31132,7 +31388,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0403",
+      "id": "loc-0404",
       "affiliation": "Silliiman University, Philippines",
       "lat": 9.311631,
       "lon": 123.3073105,
@@ -31167,7 +31423,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0404",
+      "id": "loc-0405",
       "affiliation": "Silliman University, Philippines",
       "lat": 9.311631,
       "lon": 123.3073105,
@@ -31288,7 +31544,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0405",
+      "id": "loc-0406",
       "affiliation": "Smithsonian Environmental Research Center, United States",
       "lat": 38.9015623,
       "lon": -76.5564251,
@@ -31356,7 +31612,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0406",
+      "id": "loc-0407",
       "affiliation": "Smithsonian Institution, United States",
       "lat": 38.8860146,
       "lon": -77.0213921,
@@ -31445,7 +31701,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0407",
+      "id": "loc-0408",
       "affiliation": "Smithsonian Marine Station, United States",
       "lat": 27.4600815,
       "lon": -80.311461,
@@ -31485,7 +31741,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0408",
+      "id": "loc-0409",
       "affiliation": "Smithsonian Tropical Research Center, Panama",
       "lat": 8.9621166,
       "lon": -79.5445144,
@@ -31515,7 +31771,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0409",
+      "id": "loc-0410",
       "affiliation": "Smithsonian Tropical Research Institute - Panama, Panama",
       "lat": 8.9824,
       "lon": -79.5199,
@@ -31550,7 +31806,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0410",
+      "id": "loc-0411",
       "affiliation": "Smithsonian Tropical Research Institute, Finland",
       "lat": 60.1699,
       "lon": 24.9384,
@@ -31580,7 +31836,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0411",
+      "id": "loc-0412",
       "affiliation": "Smithsonian Tropical Research Institute, Panama",
       "lat": 8.9824,
       "lon": -79.5199,
@@ -31756,7 +32012,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0412",
+      "id": "loc-0413",
       "affiliation": "Smithsonian Tropical Research Institute, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -31786,7 +32042,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0413",
+      "id": "loc-0414",
       "affiliation": "Soneva Conservation and Sustainability Maldives, Maldives",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -31816,7 +32072,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0414",
+      "id": "loc-0415",
       "affiliation": "South China Sea Institute of Oceanology, China",
       "lat": 15.488092,
       "lon": 114.404754,
@@ -31950,7 +32206,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0415",
+      "id": "loc-0416",
       "affiliation": "Southeast Fisheries Science Center, United States",
       "lat": 25.7337025,
       "lon": -80.1605119,
@@ -32025,7 +32281,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0416",
+      "id": "loc-0417",
       "affiliation": "Southern Cross University, Australia",
       "lat": -28.8193845,
       "lon": 153.2994738,
@@ -32394,7 +32650,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0417",
+      "id": "loc-0418",
       "affiliation": "Southern Cross University, Maldives",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -32424,7 +32680,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0418",
+      "id": "loc-0419",
       "affiliation": "Southern Cross University, New Caledonia",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -32474,7 +32730,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0419",
+      "id": "loc-0420",
       "affiliation": "Southern Cross University, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -32528,7 +32784,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0420",
+      "id": "loc-0421",
       "affiliation": "Southern Marine Science and Engineering Guangdong Laboratory",
       "lat": 39.9042,
       "lon": 116.4074,
@@ -32558,7 +32814,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0421",
+      "id": "loc-0422",
       "affiliation": "Spanish National Research Council, Spain",
       "lat": 40.4168,
       "lon": -3.7038,
@@ -32593,7 +32849,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0422",
+      "id": "loc-0423",
       "affiliation": "Stanford University",
       "lat": 37.42766,
       "lon": -122.17006,
@@ -32728,7 +32984,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0423",
+      "id": "loc-0424",
       "affiliation": "Stantec GS, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -32788,7 +33044,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0424",
+      "id": "loc-0425",
       "affiliation": "State of Hawai'i, United States",
       "lat": 21.3069,
       "lon": -157.8583,
@@ -32873,7 +33129,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0425",
+      "id": "loc-0426",
       "affiliation": "State University of New York, United States",
       "lat": 40.7127753,
       "lon": -74.0059728,
@@ -32908,7 +33164,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0426",
+      "id": "loc-0427",
       "affiliation": "Stazione Zoologica Anton Dohrn, Italy",
       "lat": 40.8327613,
       "lon": 14.2352737,
@@ -32938,7 +33194,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0427",
+      "id": "loc-0428",
       "affiliation": "Stony Brook University, United States",
       "lat": 40.9132244,
       "lon": -73.1261091,
@@ -33036,7 +33292,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0428",
+      "id": "loc-0429",
       "affiliation": "Suganthi Devadason Marine Research Institute, India",
       "lat": 8.8000266,
       "lon": 78.1571198,
@@ -33119,7 +33375,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0429",
+      "id": "loc-0430",
       "affiliation": "Sultan Qaboos University, Oman",
       "lat": 23.5912214,
       "lon": 58.1721266,
@@ -33149,7 +33405,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0430",
+      "id": "loc-0431",
       "affiliation": "Sulubaai Environmental Foundation, Philippines",
       "lat": 11.0870065,
       "lon": 119.5630652,
@@ -33179,7 +33435,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0431",
+      "id": "loc-0432",
       "affiliation": "Sustainable Environment and Livelihood Solutions, Tuvalu",
       "lat": -8.52,
       "lon": 179.1981,
@@ -33214,7 +33470,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0432",
+      "id": "loc-0433",
       "affiliation": "Swedish University of Agricultural Sciences, Sweden",
       "lat": 59.8163458,
       "lon": 17.6594849,
@@ -33249,7 +33505,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0433",
+      "id": "loc-0434",
       "affiliation": "Talanoa Consulting Fiji, Fiji",
       "lat": -18.1441605,
       "lon": 178.4306091,
@@ -33289,7 +33545,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0434",
+      "id": "loc-0435",
       "affiliation": "Talanoa Consulting, Fiji",
       "lat": -18.1441605,
       "lon": 178.4306091,
@@ -33324,7 +33580,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0435",
+      "id": "loc-0436",
       "affiliation": "Tamil Nadu Coastal Restoration Mission",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -33364,7 +33620,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0436",
+      "id": "loc-0437",
       "affiliation": "Tanzania Marine Parks and Reserves Unit, Tanzania, United Republic of",
       "lat": -6.163,
       "lon": 35.7516,
@@ -33394,7 +33650,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0437",
+      "id": "loc-0438",
       "affiliation": "Technical University of Denmark, Denmark",
       "lat": 55.7860512,
       "lon": 12.5233698,
@@ -33424,7 +33680,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0438",
+      "id": "loc-0439",
       "affiliation": "Technion",
       "lat": 32.7767783,
       "lon": 35.0231271,
@@ -33479,7 +33735,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0439",
+      "id": "loc-0440",
       "affiliation": "Tel Aviv University, Israel",
       "lat": 32.113496,
       "lon": 34.803609,
@@ -33698,7 +33954,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0440",
+      "id": "loc-0441",
       "affiliation": "Texas A&M University - Corpus Christi, United States",
       "lat": 27.7123121,
       "lon": -97.3245739,
@@ -33747,7 +34003,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0441",
+      "id": "loc-0442",
       "affiliation": "Texas A&M University - Galveston, United States",
       "lat": 29.3154967,
       "lon": -94.8182868,
@@ -33787,7 +34043,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0442",
+      "id": "loc-0443",
       "affiliation": "Texas A&M University, United States",
       "lat": 30.6186625,
       "lon": -96.3364251,
@@ -33845,7 +34101,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0443",
+      "id": "loc-0444",
       "affiliation": "Texas State University, United States",
       "lat": 29.888411,
       "lon": -97.938351,
@@ -33948,7 +34204,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0444",
+      "id": "loc-0445",
       "affiliation": "The Florida Aquarium, United States",
       "lat": 27.943972,
       "lon": -82.4448747,
@@ -34047,7 +34303,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0445",
+      "id": "loc-0446",
       "affiliation": "The International Seakeepers Society, New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -34077,7 +34333,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0446",
+      "id": "loc-0447",
       "affiliation": "The Nature Conservancy - Jamaica, Jamaica",
       "lat": 18.0179,
       "lon": -76.8099,
@@ -34142,7 +34398,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0447",
+      "id": "loc-0448",
       "affiliation": "The Nature Conservancy - Micronesia & Polynesia, Palau",
       "lat": 7.5004,
       "lon": 134.6242,
@@ -34222,7 +34478,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0448",
+      "id": "loc-0449",
       "affiliation": "The Nature Conservancy, Guam",
       "lat": 13.476,
       "lon": 144.7502,
@@ -34252,7 +34508,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0449",
+      "id": "loc-0450",
       "affiliation": "The Nature Conservancy, United States",
       "lat": 37.2933496,
       "lon": -75.9315222,
@@ -34396,7 +34652,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0450",
+      "id": "loc-0451",
       "affiliation": "The Nature Conservancy, Venezuela, Bolivarian Republic of",
       "lat": 10.4806,
       "lon": -66.9036,
@@ -34476,7 +34732,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0451",
+      "id": "loc-0452",
       "affiliation": "The Two Frontiers Project, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -34521,7 +34777,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0452",
+      "id": "loc-0453",
       "affiliation": "Tohoku University, Japan",
       "lat": 38.253834,
       "lon": 140.874074,
@@ -34576,7 +34832,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0453",
+      "id": "loc-0454",
       "affiliation": "Tokyo Metroplolitan University, Japan",
       "lat": 35.6172487,
       "lon": 139.3771559,
@@ -34606,7 +34862,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0454",
+      "id": "loc-0455",
       "affiliation": "Tokyo Metropolitan University, Japan",
       "lat": 35.6172487,
       "lon": 139.3771559,
@@ -34655,7 +34911,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0455",
+      "id": "loc-0456",
       "affiliation": "Transformations Community, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -34690,7 +34946,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0456",
+      "id": "loc-0457",
       "affiliation": "Trent University",
       "lat": 45.4215,
       "lon": -75.6972,
@@ -34720,7 +34976,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0457",
+      "id": "loc-0458",
       "affiliation": "Tulane University, United States",
       "lat": 29.9407282,
       "lon": -90.1203167,
@@ -34750,7 +35006,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0458",
+      "id": "loc-0459",
       "affiliation": "Turks and Caicos Reef Fund, United Kingdom",
       "lat": 51.5074,
       "lon": -0.1278,
@@ -34800,7 +35056,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0459",
+      "id": "loc-0460",
       "affiliation": "Tuvalu Meteorological Service, Tuvalu",
       "lat": -8.52,
       "lon": 179.1981,
@@ -34830,7 +35086,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0460",
+      "id": "loc-0461",
       "affiliation": "UCLouvain, Belgium",
       "lat": 50.6696767,
       "lon": 4.615875,
@@ -34880,7 +35136,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0461",
+      "id": "loc-0462",
       "affiliation": "UCSD",
       "lat": 32.881168,
       "lon": -117.2343605,
@@ -34915,7 +35171,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0462",
+      "id": "loc-0463",
       "affiliation": "Umeå University, Sweden",
       "lat": 63.8201671,
       "lon": 20.3006649,
@@ -34979,7 +35235,37 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0463",
+      "id": "loc-0464",
+      "affiliation": "United Nations Development Programme - Mauritius & Seychelles, Mauritius",
+      "lat": -20.1609,
+      "lon": 57.5012,
+      "speakers": [
+        "Pramod Chumun"
+      ],
+      "speaker_details": [
+        {
+          "name": "Pramod Chumun",
+          "search_text": "pramod chumun scaling coral reef interventions across diverse environments: lessons from multi-site restoration in seychelles and mauritius the undp-supported, adaptation fund–financed project restoring marine ecosystem services by rehabilitating coral reefs to meet a changing climate future is being implemented in seychelles and mauritius to improve reef resilience through targeted, context-specific interventions. the project aims to reduce climate-related impacts on local communities and reef-dependent economies by restoring reef structure and function across six marine protected areas using diverse, scalable approaches.\r\n\r\nnearly 6 hectares of degraded reef habitat are being rehabilitated using a multi-method strategy that reflects the practical realities, constraints, and opportunities at different spatial scales. in seychelles, partners are refining mid-water rope nurseries and trialing multiple outplanting techniques–including cement stabilisation and modular frames–to improve survival and efficiency under heat stress and high-energy conditions. in mauritius and rodrigues, teams are implementing seabed-mounted rope and table nurseries suited to shallow, cyclone-prone lagoons where intervention design must prioritise structural stability and maintenance feasibility. across all sites, partners are documenting operational challenges, environmental limitations, and cost–effort considerations that influence intervention success.\r\n\r\nto expand intervention capacity, the project is also establishing three land-based nurseries (one operational in seychelles and two in development in mauritius), enabling the use of both sexual and asexual propagation and ensuring a more reliable and resilient coral supply. community participation is central to implementation: more than 100 beneficiaries from the community have been trained and employed in nursery construction, propagation, and outplanting, strengthening stewardship and long-term maintenance potential.\r\n\r\nrunning from 2020 to 2026, the project provides practical, evidence-based insights into how different restoration interventions perform in diverse ecological and disturbance regimes–and what is required to scale them effectively. lessons learned across the western indian ocean highlight opportunities to improve efficiency, cost-effectiveness, and transferability of interventions, supporting managers and practitioners seeking to strengthen reef resilience at small, medium, and large scales.",
+          "talk_titles": [
+            {
+              "title": "Scaling Coral Reef Interventions Across Diverse Environments: Lessons from Multi-Site Restoration in Seychelles and Mauritius",
+              "primary": true,
+              "talk_id": "0517348c-d418-4bf3-844e-76c031f86800"
+            }
+          ],
+          "person_key": "icrs-p-00339",
+          "attended": true
+        }
+      ],
+      "speaker_count": 1,
+      "talk_count": 1,
+      "geocode_level": "country",
+      "distance_km": 10885.7,
+      "search_text": "united nations development programme - mauritius & seychelles pramod chumun pramod chumun scaling coral reef interventions across diverse environments: lessons from multi-site restoration in seychelles and mauritius the undp-supported, adaptation fund–financed project restoring marine ecosystem services by rehabilitating coral reefs to meet a changing climate future is being implemented in seychelles and mauritius to improve reef resilience through targeted, context-specific interventions. the project aims to reduce climate-related impacts on local communities and reef-dependent economies by restoring reef structure and function across six marine protected areas using diverse, scalable approaches.\r\n\r\nnearly 6 hectares of degraded reef habitat are being rehabilitated using a multi-method strategy that reflects the practical realities, constraints, and opportunities at different spatial scales. in seychelles, partners are refining mid-water rope nurseries and trialing multiple outplanting techniques–including cement stabilisation and modular frames–to improve survival and efficiency under heat stress and high-energy conditions. in mauritius and rodrigues, teams are implementing seabed-mounted rope and table nurseries suited to shallow, cyclone-prone lagoons where intervention design must prioritise structural stability and maintenance feasibility. across all sites, partners are documenting operational challenges, environmental limitations, and cost–effort considerations that influence intervention success.\r\n\r\nto expand intervention capacity, the project is also establishing three land-based nurseries (one operational in seychelles and two in development in mauritius), enabling the use of both sexual and asexual propagation and ensuring a more reliable and resilient coral supply. community participation is central to implementation: more than 100 beneficiaries from the community have been trained and employed in nursery construction, propagation, and outplanting, strengthening stewardship and long-term maintenance potential.\r\n\r\nrunning from 2020 to 2026, the project provides practical, evidence-based insights into how different restoration interventions perform in diverse ecological and disturbance regimes–and what is required to scale them effectively. lessons learned across the western indian ocean highlight opportunities to improve efficiency, cost-effectiveness, and transferability of interventions, supporting managers and practitioners seeking to strengthen reef resilience at small, medium, and large scales.",
+      "connection_count": 1
+    },
+    {
+      "id": "loc-0465",
       "affiliation": "United States Geological Survey, United States",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -35029,7 +35315,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0464",
+      "id": "loc-0466",
       "affiliation": "Universidad Autónoma de Baja California Sur, Mexico",
       "lat": 24.105262,
       "lon": -110.3077959,
@@ -35097,7 +35383,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0465",
+      "id": "loc-0467",
       "affiliation": "Universidad Autónoma Del Estado de Quintana Roo, Mexico",
       "lat": 18.5230649,
       "lon": -88.2709592,
@@ -35127,7 +35413,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0466",
+      "id": "loc-0468",
       "affiliation": "Universidad Central de Venezuela, Venezuela, Bolivarian Republic of",
       "lat": 10.4869942,
       "lon": -66.894094,
@@ -35167,7 +35453,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0467",
+      "id": "loc-0469",
       "affiliation": "Universidad Del Magdalena, Colombia",
       "lat": 11.2262461,
       "lon": -74.1873608,
@@ -35197,7 +35483,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0468",
+      "id": "loc-0470",
       "affiliation": "Universidad del Valle, Colombia",
       "lat": 3.3767679,
       "lon": -76.5343197,
@@ -35227,7 +35513,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0469",
+      "id": "loc-0471",
       "affiliation": "Universidad Nacional Autónoma de México, Mexico",
       "lat": 19.3188895,
       "lon": -99.1843676,
@@ -35386,7 +35672,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0470",
+      "id": "loc-0472",
       "affiliation": "Universidade do Estado do Rio de Janeiro, Brazil",
       "lat": -22.9111739,
       "lon": -43.2361323,
@@ -35465,7 +35751,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0471",
+      "id": "loc-0473",
       "affiliation": "Universidade Estadual Do Norte Fluminense, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -35500,7 +35786,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0472",
+      "id": "loc-0474",
       "affiliation": "Universidade Federal de Santa Catarina, Brazil",
       "lat": -27.5999578,
       "lon": -48.5194134,
@@ -35545,7 +35831,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0473",
+      "id": "loc-0475",
       "affiliation": "Universidade Federal do Rio de Janeiro, Brazil",
       "lat": -22.8674532,
       "lon": -43.2151914,
@@ -35608,7 +35894,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0474",
+      "id": "loc-0476",
       "affiliation": "Universidade Federal do Rio Grande do Norte, Brazil",
       "lat": -5.839721,
       "lon": -35.2016966,
@@ -35699,7 +35985,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0475",
+      "id": "loc-0477",
       "affiliation": "Universidade Federal Fluminense, Brazil",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -35758,7 +36044,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0476",
+      "id": "loc-0478",
       "affiliation": "Universidade Lúrio, Mozambique",
       "lat": -15.1187942,
       "lon": 39.1992777,
@@ -35793,7 +36079,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0477",
+      "id": "loc-0479",
       "affiliation": "Universitat de Barcelona",
       "lat": 41.3866724,
       "lon": 2.1638661,
@@ -35828,7 +36114,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0478",
+      "id": "loc-0480",
       "affiliation": "Universiti Kebangsaan Malaysia, Malaysia",
       "lat": 2.9289681,
       "lon": 101.7800927,
@@ -35858,7 +36144,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0479",
+      "id": "loc-0481",
       "affiliation": "Universiti Malaysia Terengganu, Malaysia",
       "lat": 5.4053119,
       "lon": 103.087693,
@@ -35912,7 +36198,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0480",
+      "id": "loc-0482",
       "affiliation": "Universiti Sains Malaysia, Malaysia",
       "lat": 5.3555943,
       "lon": 100.3025455,
@@ -35942,7 +36228,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0481",
+      "id": "loc-0483",
       "affiliation": "University College London, United Kingdom",
       "lat": 51.5245592,
       "lon": -0.1340401,
@@ -36001,7 +36287,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0482",
+      "id": "loc-0484",
       "affiliation": "University Heidelberg, Germany",
       "lat": 49.3987524,
       "lon": 8.6724335,
@@ -36036,7 +36322,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0483",
+      "id": "loc-0485",
       "affiliation": "University of Alabama - Birmingham, United States",
       "lat": 33.502086,
       "lon": -86.8051588,
@@ -36091,13 +36377,14 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0484",
+      "id": "loc-0486",
       "affiliation": "University of Alabama, United States",
       "lat": 33.2114385,
       "lon": -87.5401002,
       "speakers": [
         "Christopher Grant",
         "Dr Catheline Froehlich",
+        "Krystle-blue Pahl",
         "Raymond Banister",
         "Sophie Wong",
         "Kenneth Hoadley"
@@ -36148,6 +36435,19 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00597",
           "attended": true
+        },
+        {
+          "name": "Krystle-blue Pahl",
+          "search_text": "krystle-blue pahl linking phenomics to resilience: identification of heat-tolerant coral genotypes for restoration in fiji close associations of reef building corals with photo-symbionts can modulate the resilience of coral reefs to environmental perturbations such as thermal stress. while genetic diversity among coral photo-symbionts has been well documented, the link to physiological and functional trait differences remains less clear. this study used a custom-built fluorometer to capture the algal symbiont’s photo-physiological response to rapid changes in light, allowing for a more nuanced and highly parameterized assessment of physiological differences across coral colonies. these light response profiles were recorded from individual colonies for four different coral species commonly found along the fijian coastline. based on light response profiles alone, our samples largely clustered in concordance with the underlying genetic identity of the dominant photo-symbiont species within each coral colony. for example, cladocopium c3, c1, and c50 dominated colonies were functionally distinct from those dominated by durusdinium d1 symbionts. additionally, light response profiles for cladocopium c15 dominated corals formed a distinct cluster separate from all other cladocopium and durusdinium dominated colonies, highlighting the unique physiological differences that separate c15 from other species. next, coral colony tolerance to high temperature was evaluated with an acute thermal stress test. corals dominated by cladocopium c15 or durusdinium d1 photo-symbionts tolerated heating better than those harboring other cladocopium species. the link between coral photo-physiology and thermal response was further explored with a predictive model developed by coupling light response measurements prior to heating with results from the acute heating experiments. the resulting model accounted for almost 80% of the variance in bleaching responses across all coral species. we show how non-invasive light response profiles capture critical functional trait differences that align with photo-symbiotic algal genotype and coral thermal response. phenomic methods that capture these relationships may provide a rapid and scalable method for assessment of coral colonies in restoration and conservation practices.",
+          "talk_titles": [
+            {
+              "title": "Linking Phenomics to Resilience: Identification of Heat-Tolerant Coral Genotypes for Restoration in Fiji",
+              "primary": true,
+              "talk_id": "ebff1bdd-cf25-48d7-9f82-a3d9dbba5a56"
+            }
+          ],
+          "person_key": "icrs-p-02082",
+          "attended": false
         },
         {
           "name": "Raymond Banister",
@@ -36265,15 +36565,15 @@ export const SITE_DATA = {
           "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 5,
-      "talk_count": 5,
+      "speaker_count": 6,
+      "talk_count": 6,
       "geocode_level": "institute",
       "distance_km": 12756.0,
-      "search_text": "university of alabama christopher grant dr catheline froehlich raymond banister sophie wong christopher grant linking functional variation to thermal resilience in orbicella faveolata using novel instrumentation for florida’s coral reef, restoration has become a central tool for preserving this ecosystem which has seen dramatic declines in coral cover over the past twenty years. however, selecting thermally resilient corals to outplant typically relies on labor-intensive and destructive experiments and analyses, which limit regional and worldwide scalability. overcoming global constraints in infrastructure, funding, and expertise requires sustainable, scalable tools for accessible resilience assessment. low-cost, non-invasive bio-optical instruments that generate detailed profiles of coral-algal symbioses can streamline trait-based restoration strategies. here, we developed and used a novel bio-optical fluorometer to capture symbiont photo-physiology profiles of variable light response as indicators of colony health and thermal bleaching resilience. we demonstrate that variation in these physiological traits provides a reliable, non-invasive proxy for symbiont genetic diversity across coral colonies. we linked these measurements of 60 orbicella faveolata coral colonies with bleaching response metrics in a 42-day thermal stress experiment at mote marine laboratory in summerland key, florida. colonies clustered into thermally tolerant, semi-tolerant and sensitive phenotypes, with clear associations to symbiont genetics and certain photo-physiological traits. symbiont cell counts were used to validate absorbance and fluorescence-based proxies for bleaching response. the link between these bio-optical measurements and bleaching responses are a promising avenue for incorporating trait-based selective tools and predictive bleaching models to increase the success and scalability of reef restoration programs against future climate conditions. catheline y.m. froehlich swimming into the rainbow: predicting the function of clownfish color patterns fishing with christmas: novel symbiosis between christmas tree worms and cryptobenthic fishes the animal kingdom showcases a variety of charismatic color patterns, yet their function remains elusive for many taxa. often their function is unknown because of a lack of integration across several ecological and evolutionary axes to provide the proper context. interestingly, animals within mutualisms sometimes evolve specific color patterns due to their mutualistic interactions. one such mutualism includes the clownfish-anemone symbiosis. the color patterns of clownfishes have fascinated scientists for several decades, yet only recently are we beginning to uncover their function. clownfishes have convergently evolved three distinct color patterns based on their host anemone use. orange fish with few stripes live within radianthus magnifica, red fish with few stripes live within entacmaea quadricolor, and black fish with thick white stripes are host generalists (3+ hosts). here, we provide the ecological context under which these color patterns evolved to predict their function. we combined multiple behavioral metrics, sensory ecology, host specificity, dietary niche, and microbiome data. by studying 11 clownfish species in 4 different locations, we consistently find that the ecology and host use of clownfishes have converged with their color pattern. for two color patterns, species are host specialists, remain near their host, are hard to see in their hosts and have a narrow dietary niche and microbiome. these results suggest that the color pattern of host specialists function as camouflage within their host anemones. the third color pattern is found in species that are host generalists, venture far from their host, are easy to find in their hosts, and have a generalized dietary niche and microbiome. this suggests that the heavily striped color pattern of host generalists functions as disruptive coloration or aposematism. our study highlights that clownfish color patterns serve as antipredator protection, but the specific form of protection varies by host specificity. as species interactions play critical roles in organismal biology, communities, and ecosystems, it is important to document new relationships as they are discovered. in marine systems, many ecological symbioses have been observed between sessile invertebrates and reef fishes. when polychaete worms are found in symbioses with benthic reef fishes, these have been documented as parasitic relationships. here, we discovered a novel symbiosis between a polychaete (christmas tree worm), and cryptobenthic fishes (blennies and gobies) in the indo-pacific and caribbean. this novel symbiosis may be the first non-parasitic polychaete-fish symbioses. using photographic and behavioral methods, we show that these cryptobenthic fishes do not elicit a withdrawal response from the worms, as compared to predators, debris, and human disturbance. in fact, we often find these blennies/gobies perching on top of the worms’ exposed radioles and frequently partially or fully within the radioles. we observed the radioles at times brushing against the bodies of the perched fish. our findings suggest that this worm-cryptobenthic fish symbiosis may be commensal or even mutualistic, laying the foundation for future investigations. raymond banister global mapping of coral stress response: enhancing coral restoration through predictive thermal tolerance modeling the number of coral restoration programs has been rapidly increasing worldwide to combat the intensification and frequency of marine heatwaves. yet, most practitioners lack accessible, scalable tools for identifying thermally resilient corals. conventional approaches for assessing thermal tolerance remain costly, invasive, and impractical for many restoration groups, creating a critical need for rapid, non-invasive, and inexpensive methods. to address this gap, we used the multispectral aquatic photosynthesis profiler (mapp) and a global deep-learning framework to generate and analyze non-invasive photophysiological predictors of coral thermal tolerance. from 2023 to 2025, we compiled a multinational dataset spanning australia (aims), fiji (reef explorer), florida (mote marine laboratory), guam (university of guam), and the gulf of aqaba (kaust), incorporating both short-term cbass (<24 h) and multi-week chronic thermal stress assays. currently, the mapp generates over 4,000 photophysiological metrics per colony, which we reduce to 10-120 key predictors using feature selection techniques and stacked autoencoder reductions. deep-learning models were then trained using an 80/20 split and evaluated with a 10-fold cross-validation and leave-one-out cross-validation (loocv) to assess the generalizability and predictive robustness. predictive accuracy varied across regions, but was consistently strong, with the highest loocv performance in guam (r2 = 0.91) and in the fijian summer of 2023 (r2 = 0.83). fijian winter, gulf of aqaba, and florida datasets produced moderate, but informative results (r2 = 0.55-0.65), reflecting regional and seasonal physiological variability. across all regions, loocv exceeded the 80/20 split, highlighting improved model stability as the global dataset expands. together, these results demonstrate that mapp-derived photophysiological metrics, when paired with a global deep-learning framework, offer a powerful, scalable, inexpensive, and non-invasive approach for identifying thermally resilient corals to support restoration decision-making in a rapidly warming ocean. sophie wong fluorescent proteins in corals interact with symbiont photophysiology and holobiont bleaching response coral hosts and algal endosymbionts have evolved mechanisms to deal with the stressors of the reef environment while maintaining high photosynthetic productivity. fluorescent proteins (fps) produced by the host, which capture light and re-emit it at lower-energy wavelengths, alter the light environment in host tissues and likely play a large role in the coevolutionary dynamics of coral-algal symbioses. to understand the role of coral fps in maintaining optimal light environments for algal photo-symbionts (family: symbiodiniaceae), we developed a nondestructive custom fp fluorometer that uses six excitation wavelengths to individually target cyan, green, and red fps and capture quantitative emission spectra with a high-resolution spectrometer. we paired data from this instrument with photo-symbiont light use characteristics via chlorophyll-a fluorescence measurements to create highly detailed phenotypes of host and symbiont bio-optical characteristics. together, these tools were used to analyze hundreds of individual coral colonies from four different genera (acropora, pavona, pocillopora, and porites) from nearshore environments in fiji and guam. using network analyses, we then looked for correlation between host fp and symbiont photophysiological mechanisms and mapped those to differences in bleaching response. across species, photo-physiological mechanisms appear correlated to various host fp signatures and may reflect co-evolutionary stress response mechanisms that are unique to each host/symbiont combination. next, a combination of acute and chronic experimental bleaching assays were used to connect these complex bio-optical signatures with thermal tolerance. coral-algal symbioses are central to the evolution of scleractinian corals and success of coral reef ecosystems across the globe. our approach using bio-optical tools to characterize highly connected traits within both the host and symbiont provides unique and novel perspective on ecologically and coevolutionarily important physiology.",
+      "search_text": "university of alabama christopher grant dr catheline froehlich krystle-blue pahl raymond banister sophie wong christopher grant linking functional variation to thermal resilience in orbicella faveolata using novel instrumentation for florida’s coral reef, restoration has become a central tool for preserving this ecosystem which has seen dramatic declines in coral cover over the past twenty years. however, selecting thermally resilient corals to outplant typically relies on labor-intensive and destructive experiments and analyses, which limit regional and worldwide scalability. overcoming global constraints in infrastructure, funding, and expertise requires sustainable, scalable tools for accessible resilience assessment. low-cost, non-invasive bio-optical instruments that generate detailed profiles of coral-algal symbioses can streamline trait-based restoration strategies. here, we developed and used a novel bio-optical fluorometer to capture symbiont photo-physiology profiles of variable light response as indicators of colony health and thermal bleaching resilience. we demonstrate that variation in these physiological traits provides a reliable, non-invasive proxy for symbiont genetic diversity across coral colonies. we linked these measurements of 60 orbicella faveolata coral colonies with bleaching response metrics in a 42-day thermal stress experiment at mote marine laboratory in summerland key, florida. colonies clustered into thermally tolerant, semi-tolerant and sensitive phenotypes, with clear associations to symbiont genetics and certain photo-physiological traits. symbiont cell counts were used to validate absorbance and fluorescence-based proxies for bleaching response. the link between these bio-optical measurements and bleaching responses are a promising avenue for incorporating trait-based selective tools and predictive bleaching models to increase the success and scalability of reef restoration programs against future climate conditions. catheline y.m. froehlich swimming into the rainbow: predicting the function of clownfish color patterns fishing with christmas: novel symbiosis between christmas tree worms and cryptobenthic fishes the animal kingdom showcases a variety of charismatic color patterns, yet their function remains elusive for many taxa. often their function is unknown because of a lack of integration across several ecological and evolutionary axes to provide the proper context. interestingly, animals within mutualisms sometimes evolve specific color patterns due to their mutualistic interactions. one such mutualism includes the clownfish-anemone symbiosis. the color patterns of clownfishes have fascinated scientists for several decades, yet only recently are we beginning to uncover their function. clownfishes have convergently evolved three distinct color patterns based on their host anemone use. orange fish with few stripes live within radianthus magnifica, red fish with few stripes live within entacmaea quadricolor, and black fish with thick white stripes are host generalists (3+ hosts). here, we provide the ecological context under which these color patterns evolved to predict their function. we combined multiple behavioral metrics, sensory ecology, host specificity, dietary niche, and microbiome data. by studying 11 clownfish species in 4 different locations, we consistently find that the ecology and host use of clownfishes have converged with their color pattern. for two color patterns, species are host specialists, remain near their host, are hard to see in their hosts and have a narrow dietary niche and microbiome. these results suggest that the color pattern of host specialists function as camouflage within their host anemones. the third color pattern is found in species that are host generalists, venture far from their host, are easy to find in their hosts, and have a generalized dietary niche and microbiome. this suggests that the heavily striped color pattern of host generalists functions as disruptive coloration or aposematism. our study highlights that clownfish color patterns serve as antipredator protection, but the specific form of protection varies by host specificity. as species interactions play critical roles in organismal biology, communities, and ecosystems, it is important to document new relationships as they are discovered. in marine systems, many ecological symbioses have been observed between sessile invertebrates and reef fishes. when polychaete worms are found in symbioses with benthic reef fishes, these have been documented as parasitic relationships. here, we discovered a novel symbiosis between a polychaete (christmas tree worm), and cryptobenthic fishes (blennies and gobies) in the indo-pacific and caribbean. this novel symbiosis may be the first non-parasitic polychaete-fish symbioses. using photographic and behavioral methods, we show that these cryptobenthic fishes do not elicit a withdrawal response from the worms, as compared to predators, debris, and human disturbance. in fact, we often find these blennies/gobies perching on top of the worms’ exposed radioles and frequently partially or fully within the radioles. we observed the radioles at times brushing against the bodies of the perched fish. our findings suggest that this worm-cryptobenthic fish symbiosis may be commensal or even mutualistic, laying the foundation for future investigations. krystle-blue pahl linking phenomics to resilience: identification of heat-tolerant coral genotypes for restoration in fiji close associations of reef building corals with photo-symbionts can modulate the resilience of coral reefs to environmental perturbations such as thermal stress. while genetic diversity among coral photo-symbionts has been well documented, the link to physiological and functional trait differences remains less clear. this study used a custom-built fluorometer to capture the algal symbiont’s photo-physiological response to rapid changes in light, allowing for a more nuanced and highly parameterized assessment of physiological differences across coral colonies. these light response profiles were recorded from individual colonies for four different coral species commonly found along the fijian coastline. based on light response profiles alone, our samples largely clustered in concordance with the underlying genetic identity of the dominant photo-symbiont species within each coral colony. for example, cladocopium c3, c1, and c50 dominated colonies were functionally distinct from those dominated by durusdinium d1 symbionts. additionally, light response profiles for cladocopium c15 dominated corals formed a distinct cluster separate from all other cladocopium and durusdinium dominated colonies, highlighting the unique physiological differences that separate c15 from other species. next, coral colony tolerance to high temperature was evaluated with an acute thermal stress test. corals dominated by cladocopium c15 or durusdinium d1 photo-symbionts tolerated heating better than those harboring other cladocopium species. the link between coral photo-physiology and thermal response was further explored with a predictive model developed by coupling light response measurements prior to heating with results from the acute heating experiments. the resulting model accounted for almost 80% of the variance in bleaching responses across all coral species. we show how non-invasive light response profiles capture critical functional trait differences that align with photo-symbiotic algal genotype and coral thermal response. phenomic methods that capture these relationships may provide a rapid and scalable method for assessment of coral colonies in restoration and conservation practices. raymond banister global mapping of coral stress response: enhancing coral restoration through predictive thermal tolerance modeling the number of coral restoration programs has been rapidly increasing worldwide to combat the intensification and frequency of marine heatwaves. yet, most practitioners lack accessible, scalable tools for identifying thermally resilient corals. conventional approaches for assessing thermal tolerance remain costly, invasive, and impractical for many restoration groups, creating a critical need for rapid, non-invasive, and inexpensive methods. to address this gap, we used the multispectral aquatic photosynthesis profiler (mapp) and a global deep-learning framework to generate and analyze non-invasive photophysiological predictors of coral thermal tolerance. from 2023 to 2025, we compiled a multinational dataset spanning australia (aims), fiji (reef explorer), florida (mote marine laboratory), guam (university of guam), and the gulf of aqaba (kaust), incorporating both short-term cbass (<24 h) and multi-week chronic thermal stress assays. currently, the mapp generates over 4,000 photophysiological metrics per colony, which we reduce to 10-120 key predictors using feature selection techniques and stacked autoencoder reductions. deep-learning models were then trained using an 80/20 split and evaluated with a 10-fold cross-validation and leave-one-out cross-validation (loocv) to assess the generalizability and predictive robustness. predictive accuracy varied across regions, but was consistently strong, with the highest loocv performance in guam (r2 = 0.91) and in the fijian summer of 2023 (r2 = 0.83). fijian winter, gulf of aqaba, and florida datasets produced moderate, but informative results (r2 = 0.55-0.65), reflecting regional and seasonal physiological variability. across all regions, loocv exceeded the 80/20 split, highlighting improved model stability as the global dataset expands. together, these results demonstrate that mapp-derived photophysiological metrics, when paired with a global deep-learning framework, offer a powerful, scalable, inexpensive, and non-invasive approach for identifying thermally resilient corals to support restoration decision-making in a rapidly warming ocean. sophie wong fluorescent proteins in corals interact with symbiont photophysiology and holobiont bleaching response coral hosts and algal endosymbionts have evolved mechanisms to deal with the stressors of the reef environment while maintaining high photosynthetic productivity. fluorescent proteins (fps) produced by the host, which capture light and re-emit it at lower-energy wavelengths, alter the light environment in host tissues and likely play a large role in the coevolutionary dynamics of coral-algal symbioses. to understand the role of coral fps in maintaining optimal light environments for algal photo-symbionts (family: symbiodiniaceae), we developed a nondestructive custom fp fluorometer that uses six excitation wavelengths to individually target cyan, green, and red fps and capture quantitative emission spectra with a high-resolution spectrometer. we paired data from this instrument with photo-symbiont light use characteristics via chlorophyll-a fluorescence measurements to create highly detailed phenotypes of host and symbiont bio-optical characteristics. together, these tools were used to analyze hundreds of individual coral colonies from four different genera (acropora, pavona, pocillopora, and porites) from nearshore environments in fiji and guam. using network analyses, we then looked for correlation between host fp and symbiont photophysiological mechanisms and mapped those to differences in bleaching response. across species, photo-physiological mechanisms appear correlated to various host fp signatures and may reflect co-evolutionary stress response mechanisms that are unique to each host/symbiont combination. next, a combination of acute and chronic experimental bleaching assays were used to connect these complex bio-optical signatures with thermal tolerance. coral-algal symbioses are central to the evolution of scleractinian corals and success of coral reef ecosystems across the globe. our approach using bio-optical tools to characterize highly connected traits within both the host and symbiont provides unique and novel perspective on ecologically and coevolutionarily important physiology.",
       "connection_count": 5
     },
     {
-      "id": "loc-0485",
+      "id": "loc-0487",
       "affiliation": "University of Alberta, Canada",
       "lat": 53.5232189,
       "lon": -113.5263186,
@@ -36375,7 +36675,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0486",
+      "id": "loc-0488",
       "affiliation": "University of Amsterdam, Netherlands",
       "lat": 52.3558182,
       "lon": 4.9557263,
@@ -36450,7 +36750,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0487",
+      "id": "loc-0489",
       "affiliation": "University of Antsiranana, Madagascar",
       "lat": -12.2819627,
       "lon": 49.3064147,
@@ -36480,7 +36780,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0488",
+      "id": "loc-0490",
       "affiliation": "University of Arizona, United States",
       "lat": 32.2338693,
       "lon": -110.9481326,
@@ -36602,7 +36902,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0489",
+      "id": "loc-0491",
       "affiliation": "University of Auckland, Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -36632,7 +36932,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0490",
+      "id": "loc-0492",
       "affiliation": "University of Auckland, New Zealand",
       "lat": -36.8519361,
       "lon": 174.7689482,
@@ -36766,7 +37066,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0491",
+      "id": "loc-0493",
       "affiliation": "University of Basel, Switzerland",
       "lat": 47.5585281,
       "lon": 7.5838692,
@@ -36796,7 +37096,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0492",
+      "id": "loc-0494",
       "affiliation": "University of Bologna, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -36841,7 +37141,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0493",
+      "id": "loc-0495",
       "affiliation": "University of Bremen, Germany",
       "lat": 53.1065412,
       "lon": 8.8553306,
@@ -36871,7 +37171,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0494",
+      "id": "loc-0496",
       "affiliation": "University of Bristol, United Kingdom",
       "lat": 51.4585376,
       "lon": -2.6021758,
@@ -36958,7 +37258,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0495",
+      "id": "loc-0497",
       "affiliation": "University of British Columbia, Canada",
       "lat": 49.2593121,
       "lon": -123.2474966,
@@ -37007,7 +37307,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0496",
+      "id": "loc-0498",
       "affiliation": "University of California - Berkeley",
       "lat": 37.8712141,
       "lon": -122.255463,
@@ -37037,7 +37337,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0497",
+      "id": "loc-0499",
       "affiliation": "University of California - Berkeley, India",
       "lat": 28.6139,
       "lon": 77.209,
@@ -37072,7 +37372,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0498",
+      "id": "loc-0500",
       "affiliation": "University of California - Berkeley, United States",
       "lat": 37.8712141,
       "lon": -122.255463,
@@ -37197,7 +37497,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0499",
+      "id": "loc-0501",
       "affiliation": "University of California - Davis, United States",
       "lat": 38.539095,
       "lon": -121.7608193,
@@ -37280,7 +37580,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0500",
+      "id": "loc-0502",
       "affiliation": "University of California - Los Angeles, United States",
       "lat": 34.0699182,
       "lon": -118.4438495,
@@ -37489,7 +37789,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0501",
+      "id": "loc-0503",
       "affiliation": "University of California - Merced, United States",
       "lat": 37.3647584,
       "lon": -120.4260375,
@@ -37538,7 +37838,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0502",
+      "id": "loc-0504",
       "affiliation": "University of California - Riverside, United States",
       "lat": 33.9737055,
       "lon": -117.3280644,
@@ -37568,7 +37868,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0503",
+      "id": "loc-0505",
       "affiliation": "University of California - San Diego, United States",
       "lat": 32.881168,
       "lon": -117.2343605,
@@ -37800,7 +38100,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0504",
+      "id": "loc-0506",
       "affiliation": "University of California - Santa Barbara",
       "lat": 34.4153601,
       "lon": -119.8514162,
@@ -38150,7 +38450,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0505",
+      "id": "loc-0507",
       "affiliation": "University of California - Santa Cruz, United States",
       "lat": 36.9905322,
       "lon": -122.0584354,
@@ -38223,7 +38523,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0506",
+      "id": "loc-0508",
       "affiliation": "University of Cambridge, United Kingdom",
       "lat": 52.205356,
       "lon": 0.113168,
@@ -38315,7 +38615,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0507",
+      "id": "loc-0509",
       "affiliation": "University of Chicago, United States",
       "lat": 41.7904484,
       "lon": -87.6003953,
@@ -38350,7 +38650,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0508",
+      "id": "loc-0510",
       "affiliation": "University of Copenhagen, Denmark",
       "lat": 55.6801409,
       "lon": 12.5715182,
@@ -38380,7 +38680,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0509",
+      "id": "loc-0511",
       "affiliation": "University of Dar Es Salaam, Tanzania, United Republic of",
       "lat": -6.7791817,
       "lon": 39.204323,
@@ -38410,7 +38710,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0510",
+      "id": "loc-0512",
       "affiliation": "University of Delaware, United States",
       "lat": 39.6809151,
       "lon": -75.7523313,
@@ -38573,7 +38873,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0511",
+      "id": "loc-0513",
       "affiliation": "University of Derby, United Kingdom",
       "lat": 52.9379632,
       "lon": -1.497392,
@@ -38690,7 +38990,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0512",
+      "id": "loc-0514",
       "affiliation": "University of Exeter, United Kingdom",
       "lat": 50.7371369,
       "lon": -3.5351475,
@@ -38734,7 +39034,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0513",
+      "id": "loc-0515",
       "affiliation": "University of Florida, United States",
       "lat": 29.6465428,
       "lon": -82.3533266,
@@ -38818,7 +39118,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0514",
+      "id": "loc-0516",
       "affiliation": "University of Georgia, United States",
       "lat": 33.9423394,
       "lon": -83.3724242,
@@ -38867,7 +39167,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0515",
+      "id": "loc-0517",
       "affiliation": "University of Guam, Guam",
       "lat": 13.4322112,
       "lon": 144.8033219,
@@ -39292,7 +39592,7 @@ export const SITE_DATA = {
       "connection_count": 16
     },
     {
-      "id": "loc-0516",
+      "id": "loc-0518",
       "affiliation": "University of Guam, United States",
       "lat": 13.476,
       "lon": 144.7502,
@@ -39428,7 +39728,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0517",
+      "id": "loc-0519",
       "affiliation": "University of Haifa, Israel",
       "lat": 32.7614296,
       "lon": 35.0195184,
@@ -39482,7 +39782,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0518",
+      "id": "loc-0520",
       "affiliation": "University of Hawaiʻi - Hilo",
       "lat": 19.6997798,
       "lon": -155.0848929,
@@ -39512,7 +39812,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0519",
+      "id": "loc-0521",
       "affiliation": "University of Hawai'i - Hilo, United States",
       "lat": 19.6997798,
       "lon": -155.0848929,
@@ -39611,7 +39911,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0520",
+      "id": "loc-0522",
       "affiliation": "University of Hawaiʻi - Mānoa",
       "lat": 21.2973159,
       "lon": -157.8199094,
@@ -39646,7 +39946,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0521",
+      "id": "loc-0523",
       "affiliation": "University of Hawai'i, United States",
       "lat": 21.2973159,
       "lon": -157.8199094,
@@ -39846,7 +40146,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0522",
+      "id": "loc-0524",
       "affiliation": "University of Hong Kong, Hong Kong",
       "lat": 22.2830891,
       "lon": 114.1365621,
@@ -40103,7 +40403,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0523",
+      "id": "loc-0525",
       "affiliation": "University of Konstanz, Cuba",
       "lat": 23.1136,
       "lon": -82.3666,
@@ -40133,7 +40433,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0524",
+      "id": "loc-0526",
       "affiliation": "University of Konstanz, Germany",
       "lat": 47.6898803,
       "lon": 9.1879442,
@@ -40358,7 +40658,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0525",
+      "id": "loc-0527",
       "affiliation": "University of Leeds, United Kingdom",
       "lat": 53.8079743,
       "lon": -1.5533339,
@@ -40794,7 +41094,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0526",
+      "id": "loc-0528",
       "affiliation": "University of Leicester, United Kingdom",
       "lat": 52.6219231,
       "lon": -1.1246117,
@@ -40844,7 +41144,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0527",
+      "id": "loc-0529",
       "affiliation": "University of Lisbon, Portugal",
       "lat": 38.7526578,
       "lon": -9.158245,
@@ -41078,7 +41378,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0528",
+      "id": "loc-0530",
       "affiliation": "University of Liège, Belgium",
       "lat": 50.6408274,
       "lon": 5.5760585,
@@ -41122,7 +41422,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0529",
+      "id": "loc-0531",
       "affiliation": "University Of Maine, Presque Isle; University of Southern California, Los Angeles, United States",
       "lat": 46.681153,
       "lon": -68.0158615,
@@ -41162,8 +41462,8 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0530",
-      "affiliation": "University of Maryland Center for Environmental Sciences- Institute of Marine and Environmental Technology",
+      "id": "loc-0532",
+      "affiliation": "University of Maryland",
       "lat": 38.9869183,
       "lon": -76.9425543,
       "speakers": [
@@ -41188,11 +41488,11 @@ export const SITE_DATA = {
       "talk_count": 1,
       "geocode_level": "institute",
       "distance_km": 13891.3,
-      "search_text": "university of maryland center for environmental sciences- institute of marine and environmental technology joanne salzer joanne salzer identifying the symbiont’s role in palytoxin production from aquarium zoanthids: implications for human health palytoxin is one of the most potent non-protein marine toxins known, posing significant risks to human health. despite its danger, the sale of palytoxin-producing corals (zoanthids) is completely unregulated. additionally, the biosynthetic origin of palytoxin remains unresolved–whether it is produced by the coral host, a dinoflagellate symbiont, or the holobiont. this study investigated correlations between toxin production and host-symbiont genomics from aquarium-sourced zoanthids, hypothesizing that the symbiotic dinoflagellate from the cladocopium genus has a primary role in palytoxin synthesis. zoanthid colonies (n35) were acquired from commercial aquarium stores and residential aquariums, and polyps were sampled and screened for palytoxin using liquid chromatography-mass spectrometry (lcms). dna was extracted from remaining tissue for sanger sequencing targeting the its and 16s regions to identify the symbiont and host respectively. lcms methods detected palytoxin in 49% of all zoanthid samples, and all but one of the toxin-positive colonies fell within or above the range associated with human poisoning cases (400–7,000 μg/g tissue). genomic analysis revealed that palytoxin is detected in multiple zoanthid clades, all harboring cladocopium symbionts. correlation of palytoxin concentration with cladocopium taxonomy revealed a strain-specificity, providing further evidence for cladocopium’s role in palytoxin production. these findings confirm that aquarium-traded zoanthids can harbor dangerously high levels of palytoxin. understanding the symbiont’s role in palytoxin synthesis can inform the aquarium industry, which currently has no regulation in place for selling these harmful organisms to aquarium hobbyists. gaining insight on the symbiont’s role in toxin synthesis will also further toxin-producing dinoflagellate research, which is an understudied field despite dinoflagellates’ large presence in aquatic ecosystems.",
+      "search_text": "university of maryland joanne salzer joanne salzer identifying the symbiont’s role in palytoxin production from aquarium zoanthids: implications for human health palytoxin is one of the most potent non-protein marine toxins known, posing significant risks to human health. despite its danger, the sale of palytoxin-producing corals (zoanthids) is completely unregulated. additionally, the biosynthetic origin of palytoxin remains unresolved–whether it is produced by the coral host, a dinoflagellate symbiont, or the holobiont. this study investigated correlations between toxin production and host-symbiont genomics from aquarium-sourced zoanthids, hypothesizing that the symbiotic dinoflagellate from the cladocopium genus has a primary role in palytoxin synthesis. zoanthid colonies (n35) were acquired from commercial aquarium stores and residential aquariums, and polyps were sampled and screened for palytoxin using liquid chromatography-mass spectrometry (lcms). dna was extracted from remaining tissue for sanger sequencing targeting the its and 16s regions to identify the symbiont and host respectively. lcms methods detected palytoxin in 49% of all zoanthid samples, and all but one of the toxin-positive colonies fell within or above the range associated with human poisoning cases (400–7,000 μg/g tissue). genomic analysis revealed that palytoxin is detected in multiple zoanthid clades, all harboring cladocopium symbionts. correlation of palytoxin concentration with cladocopium taxonomy revealed a strain-specificity, providing further evidence for cladocopium’s role in palytoxin production. these findings confirm that aquarium-traded zoanthids can harbor dangerously high levels of palytoxin. understanding the symbiont’s role in palytoxin synthesis can inform the aquarium industry, which currently has no regulation in place for selling these harmful organisms to aquarium hobbyists. gaining insight on the symbiont’s role in toxin synthesis will also further toxin-producing dinoflagellate research, which is an understudied field despite dinoflagellates’ large presence in aquatic ecosystems.",
       "connection_count": 1
     },
     {
-      "id": "loc-0531",
+      "id": "loc-0533",
       "affiliation": "University of Maryland, United States",
       "lat": 38.9869183,
       "lon": -76.9425543,
@@ -41300,7 +41600,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0532",
+      "id": "loc-0534",
       "affiliation": "University of Massachusetts - Boston, United States",
       "lat": 42.3141992,
       "lon": -71.0419953,
@@ -41400,7 +41700,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0533",
+      "id": "loc-0535",
       "affiliation": "University of Massachusetts Lowell, United States",
       "lat": 42.6552587,
       "lon": -71.3247164,
@@ -41430,7 +41730,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0534",
+      "id": "loc-0536",
       "affiliation": "University of Mataram, Indonesia",
       "lat": -8.5872326,
       "lon": 116.092239,
@@ -41460,7 +41760,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0535",
+      "id": "loc-0537",
       "affiliation": "University Of Mauritius",
       "lat": -20.2349416,
       "lon": 57.4962994,
@@ -41803,7 +42103,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0536",
+      "id": "loc-0538",
       "affiliation": "University of Melbourne, Australia",
       "lat": -37.7983459,
       "lon": 144.960974,
@@ -42036,7 +42336,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0537",
+      "id": "loc-0539",
       "affiliation": "University of Miami / NOAA, United States",
       "lat": 25.7169568,
       "lon": -80.2798198,
@@ -42081,7 +42381,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0538",
+      "id": "loc-0540",
       "affiliation": "University Of Miami, CIMAS, United States",
       "lat": 25.7321908,
       "lon": -80.1637945,
@@ -42111,7 +42411,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0539",
+      "id": "loc-0541",
       "affiliation": "University Of Miami, United States",
       "lat": 25.7216374,
       "lon": -80.2792805,
@@ -42888,7 +43188,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0540",
+      "id": "loc-0542",
       "affiliation": "University of Michigan - Ann Arbor, United States",
       "lat": 42.277145,
       "lon": -83.7382071,
@@ -42995,7 +43295,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0541",
+      "id": "loc-0543",
       "affiliation": "University of Milano - Bicocca",
       "lat": 45.5182898,
       "lon": 9.2137614,
@@ -43045,7 +43345,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0542",
+      "id": "loc-0544",
       "affiliation": "University of Milano-Bicocca, Italy",
       "lat": 45.5182898,
       "lon": 9.2137614,
@@ -43403,7 +43703,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0543",
+      "id": "loc-0545",
       "affiliation": "University of Mississippi, United States",
       "lat": 34.3662492,
       "lon": -89.5379687,
@@ -43448,7 +43748,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0544",
+      "id": "loc-0546",
       "affiliation": "University of Miyazaki, Japan",
       "lat": 31.8295664,
       "lon": 131.4141929,
@@ -43478,7 +43778,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0545",
+      "id": "loc-0547",
       "affiliation": "University Of Mons, Belgium, Belgium",
       "lat": 50.4516865,
       "lon": 3.9589928,
@@ -43513,7 +43813,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0546",
+      "id": "loc-0548",
       "affiliation": "University of Moratuwa, Sri Lanka",
       "lat": 6.7951276,
       "lon": 79.900867,
@@ -43543,7 +43843,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0547",
+      "id": "loc-0549",
       "affiliation": "University of New Caledonia, New Caledonia",
       "lat": -22.2628981,
       "lon": 166.4032454,
@@ -43587,7 +43887,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0548",
+      "id": "loc-0550",
       "affiliation": "University of New Hampshire, United States",
       "lat": 43.138948,
       "lon": -70.9370252,
@@ -43617,7 +43917,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0549",
+      "id": "loc-0551",
       "affiliation": "University of New South Wales - Sydney, Australia",
       "lat": -33.917347,
       "lon": 151.2312675,
@@ -43687,7 +43987,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0550",
+      "id": "loc-0552",
       "affiliation": "University of New South Wales, Australia",
       "lat": -33.917347,
       "lon": 151.2312675,
@@ -43793,7 +44093,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0551",
+      "id": "loc-0553",
       "affiliation": "University of Newcastle, Australia",
       "lat": -32.8927718,
       "lon": 151.7041775,
@@ -43891,7 +44191,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0552",
+      "id": "loc-0554",
       "affiliation": "University of North Carolina - Wilmington, United States",
       "lat": 34.224675,
       "lon": -77.8678426,
@@ -44250,7 +44550,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0553",
+      "id": "loc-0555",
       "affiliation": "University of Oldenburg, Germany",
       "lat": 53.1467333,
       "lon": 8.183124,
@@ -44328,7 +44628,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0554",
+      "id": "loc-0556",
       "affiliation": "Otago University, New Zealand",
       "lat": -45.8646835,
       "lon": 170.5144227,
@@ -44405,7 +44705,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0555",
+      "id": "loc-0557",
       "affiliation": "University of Oxford, United Kingdom",
       "lat": 51.7570429,
       "lon": -1.2545179,
@@ -44459,7 +44759,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0556",
+      "id": "loc-0558",
       "affiliation": "Pattimura University, Indonesia",
       "lat": -3.6546187,
       "lon": 128.1956754,
@@ -44642,7 +44942,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0557",
+      "id": "loc-0559",
       "affiliation": "University of Pennsylvania, United States",
       "lat": 39.9515013,
       "lon": -75.1910161,
@@ -44735,7 +45035,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0558",
+      "id": "loc-0560",
       "affiliation": "University of Perpignan - Domitia, France",
       "lat": 42.6820471,
       "lon": 2.8988581,
@@ -44819,7 +45119,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0559",
+      "id": "loc-0561",
       "affiliation": "University of Plymouth, United Kingdom",
       "lat": 50.3758892,
       "lon": -4.1395842,
@@ -44945,7 +45245,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0560",
+      "id": "loc-0562",
       "affiliation": "University of Porto, Portugal",
       "lat": 41.1465479,
       "lon": -8.6156998,
@@ -45005,7 +45305,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0561",
+      "id": "loc-0563",
       "affiliation": "University of Puerto Rico at Mayagüez",
       "lat": 18.2108895,
       "lon": -67.1409025,
@@ -45035,7 +45335,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0562",
+      "id": "loc-0564",
       "affiliation": "University of Puerto Rico - Mayagüez, Puerto Rico",
       "lat": 18.2108895,
       "lon": -67.1409025,
@@ -45070,7 +45370,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0563",
+      "id": "loc-0565",
       "affiliation": "University of Puerto Rico at Mayagüez, United States",
       "lat": 18.4655,
       "lon": -66.1057,
@@ -45100,7 +45400,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0564",
+      "id": "loc-0566",
       "affiliation": "University of Queensland, Australia",
       "lat": -27.4976696,
       "lon": 153.0128661,
@@ -46041,7 +46341,7 @@ export const SITE_DATA = {
       "connection_count": 30
     },
     {
-      "id": "loc-0565",
+      "id": "loc-0567",
       "affiliation": "University of Queensland, Colombia",
       "lat": 4.711,
       "lon": -74.0721,
@@ -46091,7 +46391,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0566",
+      "id": "loc-0568",
       "affiliation": "University of Queensland, Malaysia",
       "lat": 3.139,
       "lon": 101.6869,
@@ -46121,7 +46421,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0567",
+      "id": "loc-0569",
       "affiliation": "University of Queensland, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -46258,7 +46558,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0568",
+      "id": "loc-0570",
       "affiliation": "University of Rhode Island, United States",
       "lat": 41.824,
       "lon": -71.4128,
@@ -46439,7 +46739,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0569",
+      "id": "loc-0571",
       "affiliation": "University of Salento, Italy",
       "lat": 40.34956,
       "lon": 18.1672671,
@@ -46493,7 +46793,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0570",
+      "id": "loc-0572",
       "affiliation": "University of San Diego, United States",
       "lat": 32.7721681,
       "lon": -117.1888625,
@@ -46547,7 +46847,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0571",
+      "id": "loc-0573",
       "affiliation": "University of South Florida, United States",
       "lat": 28.0622334,
       "lon": -82.4135057,
@@ -46630,7 +46930,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0572",
+      "id": "loc-0574",
       "affiliation": "University of Southampton, United Kingdom",
       "lat": 50.935742,
       "lon": -1.3966381,
@@ -46674,7 +46974,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0573",
+      "id": "loc-0575",
       "affiliation": "University of Southern California, United States",
       "lat": 34.0223519,
       "lon": -118.285117,
@@ -46836,7 +47136,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0574",
+      "id": "loc-0576",
       "affiliation": "University of St Andrews, Netherlands",
       "lat": 52.3676,
       "lon": 4.9041,
@@ -46881,7 +47181,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0575",
+      "id": "loc-0577",
       "affiliation": "University of Sydney, Australia",
       "lat": -35.2809,
       "lon": 149.13,
@@ -47520,7 +47820,7 @@ export const SITE_DATA = {
       "connection_count": 26
     },
     {
-      "id": "loc-0576",
+      "id": "loc-0578",
       "affiliation": "University of São Paulo, Brazil",
       "lat": -23.5613991,
       "lon": -46.7307891,
@@ -47906,7 +48206,7 @@ export const SITE_DATA = {
       "connection_count": 19
     },
     {
-      "id": "loc-0577",
+      "id": "loc-0579",
       "affiliation": "University of Tasmania, Australia",
       "lat": -42.9041118,
       "lon": 147.3247503,
@@ -47975,7 +48275,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0578",
+      "id": "loc-0580",
       "affiliation": "University of Technology Sydney, Australia",
       "lat": -33.8836537,
       "lon": 151.2006119,
@@ -48577,7 +48877,7 @@ export const SITE_DATA = {
       "connection_count": 22
     },
     {
-      "id": "loc-0579",
+      "id": "loc-0581",
       "affiliation": "University of Texas - Arlington, United States",
       "lat": 32.7292117,
       "lon": -97.1151971,
@@ -48744,7 +49044,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0580",
+      "id": "loc-0582",
       "affiliation": "University of Texas - Austin, United States",
       "lat": 30.2850284,
       "lon": -97.7335226,
@@ -48986,7 +49286,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0581",
+      "id": "loc-0583",
       "affiliation": "University of Texas - Tyler",
       "lat": 32.3150044,
       "lon": -95.2519974,
@@ -49016,7 +49316,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0582",
+      "id": "loc-0584",
       "affiliation": "University of the Philippines - Cebu",
       "lat": 10.3222907,
       "lon": 123.8981953,
@@ -49046,7 +49346,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0583",
+      "id": "loc-0585",
       "affiliation": "University of the Philippines - Diliman, Philippines",
       "lat": 14.6538783,
       "lon": 121.0684573,
@@ -49704,7 +50004,7 @@ export const SITE_DATA = {
       "connection_count": 14
     },
     {
-      "id": "loc-0584",
+      "id": "loc-0586",
       "affiliation": "University of the Philippines, Philippines",
       "lat": 14.6538783,
       "lon": 121.0684573,
@@ -50120,7 +50420,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0585",
+      "id": "loc-0587",
       "affiliation": "University of the Ryukyus, Japan",
       "lat": 26.2516868,
       "lon": 127.7684078,
@@ -50636,7 +50936,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0586",
+      "id": "loc-0588",
       "affiliation": "University Of The Ryukyus, Maldives",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -50671,7 +50971,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0587",
+      "id": "loc-0589",
       "affiliation": "University Of The Ryukyus, Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -50701,7 +51001,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0588",
+      "id": "loc-0590",
       "affiliation": "University of the South Pacific, Fiji",
       "lat": -18.1480462,
       "lon": 178.4476007,
@@ -50914,7 +51214,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0589",
+      "id": "loc-0591",
       "affiliation": "University Of The South Pacific",
       "lat": -17.7334258,
       "lon": 168.3234765,
@@ -50962,47 +51262,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0590",
-      "affiliation": "Institute of Science - Tokyo, Brazil",
-      "lat": -15.7939,
-      "lon": -47.8828,
-      "speakers": [
-        "Gabriel Silva"
-      ],
-      "speaker_details": [
-        {
-          "name": "Gabriel Silva",
-          "search_text": "gabriel lucas xavier da silva can reef connectivity explain coral heat tolerance across the red sea gradient? ocean warming driven by climate change poses a growing threat to the long-term resilience of coral reefs. the persistence of coral populations under rising temperatures depends partly on their ability to adapt to new thermal regimes. reef connectivity may facilitate the spread of adaptive traits, such as enhanced heat tolerance, through larval exchange between environmentally distinct reefs. the red sea provides an ideal natural system to test this hypothesis, as its fringing reefs span a pronounced latitudinal gradient with substantial variation in temperature conditions. here, we simulated larval dispersal among 3,150 reefs across the red sea in 2019 using a biophysical connectivity model to assess how larval exchange affects thermal stress thresholds (tsts) and consequent bleaching susceptibility. we examined whether connectivity can enhance thermal resistance, and connectivity-modulated bleaching metrics can improve bleaching prediction patterns along the basin. our results show that incorporating connectivity into tst calculations virtually increased thermal tolerance in northern red sea sites (max. δtst = +0.5 °c), while decreasing it in many central and southern sites (max. δtst = –0.4 °c). these changes translated into an 86% and 54% reduction in bleaching alerts per reef site, based on degree heating week (dhw) values, for reefs in the gulfs of aqaba and suez, respectively. these findings suggest that connectivity from warmer to cooler reefs can modestly enhance tst estimates, particularly in the northern red sea, a region often considered a potential climate refugium. however, connectivity-modulated predictions were not able to fully explain the spatial patterns of bleaching observed across the red sea system. therefore, our findings suggest that larval connectivity can potentially enhance coral resistance, but this effect may operate over longer ecological and evolutionary timescales than those captured within our simulation framework.",
-          "talk_titles": [
-            {
-              "title": "Can reef connectivity explain coral heat tolerance across the Red Sea gradient?",
-              "primary": true,
-              "talk_id": "89a7362e-5d66-4b3a-8328-9018d9a1695e"
-            },
-            {
-              "title": "An Integrated Modeling System for Projecting Coral Community Succession Induced by Future Climate Change",
-              "primary": false,
-              "talk_id": "bdb28a7d-1bd6-4e8c-ab0b-f6b1021d8dd0"
-            },
-            {
-              "title": "Projected climate scenarios may disrupt key coral dispersal pathways in Japan by 2100",
-              "primary": false,
-              "talk_id": "35601138-fbf4-49d4-ba3e-221c1396306d"
-            }
-          ],
-          "person_key": "icrs-p-00404",
-          "attended": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 12651.3,
-      "search_text": "institute of science - tokyo gabriel silva gabriel lucas xavier da silva can reef connectivity explain coral heat tolerance across the red sea gradient? ocean warming driven by climate change poses a growing threat to the long-term resilience of coral reefs. the persistence of coral populations under rising temperatures depends partly on their ability to adapt to new thermal regimes. reef connectivity may facilitate the spread of adaptive traits, such as enhanced heat tolerance, through larval exchange between environmentally distinct reefs. the red sea provides an ideal natural system to test this hypothesis, as its fringing reefs span a pronounced latitudinal gradient with substantial variation in temperature conditions. here, we simulated larval dispersal among 3,150 reefs across the red sea in 2019 using a biophysical connectivity model to assess how larval exchange affects thermal stress thresholds (tsts) and consequent bleaching susceptibility. we examined whether connectivity can enhance thermal resistance, and connectivity-modulated bleaching metrics can improve bleaching prediction patterns along the basin. our results show that incorporating connectivity into tst calculations virtually increased thermal tolerance in northern red sea sites (max. δtst = +0.5 °c), while decreasing it in many central and southern sites (max. δtst = –0.4 °c). these changes translated into an 86% and 54% reduction in bleaching alerts per reef site, based on degree heating week (dhw) values, for reefs in the gulfs of aqaba and suez, respectively. these findings suggest that connectivity from warmer to cooler reefs can modestly enhance tst estimates, particularly in the northern red sea, a region often considered a potential climate refugium. however, connectivity-modulated predictions were not able to fully explain the spatial patterns of bleaching observed across the red sea system. therefore, our findings suggest that larval connectivity can potentially enhance coral resistance, but this effect may operate over longer ecological and evolutionary timescales than those captured within our simulation framework.",
-      "connection_count": 1
-    },
-    {
-      "id": "loc-0591",
+      "id": "loc-0592",
       "affiliation": "Universidad San Francisco de Quito, Ecuador",
       "lat": -0.1970509,
       "lon": -78.4360876,
@@ -51052,99 +51312,16 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0592",
-      "affiliation": "Department of Conservation - New Zealand, New Zealand",
-      "lat": -41.2865,
-      "lon": 174.7762,
-      "speakers": [
-        "Lyndsey Holland"
-      ],
-      "speaker_details": [
-        {
-          "name": "Lyndsey Holland",
-          "search_text": "lyndsey holland new zealand’s conservation services programme: advancing understanding and mitigation of commercial fishing impacts on protected corals in aquarium observations on reproduction of goniocorella dumosa, a deep-sea coral from the aotearoa new zealand region the coral biota of aotearoa new zealand is remarkably rich and diverse, encompassing more than 300 legally protected species. many corals thrive offshore in deeper waters and numerous research surveys and biodiversity inventories have greatly expanded our knowledge of their distribution and diversity. these voyages have also built a national collection of catalogued specimens, which provides an invaluable resource for ongoing research. our understanding of deep-sea corals has also advanced through the work of government fisheries observers, who collect data and specimens from commercial vessels. as corals frequently occur as bycatch in new zealand’s deep-sea trawl fisheries, their observations continually underpin critical insights into coral ecology and anthropogenic impacts. \r\n\r\nthe department of conservation, the government agency responsible for wildlife management, administers the conservation services programme (csp). csp supports research into bycatch and the broader environmental impacts of fishing through the administration of cost-recovered levies from quota owners of commercial fish stocks. since these impacts include direct effects on protected species, csp runs a dedicated scientific programme to better understand and mitigate fishing pressures on marine fauna. this includes corals in four taxonomic groups as described in legislation: all species in the octocorallia, scleractinia, antipatharia, and the stylasteridae.\r\n\r\nfunding through conservation service levies is legally entrenched, providing ongoing csp support for research relevant to managing the impacts of commercial fishing. research has spanned diverse themes–connectivity, species distribution modelling, reproduction, genetics, and biodiversity. this talk highlights the breadth of coral research undertaken through csp, now in its 30th year, and explores the programme’s distinctive model, its scientific contributions, ongoing challenges, and future directions for both research and coral conservation in new zealand. little is known of the reproductive traits and dispersal potential of many deep-sea corals, and in-aquarium spawning has been observed for very few species globally. here, we present in-aquarium observations of the reproduction of goniocorella dumosa, a habitat-forming deep-sea scleractinian stony coral found in the new zealand region. in contrast to previous understanding that g. dumosa were broadcast spawners, colonies of g. dumosa held in an aquarium released large (approx. 1.1 mm x 0.8 mm) free-swimming planula larvae. we describe the observed larval behaviour, settlement preferences and post-larval growth and development of g. dumosa. the more limited dispersal potential of larvae from a brooding species compared to a broadcast spawning coral has significant implications for both population connectivity, and for the potential recovery of this species from disturbance by human activities. this in turn could influence management and protection strategies for g. dumosa and their habitat.",
-          "talk_titles": [
-            {
-              "title": "In aquarium observations on reproduction of Goniocorella dumosa, a deep-sea coral from the Aotearoa New Zealand region",
-              "primary": true,
-              "talk_id": "a492fe95-48d0-44ac-aa04-7761c76371d9"
-            },
-            {
-              "title": "New Zealand’s Conservation Services Programme: advancing understanding and mitigation of commercial fishing impacts on protected corals",
-              "primary": true,
-              "talk_id": "983ae10b-d383-4e0c-ab8c-5481c8b73b7c"
-            },
-            {
-              "title": "Commercial fishing bycatch provides insights into deep-sea octocoral diversity in Aotearoa New Zealand",
-              "primary": false,
-              "talk_id": "75ec2858-60d2-4c4f-b5f6-acbebaeda079"
-            },
-            {
-              "title": "Deep-sea coral communities of Aotearoa New Zealand and observing recovery potential from disturbance",
-              "primary": false,
-              "talk_id": "8aaf4a57-276d-4b2f-ba2a-7fbb8150ac1a"
-            },
-            {
-              "title": "Exploring Aotearoa’s coral diversity across 10,000 metres depth: Insights from the Earth Sciences New Zealand Invertebrate Collection",
-              "primary": false,
-              "talk_id": "aea98f49-5b66-442c-a24b-dd9fc011a180"
-            }
-          ],
-          "person_key": "icrs-p-00776",
-          "attended": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 2,
-      "geocode_level": "country",
-      "distance_km": 493.5,
-      "search_text": "department of conservation - new zealand lyndsey holland lyndsey holland new zealand’s conservation services programme: advancing understanding and mitigation of commercial fishing impacts on protected corals in aquarium observations on reproduction of goniocorella dumosa, a deep-sea coral from the aotearoa new zealand region the coral biota of aotearoa new zealand is remarkably rich and diverse, encompassing more than 300 legally protected species. many corals thrive offshore in deeper waters and numerous research surveys and biodiversity inventories have greatly expanded our knowledge of their distribution and diversity. these voyages have also built a national collection of catalogued specimens, which provides an invaluable resource for ongoing research. our understanding of deep-sea corals has also advanced through the work of government fisheries observers, who collect data and specimens from commercial vessels. as corals frequently occur as bycatch in new zealand’s deep-sea trawl fisheries, their observations continually underpin critical insights into coral ecology and anthropogenic impacts. \r\n\r\nthe department of conservation, the government agency responsible for wildlife management, administers the conservation services programme (csp). csp supports research into bycatch and the broader environmental impacts of fishing through the administration of cost-recovered levies from quota owners of commercial fish stocks. since these impacts include direct effects on protected species, csp runs a dedicated scientific programme to better understand and mitigate fishing pressures on marine fauna. this includes corals in four taxonomic groups as described in legislation: all species in the octocorallia, scleractinia, antipatharia, and the stylasteridae.\r\n\r\nfunding through conservation service levies is legally entrenched, providing ongoing csp support for research relevant to managing the impacts of commercial fishing. research has spanned diverse themes–connectivity, species distribution modelling, reproduction, genetics, and biodiversity. this talk highlights the breadth of coral research undertaken through csp, now in its 30th year, and explores the programme’s distinctive model, its scientific contributions, ongoing challenges, and future directions for both research and coral conservation in new zealand. little is known of the reproductive traits and dispersal potential of many deep-sea corals, and in-aquarium spawning has been observed for very few species globally. here, we present in-aquarium observations of the reproduction of goniocorella dumosa, a habitat-forming deep-sea scleractinian stony coral found in the new zealand region. in contrast to previous understanding that g. dumosa were broadcast spawners, colonies of g. dumosa held in an aquarium released large (approx. 1.1 mm x 0.8 mm) free-swimming planula larvae. we describe the observed larval behaviour, settlement preferences and post-larval growth and development of g. dumosa. the more limited dispersal potential of larvae from a brooding species compared to a broadcast spawning coral has significant implications for both population connectivity, and for the potential recovery of this species from disturbance by human activities. this in turn could influence management and protection strategies for g. dumosa and their habitat.",
-      "connection_count": 2
-    },
-    {
       "id": "loc-0593",
-      "affiliation": "Bigelow Laboratory for Ocean Sciences, United States",
-      "lat": 43.8597347,
-      "lon": -69.5800368,
+      "affiliation": "University of the Virgin Islands, United States",
+      "lat": 38.9072,
+      "lon": -77.0369,
       "speakers": [
-        "Alexis Sturm",
         "Amanda Badai",
         "Madchen Gebhard",
-        "Sara Swaminathan",
-        "Sarah O'Connor",
-        "Savanna Saunders",
-        "Shay Viehman",
-        "Thomas Oliver"
+        "Savanna Saunders"
       ],
       "speaker_details": [
-        {
-          "name": "Alexis Sturm",
-          "search_text": "alexis sturm more than just counting corals: what the u.s. national coral reef monitoring program can tell atlantic reef managers about benthic community status and trends the u.s. national coral reef monitoring program (ncrmp) atlantic benthic team conducts biennial biological monitoring across florida, puerto rico, the u.s. virgin islands, and flower garden banks national marine sanctuary. in addition to scleractinian coral cover and demographic metrics, ncrmp collects crucial, often overlooked, datastreams that provide a holistic understanding of coral reef ecosystem function. ncrmp collects cover data of other benthic sessile invertebrates, such as sponges and gorgonians. once thought to be “ecological winners,” these taxa were significantly impacted by the 2023–2024 record heat stress in the atlantic, similar to corals. data is also collected across various algal functional groups (e.g., sediment-bound turf algae, cyanobacteria, invasive encrusting red algae: ramicrusta), which act as competitors and inhibitors of coral settlement and growth. furthermore, density data is collected for critical mobile invertebrates. these include the ecologically important herbivore, the long-spined sea urchin (diadema antillarum); caribbean spiny lobster (panulirus argus), a valuable fishery species; and queen conch (aliger gigas), an important fishery species recently listed as “threatened” under the u.s. endangered species act, making monitoring critical. ncrmp employs a stratified random sampling approach that generates greater spatial variation, serving an important \"eyes of the reef\" function that provides valuable context to local monitoring programs. crucially, ncrmp continually interfaces with reef managers to ensure we collect data on what is most critical, including novel threats. in response to manager requests, we have recently integrated monitoring of diadema mortality events, xestospongia disease outbreaks, and the presence of invasive octocorals, and developed gis platforms to rapidly report this data. with over a decade of continuous data, ncrmp uniquely provides reef managers with a comprehensive suite of indicators, capturing temporal trends of diverse benthic taxonomies beyond scleractinian corals, and enabling data-informed decision-making for management and policy in a rapidly changing environment.",
-          "talk_titles": [
-            {
-              "title": "More than just counting corals: What the U.S. National Coral Reef Monitoring Program can tell Atlantic reef managers about benthic community status and trends",
-              "primary": true,
-              "talk_id": "497278fe-b0fc-4165-bd93-6104965a2793"
-            },
-            {
-              "title": "Endangered, Threatened, and Stressed Out: What the U.S. National Coral Reef Monitoring Program Reveals about ESA-Listed Caribbean Coral Populations",
-              "primary": false,
-              "talk_id": "1fd14174-d7dc-4cd6-9d14-9f0b6cc7b53b"
-            },
-            {
-              "title": "More than a Decade of Rapid Coral Community Change on U.S. Atlantic Coral Reefs from Mass Bleaching and Disease - Insights from the National Coral Reef Monitoring Program",
-              "primary": false,
-              "talk_id": "cef9570c-9594-485b-b526-9dc1a64d7067"
-            },
-            {
-              "title": "Population genetic structuring varies across depth and region in corals and sponges in marine protected areas of the Gulf of Mexico and Florida",
-              "primary": false,
-              "talk_id": "11c66692-4523-4cd0-b1cc-1c552a1624d2"
-            }
-          ],
-          "person_key": "icrs-p-01964",
-          "attended": false
-        },
         {
           "name": "Amanda Badai",
           "search_text": "amanda badai testing antibiotic dosages and application efficacy to treat stony coral tissue loss disease the leading treatment for stony coral tissue loss disease (sctld) is a paste composed of amoxicillin trihydrate and silicon base2b, combined at a standard ratio of 1:8, respectively. this treatment is designed to release antibiotics into the coral tissue over the course of three days. however, in the field, wave action and predation can interfere. errors such as undermixing the antibiotic in the base can cause variances in dosages throughout the paste. water temperature and light intensity may also affect the susceptibility of the host, virulence of the pathogen, absorption of the antibiotic or attachment of the base to the coral, resulting in variable efficacy between seasons. this study compared the efficacy of different ratios (1:8, 1:16, & 1:32) in a dosage experiment and then compared the efficacy of applying the standard ratio treatment for different durations (three-hours, one-day, and two-days) on sctld-affected coral colonies of the species orbicella annularis. to test whether seasonality impacts the effectiveness of the treatment, both the dosage and duration experiments were conducted twice: once during the cooler dry season and once during the warmer wet season. adjusted pairwise comparisons on fisher’s exact tests at most timepoints showed no significance between treatments whether duration or dosage, only slightly when compared to controls. this suggests that the lower dosages halted the lesion expansion as often as the standard treatment and that even the three-hour exposure duration time was effective at halting lesion expansion. dosage lesion progression indicated faster expansion during the cool season. all analyses showed untreated controls to have the highest mortality, active lesions, and faster lesion expansion. therefore, it is better to apply the antibiotic to the sctld affected lesion than to leave it untreated.",
@@ -51177,57 +51354,6 @@ export const SITE_DATA = {
           "attended": true
         },
         {
-          "name": "Sara Swaminathan",
-          "search_text": "sara swaminathan trophic niche partitioning among herbivorous fishes across gradients of reef health herbivorous coral reef fishes are a diverse guild that evolved specialized traits and behaviors, creating “trophic niches” that enable coexistence in resource-limited environments. on many present‐day reefs, however, coral loss, algal overgrowth, and reductions in herbivore biomass have altered the ecological backdrop against which these species interact. as such, it remains unclear whether the feeding behaviors of reef herbivores change as coral reefs degrade. if evolved, competition‑driven behaviors remain rigid, herbivores may continue to specialize on distinct prey, thereby maintaining extensive, efficient grazing that supports reef recovery. conversely, an abundance of basal resources could erode competition, leading to generalized feeding on a few highly preferred items and a loss of grazing efficacy. to test these scenarios, we surveyed feeding behavior and diet composition of the ten most common caribbean herbivorous fishes, across both healthy and degraded reefs in panama, belize, and the dominican republic. using dna metabarcoding of three distinct gene markers (16s, 23s, and coi), we (a) defined discrete dietary signatures for each species, independent of location or reef health, (b) documented intraspecific dietary shifts across locations and gradients of reef degradation, and (c) quantified interspecific trophic niche partitioning and overlap. finally, we integrated dietary and behavioral data to identify mechanisms underlying trophic niche partitioning. our results reveal that evolved feeding specializations persist even in resource‑rich settings, yet new patterns of herbivore functioning emerge under altered reef states. these findings highlight both the roles of evolutionary history and ecological flexibility in shaping modern reef herbivory. further, they offer insights into how herbivores may respond to future coral reef degradation, as well as the potential for herbivores to reverse state shifts and facilitate reef recovery.",
-          "talk_titles": [
-            {
-              "title": "Trophic niche partitioning among herbivorous fishes across gradients of reef health",
-              "primary": true,
-              "talk_id": "d99e7e61-05e1-451d-aafa-1b2557e4fc04"
-            },
-            {
-              "title": "Deoxygenation and thermal stress impair biological functioning in the reef building Caribbean corals Acropora cervicornis and Orbicella faveolata",
-              "primary": false,
-              "talk_id": "b309d77a-dda7-4684-b60d-82f62f868285"
-            },
-            {
-              "title": "Deoxygenation triggers a shift in the microbiome of Caribbean corals when combined with ocean warming",
-              "primary": false,
-              "talk_id": "1b200a5e-16f8-4aee-a4cd-49d5668a2fcc"
-            },
-            {
-              "title": "Dietary partitioning of herbivorous fishes differs across coral to algal gradients",
-              "primary": false,
-              "talk_id": "03678681-6c39-476c-bd59-e9ef6adacc1d"
-            }
-          ],
-          "person_key": "icrs-p-01700",
-          "attended": true
-        },
-        {
-          "name": "Sarah O'Connor",
-          "search_text": "sarah o'connor coral data access evolution - adapting large-scale program data management to meet community needs the fair guiding principles, published in 2016, significantly boosted data sharing (findability and accessibility) in the scientific community, yet achieving true interoperability and reusability remains a persistent challenge.the national oceanic and atmospheric administration's coral reef conservation program (crcp) mirrored this open data movement, shifting from offline to online data access. however, despite making data accessible, crcp found that stakeholder needs were not met because the program was not producing the desired data products. a major hurdle to interoperability within crcp is integrating data from multiple sources to gain a cohesive regional perspective on reef health. even when using the same methodology, data collected by different offices often varies in formatting, such as column names, units of measurement, or granularity. these inconsistencies complicate national-scale data integration, analysis, and reporting. historically, this has led to reports taking years to produce due to the extensive time required for data translation, and the lack of data consistency has hindered the development of data visualization tools. we will detail the evolution of crcp's data management, including the shift from offline to online data distribution, and share key lessons learned. increased data sharing initially exposed quality control concerns, prompting workflow improvements and additional data access points. discussions with stakeholders captured further issues and identified the need for aggregated data summaries to answer managers’ questions. recognizing this demand led to a redesign of the crcp website and the development of the national coral reef monitoring program data visualization tool. this tool allows users to graph and download summarized fish, benthic, sea water chemistry, and socioeconomic data variables across various geographic scales. the effort to make the underlying raw data for the ncrmp tool accessible has driven significant quality improvements across the entire data life cycle and established a solid foundation for data management across all funded projects.",
-          "talk_titles": [
-            {
-              "title": "Coral Data Access Evolution - Adapting Large-Scale Program Data Management to Meet Community Needs",
-              "primary": true,
-              "talk_id": "361115d6-ebc7-4f36-a97a-d2b738fce7b4"
-            },
-            {
-              "title": "Give the people what they want: optimizing the accessibility of information most requested by coral reef managers",
-              "primary": false,
-              "talk_id": "f42a1117-7fdf-4577-88d4-cbb3ce03d4f1"
-            },
-            {
-              "title": "Integrating U.S. Coral Reef Data: Building a Comprehensive Visualization Tool from Multiple National Data Streams",
-              "primary": false,
-              "talk_id": "aed50f47-708d-452b-ab0c-96d671c93806"
-            }
-          ],
-          "person_key": "icrs-p-02159",
-          "attended": false
-        },
-        {
           "name": "Savanna Saunders",
           "search_text": "savanna r. saunders identification of optimal light treatment for coral fragment calcification and tissue pigmentation comparing diver- and auv-based approaches for fish surveys and herbivory monitoring in the u.s. virgin islands without light, coral reef health will decline. coral reefs are built through their relationship with photosynthetic organisms, a phylum of dinoflagellates known colloquially as zooxanthellae, which rely on light to survive and provide essential nutrients to corals. reproducing the optimal light conditions for photosynthetic health is thus critical for restoration and husbandry. the biosphere 2 ocean is a controlled system used to simulate tropical ocean environments. over three to six week periods, this study examined the effects of two distinct light spectra, purple, blue, red (pbr), and purple, blue, cyan (pbc), on the health of three coral species: montastraea cavernosa (mcav), orbicella faveolata (ofav), and pseudodiploria clivosa (pcli). weights and photos were used to assess calcification and tissue health. water quality parameters and light profiles were monitored regularly. lower red, green, blue (rgb) values represent darker colors, indicating higher symbiodinium density and reduced bleaching. statistical testing found the control group remained stable with a non-significant increase in bleaching (p = 0.489). pbr-treated corals showed a significant increase in mean rgb values (p < 0.001), whereas pbc-treated corals showed a significant decrease in mean rgb values (p = 0.023). surface area increased significantly only in the control group. in pbr and pbc treatments, surface area values did not change significantly. variation in mean par and temperature was similar across trials, and therefore, changes in coral health were due to spectral differences alone. these findings suggest using pbc lighting for coral nurseries and restoration because pbc lighting is beneficial for decreasing bleaching. traditionally, monitoring biodiversity and ecosystem function in underwater environments has been constrained by funding and difficulties with safely accessing remote or deep-water sites. recent technological advancements have led to the development of autonomous underwater vehicles (auvs), submersibles that operate independently without a pilot or tether. these auvs enhance the scale, precision, and speed of environmental research, and can mitigate the risks associated with scuba surveys, such as decompression illness. however, it is unknown to what extent the noise caused by auvs and their mechanical thrusters affects fish behavior and abundance estimates compared to surveys conducted on open-circuit scuba, which is influenced by bubble exhalation, or nearly silent closed-circuit rebreathers. herbivory is a key ecological process in coral reef communities that regulates the balance between corals and macroalgae, presenting a need for accurate quantification of herbivores, including parrotfish (scarus spp. and sparisoma spp.) and damselfish (stegastes spp. and microspathodon spp.). we are conducting auv- and diver-based surveys on coral reefs in the u.s. virgin islands to compare count estimates, with a focus on differences between herbivore families and subsequent herbivory estimates. preliminary surveys at a grouper spawning aggregation site suggested that behavior differs between auv- and diver-based surveys, with individuals appearing less avoidant around auvs at distances of 2-3 m. however, at close ranges (< 2m), auvs disturbed fish behavior. when thrusters activated to turn, groupers made rapid avoidance maneuvers, affecting nearby fish. groupers, although carnivorous predators, demonstrate variability in presence across methods; however, it remains unknown whether herbivores exhibit similar patterns, highlighting the need for further research. once comparisons are validated and extended to coral reef fish and key herbivore species, auv-based fish surveys can be deployed at scale for coral reef monitoring, which can be applied to tracking the long-term herbivory effects on u.s. virgin island reefs.",
           "talk_titles": [
@@ -51249,140 +51375,14 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01549",
           "attended": true
-        },
-        {
-          "name": "Shay Viehman",
-          "search_text": "shay viehman more than a decade of rapid coral community change on u.s. atlantic coral reefs from mass bleaching and disease - insights from the national coral reef monitoring program coral reef ecosystems throughout the u.s. atlantic have continued to decline in the face of persistent chronic and increasingly frequent acute stressors. repetitive heat stress events, including the record-breaking fourth global coral bleaching event in 2023-2024, and widespread coral disease, particularly stony coral tissue loss disease (sctld), have driven significant coral mortality across u.s. atlantic coral reefs. assessments of the impact of these stressors on coral populations and communities used coral demographic data from 2013 to 2025 from noaa’s national coral reef monitoring program (ncrmp), the largest coral reef survey in the u.s.. in the u.s. atlantic, ncrmp uses a stratified random sampling design with in situ surveys to biennially survey hardbottom coral populations in florida, flower garden banks, the u.s. virgin islands, and puerto rico. results show severe declines in hard coral cover across all jurisdictions, with the exception of flower garden banks. overall disease prevalence peaked in southeast florida in 2023, florida keys in 2019, dry tortugas in 2022, and in the usvi in 2021, mostly corresponding with sctld introduction and spread to those areas, which are now all considered to be sctld-endemic. ncrmp data have captured signals of increasingly frequent and severe bleaching, with the highest bleaching prevalence in 2023 or 2024 across all surveyed jurisdictions. coral species that experienced the greatest (>75%) relative declines in density across the ncrmp survey history were dendrogyra cylindrus, meandrina meandrites, dichocoenia stokesii, and diplora labyrinthiformis and the greatest absolute declines were siderastrea siderea, porites astreoides, and orbicella franksi. declines of most species underscore the interacting impact of widespread disease outbreaks and persistent heat stress events to jointly reduce both species density and species diversity, reshaping coral community dynamics and threatening the long-term stability of reef ecosystems across the u.s. atlantic coral reef jurisdictions.",
-          "talk_titles": [
-            {
-              "title": "More than a Decade of Rapid Coral Community Change on U.S. Atlantic Coral Reefs from Mass Bleaching and Disease - Insights from the National Coral Reef Monitoring Program",
-              "primary": true,
-              "talk_id": "cef9570c-9594-485b-b526-9dc1a64d7067"
-            },
-            {
-              "title": "Biophysical drivers of corallivorous fish hotspots across reefscapes",
-              "primary": false,
-              "talk_id": "dbb17011-e789-41b0-a9b6-afb02eedce66"
-            },
-            {
-              "title": "Comprehensive physical and biological monitoring informs restoration progress and adaptive management for Mission: Iconic Reefs",
-              "primary": false,
-              "talk_id": "440c4767-2359-4107-a0f7-87ecbe4cf512"
-            },
-            {
-              "title": "Endangered, Threatened, and Stressed Out: What the U.S. National Coral Reef Monitoring Program Reveals about ESA-Listed Caribbean Coral Populations",
-              "primary": false,
-              "talk_id": "1fd14174-d7dc-4cd6-9d14-9f0b6cc7b53b"
-            },
-            {
-              "title": "Give the people what they want: optimizing the accessibility of information most requested by coral reef managers",
-              "primary": false,
-              "talk_id": "f42a1117-7fdf-4577-88d4-cbb3ce03d4f1"
-            },
-            {
-              "title": "Mapping and modeling coral metacommunities to aid understanding of a severe epizootic disease",
-              "primary": false,
-              "talk_id": "aa92b0db-ab81-41ba-a3a2-82c02586ab07"
-            },
-            {
-              "title": "Monitoring mass bleaching impacts to U.S. coral reefs of the Atlantic and Caribbean via photogrammetry",
-              "primary": false,
-              "talk_id": "5ea79b6f-5fb2-4c76-8bdf-e79981d95f24"
-            },
-            {
-              "title": "More than just counting corals: What the U.S. National Coral Reef Monitoring Program can tell Atlantic reef managers about benthic community status and trends",
-              "primary": false,
-              "talk_id": "497278fe-b0fc-4165-bd93-6104965a2793"
-            },
-            {
-              "title": "Newly refined habitat maps to improve fishery-independent reef fish and coral surveys in the U.S. Caribbean.",
-              "primary": false,
-              "talk_id": "c947a82e-0399-472b-a0cf-a6fafaa2c6cc"
-            },
-            {
-              "title": "Quantifying recovery: a blue-print to maximize the potential of coral restoration globally",
-              "primary": false,
-              "talk_id": "39b04311-3f1f-4ba4-b0b0-24e63ad695ee"
-            },
-            {
-              "title": "Scaling large-area imagery annotation: a multi-view approach to semi-automated percent cover estimation",
-              "primary": false,
-              "talk_id": "2daa5b89-c1ba-4b01-9fee-91f7a2d15dc4"
-            },
-            {
-              "title": "Variation in radial growth and survivorship among reef-building corals in the Florida Keys: informing restoration efforts for Mission: Iconic Reefs",
-              "primary": false,
-              "talk_id": "46784c16-6c7e-4670-9237-803079a858c9"
-            }
-          ],
-          "person_key": "icrs-p-02164",
-          "attended": false
-        },
-        {
-          "name": "Thomas Oliver",
-          "search_text": "thomas oliver species distribution models of esa-listed corals highlight niche differences among taxa that may guide recovery planning decadal reef-scale data reveal mosaic of coral resilience understanding the biogeography of living marine resources is essential for informed resource management, particularly in data-limited environments. here, we demonstrate how ecological niche models, paired with open-access environmental data, can enhance the utility of existing survey programs and support monitoring of species listed under the u.s. endangered species act (esa). we developed ensemble models for two esa-listed indo-pacific corals, acropora globiceps and isopora crateriformis using a maximum entropy (maxent) framework and multi-source occurrence records collected around tutuila, american samoa. environmental predictors were derived from temporally summarized, high-resolution, open-source satellite and other gridded datasets capturing heat stress, turbidity, and seafloor complexity. the models revealed distinct ecological preferences: a. globiceps was associated with intermediate depths and structural complexity, and sites with longer recovery intervals since major thermal events, while i. crateriformis showed broader environmental tolerance but greater sensitivity to recent heat stress. to evaluate real-world applicability, we designed a retrospective forecasting experiment, training models on data through 2024 and testing predictions against independent 2025 observations. ensemble models achieved reliable discrimination (auc = 0.71-0.74), with true skill statistics of 0.47 for a. globiceps and 0.28 for i. crateriformis, indicating useful forecast skill for both species under independent conditions. this approach provides a scalable, reproducible framework for forecasting habitat suitability, guiding targeted monitoring, and informing adaptive management of esa-listed corals under changing reef conditions. here we synthesize large-scale, long-term monitoring data to highlight patterns of differential resilience in the wild and to explore associations that set resilient coral reefs apart. we synthesize two specific datasets from noaa’s national coral reef monitoring program - (1): live coral cover trends from 8,745 surveys spanning 2010-2024 from 37 central and western pacific islands, and (2) demographic models including growth, survival and recruitment of over 10,000 coral colonies (over 15,000 unique colony-level transitions) for four dominant genera at 41 sites spanning 2013 to 2024. for the cover data (1), we first minimize the size of survey reporting zones by applying a novel hierarchical contiguous clustering technique, resulting in 181 sub-island zones. this analysis shows a mosaic of resilient and declining reefs, in which 38% of zones show favorable coral cover trends (i.e. either increasing or maintaining high cover) and 35% show adverse trends (declining or maintaining low cover). given these fine-scale differential reef outcomes, we applied boosted regression tree models (brt) to assess potential associations of zones favorable to coral cover with 20 environmental and ecological variables. for the demographic models (2), we developed site-specific growth, mortality and recruitment models into integral projection models capable of predicting rates of coral population growth. we then repeated our brt modeling to assess associations with 20 potential correlates, highlighting environmental and ecological patterns associated with robust population growth. in a decade and region characterized by severe marine heat wave disturbances, these models show robust associations with drivers more relevant to recovery than to those relevant to refuge from or resistance to disturbance. these associations suggest that a management focus on recovery processes may be critical to maintain these resilient remnants.",
-          "talk_titles": [
-            {
-              "title": "Decadal Reef-Scale Data Reveal Mosaic of Coral Resilience",
-              "primary": true,
-              "talk_id": "a21965e4-1114-4403-b443-e660eff1029a"
-            },
-            {
-              "title": "Species Distribution Models of ESA-Listed Corals Highlight Niche Differences Among Taxa That May Guide Recovery Planning",
-              "primary": true,
-              "talk_id": "b468608e-9837-4807-b087-0379fd006997"
-            },
-            {
-              "title": "Can benthic metabolism locally resist an acidifying ocean? Modeling the sensitivity of flowshed-scale carbonate chemistry to benthic habitat change in the Florida Keys",
-              "primary": false,
-              "talk_id": "f6900aac-4cf8-4189-894e-413c15feea79"
-            },
-            {
-              "title": "From Settlement to Survival: disentangling the roles of reef structure and adult coral cover on juvenile corals",
-              "primary": false,
-              "talk_id": "b11e2e43-55aa-4ff6-a4ae-5a40ea165a2c"
-            },
-            {
-              "title": "Impacts of Timing and Level of Stratospheric Aerosol Injection on Coral Thermal Bleaching",
-              "primary": false,
-              "talk_id": "f95fd2ec-e8bd-47f9-a795-b9d5669f0c3e"
-            },
-            {
-              "title": "Integrating Monitoring, Modeling, and Heat Stress Tolerance to Inform Conservation and Management of ESA-Listed Corals in U.S. Tropical Pacific",
-              "primary": false,
-              "talk_id": "25100627-ac65-4f3b-b123-920e353a877a"
-            },
-            {
-              "title": "Maximizing Impact: Enhancing NOAA's Coral Reef Monitoring for Pacific Islands Management",
-              "primary": false,
-              "talk_id": "e5a79890-70ca-4bba-aeb9-aaa32e84b025"
-            },
-            {
-              "title": "Pathways to Recovery: An Integrated Framework for Indo-Pacific Threatened Corals",
-              "primary": false,
-              "talk_id": "ee1056aa-c287-4834-b283-622e1faa60bc"
-            },
-            {
-              "title": "Revisiting the Darwin Point 40 years later: spatial patterns and temporal change in coral reef carbonate production across the Hawaiian Archipelago",
-              "primary": false,
-              "talk_id": "457cd1dd-5403-43bd-ac1a-bb48a9a4f11b"
-            },
-            {
-              "title": "Temporal Assessment of Coral Reef Resilience in Tutuila, American Samoa",
-              "primary": false,
-              "talk_id": "69677ef7-c86c-4495-b525-98790d0877bf"
-            }
-          ],
-          "person_key": "icrs-p-02180",
-          "attended": false
         }
       ],
-      "speaker_count": 8,
-      "talk_count": 10,
-      "geocode_level": "institute",
-      "distance_km": 14645.4,
-      "search_text": "national oceanic and atmospheric administration alexis sturm amanda badai madchen gebhard sara swaminathan sarah o'connor savanna saunders shay viehman thomas oliver alexis sturm more than just counting corals: what the u.s. national coral reef monitoring program can tell atlantic reef managers about benthic community status and trends the u.s. national coral reef monitoring program (ncrmp) atlantic benthic team conducts biennial biological monitoring across florida, puerto rico, the u.s. virgin islands, and flower garden banks national marine sanctuary. in addition to scleractinian coral cover and demographic metrics, ncrmp collects crucial, often overlooked, datastreams that provide a holistic understanding of coral reef ecosystem function. ncrmp collects cover data of other benthic sessile invertebrates, such as sponges and gorgonians. once thought to be “ecological winners,” these taxa were significantly impacted by the 2023–2024 record heat stress in the atlantic, similar to corals. data is also collected across various algal functional groups (e.g., sediment-bound turf algae, cyanobacteria, invasive encrusting red algae: ramicrusta), which act as competitors and inhibitors of coral settlement and growth. furthermore, density data is collected for critical mobile invertebrates. these include the ecologically important herbivore, the long-spined sea urchin (diadema antillarum); caribbean spiny lobster (panulirus argus), a valuable fishery species; and queen conch (aliger gigas), an important fishery species recently listed as “threatened” under the u.s. endangered species act, making monitoring critical. ncrmp employs a stratified random sampling approach that generates greater spatial variation, serving an important \"eyes of the reef\" function that provides valuable context to local monitoring programs. crucially, ncrmp continually interfaces with reef managers to ensure we collect data on what is most critical, including novel threats. in response to manager requests, we have recently integrated monitoring of diadema mortality events, xestospongia disease outbreaks, and the presence of invasive octocorals, and developed gis platforms to rapidly report this data. with over a decade of continuous data, ncrmp uniquely provides reef managers with a comprehensive suite of indicators, capturing temporal trends of diverse benthic taxonomies beyond scleractinian corals, and enabling data-informed decision-making for management and policy in a rapidly changing environment. amanda badai testing antibiotic dosages and application efficacy to treat stony coral tissue loss disease the leading treatment for stony coral tissue loss disease (sctld) is a paste composed of amoxicillin trihydrate and silicon base2b, combined at a standard ratio of 1:8, respectively. this treatment is designed to release antibiotics into the coral tissue over the course of three days. however, in the field, wave action and predation can interfere. errors such as undermixing the antibiotic in the base can cause variances in dosages throughout the paste. water temperature and light intensity may also affect the susceptibility of the host, virulence of the pathogen, absorption of the antibiotic or attachment of the base to the coral, resulting in variable efficacy between seasons. this study compared the efficacy of different ratios (1:8, 1:16, & 1:32) in a dosage experiment and then compared the efficacy of applying the standard ratio treatment for different durations (three-hours, one-day, and two-days) on sctld-affected coral colonies of the species orbicella annularis. to test whether seasonality impacts the effectiveness of the treatment, both the dosage and duration experiments were conducted twice: once during the cooler dry season and once during the warmer wet season. adjusted pairwise comparisons on fisher’s exact tests at most timepoints showed no significance between treatments whether duration or dosage, only slightly when compared to controls. this suggests that the lower dosages halted the lesion expansion as often as the standard treatment and that even the three-hour exposure duration time was effective at halting lesion expansion. dosage lesion progression indicated faster expansion during the cool season. all analyses showed untreated controls to have the highest mortality, active lesions, and faster lesion expansion. therefore, it is better to apply the antibiotic to the sctld affected lesion than to leave it untreated. madchen gebhard three-dimensional coral colony tracking to assess drivers of mortality over the severe 2023-2024 bleaching event in the u.s. virgin islands coral reefs in the u.s. virgin islands and their responses to increased severity and frequency of thermal stress events are indicative of reef responses observed throughout the wider atlantic region. identifying and categorizing risks associated with coral bleaching and mortality is crucial for advancing both research and conservation efforts. understanding how individual coral colonies persist through such disturbances is critical, yet colony-level monitoring is prohibitively time-consuming with traditional survey methods. with updates to survey methods, including the use of 3d photogrammetry and autonomous analysis techniques, we are developing a workflow to incorporate individual colony tracking into the territorial coral reef monitoring program (tcrmp). starting with a subset of sites and species from tcrmp permanent transects, high-resolution 3d models enable repeated measurements of individual coral colonies and provide a pathway to scaling tcrmp’s colony-level analytical methods across all monitored colonies. these models enable explicit tracking of colony characteristics and fates, including live tissue coverage, percentage of partial and total mortality, colony size, and spatial competition with other sessile organisms such as algae and sponges. the variation in colony fates across environmental gradients, such as depth, water quality, and thermal dynamics, will inform a broader analysis of the factors most strongly linked to colony mortality, based on surveys conducted during and after the successive mass bleaching events in fall 2023 and 2024. this work represents the first step toward integrating 3d colony tracking into annual tcrmp monitoring. it establishes a foundation for full-scale deployment of autonomous coral colony tracking across all tcrmp sites, enhancing our ability to predict coral mortality risks, evaluate drivers of resilience, and understand how caribbean reefs will respond to increasingly frequent and severe stressors. sara swaminathan trophic niche partitioning among herbivorous fishes across gradients of reef health herbivorous coral reef fishes are a diverse guild that evolved specialized traits and behaviors, creating “trophic niches” that enable coexistence in resource-limited environments. on many present‐day reefs, however, coral loss, algal overgrowth, and reductions in herbivore biomass have altered the ecological backdrop against which these species interact. as such, it remains unclear whether the feeding behaviors of reef herbivores change as coral reefs degrade. if evolved, competition‑driven behaviors remain rigid, herbivores may continue to specialize on distinct prey, thereby maintaining extensive, efficient grazing that supports reef recovery. conversely, an abundance of basal resources could erode competition, leading to generalized feeding on a few highly preferred items and a loss of grazing efficacy. to test these scenarios, we surveyed feeding behavior and diet composition of the ten most common caribbean herbivorous fishes, across both healthy and degraded reefs in panama, belize, and the dominican republic. using dna metabarcoding of three distinct gene markers (16s, 23s, and coi), we (a) defined discrete dietary signatures for each species, independent of location or reef health, (b) documented intraspecific dietary shifts across locations and gradients of reef degradation, and (c) quantified interspecific trophic niche partitioning and overlap. finally, we integrated dietary and behavioral data to identify mechanisms underlying trophic niche partitioning. our results reveal that evolved feeding specializations persist even in resource‑rich settings, yet new patterns of herbivore functioning emerge under altered reef states. these findings highlight both the roles of evolutionary history and ecological flexibility in shaping modern reef herbivory. further, they offer insights into how herbivores may respond to future coral reef degradation, as well as the potential for herbivores to reverse state shifts and facilitate reef recovery. sarah o'connor coral data access evolution - adapting large-scale program data management to meet community needs the fair guiding principles, published in 2016, significantly boosted data sharing (findability and accessibility) in the scientific community, yet achieving true interoperability and reusability remains a persistent challenge.the national oceanic and atmospheric administration's coral reef conservation program (crcp) mirrored this open data movement, shifting from offline to online data access. however, despite making data accessible, crcp found that stakeholder needs were not met because the program was not producing the desired data products. a major hurdle to interoperability within crcp is integrating data from multiple sources to gain a cohesive regional perspective on reef health. even when using the same methodology, data collected by different offices often varies in formatting, such as column names, units of measurement, or granularity. these inconsistencies complicate national-scale data integration, analysis, and reporting. historically, this has led to reports taking years to produce due to the extensive time required for data translation, and the lack of data consistency has hindered the development of data visualization tools. we will detail the evolution of crcp's data management, including the shift from offline to online data distribution, and share key lessons learned. increased data sharing initially exposed quality control concerns, prompting workflow improvements and additional data access points. discussions with stakeholders captured further issues and identified the need for aggregated data summaries to answer managers’ questions. recognizing this demand led to a redesign of the crcp website and the development of the national coral reef monitoring program data visualization tool. this tool allows users to graph and download summarized fish, benthic, sea water chemistry, and socioeconomic data variables across various geographic scales. the effort to make the underlying raw data for the ncrmp tool accessible has driven significant quality improvements across the entire data life cycle and established a solid foundation for data management across all funded projects. savanna r. saunders identification of optimal light treatment for coral fragment calcification and tissue pigmentation comparing diver- and auv-based approaches for fish surveys and herbivory monitoring in the u.s. virgin islands without light, coral reef health will decline. coral reefs are built through their relationship with photosynthetic organisms, a phylum of dinoflagellates known colloquially as zooxanthellae, which rely on light to survive and provide essential nutrients to corals. reproducing the optimal light conditions for photosynthetic health is thus critical for restoration and husbandry. the biosphere 2 ocean is a controlled system used to simulate tropical ocean environments. over three to six week periods, this study examined the effects of two distinct light spectra, purple, blue, red (pbr), and purple, blue, cyan (pbc), on the health of three coral species: montastraea cavernosa (mcav), orbicella faveolata (ofav), and pseudodiploria clivosa (pcli). weights and photos were used to assess calcification and tissue health. water quality parameters and light profiles were monitored regularly. lower red, green, blue (rgb) values represent darker colors, indicating higher symbiodinium density and reduced bleaching. statistical testing found the control group remained stable with a non-significant increase in bleaching (p = 0.489). pbr-treated corals showed a significant increase in mean rgb values (p < 0.001), whereas pbc-treated corals showed a significant decrease in mean rgb values (p = 0.023). surface area increased significantly only in the control group. in pbr and pbc treatments, surface area values did not change significantly. variation in mean par and temperature was similar across trials, and therefore, changes in coral health were due to spectral differences alone. these findings suggest using pbc lighting for coral nurseries and restoration because pbc lighting is beneficial for decreasing bleaching. traditionally, monitoring biodiversity and ecosystem function in underwater environments has been constrained by funding and difficulties with safely accessing remote or deep-water sites. recent technological advancements have led to the development of autonomous underwater vehicles (auvs), submersibles that operate independently without a pilot or tether. these auvs enhance the scale, precision, and speed of environmental research, and can mitigate the risks associated with scuba surveys, such as decompression illness. however, it is unknown to what extent the noise caused by auvs and their mechanical thrusters affects fish behavior and abundance estimates compared to surveys conducted on open-circuit scuba, which is influenced by bubble exhalation, or nearly silent closed-circuit rebreathers. herbivory is a key ecological process in coral reef communities that regulates the balance between corals and macroalgae, presenting a need for accurate quantification of herbivores, including parrotfish (scarus spp. and sparisoma spp.) and damselfish (stegastes spp. and microspathodon spp.). we are conducting auv- and diver-based surveys on coral reefs in the u.s. virgin islands to compare count estimates, with a focus on differences between herbivore families and subsequent herbivory estimates. preliminary surveys at a grouper spawning aggregation site suggested that behavior differs between auv- and diver-based surveys, with individuals appearing less avoidant around auvs at distances of 2-3 m. however, at close ranges (< 2m), auvs disturbed fish behavior. when thrusters activated to turn, groupers made rapid avoidance maneuvers, affecting nearby fish. groupers, although carnivorous predators, demonstrate variability in presence across methods; however, it remains unknown whether herbivores exhibit similar patterns, highlighting the need for further research. once comparisons are validated and extended to coral reef fish and key herbivore species, auv-based fish surveys can be deployed at scale for coral reef monitoring, which can be applied to tracking the long-term herbivory effects on u.s. virgin island reefs. shay viehman more than a decade of rapid coral community change on u.s. atlantic coral reefs from mass bleaching and disease - insights from the national coral reef monitoring program coral reef ecosystems throughout the u.s. atlantic have continued to decline in the face of persistent chronic and increasingly frequent acute stressors. repetitive heat stress events, including the record-breaking fourth global coral bleaching event in 2023-2024, and widespread coral disease, particularly stony coral tissue loss disease (sctld), have driven significant coral mortality across u.s. atlantic coral reefs. assessments of the impact of these stressors on coral populations and communities used coral demographic data from 2013 to 2025 from noaa’s national coral reef monitoring program (ncrmp), the largest coral reef survey in the u.s.. in the u.s. atlantic, ncrmp uses a stratified random sampling design with in situ surveys to biennially survey hardbottom coral populations in florida, flower garden banks, the u.s. virgin islands, and puerto rico. results show severe declines in hard coral cover across all jurisdictions, with the exception of flower garden banks. overall disease prevalence peaked in southeast florida in 2023, florida keys in 2019, dry tortugas in 2022, and in the usvi in 2021, mostly corresponding with sctld introduction and spread to those areas, which are now all considered to be sctld-endemic. ncrmp data have captured signals of increasingly frequent and severe bleaching, with the highest bleaching prevalence in 2023 or 2024 across all surveyed jurisdictions. coral species that experienced the greatest (>75%) relative declines in density across the ncrmp survey history were dendrogyra cylindrus, meandrina meandrites, dichocoenia stokesii, and diplora labyrinthiformis and the greatest absolute declines were siderastrea siderea, porites astreoides, and orbicella franksi. declines of most species underscore the interacting impact of widespread disease outbreaks and persistent heat stress events to jointly reduce both species density and species diversity, reshaping coral community dynamics and threatening the long-term stability of reef ecosystems across the u.s. atlantic coral reef jurisdictions. thomas oliver species distribution models of esa-listed corals highlight niche differences among taxa that may guide recovery planning decadal reef-scale data reveal mosaic of coral resilience understanding the biogeography of living marine resources is essential for informed resource management, particularly in data-limited environments. here, we demonstrate how ecological niche models, paired with open-access environmental data, can enhance the utility of existing survey programs and support monitoring of species listed under the u.s. endangered species act (esa). we developed ensemble models for two esa-listed indo-pacific corals, acropora globiceps and isopora crateriformis using a maximum entropy (maxent) framework and multi-source occurrence records collected around tutuila, american samoa. environmental predictors were derived from temporally summarized, high-resolution, open-source satellite and other gridded datasets capturing heat stress, turbidity, and seafloor complexity. the models revealed distinct ecological preferences: a. globiceps was associated with intermediate depths and structural complexity, and sites with longer recovery intervals since major thermal events, while i. crateriformis showed broader environmental tolerance but greater sensitivity to recent heat stress. to evaluate real-world applicability, we designed a retrospective forecasting experiment, training models on data through 2024 and testing predictions against independent 2025 observations. ensemble models achieved reliable discrimination (auc = 0.71-0.74), with true skill statistics of 0.47 for a. globiceps and 0.28 for i. crateriformis, indicating useful forecast skill for both species under independent conditions. this approach provides a scalable, reproducible framework for forecasting habitat suitability, guiding targeted monitoring, and informing adaptive management of esa-listed corals under changing reef conditions. here we synthesize large-scale, long-term monitoring data to highlight patterns of differential resilience in the wild and to explore associations that set resilient coral reefs apart. we synthesize two specific datasets from noaa’s national coral reef monitoring program - (1): live coral cover trends from 8,745 surveys spanning 2010-2024 from 37 central and western pacific islands, and (2) demographic models including growth, survival and recruitment of over 10,000 coral colonies (over 15,000 unique colony-level transitions) for four dominant genera at 41 sites spanning 2013 to 2024. for the cover data (1), we first minimize the size of survey reporting zones by applying a novel hierarchical contiguous clustering technique, resulting in 181 sub-island zones. this analysis shows a mosaic of resilient and declining reefs, in which 38% of zones show favorable coral cover trends (i.e. either increasing or maintaining high cover) and 35% show adverse trends (declining or maintaining low cover). given these fine-scale differential reef outcomes, we applied boosted regression tree models (brt) to assess potential associations of zones favorable to coral cover with 20 environmental and ecological variables. for the demographic models (2), we developed site-specific growth, mortality and recruitment models into integral projection models capable of predicting rates of coral population growth. we then repeated our brt modeling to assess associations with 20 potential correlates, highlighting environmental and ecological patterns associated with robust population growth. in a decade and region characterized by severe marine heat wave disturbances, these models show robust associations with drivers more relevant to recovery than to those relevant to refuge from or resistance to disturbance. these associations suggest that a management focus on recovery processes may be critical to maintain these resilient remnants.",
-      "connection_count": 1
+      "speaker_count": 3,
+      "talk_count": 4,
+      "geocode_level": "country",
+      "distance_km": 13880.4,
+      "search_text": "university of the virgin islands amanda badai madchen gebhard savanna saunders amanda badai testing antibiotic dosages and application efficacy to treat stony coral tissue loss disease the leading treatment for stony coral tissue loss disease (sctld) is a paste composed of amoxicillin trihydrate and silicon base2b, combined at a standard ratio of 1:8, respectively. this treatment is designed to release antibiotics into the coral tissue over the course of three days. however, in the field, wave action and predation can interfere. errors such as undermixing the antibiotic in the base can cause variances in dosages throughout the paste. water temperature and light intensity may also affect the susceptibility of the host, virulence of the pathogen, absorption of the antibiotic or attachment of the base to the coral, resulting in variable efficacy between seasons. this study compared the efficacy of different ratios (1:8, 1:16, & 1:32) in a dosage experiment and then compared the efficacy of applying the standard ratio treatment for different durations (three-hours, one-day, and two-days) on sctld-affected coral colonies of the species orbicella annularis. to test whether seasonality impacts the effectiveness of the treatment, both the dosage and duration experiments were conducted twice: once during the cooler dry season and once during the warmer wet season. adjusted pairwise comparisons on fisher’s exact tests at most timepoints showed no significance between treatments whether duration or dosage, only slightly when compared to controls. this suggests that the lower dosages halted the lesion expansion as often as the standard treatment and that even the three-hour exposure duration time was effective at halting lesion expansion. dosage lesion progression indicated faster expansion during the cool season. all analyses showed untreated controls to have the highest mortality, active lesions, and faster lesion expansion. therefore, it is better to apply the antibiotic to the sctld affected lesion than to leave it untreated. madchen gebhard three-dimensional coral colony tracking to assess drivers of mortality over the severe 2023-2024 bleaching event in the u.s. virgin islands coral reefs in the u.s. virgin islands and their responses to increased severity and frequency of thermal stress events are indicative of reef responses observed throughout the wider atlantic region. identifying and categorizing risks associated with coral bleaching and mortality is crucial for advancing both research and conservation efforts. understanding how individual coral colonies persist through such disturbances is critical, yet colony-level monitoring is prohibitively time-consuming with traditional survey methods. with updates to survey methods, including the use of 3d photogrammetry and autonomous analysis techniques, we are developing a workflow to incorporate individual colony tracking into the territorial coral reef monitoring program (tcrmp). starting with a subset of sites and species from tcrmp permanent transects, high-resolution 3d models enable repeated measurements of individual coral colonies and provide a pathway to scaling tcrmp’s colony-level analytical methods across all monitored colonies. these models enable explicit tracking of colony characteristics and fates, including live tissue coverage, percentage of partial and total mortality, colony size, and spatial competition with other sessile organisms such as algae and sponges. the variation in colony fates across environmental gradients, such as depth, water quality, and thermal dynamics, will inform a broader analysis of the factors most strongly linked to colony mortality, based on surveys conducted during and after the successive mass bleaching events in fall 2023 and 2024. this work represents the first step toward integrating 3d colony tracking into annual tcrmp monitoring. it establishes a foundation for full-scale deployment of autonomous coral colony tracking across all tcrmp sites, enhancing our ability to predict coral mortality risks, evaluate drivers of resilience, and understand how caribbean reefs will respond to increasingly frequent and severe stressors. savanna r. saunders identification of optimal light treatment for coral fragment calcification and tissue pigmentation comparing diver- and auv-based approaches for fish surveys and herbivory monitoring in the u.s. virgin islands without light, coral reef health will decline. coral reefs are built through their relationship with photosynthetic organisms, a phylum of dinoflagellates known colloquially as zooxanthellae, which rely on light to survive and provide essential nutrients to corals. reproducing the optimal light conditions for photosynthetic health is thus critical for restoration and husbandry. the biosphere 2 ocean is a controlled system used to simulate tropical ocean environments. over three to six week periods, this study examined the effects of two distinct light spectra, purple, blue, red (pbr), and purple, blue, cyan (pbc), on the health of three coral species: montastraea cavernosa (mcav), orbicella faveolata (ofav), and pseudodiploria clivosa (pcli). weights and photos were used to assess calcification and tissue health. water quality parameters and light profiles were monitored regularly. lower red, green, blue (rgb) values represent darker colors, indicating higher symbiodinium density and reduced bleaching. statistical testing found the control group remained stable with a non-significant increase in bleaching (p = 0.489). pbr-treated corals showed a significant increase in mean rgb values (p < 0.001), whereas pbc-treated corals showed a significant decrease in mean rgb values (p = 0.023). surface area increased significantly only in the control group. in pbr and pbc treatments, surface area values did not change significantly. variation in mean par and temperature was similar across trials, and therefore, changes in coral health were due to spectral differences alone. these findings suggest using pbc lighting for coral nurseries and restoration because pbc lighting is beneficial for decreasing bleaching. traditionally, monitoring biodiversity and ecosystem function in underwater environments has been constrained by funding and difficulties with safely accessing remote or deep-water sites. recent technological advancements have led to the development of autonomous underwater vehicles (auvs), submersibles that operate independently without a pilot or tether. these auvs enhance the scale, precision, and speed of environmental research, and can mitigate the risks associated with scuba surveys, such as decompression illness. however, it is unknown to what extent the noise caused by auvs and their mechanical thrusters affects fish behavior and abundance estimates compared to surveys conducted on open-circuit scuba, which is influenced by bubble exhalation, or nearly silent closed-circuit rebreathers. herbivory is a key ecological process in coral reef communities that regulates the balance between corals and macroalgae, presenting a need for accurate quantification of herbivores, including parrotfish (scarus spp. and sparisoma spp.) and damselfish (stegastes spp. and microspathodon spp.). we are conducting auv- and diver-based surveys on coral reefs in the u.s. virgin islands to compare count estimates, with a focus on differences between herbivore families and subsequent herbivory estimates. preliminary surveys at a grouper spawning aggregation site suggested that behavior differs between auv- and diver-based surveys, with individuals appearing less avoidant around auvs at distances of 2-3 m. however, at close ranges (< 2m), auvs disturbed fish behavior. when thrusters activated to turn, groupers made rapid avoidance maneuvers, affecting nearby fish. groupers, although carnivorous predators, demonstrate variability in presence across methods; however, it remains unknown whether herbivores exhibit similar patterns, highlighting the need for further research. once comparisons are validated and extended to coral reef fish and key herbivore species, auv-based fish surveys can be deployed at scale for coral reef monitoring, which can be applied to tracking the long-term herbivory effects on u.s. virgin island reefs.",
+      "connection_count": 4
     },
     {
       "id": "loc-0594",
@@ -55687,7 +55687,7 @@ export const SITE_DATA = {
     },
     {
       "id": "delegate-export-0020",
-      "affiliation": "., New Zealand",
+      "affiliation": "New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
       "speakers": [
@@ -55707,7 +55707,7 @@ export const SITE_DATA = {
       "talk_count": 0,
       "geocode_level": "country",
       "distance_km": 493.5,
-      "search_text": ". dr georgina nicholson dr georgina nicholson",
+      "search_text": "new zealand dr georgina nicholson dr georgina nicholson",
       "connection_count": 0,
       "delegate_only": true,
       "non_speaking_delegate_count": 1
@@ -58804,9 +58804,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 30,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00271",
@@ -58957,9 +58957,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 20,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00125",
@@ -59093,9 +59093,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 17,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01536",
@@ -60555,9 +60555,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 10,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01289",
@@ -65060,9 +65060,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 5,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00388",
@@ -65383,9 +65383,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 5,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00781",
@@ -68749,9 +68749,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 4,
-          "lat": 35.6059021,
-          "lon": 139.6835601,
-          "distance_km": 8833.2
+          "lat": -15.7939,
+          "lon": -47.8828,
+          "distance_km": 12651.3
         },
         {
           "id": "person:icrs-p-01240",
@@ -69684,9 +69684,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 4,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-02126",
@@ -71911,9 +71911,9 @@ export const SITE_DATA = {
           "on_programme": false,
           "external_coauthor": false,
           "connections": 3,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00136",
@@ -72574,9 +72574,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 3,
-          "lat": 35.6059021,
-          "lon": 139.6835601,
-          "distance_km": 8833.2
+          "lat": -15.7939,
+          "lon": -47.8828,
+          "distance_km": 12651.3
         },
         {
           "id": "person:icrs-p-00407",
@@ -72829,9 +72829,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 3,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00510",
@@ -72846,9 +72846,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 3,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00515",
@@ -74954,9 +74954,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 3,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01568",
@@ -80411,9 +80411,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00070",
@@ -82162,9 +82162,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00635",
@@ -86531,9 +86531,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
-          "lat": 35.6059021,
-          "lon": 139.6835601,
-          "distance_km": 8833.2
+          "lat": -15.7939,
+          "lon": -47.8828,
+          "distance_km": 12651.3
         },
         {
           "id": "person:icrs-p-01792",
@@ -86854,9 +86854,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01877",
@@ -99009,9 +99009,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00086",
@@ -100369,9 +100369,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00350",
@@ -100709,9 +100709,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00406",
@@ -105894,9 +105894,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01327",
@@ -107271,9 +107271,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01593",
@@ -107305,9 +107305,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01596",
@@ -107781,9 +107781,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01703",
@@ -109039,9 +109039,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-01957",
@@ -109337,7 +109337,7 @@ export const SITE_DATA = {
           "label": "Joanne Salzer",
           "person_key": "icrs-p-02055",
           "kind": "individual",
-          "affiliation": "University of Maryland Center for Environmental Sciences- Institute of Marine and Environmental Technology",
+          "affiliation": "University of Maryland",
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
@@ -360978,9 +360978,9 @@ export const SITE_DATA = {
           "label": "University of the Virgin Islands, United States",
           "kind": "affiliation",
           "connections": 4,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "aff:University of Victoria, Canada",
@@ -362670,9 +362670,9 @@ export const SITE_DATA = {
           "label": "University of the Virgin Islands",
           "kind": "affiliation",
           "connections": 2,
-          "lat": 18.3419,
-          "lon": -64.9307,
-          "distance_km": 13887.2
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "aff:University of Warwick, United Kingdom",
