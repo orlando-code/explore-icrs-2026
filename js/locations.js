@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-09-06T09:26:17+00:00",
+    "generated_at": "2026-09-06T22:26:38+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -11,8 +11,8 @@ export const SITE_DATA = {
     },
     "stats": {
       "location_count": 636,
-      "mapped_speakers": 1827,
-      "missing_speakers": -84,
+      "mapped_speakers": 1828,
+      "missing_speakers": -85,
       "mapped_talks": 1964,
       "missing_talks": 95,
       "total_speakers": 1743,
@@ -26028,6 +26028,7 @@ export const SITE_DATA = {
         "Whitney Schwab",
         "Zach Niedermaier",
         "Hope Wilson",
+        "Matias Gómez-Corrales",
         "Samantha Cook",
         "Stephanie Ball"
       ],
@@ -26767,6 +26768,14 @@ export const SITE_DATA = {
           "non_speaking_delegate": true
         },
         {
+          "name": "Matias Gómez-Corrales",
+          "search_text": "matias gómez-corrales",
+          "talk_titles": [],
+          "person_key": "icrs-p-02211",
+          "attended": true,
+          "non_speaking_delegate": true
+        },
+        {
           "name": "Samantha Cook",
           "search_text": "samantha cook",
           "talk_titles": [],
@@ -26783,7 +26792,7 @@ export const SITE_DATA = {
           "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 38,
+      "speaker_count": 39,
       "talk_count": 41,
       "geocode_level": "institute",
       "distance_km": 12978.0,
