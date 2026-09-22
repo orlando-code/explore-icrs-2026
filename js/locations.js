@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-09-14T02:11:00+00:00",
+    "generated_at": "2026-09-22T06:03:41+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
