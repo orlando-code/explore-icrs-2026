@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-09-22T06:46:59+00:00",
+    "generated_at": "2026-09-29T08:53:17+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -14704,8 +14704,8 @@ export const SITE_DATA = {
     {
       "id": "loc-0208",
       "affiliation": "IATS/CSIC",
-      "lat": 40.4168,
-      "lon": -3.7038,
+      "lat": 40.13811734090203,
+      "lon": 0.16554457551331586,
       "speakers": [
         "Diego Kersting"
       ],
@@ -14731,8 +14731,8 @@ export const SITE_DATA = {
       ],
       "speaker_count": 1,
       "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 19596.6,
+      "geocode_level": "institute",
+      "distance_km": 19419.6,
       "search_text": "iats/csic diego kersting diego kersting when 20 years are not enough: long-term decline and recovery of a temperate coral marine heatwaves (mhws) have been impacting the mediterranean sea for the past decades, causing mass mortalities of benthic organisms along thousands of kilometres of coastline. among the most severely affected species is the endangered coral cladocora caespitosa, the only reef-building coral in the mediterranean. in 2002, as the first warming effects emerged in the nw mediterranean, we initiated an annual monitoring of a permanent transect comprising 250 c. caespitosa colonies, along with continuous recording of water temperature. this effort documented the first widespread mass mortality event in 2003, followed by a sequence of recurrent mhws. after more than 20 years of continuous monitoring, this unique long-term dataset has allowed us not only to characterise the rapid decline triggered by the initial mortality events, but also to uncover previously unknown survival strategies and the emergence of unexpected long-term resilience. our findings underscore the scientific value of long-term permanent transects for understanding the impacts of ocean warming, despite the considerable challenges involved in maintaining such historical data series.",
       "connection_count": 1
     },
@@ -83175,9 +83175,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
-          "lat": 40.4168,
-          "lon": -3.7038,
-          "distance_km": 19596.6
+          "lat": 40.13811734090203,
+          "lon": 0.16554457551331586,
+          "distance_km": 19419.6
         },
         {
           "id": "person:icrs-p-00922",
@@ -363896,9 +363896,9 @@ export const SITE_DATA = {
           "label": "IATS/CSIC, Spain",
           "kind": "affiliation",
           "connections": 1,
-          "lat": 40.4168,
-          "lon": -3.7038,
-          "distance_km": 19596.6
+          "lat": 40.13811734090203,
+          "lon": 0.16554457551331586,
+          "distance_km": 19419.6
         },
         {
           "id": "aff:ICML/UNAM, Mexico",
