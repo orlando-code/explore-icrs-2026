@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-09-29T08:53:17+00:00",
+    "generated_at": "2026-09-29T23:05:42+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -11,8 +11,8 @@ export const SITE_DATA = {
     },
     "stats": {
       "location_count": 638,
-      "mapped_speakers": 1828,
-      "missing_speakers": -85,
+      "mapped_speakers": 1830,
+      "missing_speakers": -87,
       "mapped_talks": 1964,
       "missing_talks": 95,
       "total_speakers": 1743,
@@ -25663,7 +25663,7 @@ export const SITE_DATA = {
               "talk_id": "4a0d33a1-9155-45ff-a13c-857056f36f59"
             }
           ],
-          "person_key": "icrs-p-02323",
+          "person_key": "icrs-p-02322",
           "attended": true,
           "non_speaking_delegate": true
         }
@@ -36490,7 +36490,7 @@ export const SITE_DATA = {
             }
           ],
           "person_key": "icrs-p-02082",
-          "attended": false
+          "attended": true
         },
         {
           "name": "Raymond Banister",
@@ -36613,7 +36613,7 @@ export const SITE_DATA = {
       "geocode_level": "institute",
       "distance_km": 12756.0,
       "search_text": "university of alabama christopher grant dr catheline froehlich krystle-blue pahl raymond banister sophie wong christopher grant linking functional variation to thermal resilience in orbicella faveolata using novel instrumentation for florida’s coral reef, restoration has become a central tool for preserving this ecosystem which has seen dramatic declines in coral cover over the past twenty years. however, selecting thermally resilient corals to outplant typically relies on labor-intensive and destructive experiments and analyses, which limit regional and worldwide scalability. overcoming global constraints in infrastructure, funding, and expertise requires sustainable, scalable tools for accessible resilience assessment. low-cost, non-invasive bio-optical instruments that generate detailed profiles of coral-algal symbioses can streamline trait-based restoration strategies. here, we developed and used a novel bio-optical fluorometer to capture symbiont photo-physiology profiles of variable light response as indicators of colony health and thermal bleaching resilience. we demonstrate that variation in these physiological traits provides a reliable, non-invasive proxy for symbiont genetic diversity across coral colonies. we linked these measurements of 60 orbicella faveolata coral colonies with bleaching response metrics in a 42-day thermal stress experiment at mote marine laboratory in summerland key, florida. colonies clustered into thermally tolerant, semi-tolerant and sensitive phenotypes, with clear associations to symbiont genetics and certain photo-physiological traits. symbiont cell counts were used to validate absorbance and fluorescence-based proxies for bleaching response. the link between these bio-optical measurements and bleaching responses are a promising avenue for incorporating trait-based selective tools and predictive bleaching models to increase the success and scalability of reef restoration programs against future climate conditions. catheline y.m. froehlich swimming into the rainbow: predicting the function of clownfish color patterns fishing with christmas: novel symbiosis between christmas tree worms and cryptobenthic fishes the animal kingdom showcases a variety of charismatic color patterns, yet their function remains elusive for many taxa. often their function is unknown because of a lack of integration across several ecological and evolutionary axes to provide the proper context. interestingly, animals within mutualisms sometimes evolve specific color patterns due to their mutualistic interactions. one such mutualism includes the clownfish-anemone symbiosis. the color patterns of clownfishes have fascinated scientists for several decades, yet only recently are we beginning to uncover their function. clownfishes have convergently evolved three distinct color patterns based on their host anemone use. orange fish with few stripes live within radianthus magnifica, red fish with few stripes live within entacmaea quadricolor, and black fish with thick white stripes are host generalists (3+ hosts). here, we provide the ecological context under which these color patterns evolved to predict their function. we combined multiple behavioral metrics, sensory ecology, host specificity, dietary niche, and microbiome data. by studying 11 clownfish species in 4 different locations, we consistently find that the ecology and host use of clownfishes have converged with their color pattern. for two color patterns, species are host specialists, remain near their host, are hard to see in their hosts and have a narrow dietary niche and microbiome. these results suggest that the color pattern of host specialists function as camouflage within their host anemones. the third color pattern is found in species that are host generalists, venture far from their host, are easy to find in their hosts, and have a generalized dietary niche and microbiome. this suggests that the heavily striped color pattern of host generalists functions as disruptive coloration or aposematism. our study highlights that clownfish color patterns serve as antipredator protection, but the specific form of protection varies by host specificity. as species interactions play critical roles in organismal biology, communities, and ecosystems, it is important to document new relationships as they are discovered. in marine systems, many ecological symbioses have been observed between sessile invertebrates and reef fishes. when polychaete worms are found in symbioses with benthic reef fishes, these have been documented as parasitic relationships. here, we discovered a novel symbiosis between a polychaete (christmas tree worm), and cryptobenthic fishes (blennies and gobies) in the indo-pacific and caribbean. this novel symbiosis may be the first non-parasitic polychaete-fish symbioses. using photographic and behavioral methods, we show that these cryptobenthic fishes do not elicit a withdrawal response from the worms, as compared to predators, debris, and human disturbance. in fact, we often find these blennies/gobies perching on top of the worms’ exposed radioles and frequently partially or fully within the radioles. we observed the radioles at times brushing against the bodies of the perched fish. our findings suggest that this worm-cryptobenthic fish symbiosis may be commensal or even mutualistic, laying the foundation for future investigations. krystle-blue pahl linking phenomics to resilience: identification of heat-tolerant coral genotypes for restoration in fiji close associations of reef building corals with photo-symbionts can modulate the resilience of coral reefs to environmental perturbations such as thermal stress. while genetic diversity among coral photo-symbionts has been well documented, the link to physiological and functional trait differences remains less clear. this study used a custom-built fluorometer to capture the algal symbiont’s photo-physiological response to rapid changes in light, allowing for a more nuanced and highly parameterized assessment of physiological differences across coral colonies. these light response profiles were recorded from individual colonies for four different coral species commonly found along the fijian coastline. based on light response profiles alone, our samples largely clustered in concordance with the underlying genetic identity of the dominant photo-symbiont species within each coral colony. for example, cladocopium c3, c1, and c50 dominated colonies were functionally distinct from those dominated by durusdinium d1 symbionts. additionally, light response profiles for cladocopium c15 dominated corals formed a distinct cluster separate from all other cladocopium and durusdinium dominated colonies, highlighting the unique physiological differences that separate c15 from other species. next, coral colony tolerance to high temperature was evaluated with an acute thermal stress test. corals dominated by cladocopium c15 or durusdinium d1 photo-symbionts tolerated heating better than those harboring other cladocopium species. the link between coral photo-physiology and thermal response was further explored with a predictive model developed by coupling light response measurements prior to heating with results from the acute heating experiments. the resulting model accounted for almost 80% of the variance in bleaching responses across all coral species. we show how non-invasive light response profiles capture critical functional trait differences that align with photo-symbiotic algal genotype and coral thermal response. phenomic methods that capture these relationships may provide a rapid and scalable method for assessment of coral colonies in restoration and conservation practices. raymond banister global mapping of coral stress response: enhancing coral restoration through predictive thermal tolerance modeling the number of coral restoration programs has been rapidly increasing worldwide to combat the intensification and frequency of marine heatwaves. yet, most practitioners lack accessible, scalable tools for identifying thermally resilient corals. conventional approaches for assessing thermal tolerance remain costly, invasive, and impractical for many restoration groups, creating a critical need for rapid, non-invasive, and inexpensive methods. to address this gap, we used the multispectral aquatic photosynthesis profiler (mapp) and a global deep-learning framework to generate and analyze non-invasive photophysiological predictors of coral thermal tolerance. from 2023 to 2025, we compiled a multinational dataset spanning australia (aims), fiji (reef explorer), florida (mote marine laboratory), guam (university of guam), and the gulf of aqaba (kaust), incorporating both short-term cbass (<24 h) and multi-week chronic thermal stress assays. currently, the mapp generates over 4,000 photophysiological metrics per colony, which we reduce to 10-120 key predictors using feature selection techniques and stacked autoencoder reductions. deep-learning models were then trained using an 80/20 split and evaluated with a 10-fold cross-validation and leave-one-out cross-validation (loocv) to assess the generalizability and predictive robustness. predictive accuracy varied across regions, but was consistently strong, with the highest loocv performance in guam (r2 = 0.91) and in the fijian summer of 2023 (r2 = 0.83). fijian winter, gulf of aqaba, and florida datasets produced moderate, but informative results (r2 = 0.55-0.65), reflecting regional and seasonal physiological variability. across all regions, loocv exceeded the 80/20 split, highlighting improved model stability as the global dataset expands. together, these results demonstrate that mapp-derived photophysiological metrics, when paired with a global deep-learning framework, offer a powerful, scalable, inexpensive, and non-invasive approach for identifying thermally resilient corals to support restoration decision-making in a rapidly warming ocean. sophie wong fluorescent proteins in corals interact with symbiont photophysiology and holobiont bleaching response coral hosts and algal endosymbionts have evolved mechanisms to deal with the stressors of the reef environment while maintaining high photosynthetic productivity. fluorescent proteins (fps) produced by the host, which capture light and re-emit it at lower-energy wavelengths, alter the light environment in host tissues and likely play a large role in the coevolutionary dynamics of coral-algal symbioses. to understand the role of coral fps in maintaining optimal light environments for algal photo-symbionts (family: symbiodiniaceae), we developed a nondestructive custom fp fluorometer that uses six excitation wavelengths to individually target cyan, green, and red fps and capture quantitative emission spectra with a high-resolution spectrometer. we paired data from this instrument with photo-symbiont light use characteristics via chlorophyll-a fluorescence measurements to create highly detailed phenotypes of host and symbiont bio-optical characteristics. together, these tools were used to analyze hundreds of individual coral colonies from four different genera (acropora, pavona, pocillopora, and porites) from nearshore environments in fiji and guam. using network analyses, we then looked for correlation between host fp and symbiont photophysiological mechanisms and mapped those to differences in bleaching response. across species, photo-physiological mechanisms appear correlated to various host fp signatures and may reflect co-evolutionary stress response mechanisms that are unique to each host/symbiont combination. next, a combination of acute and chronic experimental bleaching assays were used to connect these complex bio-optical signatures with thermal tolerance. coral-algal symbioses are central to the evolution of scleractinian corals and success of coral reef ecosystems across the globe. our approach using bio-optical tools to characterize highly connected traits within both the host and symbiont provides unique and novel perspective on ecologically and coevolutionarily important physiology.",
-      "connection_count": 1
+      "connection_count": 6
     },
     {
       "id": "loc-0487",
@@ -36986,7 +36986,8 @@ export const SITE_DATA = {
         "Emma Ryan",
         "Phaedra Hernández",
         "Therese Miller",
-        "Monica Lafon Riojas"
+        "Monica Lafon Riojas",
+        "Murray Ford"
       ],
       "speaker_details": [
         {
@@ -37099,9 +37100,17 @@ export const SITE_DATA = {
           "person_key": "icrs-p-00963",
           "attended": true,
           "non_speaking_delegate": true
+        },
+        {
+          "name": "Murray Ford",
+          "search_text": "murray ford",
+          "talk_titles": [],
+          "person_key": "icrs-p-02393",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 7,
+      "speaker_count": 8,
       "talk_count": 6,
       "geocode_level": "institute",
       "distance_km": 0.3,
@@ -37222,7 +37231,8 @@ export const SITE_DATA = {
         "Claire Ittleson",
         "Jess Hodge",
         "Rebecca Loy",
-        "Rosie Rallings"
+        "Rosie Rallings",
+        "Joleah Lamb"
       ],
       "speaker_details": [
         {
@@ -37291,9 +37301,17 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-01411",
           "attended": true
+        },
+        {
+          "name": "Joleah Lamb",
+          "search_text": "joleah lamb",
+          "talk_titles": [],
+          "person_key": "icrs-p-02394",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 4,
+      "speaker_count": 5,
       "talk_count": 4,
       "geocode_level": "institute",
       "distance_km": 18377.3,
@@ -58190,7 +58208,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0177",
+      "id": "delegate-export-0178",
       "affiliation": "University of Canterbury",
       "lat": -43.5232778,
       "lon": 172.5823435,
@@ -58226,7 +58244,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0182",
+      "id": "delegate-export-0183",
       "affiliation": "University of Hawaiʻi - Maui College",
       "lat": 20.890805564835343,
       "lon": -156.4795825633126,
@@ -58253,7 +58271,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0189",
+      "id": "delegate-export-0190",
       "affiliation": "University Of Newcastle",
       "lat": -32.8927718,
       "lon": 151.7041775,
@@ -58289,7 +58307,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0193",
+      "id": "delegate-export-0194",
       "affiliation": "University of Salzburg",
       "lat": -19.0196,
       "lon": -65.262,
@@ -58316,7 +58334,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0194",
+      "id": "delegate-export-0195",
       "affiliation": "University of South Carolina Beaufort",
       "lat": 32.45765485133005,
       "lon": -80.67268620169327,
@@ -58352,7 +58370,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0206",
+      "id": "delegate-export-0207",
       "affiliation": "Université Laval",
       "lat": 46.78192270161853,
       "lon": -71.27475313351863,
@@ -58379,7 +58397,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0209",
+      "id": "delegate-export-0210",
       "affiliation": "Waitt Institute",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -58415,7 +58433,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0210",
+      "id": "delegate-export-0211",
       "affiliation": "Waseda University",
       "lat": 35.7087334,
       "lon": 139.7196485,
@@ -58442,7 +58460,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0212",
+      "id": "delegate-export-0213",
       "affiliation": "Wholome Arks",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -58469,7 +58487,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0213",
+      "id": "delegate-export-0214",
       "affiliation": "Wholome",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -58496,7 +58514,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0214",
+      "id": "delegate-export-0215",
       "affiliation": "Wilderlab",
       "lat": -33.8913574,
       "lon": 151.2506962,
@@ -58532,7 +58550,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0220",
+      "id": "delegate-export-0221",
       "affiliation": "Windward Community College",
       "lat": 21.413360134617406,
       "lon": -157.8134462543146,
@@ -58559,7 +58577,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0221",
+      "id": "delegate-export-0222",
       "affiliation": "Wofford College",
       "lat": 34.9595796397247,
       "lon": -81.9350682445119,
@@ -58586,7 +58604,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0223",
+      "id": "delegate-export-0224",
       "affiliation": "World Wildlife Fund - Australia",
       "lat": -33.8396,
       "lon": 151.2054,
@@ -58613,7 +58631,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0224",
+      "id": "delegate-export-0225",
       "affiliation": "World Wildlife Fund - Indonesia",
       "lat": -6.225,
       "lon": 106.809,
@@ -58649,7 +58667,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0225",
+      "id": "delegate-export-0226",
       "affiliation": "World Wildlife Fund - Australia",
       "lat": -33.8396,
       "lon": 151.2054,
@@ -58676,7 +58694,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0226",
+      "id": "delegate-export-0227",
       "affiliation": "Yayasan Almanustra",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -58703,7 +58721,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0227",
+      "id": "delegate-export-0228",
       "affiliation": "Yirrganydji Gurabana Aboriginal Corporation",
       "lat": -35.2809,
       "lon": 149.13,
@@ -69733,9 +69751,9 @@ export const SITE_DATA = {
           "distance_km": 12198.8
         },
         {
-          "id": "person:icrs-p-02323",
+          "id": "person:icrs-p-02322",
           "label": "Theresa Rueger",
-          "person_key": "icrs-p-02323",
+          "person_key": "icrs-p-02322",
           "kind": "individual",
           "affiliation": "Newcastle University",
           "author_role": "co_author",
@@ -109419,7 +109437,7 @@ export const SITE_DATA = {
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
-          "attended": false,
+          "attended": true,
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
@@ -173583,7 +173601,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00148",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -173642,7 +173660,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:helena villela",
           "weight": 1
         },
@@ -173698,7 +173716,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00870",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -173747,7 +173765,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:sophia martorana",
           "weight": 1
         },
@@ -173792,7 +173810,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:joseph yoon",
           "weight": 1
         },
@@ -173833,7 +173851,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01336",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -173868,7 +173886,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00163",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -173893,7 +173911,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00290",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -173907,7 +173925,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:neus garcias bonet",
           "weight": 1
         },
@@ -173922,7 +173940,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:francisca garcia",
           "weight": 1
         },
@@ -173932,7 +173950,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:melissa versteeg",
           "weight": 2
         },
@@ -173947,12 +173965,12 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:raquel s peixoto",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:peter buston",
           "weight": 1
         },
@@ -174658,7 +174676,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00866",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -174683,7 +174701,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-01711",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -174707,23 +174725,23 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:evelyn jensen",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00988",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:po teen lim",
           "weight": 1
         },
         {
           "source": "person:icrs-p-00699",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -205318,7 +205336,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-00557",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -205347,7 +205365,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:kenneth johnson",
           "weight": 1
         },
@@ -205362,13 +205380,13 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "person:icrs-p-02323",
+          "source": "person:icrs-p-02322",
           "target": "author:erin saupe",
           "weight": 1
         },
         {
           "source": "person:icrs-p-01539",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -320053,7 +320071,7 @@ export const SITE_DATA = {
         },
         {
           "source": "person:icrs-p-02093",
-          "target": "person:icrs-p-02323",
+          "target": "person:icrs-p-02322",
           "weight": 1
         },
         {
@@ -360481,6 +360499,15 @@ export const SITE_DATA = {
           "distance_km": 9225.6
         },
         {
+          "id": "aff:University of Alabama, United States",
+          "label": "University of Alabama, United States",
+          "kind": "affiliation",
+          "connections": 6,
+          "lat": 33.2114385,
+          "lon": -87.5401002,
+          "distance_km": 12756.0
+        },
+        {
           "id": "aff:University of Auckland, New Zealand",
           "label": "University of Auckland, New Zealand",
           "kind": "affiliation",
@@ -360650,15 +360677,6 @@ export const SITE_DATA = {
           "lat": -5.839721,
           "lon": -35.2016966,
           "distance_km": 14338.6
-        },
-        {
-          "id": "aff:University of Alabama, United States",
-          "label": "University of Alabama, United States",
-          "kind": "affiliation",
-          "connections": 5,
-          "lat": 33.2114385,
-          "lon": -87.5401002,
-          "distance_km": 12756.0
         },
         {
           "id": "aff:University of Arizona, United States",
@@ -365854,15 +365872,6 @@ export const SITE_DATA = {
           "distance_km": 18226.1
         },
         {
-          "id": "aff:University of Alabama",
-          "label": "University of Alabama",
-          "kind": "affiliation",
-          "connections": 1,
-          "lat": 33.2114385,
-          "lon": -87.5401002,
-          "distance_km": 12756.0
-        },
-        {
           "id": "aff:University of Alabama - Birmingham, United States",
           "label": "University of Alabama - Birmingham, United States",
           "kind": "affiliation",
@@ -370960,8 +370969,8 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:Reef Explorer - Fiji, Fiji",
-          "target": "aff:University of Alabama",
-          "weight": 1
+          "target": "aff:University of Alabama, United States",
+          "weight": 3
         },
         {
           "source": "aff:Macquarie University",
@@ -371947,11 +371956,6 @@ export const SITE_DATA = {
           "source": "aff:KAUST, Saudi Arabia",
           "target": "aff:University of Guam, United States",
           "weight": 1
-        },
-        {
-          "source": "aff:Reef Explorer - Fiji, Fiji",
-          "target": "aff:University of Alabama, United States",
-          "weight": 2
         },
         {
           "source": "aff:Reef Explorer - Fiji, Fiji",
@@ -422242,7 +422246,7 @@ export const SITE_DATA = {
         "talk_id": "53686a8f-0f28-4f1d-bbaf-1f6ed7ddf920"
       }
     ],
-    "icrs-p-02323": [
+    "icrs-p-02322": [
       {
         "title": "Coral Reproductive Phenology in Malaysia - Contrasting Spawning Patterns on Opposite Coasts",
         "primary": false,
