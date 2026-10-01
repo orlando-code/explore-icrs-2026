@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-09-29T23:05:42+00:00",
+    "generated_at": "2026-10-01T08:41:34+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -36427,7 +36427,7 @@ export const SITE_DATA = {
       "speakers": [
         "Christopher Grant",
         "Dr Catheline Froehlich",
-        "Krystle-blue Pahl",
+        "Krystle-Blue Pahl",
         "Raymond Banister",
         "Sophie Wong",
         "Kenneth Hoadley"
@@ -36480,7 +36480,7 @@ export const SITE_DATA = {
           "attended": true
         },
         {
-          "name": "Krystle-blue Pahl",
+          "name": "Krystle-Blue Pahl",
           "search_text": "krystle-blue pahl linking phenomics to resilience: identification of heat-tolerant coral genotypes for restoration in fiji close associations of reef building corals with photo-symbionts can modulate the resilience of coral reefs to environmental perturbations such as thermal stress. while genetic diversity among coral photo-symbionts has been well documented, the link to physiological and functional trait differences remains less clear. this study used a custom-built fluorometer to capture the algal symbiont’s photo-physiological response to rapid changes in light, allowing for a more nuanced and highly parameterized assessment of physiological differences across coral colonies. these light response profiles were recorded from individual colonies for four different coral species commonly found along the fijian coastline. based on light response profiles alone, our samples largely clustered in concordance with the underlying genetic identity of the dominant photo-symbiont species within each coral colony. for example, cladocopium c3, c1, and c50 dominated colonies were functionally distinct from those dominated by durusdinium d1 symbionts. additionally, light response profiles for cladocopium c15 dominated corals formed a distinct cluster separate from all other cladocopium and durusdinium dominated colonies, highlighting the unique physiological differences that separate c15 from other species. next, coral colony tolerance to high temperature was evaluated with an acute thermal stress test. corals dominated by cladocopium c15 or durusdinium d1 photo-symbionts tolerated heating better than those harboring other cladocopium species. the link between coral photo-physiology and thermal response was further explored with a predictive model developed by coupling light response measurements prior to heating with results from the acute heating experiments. the resulting model accounted for almost 80% of the variance in bleaching responses across all coral species. we show how non-invasive light response profiles capture critical functional trait differences that align with photo-symbiotic algal genotype and coral thermal response. phenomic methods that capture these relationships may provide a rapid and scalable method for assessment of coral colonies in restoration and conservation practices.",
           "talk_titles": [
             {
@@ -109430,7 +109430,7 @@ export const SITE_DATA = {
         },
         {
           "id": "person:icrs-p-02082",
-          "label": "Krystle-blue Pahl",
+          "label": "Krystle-Blue Pahl",
           "person_key": "icrs-p-02082",
           "kind": "individual",
           "affiliation": "University of Alabama",
