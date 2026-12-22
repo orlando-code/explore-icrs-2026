@@ -12,20 +12,23 @@
       content="https://orlando-codes.com/explore-icrs-2026/"
     />
     <script>
+      // Resolve the app root (from icrs-base-path, else the URL minus any tab slug
+      // such as /emissions), expose it for js/router.js and pin relative URLs to it.
       (function () {
+        var TAB_SEGMENT = /\/(?:map|network|emissions|methods|more|share)\/?$/i;
+        var path = location.pathname;
         var meta = document.querySelector('meta[name="icrs-base-path"]');
         var base = meta && meta.content ? meta.content.trim() : "";
-        if (!base) return;
-        if (!base.startsWith("/")) base = "/" + base;
-        if (!base.endsWith("/")) base += "/";
-        var path = location.pathname;
-        var baseRoot = base.slice(0, -1);
-        var onBasePath =
-          path === baseRoot ||
-          path === base ||
-          path.startsWith(base) ||
-          path.startsWith(baseRoot + "/");
-        if (!onBasePath) return;
+        if (base) {
+          if (!base.startsWith("/")) base = "/" + base;
+          if (!base.endsWith("/")) base += "/";
+          if (path !== base.slice(0, -1) && !path.startsWith(base)) base = "";
+        }
+        if (!base) {
+          base = path.replace(TAB_SEGMENT, "/");
+          if (!base.endsWith("/")) base = base.replace(/[^/]*$/, "");
+        }
+        document.documentElement.setAttribute("data-app-base", base);
         var el = document.createElement("base");
         el.href = base;
         document.head.appendChild(el);
@@ -71,7 +74,7 @@
         <ul class="welcome-list">
           <li><strong>Map</strong> – speaker affiliations; search by name, institution, or topic keyword.</li>
           <li><strong>Network</strong> – co-authorship links between speakers and institutions; highlight people working in the same topics e.g. bleaching, OAE.</li>
-          <li><strong>Emissions</strong> – estimated return-trip CO₂e to Auckland. There's been a lot of discussion about it: so let's quantify and analyse it!</li>
+          <li><strong>Emissions</strong> – estimated return-trip CO₂e to Auckland. There's been a lot of discussion about it, so let's quantify and analyse it!</li>
         </ul>
         <p class="welcome-lead">
           If you find an error or have a suggestion, please contact me (Orlando) at <a href="mailto:rt582@cam.ac.uk">rt582@cam.ac.uk</a>.
@@ -351,16 +354,16 @@
             <div class="emissions-offset-suggestion">
               <p>Suggested carbon contribution providers offering a range of project types and prices:</p>
               <ul>
-                <li><a href="https://marketplace.goldstandard.org/collections/all" target="_blank">Gold Standard</a></li>
-                <li><a href="https://www.cooleffect.org/travel-offset" target="_blank">Cool Effect</a></li>
-                <li><a href="https://www.greenfleet.com.au/collections/flight-offsets" target="_blank">Greenfleet</a></li>
+                <li><a href="https://marketplace.goldstandard.org/collections/all" target="_blank" rel="noopener">Gold Standard</a></li>
+                <li><a href="https://www.cooleffect.org/travel-offset" target="_blank" rel="noopener">Cool Effect</a></li>
+                <li><a href="https://www.greenfleet.com.au/collections/flight-offsets" target="_blank" rel="noopener">Greenfleet</a></li>
               </ul>
               <p>
                 See <a href="#methods-carbon-contributions">Methods</a> for more information.
               </p>
             </div>
             <div class="field search-wrap">
-              <label class="visually-hidden" for="emissions-offset-query">...Let's turn this map green!</label>
+              <label class="visually-hidden" for="emissions-offset-query">Search your name</label>
               <input
                 id="emissions-offset-query"
                 name="offset-query"
@@ -505,7 +508,7 @@
             <p>
               Institute coordinates come from Google geocoding, with manual checks and overrides where needed.
               If no precise address is available, the pin falls back to a state or country capital such that every
-              attended delegate gets an approximate location.
+              attending delegate gets an approximate location.
             </p>
           </section>
 
@@ -522,7 +525,7 @@
           <section class="methods-section" id="methods-carbon-contributions">
             <h3>Acting on travel emissions</h3>
             <p>
-              Gathering thousands of scientists for ICRS every four years builds the collaborations and knowledge-sharing with which we can <i><a href="https://www.icrs2026.nz/ target="_blank">"ensure a future for our coral reefs"</a></i>. However, we acknowledge the significant quantities of emissions required to bring together our global community in this way.
+              Gathering thousands of scientists for ICRS every four years builds the collaborations and knowledge-sharing with which we can <i><a href="https://www.icrs2026.nz/" target="_blank" rel="noopener">"ensure a future for our coral reefs"</a></i>. However, we acknowledge the significant quantities of emissions required to bring together our global community in this way.
               </p>
 
               <div style="margin-bottom: 1.1em;" aria-hidden="true"></div>
@@ -532,7 +535,7 @@
                         <div style="margin-bottom: 1.1em;" aria-hidden="true"></div>
 
               <p>
-                Historically, such efforts have been <a href="https://www.science.org/doi/10.1126/science.ade3535" target="_blank">far from perfect</a>, and it is often difficult to identify <a href="https://www.theguardian.com/environment/article/2024/may/30/corporate-carbon-offsets-credits" target="_blank">junk credits</a>. Despite this, high-quality projects do exist, and many universities have carefully-chosen carbon contribution schemes. For example, extensive research by the <a href="https://4c.cst.cam.ac.uk/" target="_blank">University of Cambridge's Centre for Carbon Credits</a> means that the University requires contributions towards a <a href="https://redd.unfccc.int/" target="_blank">REDD+</a> <a href="https://www.nature.com/articles/s41893-023-01256-9" target="_blank">project in Sierra Leone</a>. 
+                Historically, such efforts have been <a href="https://www.science.org/doi/10.1126/science.ade3535" target="_blank" rel="noopener">far from perfect</a>, and it is often difficult to identify <a href="https://www.theguardian.com/environment/article/2024/may/30/corporate-carbon-offsets-credits" target="_blank" rel="noopener">junk credits</a>. Despite this, high-quality projects do exist, and many universities have carefully-chosen carbon contribution schemes. For example, extensive research by the <a href="https://4c.cst.cam.ac.uk/" target="_blank" rel="noopener">University of Cambridge's Centre for Carbon Credits</a> means that the University requires contributions towards a <a href="https://redd.unfccc.int/" target="_blank" rel="noopener">REDD+</a> <a href="https://www.nature.com/articles/s41893-023-01256-9" target="_blank" rel="noopener">project in Sierra Leone</a>. 
               </p>
 
                           <div style="margin-bottom: 1.1em;" aria-hidden="true"></div>
@@ -545,15 +548,15 @@
 
             </p>
             <p>
-              Carbon contributions to a range of projects and prices can be made easily via sites such as <a href="https://www.goldstandard.org/" target="_blank">Gold Standard</a>, <a href="https://www.cooleffect.org/travel-offset" target="_blank">Cool Effect</a>, or <a href="https://www.greenfleet.com.au/collections/flight-offsets" target="_blank">Greenfleet</a>.
+              Carbon contributions to a range of projects and prices can be made easily via sites such as <a href="https://www.goldstandard.org/" target="_blank" rel="noopener">Gold Standard</a>, <a href="https://www.cooleffect.org/travel-offset" target="_blank" rel="noopener">Cool Effect</a>, or <a href="https://www.greenfleet.com.au/collections/flight-offsets" target="_blank" rel="noopener">Greenfleet</a>.
             </p>
 
 <!--               
-                We may contribute towards high-integrity carbon removal – <i>"capturing CO₂ from the atmosphere and storing it durably in geological, terrestrial or ocean reservoirs, or in products (<a href="https://www.stateofcdr.org/asset/State-of-Carbon-Dioxide-Removal-Edition-3_June-2026.pdf" target="_blank">Edwards et al., 2026, p.10</a>)"</i>. We frame this as a 'contribution' rather than an 'offset' (<a href="https://ssir.org/articles/entry/forest-contributions-carbon-offsets#" target="_blank"></a>Blanchard et al., 2024</a>) to re-emphasise the importance of behavioural and systemic reductions of our environmental impacts rather than seeing such purchases as a license to pollute. 
+                We may contribute towards high-integrity carbon removal – <i>"capturing CO₂ from the atmosphere and storing it durably in geological, terrestrial or ocean reservoirs, or in products (<a href="https://www.stateofcdr.org/asset/State-of-Carbon-Dioxide-Removal-Edition-3_June-2026.pdf" target="_blank" rel="noopener">Edwards et al., 2026, p.10</a>)"</i>. We frame this as a 'contribution' rather than an 'offset' (<a href="https://ssir.org/articles/entry/forest-contributions-carbon-offsets#" target="_blank" rel="noopener"></a>Blanchard et al., 2024</a>) to re-emphasise the importance of behavioural and systemic reductions of our environmental impacts rather than seeing such purchases as a license to pollute. 
                             
               
               
-              is an . It does not erase the impact of emitting in the first place, and <a href="https://doi.org/10.1038/d41586-025-03313-z" target="_blank">low-quality offsets risk delaying real action</a>. However, when paired with direct efforts to reduce and make travel more worthwhile, investing in high-integrity carbon removal directs vital funding to ecosystem restoration while signalling our acknowledgement of the urgency and need for accountability.
+              is an . It does not erase the impact of emitting in the first place, and <a href="https://doi.org/10.1038/d41586-025-03313-z" target="_blank" rel="noopener">low-quality offsets risk delaying real action</a>. However, when paired with direct efforts to reduce and make travel more worthwhile, investing in high-integrity carbon removal directs vital funding to ecosystem restoration while signalling our acknowledgement of the urgency and need for accountability.
               
             </p> -->
 
@@ -563,7 +566,7 @@
 </p>
                           <div style="margin-bottom: 1.1em;" aria-hidden="true"></div>
 
-              <p><i>Thanks to <a href="https://portfolio.jcu.edu.au/researchers/scott.heron" target="_blank">Scott Heron</a> and <a href="https://anil.recoil.org/" target="_blank">Anil Madhavapeddy</a> for their support and valuable insights</i>.
+              <p><i>Thanks to <a href="https://portfolio.jcu.edu.au/researchers/scott.heron" target="_blank" rel="noopener">Scott Heron</a> and <a href="https://anil.recoil.org/" target="_blank" rel="noopener">Anil Madhavapeddy</a> for their support and valuable insights</i>.
               </p>
                 
             <!-- to mitigating the effect of these emissions. At best, it contributes towards cancelling out emissions; at worst, they waste money and encourage business as usual. But, at the bare minimum, offsetting while acting on the call to arms which reverberated throughout the conference signals that we recognise the impact of our choices, the urgency of the problem, and our commitment to doing what we can to solve it. -->
@@ -575,7 +578,7 @@
             <p>
               Edges link people (or affiliations) who share authorship on an ICRS presentation.
               Non-attending co-authors appear on the graph but are not counted in attendance or emissions.
-              Related presentations use a local-hosted large language model (LLM) to surface similar abstracts for follow-up reading and possible collaborations!
+              Related presentations use a locally hosted large language model (LLM) to surface similar abstracts for follow-up reading and possible collaborations!
             </p>
           </section>
 
@@ -594,14 +597,14 @@
             <h3>Limitations</h3>
             <ul>
               <!-- <li>The delegate list is a pre-conference snapshot – late withdrawals still count toward emissions (though most would already have held tickets).</li> -->
-              <li>Some geographical pins use capital-city fallbacks when no institute address is known; hundreds of routes are country-level only, which can both under- or over-estimate distance to Auckland.</li>
+              <li>Some geographical pins use capital-city fallbacks when no institute address is known; hundreds of routes are country-level only, which can either under- or over-estimate distance to Auckland.</li>
               <li>Foreign postings (e.g. Bermuda Institute of Ocean Sciences staff based in New Caledonia) keep the institute name but map and route from the delegate's country (i.e. New Caledonia rather than Bermuda).</li>
-              <li>Flights assume economy class and a single great-circle leg – real multi-leg itineraries, aircraft type, and <a href="https://map.contrails.org/specific-effects/contrails" target="_blank">specific effect of contrails</a> are not modelled, so figures are indicative.</li>
+              <li>Flights assume economy class and a single great-circle leg – real multi-leg itineraries, aircraft type, and <a href="https://map.contrails.org/specific-effects/contrails" target="_blank" rel="noopener">specific effect of contrails</a> are not modelled, so figures are indicative.</li>
               <li>Estimates exclude daily local transport, accommodation, and conference operations.</li>
               <li>Non-speaking delegates appear on the map/emissions views but not in the network unless they are also listed as co-authors.</li>
               <li>Programme-only names (not on the delegate list) are retained for the network but excluded from attendance and emissions tallies.</li>
               <li>
-                The delegate count on the 'Map' and 'Emissions' tabs differ because some delegates requested privacy. These are only counted (anonymously) on the 'Emissions' tab.
+                The delegate counts on the 'Map' and 'Emissions' tabs differ because some delegates requested privacy. These are only counted (anonymously) on the 'Emissions' tab.
               </li>
               <li>Co-authorship is programme authorship only (talk or poster lists), not wider collaboration, and may have changed between submission and delivery.</li>
             </ul>
@@ -740,7 +743,7 @@
               <h3 id="share-about-title">Orlando Timmerman</h3>
               <p class="welcome-lead">
                 I'm Orlando Timmerman, a PhD student at the University of Cambridge, UK. I'm passionate about reefs and data science and believe we
-                can gather, share, and analyse data more effectively. Check out <a href="https://orlando-codes.com/" target="_blank">my site</a> for more!
+                can gather, share, and analyse data more effectively. Check out <a href="https://orlando-codes.com/" target="_blank" rel="noopener">my site</a> for more!
               </p>
             </aside>
           </div>

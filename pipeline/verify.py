@@ -59,23 +59,31 @@ def _person_name_keys(
     return {key for key in keys if key}
 
 
-def _emissions_attendees_by_name(pool: dict[str, Any]) -> dict[str, dict[str, Any]]:
-    by_name: dict[str, dict[str, Any]] = {}
-    for attendee in pool.get("attendees", []):
-        name = str(attendee.get("name") or "").strip()
-        if not name:
-            continue
-        by_name[normalize_person_name(name)] = attendee
-    return by_name
+class _AttendeePool:
+    """Emissions attendees indexed by person_key, with a name index for unkeyed rows only.
 
+    Matching by name alone would give two people with the same name one shared row
+    (and CO2e); the name fallback is limited to rows that carry no person_key.
+    """
 
-def _match_pool_row(
-    name_keys: set[str], pool: dict[str, dict[str, Any]]
-) -> dict[str, Any] | None:
-    for key in name_keys:
-        if key in pool:
-            return pool[key]
-    return None
+    def __init__(self, pool: dict[str, Any]):
+        self.by_key: dict[str, dict[str, Any]] = {}
+        self.by_name: dict[str, dict[str, Any]] = {}
+        for attendee in pool.get("attendees", []):
+            person_key = str(attendee.get("person_key") or "").strip()
+            name = str(attendee.get("name") or "").strip()
+            if person_key:
+                self.by_key[person_key] = attendee
+            elif name:
+                self.by_name[normalize_person_name(name)] = attendee
+
+    def match(self, person_key: str, name_keys: set[str]) -> dict[str, Any] | None:
+        if person_key and person_key in self.by_key:
+            return self.by_key[person_key]
+        for key in name_keys:
+            if key in self.by_name:
+                return self.by_name[key]
+        return None
 
 
 def verify_registry_coverage() -> dict[str, Any]:
@@ -225,20 +233,23 @@ def build_emissions_coverage_artifact(
     attended = people.loc[_truthy_series(people["attended"])].copy()
     index = AffiliationIndex.load()
 
-    speakers = _emissions_attendees_by_name(payload.get("speakers", {}))
-    delegates_pool = _emissions_attendees_by_name(
+    speakers = _AttendeePool(payload.get("speakers", {}))
+    delegates_pool = _AttendeePool(
         payload.get("all_delegates", payload.get("speakers", {}))
     )
     alias_map = _load_name_aliases_by_person()
 
-    leg_names: set[str] = set()
+    leg_keys: set[str] = set()
+    leg_names: set[str] = set()  # legs without a person_key only
     if legs_path and Path(legs_path).exists():
-        legs = pd.read_csv(legs_path)
-        leg_names = {
-            normalize_person_name(name)
-            for name in legs.get("presenter", pd.Series(dtype=str)).astype(str)
-            if str(name).strip()
-        }
+        legs = pd.read_csv(legs_path, dtype=str).fillna("")
+        leg_person_keys = legs.get("person_key", pd.Series("", index=legs.index))
+        for name, leg_key in zip(legs.get("presenter", pd.Series("", index=legs.index)), leg_person_keys):
+            leg_key = str(leg_key).strip()
+            if leg_key:
+                leg_keys.add(leg_key)
+            elif str(name).strip():
+                leg_names.add(normalize_person_name(name))
 
     estimate_names: set[str] = set()
     if estimates_path and Path(estimates_path).exists():
@@ -258,10 +269,10 @@ def build_emissions_coverage_artifact(
             person_key, str(person.get("canonical_name") or ""), alias_map
         )
         registry_geocoded = index.is_geocoded(organisation, country)
-        speaker_row = _match_pool_row(name_keys, speakers)
-        delegate_row = _match_pool_row(name_keys, delegates_pool)
+        speaker_row = speakers.match(person_key, name_keys)
+        delegate_row = delegates_pool.match(person_key, name_keys)
         co2e_kg = float(delegate_row.get("co2e_kg") or 0) if delegate_row else 0.0
-        has_travel_leg = any(key in leg_names for key in name_keys)
+        has_travel_leg = person_key in leg_keys or any(key in leg_names for key in name_keys)
         has_route_estimate = any(key in estimate_names for key in name_keys)
 
         if co2e_kg > 0:

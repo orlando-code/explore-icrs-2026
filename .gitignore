@@ -24,11 +24,13 @@ data/ne_110m_admin_0_countries.zip
 data/natural_earth/
 data/affiliation_duplicate_summary*
 
-# Organisers' delegate list and its raw text dump. Kept local: the site only
-# needs the derived data/delegates.json, and the PDF is not ours to republish.
+# Organisers' delegate list, its raw text dump and the parsed JSON. Kept local
+# (scrubbed from history): the site only publishes the derived js/ exports, and
+# the list is not ours to republish.
 data/cache/
 data/sources/delegate_list_230726.pdf
 data/sources/delegates_layout.txt
+data/sources/delegates.json
 
 outputs/
 .sectest/
@@ -274,5 +276,6 @@ backend/offsets*.db
 backend/snapshots/offsets*.db
 .mplconfig/
 
+# docs/ holds private ops notes; none are published.
 docs/
 author_list_in_progress*.csv

@@ -332,11 +332,34 @@ def resolve_compound_org_country(organisation: str, country: str, *, data_dir: P
         country = ''
     if not organisation:
         return (organisation, country)
-    from src.registry.affiliation_registry import _build_org_redirects, _resolve_attendee_org_country, load_affiliation_review
-    reviews = load_affiliation_review()
-    if reviews.empty:
+    from src.registry.affiliation_registry import _resolve_attendee_org_country
+    redirects = _compound_org_redirects()
+    if redirects is None:
         return (organisation, country)
-    return _resolve_attendee_org_country(organisation, country, _build_org_redirects(reviews))
+    return _resolve_attendee_org_country(organisation, country, redirects)
+
+# (file signature, alias table, redirects): rebuilt only when the reviewed-affiliation CSV
+# changes or the alias table (used by canonical_affiliation_key) is reloaded.
+_COMPOUND_REDIRECTS_CACHE: tuple[tuple, Any, dict[str, tuple[str, str, str]] | None] | None = None
+
+def _compound_org_redirects() -> dict[str, tuple[str, str, str]] | None:
+    """Redirect table from the reviewed-affiliation CSV, or None when there is no review data."""
+    global _COMPOUND_REDIRECTS_CACHE
+    from src.data_paths import AFFILIATION_REVIEWED_CSV
+    from src.geocoding.geocode import load_affiliation_display_aliases
+    from src.registry.affiliation_registry import _build_org_redirects, load_affiliation_review
+    aliases = load_affiliation_display_aliases()
+    try:
+        stat = AFFILIATION_REVIEWED_CSV.stat()
+        signature: tuple = (str(AFFILIATION_REVIEWED_CSV), stat.st_mtime_ns, stat.st_size)
+    except OSError:
+        signature = (str(AFFILIATION_REVIEWED_CSV), None, None)
+    cache = _COMPOUND_REDIRECTS_CACHE
+    if cache is None or cache[0] != signature or cache[1] is not aliases:
+        reviews = load_affiliation_review()
+        cache = (signature, aliases, None if reviews.empty else _build_org_redirects(reviews))
+        _COMPOUND_REDIRECTS_CACHE = cache
+    return cache[2]
 
 def resolve_compound_affiliation_string(affiliation: str, *, data_dir: Path | str='data') -> str:
     """Return affiliation text with compound orgs mapped to reviewed primary."""

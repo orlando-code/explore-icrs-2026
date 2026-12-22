@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 from functools import lru_cache
-from pathlib import Path
 
 from src.geography.country_continents import continent_for_country, load_country_continents
 from src.data_paths import COUNTRY_BOUNDARIES_CENTROIDS_JSON, COUNTRY_NEIGHBOURS_JSON

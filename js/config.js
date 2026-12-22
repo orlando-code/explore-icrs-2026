@@ -47,6 +47,14 @@ function apiBaseUrl(apiUrl) {
   return apiUrl.replace(/\/[^/]+\/?$/, "");
 }
 
+/** App root path set by index.html's base-path script (URL minus any /<tab> slug). */
+function appRootPath() {
+  const fromHtml = document.documentElement?.dataset?.appBase;
+  if (fromHtml) return fromHtml;
+  const path = location.pathname || "/";
+  return path.endsWith("/") ? path : path.replace(/[^/]*$/, "");
+}
+
 /** Prefer canonical/meta base path; fall back to the directory of this page. */
 export function effectiveSiteBasePath() {
   if (SITE_BASE_PATH) return SITE_BASE_PATH;
@@ -59,10 +67,8 @@ export function effectiveSiteBasePath() {
       /* ignore */
     }
   }
-  if (typeof location === "undefined") return "";
-  const path = location.pathname || "/";
-  if (path.endsWith("/")) return path;
-  return `${path.replace(/\/[^/]*$/, "")}/`;
+  if (typeof document === "undefined") return "";
+  return appRootPath();
 }
 
 /**
@@ -158,6 +164,5 @@ export function canonicalSiteUrl() {
   if (SITE_BASE_PATH) {
     return `${location.origin}${SITE_BASE_PATH}`;
   }
-  const path = location.pathname.endsWith("/") ? location.pathname : `${location.pathname}/`;
-  return `${location.origin}${path}`;
+  return `${location.origin}${appRootPath()}`;
 }

@@ -149,17 +149,27 @@ def _merge_attended_delegates_into_locations(
     """Add attended non-presenters to an existing affiliation pin when one already exists."""
     from src.geocoding.geocode import canonical_affiliation_key
 
+    # Same-named pins can exist in several countries (e.g. a US and a USVI office), so
+    # match on name + country first and only then fall back to the largest same-named pin.
+    by_key_country: dict[tuple[str, str], dict[str, Any]] = {}
     by_key: dict[str, dict[str, Any]] = {}
     for location in locations:
         affiliation = str(location.get('affiliation') or '').strip()
         key = canonical_affiliation_key(affiliation)
-        if key:
+        if not key:
+            continue
+        code = str(location.get('country_code') or '').strip().upper()
+        if code:
+            by_key_country.setdefault((key, code), location)
+        current = by_key.get(key)
+        if current is None or len(location.get('speaker_details') or []) > len(current.get('speaker_details') or []):
             by_key[key] = location
 
     merged = 0
     for record in attended_records:
         affiliation_key = canonical_affiliation_key(str(record.get('affiliation') or ''))
-        location = by_key.get(affiliation_key)
+        code = str(record.get('country_code') or '').strip().upper()
+        location = by_key_country.get((affiliation_key, code)) or by_key.get(affiliation_key)
         if location is None:
             continue
         existing_keys = {

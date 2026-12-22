@@ -24,7 +24,7 @@ Every person gets an `icrs-p-*` key. Official delegate IDs are written to the lo
 ## Build
 
 ```bash
-python scripts/build_pipeline.py registry
+python scripts/pipeline/build_pipeline.py registry
 ```
 
 Outputs:
@@ -90,6 +90,6 @@ full_name,organisation,notes
 Kelly Lumpkin,Georgia Institute of Technology,Speaker; PDF also has truncated row as Kelly
 ```
 
-Then rebuild: `python scripts/build_pipeline.py registry affiliations`.
+Then rebuild: `python scripts/pipeline/build_pipeline.py registry affiliations`.
 
 For organisations with no programme affiliation and empty delegate organisation (e.g. Dr Mickael Leclercq), look up the institution in the offset registration or contacts data and add a `delegate_organisation_overrides.csv` row, or edit `delegates.json` directly.

@@ -173,11 +173,14 @@ Return-trip **[CO₂e](https://www.climatepartner.com/en/knowledge/glossary/carb
 
 | Origin                                                                   | Assumption                                                                                                                                                        |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Outside New Zealand, or >400 km from Auckland (that includes Wellington) | Return **economy flight** to Auckland                                                                                                                             |
-| New Zealand, within ~400 km                                              | Return **shared car** trip with average occupancy (1.54 according to the [New Zealand transport agency](https://www.nzta.govt.nz/resources/research/reports/399)) |
+| Outside New Zealand                                                      | Return **economy flight** to Auckland                                                                                                                             |
+| New Zealand, >400 km (great-circle) from Auckland, e.g. Wellington       | Return **economy flight** to Auckland from the nearest city with flights (Wellington, Christchurch, Dunedin, Nelson, …)                                           |
+| New Zealand, within 400 km                                               | Return **shared car** trip with average occupancy (1.54 according to the [New Zealand transport agency](https://www.nzta.govt.nz/resources/research/reports/399)); the range spans 4 occupants to driving alone |
 
 
 Route emissions come from the **[emissions.dev](https://emissions.dev) Travel API**. Flights are assumed to be in economy class: premium economy and business would incur **1.6×** and **2.9×** multipliers respectively.
+
+The API geocodes each origin from free text, which can misplace an organisation name (one resolved to Kathmandu instead of Indonesia). Every route's resolved origin is checked against our own geocode; where it lands more than 100 km away, the route is re-queried with the town or region around our coordinates (or the delegate country's capital, for delegates whose institute is abroad). The corrected place names are listed in `data/overrides/emissions_origin_locations.csv`.
 
 **Headline figures (delegates pool):** estimated travel CO₂e across **checked-in** delegates with geocoded affiliations and cached routes. The emissions tab notes how many July-list delegates did not check in; totals are an **underestimate** because empty booked seats from last-minute drop-outs are not counted.
 

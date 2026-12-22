@@ -26,9 +26,10 @@ function resolveAssetUrl(path) {
   const trimmed = String(path || "").trim();
   if (!trimmed) return "";
   if (/^https?:\/\//i.test(trimmed)) return trimmed;
-  const base = SITE_BASE_PATH || "/";
   const relative = trimmed.replace(/^\//, "");
-  return `${base}${relative}`;
+  if (SITE_BASE_PATH) return `${SITE_BASE_PATH}${relative}`;
+  // document.baseURI is the app root (see the base-path script in index.html).
+  return new URL(relative, document.baseURI).href;
 }
 
 export function mixChannel(low, high, share) {

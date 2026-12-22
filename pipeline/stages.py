@@ -2,11 +2,9 @@
 
 from __future__ import annotations
 
-import json
 import subprocess
 import sys
 from pathlib import Path
-from typing import Any
 
 import pandas as pd
 
@@ -323,14 +321,18 @@ def run_geocode(
 
 
 def run_export_site(config: PipelineConfig, *, quiet: bool = False) -> StageReport:
-    """Stage 5: Export map site JS modules via existing export script."""
+    """Stage 6: Export map site JS modules via existing export script."""
     report = StageReport(stage="export-site", ok=True)
     script = config.root / "scripts" / "pipeline" / "export_attendee_site.py"
     args = [sys.executable, str(script), "--output", str(config.locations_js)]
     if quiet:
         args.append("--quiet")
 
-    subprocess.run(args, check=True, cwd=config.root)
+    try:
+        subprocess.run(args, check=True, cwd=config.root)
+    except subprocess.CalledProcessError as exc:
+        report.add_error(f"{script.name} exited with status {exc.returncode}")
+        return report
 
     for path in (config.locations_js, config.talks_js):
         if not path.exists():
@@ -368,7 +370,7 @@ def run_emissions(
     requery_all: bool = False,
     quiet: bool = False,
 ) -> StageReport:
-    """Stage 6: Build emissions-data.js from geocoded legs and travel route cache."""
+    """Stage 7: Build emissions-data.js from geocoded legs and travel route cache."""
     from src.emissions.emissions_build import build_emissions_site
 
     report = StageReport(stage="emissions", ok=True)

@@ -559,7 +559,7 @@ export function createEmissionsView(
 
     elements.legend.innerHTML = `
       <h3>Point size · travel CO₂e (log scale)</h3>
-      <p class="legend-intro">Return-trip estimates per affiliation (flights unless already based in Auckland). We assume economy flights for international travellers; premium economy and business class are roughly <strong>${premiumEconomyMultLabel}×</strong> and <strong>${businessMultLabel}×</strong> higher respectively.</p>
+      <p class="legend-intro">Return-trip estimates per affiliation (flights, except a shared car for New Zealand delegates within 400&nbsp;km of Auckland). We assume economy flights for international travellers; premium economy and business class are roughly <strong>${premiumEconomyMultLabel}×</strong> and <strong>${businessMultLabel}×</strong> higher respectively.</p>
       ${sampleRows}
       <p class="legend-note">Click a bar or map point to show the route to Auckland, or toggle routes for all affiliations.</p>
     `;
@@ -798,7 +798,7 @@ export function createEmissionsView(
   function renderAssumptions() {
     const nzTransport =
       emissionsData.meta.assumptions?.nz_transport ||
-      "Return shared car trip for attendees in New Zealand.";
+      "Return shared car trip for New Zealand attendees within 400 km of Auckland; flights from further away.";
     elements.assumptions.innerHTML = `
       <p>${escapeHtml(economyAssumptionNote())}</p>
       <p>${escapeHtml(nzTransport)}</p>

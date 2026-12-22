@@ -127,6 +127,9 @@ def coords_plausible_for_country(lat: float, lon: float, country: str) -> bool:
     return _haversine_km(lat, lon, ref_lat, ref_lon) <= _MAX_PLAUSIBLE_COUNTRY_DISTANCE_KM
 
 
+_US_TERRITORY_ISO2 = frozenset({"PR", "GU", "VI", "AS", "MP"})
+
+
 def organisation_country_mismatch(organisation: str, country: str) -> bool:
     """True when the organisation name implies a home country different from delegate country."""
     from src.geocoding.geocode import _institution_rule
@@ -147,7 +150,14 @@ def organisation_country_mismatch(organisation: str, country: str) -> bool:
     stated_iso = country_to_iso2(country)
     stated_cf = country.casefold()
     for hint in implied:
-        hint_iso = country_to_iso2(hint)
+        hint_iso = country_to_iso2(hint) or country_to_iso2(hint.rsplit(",", 1)[-1].strip())
+        # US delegates at a university in a US territory (UPR, UOG, UVI) are at home.
+        if stated_iso == "US" and hint_iso in _US_TERRITORY_ISO2:
+            return False
+    for hint in implied:
+        # Region hints such as "Hawaii, USA" or "Pohnpei, Federated States of Micronesia"
+        # carry their country after the last comma.
+        hint_iso = country_to_iso2(hint) or country_to_iso2(hint.rsplit(",", 1)[-1].strip())
         if hint_iso and stated_iso and hint_iso == stated_iso:
             return False
         if hint.casefold() == stated_cf:

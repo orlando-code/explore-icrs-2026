@@ -20,6 +20,7 @@ import { createMapView } from "./map.js";
 import { createNetworkView } from "./network.js";
 import { createEmissionsView } from "./emissions-view.js";
 import { createShareView } from "./more.js";
+import { pathForTab, tabForSlug, tabFromPath } from "./router.js";
 import {
   escapeHtml,
   buildDelegateIndex,
@@ -33,6 +34,7 @@ import {
   handleSuggestionListKeydown,
   countUniqueCountries,
   countUniqueDelegates,
+  formatMapAffiliationLabel,
 } from "./utils.js";
 
 setDelegatePersonKeyAliases(DELEGATE_PERSON_KEY_ALIASES);
@@ -280,10 +282,10 @@ function renderResults({
           const peopleLabel = nonSpeaking
             ? `${speakers} speaker${speakers === 1 ? "" : "s"} · ${nonSpeaking} non-speaking`
             : `${location.speaker_count} delegate${location.speaker_count === 1 ? "" : "s"}`;
-          return `${peopleLabel} · On author lists of ${location.talk_count} talk${location.talk_count === 1 ? "" : "s"} · ${(location.connection_count || 0).toLocaleString()} talk${location.connection_count === 1 ? "" : "s"}`;
+          return `${peopleLabel} · ${location.talk_count} talk${location.talk_count === 1 ? "" : "s"} · ${(location.connection_count || 0).toLocaleString()} co-authorship link${location.connection_count === 1 ? "" : "s"}`;
         })();
     btn.innerHTML = `
-      <div class="affiliation">${escapeHtml(location.affiliation)}</div>
+      <div class="affiliation">${escapeHtml(formatMapAffiliationLabel(location))}</div>
       <div class="meta">${metaText}</div>
     `;
     btn.addEventListener("click", () => selectLocation(location.id));
@@ -513,7 +515,8 @@ function showEmissionsHintIfNeeded() {
 
 function tabForHash(hash) {
   if (!hash) return null;
-  if (VALID_TABS.has(hash)) return hash;
+  const slugTab = tabForSlug(hash);
+  if (slugTab) return slugTab;
   if (hash === "methods-panel" || hash === "methods-offsetting" || hash.startsWith("methods-")) {
     return "methods";
   }
@@ -526,7 +529,12 @@ function tabForHash(hash) {
 function navigateToHash({ scroll = true } = {}) {
   const hash = decodeURIComponent(location.hash.slice(1));
   const tab = tabForHash(hash);
-  if (tab) setTab(tab);
+  if (tab) {
+    // Legacy "#emissions"-style links: move the tab into the path and drop the hash.
+    const keepHash = !tabForSlug(hash);
+    setTab(tab, { history: "replace", keepHash });
+    if (!keepHash) return;
+  }
   if (!hash || !scroll) return;
 
   requestAnimationFrame(() => {
@@ -547,10 +555,24 @@ function openShareContact(event) {
   });
 }
 
-function setTab(tab) {
+/** Reflect the active tab in the URL path (e.g. …/explore-icrs-2026/emissions). */
+function syncTabUrl(tab, mode, keepHash) {
+  if (!mode) return;
+  const url = `${pathForTab(tab)}${keepHash ? location.hash : ""}`;
+  if (`${location.pathname}${location.hash}` === url) return;
+  if (mode === "push") history.pushState(null, "", url);
+  else history.replaceState(null, "", url);
+}
+
+/**
+ * @param {string} tab
+ * @param {{ history?: "push" | "replace" | false, keepHash?: boolean }} [options]
+ */
+function setTab(tab, { history: historyMode = "push", keepHash = false } = {}) {
   if (!VALID_TABS.has(tab)) tab = "map";
   activeTab = tab;
   storeTab(tab);
+  syncTabUrl(tab, historyMode, keepHash);
   els.tabButtons.forEach((button) => {
     button.classList.toggle("active", button.dataset.tab === tab);
   });
@@ -896,17 +918,48 @@ renderResults({
 });
 mapView.applySearch("", { fly: false });
 
-const initialSearchQuery = new URLSearchParams(location.search).get("query");
+const initialParams = new URLSearchParams(location.search);
+const initialSearchQuery = initialParams.get("query");
 if (initialSearchQuery && els.query) {
   els.query.value = initialSearchQuery;
   mapView.applySearch(initialSearchQuery);
-  const cleanUrl = `${location.pathname}${location.hash}`;
-  history.replaceState(null, "", cleanUrl);
 }
+// ?route=<tab> is set by 404.html when a static host can't serve /<base>/<tab> directly.
+const initialRouteTab = tabForSlug(initialParams.get("route"));
+initialParams.delete("query");
+initialParams.delete("route");
+const remainingSearch = initialParams.toString();
+history.replaceState(
+  null,
+  "",
+  `${location.pathname}${remainingSearch ? `?${remainingSearch}` : ""}${location.hash}`
+);
 
-setTab(location.hash ? tabForHash(decodeURIComponent(location.hash.slice(1))) || getStoredTab() : getStoredTab());
+const initialHashTab = tabForHash(decodeURIComponent(location.hash.slice(1)));
+setTab(initialRouteTab || tabFromPath() || initialHashTab || getStoredTab(), {
+  history: "replace",
+  keepHash: true,
+});
 if (location.hash) navigateToHash();
 window.addEventListener("hashchange", () => navigateToHash());
+window.addEventListener("popstate", () => {
+  const hashTab = tabForHash(decodeURIComponent(location.hash.slice(1)));
+  setTab(hashTab || tabFromPath() || "map", { history: false });
+});
+
+// <base href> points at the app root, so plain "#anchor" links would otherwise
+// navigate away from the current tab path; keep them in-page instead.
+document.addEventListener("click", (event) => {
+  if (event.defaultPrevented || event.button !== 0) return;
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const link = event.target.closest?.('a[href^="#"]');
+  if (!link || link.target) return;
+  const hash = link.getAttribute("href");
+  if (hash.length < 2) return;
+  event.preventDefault();
+  history.pushState(null, "", `${location.pathname}${location.search}${hash}`);
+  navigateToHash();
+});
 
 const WELCOME_STORAGE_KEY = "icrs-intro-dismissed";
 

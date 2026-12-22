@@ -3,7 +3,7 @@ import {
   buildDisplayPositions,
   buildMapLocationPool,
   escapeHtml,
-  formatDistance,
+  formatMapAffiliationLabel,
   locationMatchesQuery,
   matchedSpeakersForLocation,
   locationCorrectionMailto,
@@ -11,7 +11,6 @@ import {
   setTalkFormatElement,
   buildPersonNameSearchHits,
   findLocationIdByAffiliation,
-  resolveCanonicalPersonName,
   isRegistryPersonKey,
   personKeyFromRecord,
   speakerIdentityKey,
@@ -478,7 +477,7 @@ export function createMapView(
 
     elements.hoverCard.hidden = false;
     updateLocationInfo(location);
-    elements.hoverAffiliation.textContent = location.affiliation;
+    elements.hoverAffiliation.textContent = formatMapAffiliationLabel(location);
     if (location.delegate_only) {
       const delegateCount =
         location.non_speaking_delegate_count ||
@@ -508,7 +507,7 @@ export function createMapView(
         return `${speakerLabel} · ${nonSpeaking} non-speaking delegate${nonSpeaking === 1 ? "" : "s"}`;
       })(),
       `${location.talk_count} talk${location.talk_count === 1 ? "" : "s"}`,
-      `${(location.connection_count || 0).toLocaleString()} talk${location.connection_count === 1 ? "" : "s"} on author lists`,
+      `${(location.connection_count || 0).toLocaleString()} co-authorship link${location.connection_count === 1 ? "" : "s"}`,
       location.geocode_level ? `${location.geocode_level} geocode` : null,
     ]
       .filter(Boolean)

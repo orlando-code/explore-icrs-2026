@@ -26,8 +26,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "stages",
         nargs="*",
-        choices=[*PIPELINE_STAGES, "all"],
-        help="Stages to run (default: all). Use 'all' for the full pipeline.",
+        # Validated below: argparse rejects an empty list against `choices` on some
+        # Python versions, which broke a bare call, --from and --summary.
+        metavar="STAGE",
+        help=(
+            f"Stages to run (default: all). One or more of: {', '.join([*PIPELINE_STAGES, 'all'])}."
+        ),
     )
     parser.add_argument(
         "--from",
@@ -65,7 +69,14 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Print verification summary from existing reports and exit.",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+    unknown = [stage for stage in args.stages if stage not in (*PIPELINE_STAGES, "all")]
+    if unknown:
+        parser.error(
+            f"invalid stage(s): {', '.join(unknown)} "
+            f"(choose from {', '.join([*PIPELINE_STAGES, 'all'])})"
+        )
+    return args
 
 
 def resolve_stages(args: argparse.Namespace) -> list[str]:

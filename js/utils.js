@@ -528,6 +528,15 @@ export function applyAffiliationGeocodeOverrides(locations) {
   return locations.map((location) => {
     const override = geocodeOverrideForAffiliation(location.affiliation);
     if (!override) return location;
+    const homeCountry = AFFILIATION_INSTITUTE_HOME_COUNTRY.get(
+      affiliationMapKey(location.affiliation)
+    );
+    if (homeCountry) {
+      const countryCode = String(location.country_code || "").trim().toUpperCase();
+      if (countryCode && countryCode !== homeCountry) {
+        return location;
+      }
+    }
     const lat = Number(location.lat);
     const lon = Number(location.lon);
     if (
@@ -731,6 +740,24 @@ export function affiliationMapKey(affiliation) {
     }
   }
   return canonicalAffiliationKey(normalized.toLowerCase());
+}
+
+/** ISO-2 home country for institutes with foreign-delegate anchor pins elsewhere. */
+const AFFILIATION_INSTITUTE_HOME_COUNTRY = new Map([
+  [affiliationMapKey("James Cook University"), "AU"],
+]);
+
+export function formatMapAffiliationLabel(location) {
+  const name = String(location?.affiliation || "").trim();
+  if (!name) return "";
+  const code = String(location?.country_code || "").trim().toUpperCase();
+  const country = String(location?.country || "").trim();
+  const home = AFFILIATION_INSTITUTE_HOME_COUNTRY.get(affiliationMapKey(name));
+  if (home && code && code !== home) {
+    if (country) return `${name} (${country})`;
+    return `${name} (${code})`;
+  }
+  return name;
 }
 
 /** Keys used to match speaker vs delegate-only map pins (org with and without country). */

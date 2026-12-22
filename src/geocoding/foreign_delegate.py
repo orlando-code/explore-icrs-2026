@@ -12,7 +12,7 @@ from typing import Any
 
 import pandas as pd
 
-from src.data_paths import AFFILIATION_REGISTRY_CSV, REGISTRY
+from src.data_paths import AFFILIATION_REGISTRY_CSV
 from src.geocoding.capital_coords import (
     _countries_implied_by_organisation,
     coords_plausible_for_country,

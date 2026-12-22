@@ -35,3 +35,4 @@ Optional post-export: `scripts/site/bundle_static_site.mjs` for GitHub Pages sub
 | `talk-similarity.js` | Lookup helpers over `talk-similarities.js` data |
 | `celebration.js` | Map pin celebration animation |
 | `more.js` | “More” tab (QR, links) |
+| `router.js` | Path-based tab URLs (`…/explore-icrs-2026/emissions`); pairs with the base-path script in `index.html` and `404.html` |

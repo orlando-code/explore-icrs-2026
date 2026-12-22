@@ -10,7 +10,6 @@ from src.registry.check_in_attendance import (
     _is_privacy_released,
     _is_privacy_restricted,
     apply_check_in_attendance,
-    load_check_in_attendees,
     resolve_check_in_delegates_path,
 )
 

@@ -10,7 +10,7 @@ export function createShareView(_siteData, elements) {
     ) {
       return canonicalSiteUrl();
     }
-    return location.href.split("#")[0];
+    return document.baseURI.split("#")[0];
   }
 
   function setStatus(message, isError = false) {

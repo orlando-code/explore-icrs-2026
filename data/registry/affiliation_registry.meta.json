@@ -1,16 +1,16 @@
 {
-  "affiliations_total": 809,
-  "unique_variants": 1074,
-  "in_delegate_list": 756,
-  "in_programme": 649,
-  "with_attendees": 696,
-  "geocoded_ok_or_fallback": 808,
+  "affiliations_total": 771,
+  "unique_variants": 1134,
+  "in_delegate_list": 733,
+  "in_programme": 618,
+  "with_attendees": 686,
+  "geocoded_ok_or_fallback": 770,
   "geocode_missing_or_failed": 1,
-  "plot_on_map": 796,
-  "display_aliases_applied": 295,
-  "geocode_override_pins": 77,
-  "reviewed_rows_applied": 51,
-  "compound_redirects": 3,
+  "plot_on_map": 762,
+  "display_aliases_applied": 460,
+  "geocode_override_pins": 115,
+  "reviewed_rows_applied": 41,
+  "compound_redirects": 0,
   "secondary_only_hidden": 0,
-  "geocode_coverage_pct": 99.88
+  "geocode_coverage_pct": 99.87
 }

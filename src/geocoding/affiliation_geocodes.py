@@ -5,7 +5,7 @@ from pathlib import Path
 from typing import Any
 import pandas as pd
 from src.geocoding.capital_coords import coords_plausible_for_country, organisation_country_mismatch, resolve_capital_fallback, resolve_country_anchor_fallback
-from src.sources.delegates import normalize_person_name, country_to_iso2
+from src.sources.delegates import COUNTRY_ALIASES, normalize_person_name
 from src.registry.affiliation_registry import parse_affiliation_parts
 from src.geocoding.geocode import DEFAULT_OVERRIDES_PATH, _lookup_override, canonical_affiliation_key
 from src.util.json_io import load_json
@@ -125,6 +125,16 @@ def _accept_org_country_hit(hit: dict[str, Any] | None, *, organisation: str, co
         return hit
     return _capital_fallback_record(organisation, country, affiliation)
 
+def _org_country_exact_hit(organisation: str, country: str, *, affiliation: str, lookup: dict[str, Any]) -> dict[str, Any] | None:
+    """Geocode-CSV hit for organisation + country, without any capital fallback."""
+    composite = f'{organisation}, {country}'
+    hit = lookup['by_affiliation'].get(composite.casefold())
+    hit = _accept_org_country_hit(hit, organisation=organisation, country=country, affiliation=affiliation)
+    if hit is not None:
+        return hit
+    hit = lookup['by_org_country'].get((organisation.casefold(), country.casefold()))
+    return _accept_org_country_hit(hit, organisation=organisation, country=country, affiliation=affiliation)
+
 def _org_country_hit(organisation: str, country: str, *, affiliation: str, lookup: dict[str, Any]) -> dict[str, Any] | None:
     anchor_hit = _capital_fallback_record(organisation, country, affiliation)
     if organisation_country_mismatch(organisation, country) and anchor_hit is not None:
@@ -156,6 +166,11 @@ def resolve_geocode(affiliation: str, *, presenter: str='', lookup: dict[str, An
     if not affiliation:
         return None
     organisation, country = parse_affiliation_parts(affiliation)
+    canonical_country = COUNTRY_ALIASES.get(country.casefold()) if country else None
+    if canonical_country and canonical_country != country:
+        # "University of Amsterdam, Nederland" must find the "…, Netherlands" geocode.
+        country = canonical_country
+        affiliation = f'{organisation}, {country}' if organisation else affiliation
     if not country and presenter:
         delegate = delegate_lookup or _delegate_org_country_lookup()
         match = delegate.get(normalize_person_name(presenter)) or delegate.get(presenter.strip().casefold())
@@ -172,9 +187,23 @@ def resolve_geocode(affiliation: str, *, presenter: str='', lookup: dict[str, An
             override['affiliation'] = affiliation
             return override
     if lookup_org and country:
-        hit = _org_country_hit(lookup_org, country, affiliation=affiliation, lookup=lookup)
-        if hit is not None:
-            return hit
+        # Foreign-delegate anchors (organisation implies another country) win outright.
+        if organisation_country_mismatch(lookup_org, country):
+            anchor_hit = _capital_fallback_record(lookup_org, country, affiliation)
+            if anchor_hit is not None:
+                return anchor_hit
+        # Try every candidate organisation (raw text, reviewed alias, display name) before
+        # any capital fallback: mojibake text such as "Hawai?i - M?noa" only matches once
+        # its alias is applied.
+        tried: set[str] = set()
+        for candidate in lookup_candidates:
+            candidate_org = parse_affiliation_parts(candidate)[0] or candidate
+            if candidate_org.casefold() in tried:
+                continue
+            tried.add(candidate_org.casefold())
+            hit = _org_country_exact_hit(candidate_org, country, affiliation=affiliation, lookup=lookup)
+            if hit is not None:
+                return hit
     for candidate in lookup_candidates:
         hit = lookup['by_affiliation'].get(candidate.casefold())
         if hit is not None:
@@ -194,6 +223,8 @@ def resolve_geocode(affiliation: str, *, presenter: str='', lookup: dict[str, An
                 return country_matches[0]
         elif len(candidates) == 1 and (not organisation_country_mismatch(lookup_org, country)):
             return candidates[0]
+    if lookup_org and country:
+        return _capital_fallback_record(lookup_org, country, affiliation)
     return None
 
 def export_geocode_overrides_js(save_path: str | Path='js/geocode-overrides.js') -> Path:

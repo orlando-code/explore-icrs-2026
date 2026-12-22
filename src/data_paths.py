@@ -50,6 +50,7 @@ DELEGATE_EMISSIONS_ORIGIN_OVERRIDES_CSV = (
     OVERRIDES / "delegate_emissions_origin_overrides.csv"
 )
 DELEGATE_EMISSIONS_EXCLUDED_CSV = OVERRIDES / "delegate_emissions_excluded.csv"
+EMISSIONS_ORIGIN_LOCATIONS_CSV = OVERRIDES / "emissions_origin_locations.csv"
 MAP_EXCLUDED_NAMES_TXT = OVERRIDES / "map_excluded_names.txt"
 MAP_EXCLUDED_NAMES_JSON = OVERRIDES / "map_excluded_names.json"
 CHECK_IN_OVERRIDES_CSV = OVERRIDES / "check_in_overrides.csv"
@@ -68,6 +69,7 @@ NATIONAL_PER_CAPITA_JSON = GEOGRAPHY / "national_per_capita_co2.json"
 TRAVEL_EMISSIONS_CACHE_JSON = CACHE / "travel_emissions_cache.json"
 GOOGLE_GEOCODE_CACHE_JSON = CACHE / "google_geocode_cache.json"
 REVERSE_GEOCODE_CACHE_JSON = CACHE / "reverse_geocode_cache.json"
+EMISSIONS_ORIGIN_REVERSE_CACHE_JSON = CACHE / "emissions_origin_reverse_cache.json"
 
 # Relative paths for static site / JS exports (from site root)
 COUNTRY_BOUNDARIES_REL = "data/geography/country_boundaries.geojson"

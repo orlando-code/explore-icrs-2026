@@ -12,7 +12,6 @@ from src.geocoding.affiliation_geocodes import (
     _capital_fallback_record,
     _override_hit,
     build_geocode_lookup,
-    load_geocode_overrides,
     load_geocode_source_frames,
     resolve_geocode,
 )
@@ -33,7 +32,6 @@ from src.geocoding.geocode import (
     affiliation_base_name,
     affiliation_display_name,
     affiliation_lookup_keys,
-    canonical_affiliation_key,
     load_affiliation_display_aliases,
     resolve_affiliation_alias,
 )

@@ -7,7 +7,6 @@ through this module instead of re-deriving identity from bare names.
 from __future__ import annotations
 
 from functools import lru_cache
-from typing import Any
 
 import pandas as pd
 

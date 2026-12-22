@@ -1,6 +1,11 @@
 /** Generated from data/geocodes/geocode_overrides.json – do not edit by hand. */
 export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
   [
+    "Alfred Wegener Institute For Marine And Polar Research (awi), Germany",
+    53.53326,
+    8.58052
+  ],
+  [
     "Auckland University of Technology",
     -36.8536098,
     174.7664805
@@ -11,9 +16,109 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     147.05558077860096
   ],
   [
+    "Bernice Pauahi Bishop Museum",
+    21.3329195,
+    -157.8706127
+  ],
+  [
+    "Cal Poly Humboldt, United States",
+    40.87473,
+    -124.07893
+  ],
+  [
+    "California State University, Monterey Bay And Moss Landing Marine Laboratories, United States",
+    36.79385,
+    -121.78736
+  ],
+  [
+    "California State University, United States",
+    33.78382,
+    -118.11409
+  ],
+  [
+    "Caraga State University",
+    8.95745,
+    125.59743
+  ],
+  [
+    "Caraga State University / National Sun Yat-sen",
+    8.95745,
+    125.59743
+  ],
+  [
+    "Caraga State University / National Sun Yat-sen University",
+    8.95745,
+    125.59743
+  ],
+  [
+    "Caraga State University / National Sun Yat-sen University, Philippines",
+    8.95745,
+    125.59743
+  ],
+  [
+    "Caraga State University / National Sun Yat-sen, Philippines",
+    8.95745,
+    125.59743
+  ],
+  [
+    "Caraga State University, Philippines",
+    8.95745,
+    125.59743
+  ],
+  [
+    "Center For Research And Advanced Studies Ipn-mérida Unit, Mexico",
+    20.9673702,
+    -89.5925857
+  ],
+  [
     "Chinese University of Hong Kong",
     22.419625,
     114.2067606
+  ],
+  [
+    "CIMAS",
+    25.7321908,
+    -80.1637945
+  ],
+  [
+    "Cooperative Institute for Marine and Atmospheric Research",
+    21.29745,
+    -157.81642
+  ],
+  [
+    "Cooperative Institute for Marine and Atmospheric Research, United States",
+    21.29745,
+    -157.81642
+  ],
+  [
+    "Cooperative Institute For Marine and Atmospheric Studies",
+    25.7321908,
+    -80.1637945
+  ],
+  [
+    "Cooperative Institute For Marine and Atmospheric Studies, United States",
+    25.7321908,
+    -80.1637945
+  ],
+  [
+    "Cooperative Institute for Marine and Atmospheric Studies, University of Miami",
+    25.7321908,
+    -80.1637945
+  ],
+  [
+    "Cooperative Institute for Marine and Atmospheric Studies, University of Miami, United States",
+    25.7321908,
+    -80.1637945
+  ],
+  [
+    "Cooperative Institute Of Marine and Atmospheric Research",
+    21.29745,
+    -157.81642
+  ],
+  [
+    "Cooperative Institute Of Marine and Atmospheric Research, United States",
+    21.29745,
+    -157.81642
   ],
   [
     "Coral Reef Initiative Northern Mariana Islands",
@@ -76,6 +181,46 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     121.04508668477959
   ],
   [
+    "Division of Aquatic Resources - Hawai'i",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Division of Aquatic Resources - Hawai'i, United States",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Division of Aquatic Resources - Kaua?i",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Division of Aquatic Resources - Kauai",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Division of Aquatic Resources - Kauaʻi",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Division of Aquatic Resources - Kauaʻi, United States",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Division of Aquatic Resources, State of Hawai'i",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Division of Aquatic Resources, State of Hawai'i, United States",
+    21.3056212,
+    -157.8555183
+  ],
+  [
     "ENTROPIE",
     -20.8823,
     55.4504
@@ -96,6 +241,21 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     -8.595858641207045
   ],
   [
+    "Gunggandji-Mandingalbay Yidinji Peoples Prescribed Body Corporate Aboriginal Corporation, Australia",
+    -17.09098,
+    145.7867
+  ],
+  [
+    "Hawai'i Division of Aquatic Resources",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Hawai'i Division of Aquatic Resources, United States",
+    21.3056212,
+    -157.8555183
+  ],
+  [
     "Hawai'i Institute of Marine Biology",
     21.4325581,
     -157.7880442
@@ -106,9 +266,29 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     -157.7880442
   ],
   [
+    "Hawai?i Division of Aquatic Resources",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Hawai?i Division of Aquatic Resources, United States",
+    21.3056212,
+    -157.8555183
+  ],
+  [
     "Hawai?i Institute of Marine Biology",
     21.4325581,
     -157.7880442
+  ],
+  [
+    "Hawaii Division of Aquatic Resources",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Hawaii Division of Aquatic Resources, United States",
+    21.3056212,
+    -157.8555183
   ],
   [
     "Hawaii Institute of Marine Biology",
@@ -124,6 +304,16 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "Hawaiʻi Cooperative Fishery Research Unit",
     21.31140986535154,
     -157.87326953841875
+  ],
+  [
+    "Hawaiʻi Division of Aquatic Resources",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "Hawaiʻi Division of Aquatic Resources, United States",
+    21.3056212,
+    -157.8555183
   ],
   [
     "Hawaiʻi Institute of Marine Biology",
@@ -186,6 +376,41 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     -86.52286038622873
   ],
   [
+    "Institut de Recherche pour le Developpement/Universite de Bretagne Occidentale",
+    43.3095408,
+    5.368824
+  ],
+  [
+    "Institut de Recherche pour le Développement, France",
+    43.3095408,
+    5.368824
+  ],
+  [
+    "Institut de Recherche pour le Développement, New Caledonia",
+    -22.3009332,
+    166.4443782
+  ],
+  [
+    "Institut de Recherche pour le Développement/Université",
+    43.3095408,
+    5.368824
+  ],
+  [
+    "Institut de Recherche pour le Développement/Université de Bretagne Occidentale",
+    43.3095408,
+    5.368824
+  ],
+  [
+    "Institut de Recherche pour le Développement/Université de Bretagne Occidentale, France",
+    43.3095408,
+    5.368824
+  ],
+  [
+    "Institut de Recherche pour le Développement/Université, France",
+    43.3095408,
+    5.368824
+  ],
+  [
     "Instituto de Acuicultura Torre de la Sal, Spanish National Research Council (CSIC)",
     40.13811734090203,
     0.16554457551331586
@@ -201,7 +426,37 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     39.10943754819546
   ],
   [
+    "KAUST  & Harvard T.H. Chan School of Public Health",
+    22.41333480784168,
+    39.10943754819546
+  ],
+  [
+    "KAUST  & Harvard T.H. Chan School of Public Health, Saudi Arabia",
+    22.41333480784168,
+    39.10943754819546
+  ],
+  [
+    "KAUST & Harvard T.H. Chan School of Public Health",
+    22.41333480784168,
+    39.10943754819546
+  ],
+  [
+    "KAUST / CORDAP",
+    22.41333480784168,
+    39.10943754819546
+  ],
+  [
+    "KAUST / CORDAP, Saudi Arabia",
+    22.41333480784168,
+    39.10943754819546
+  ],
+  [
     "KAUST Coral Restoration Initiative",
+    22.41333480784168,
+    39.10943754819546
+  ],
+  [
+    "KAUST Coral Restoration Initiative, Saudi Arabia",
     22.41333480784168,
     39.10943754819546
   ],
@@ -211,9 +466,44 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     39.10943754819546
   ],
   [
+    "Konservasi Indonesia, Indonesia",
+    -6.27584,
+    106.82956
+  ],
+  [
+    "Korea Institute of Ocean Science and Technology, Korea, Republic of",
+    35.07577,
+    129.07871
+  ],
+  [
     "Macquarie University",
     -33.7736047769375,
     151.11264344166628
+  ],
+  [
+    "Macquarie University, Australia",
+    -33.7736047769375,
+    151.11264344166628
+  ],
+  [
+    "Macquarie University, Netherlands",
+    52.3676,
+    4.9041
+  ],
+  [
+    "Macquarie University/University of Groningen",
+    -33.7736047769375,
+    151.11264344166628
+  ],
+  [
+    "Macquarie University/University of Groningen, Netherlands",
+    -33.7736047769375,
+    151.11264344166628
+  ],
+  [
+    "Marine Institute at Maui Ocean Center, United States",
+    20.79263,
+    -156.51216
   ],
   [
     "Maritime And Marine Science Center Of Excellence Of Pattimura University",
@@ -221,9 +511,39 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     128.1956754
   ],
   [
+    "Maritime and Marine Science Center of Excellence, Pattimura University",
+    -3.6546,
+    128.1957
+  ],
+  [
     "Maritime and Marine Science Centre of Excellence, Pattimura University",
     -3.6546187,
     128.1956754
+  ],
+  [
+    "Mindanao State University-Iligan Institute of Technology, Philippines",
+    8.24097,
+    124.24336
+  ],
+  [
+    "MIT-WHOI Joint Program in Oceanography",
+    41.5264977,
+    -70.6730857
+  ],
+  [
+    "MIT-WHOI Joint Program in Oceanography, United States",
+    41.5264977,
+    -70.6730857
+  ],
+  [
+    "MIT-Woods Hole Joint Program",
+    41.5264977,
+    -70.6730857
+  ],
+  [
+    "MIT-Woods Hole Joint Program, United States",
+    41.5264977,
+    -70.6730857
   ],
   [
     "National Center for Scientific Research - R?hui Center",
@@ -241,14 +561,74 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     -149.406843
   ],
   [
+    "National Center for Wildlife",
+    24.70226,
+    46.74138
+  ],
+  [
+    "National Center for Wildlife, Saudi Arabia",
+    24.70226,
+    46.74138
+  ],
+  [
+    "National Center of Wildlife",
+    24.70226,
+    46.74138
+  ],
+  [
+    "National Center of Wildlife, Saudi Arabia",
+    24.70226,
+    46.74138
+  ],
+  [
+    "National Marine Sanctuary of American Samoa, American Samoa",
+    -14.35868,
+    -170.75898
+  ],
+  [
+    "National University of Colombia - Caribbean Campus, Colombia",
+    12.5362943,
+    -81.7079094
+  ],
+  [
     "NOAA Coral Reef Conservation Program",
     38.9960671,
     -77.0280731
   ],
   [
+    "Nortek Instruments Australia Pty Ltd, Australia",
+    -42.88661,
+    147.33477
+  ],
+  [
     "Northwestern University",
     42.0564594,
     -87.67526699999999
+  ],
+  [
+    "Pacific Blue Foundation & Scripps Inst. of Oceanography",
+    -18.1416,
+    178.4419
+  ],
+  [
+    "Pacific Blue Foundation & Scripps Inst. of Oceanography, United States",
+    -18.1416,
+    178.4419
+  ],
+  [
+    "Pacific Blue Foundation, Fiji",
+    -18.1416,
+    178.4419
+  ],
+  [
+    "Pacific Islands Fisheries Science Center",
+    21.3659297,
+    -157.9628553
+  ],
+  [
+    "Secretariat of the Pacific Regional Environment Programme, Samoa",
+    -13.86956,
+    -171.76581
   ],
   [
     "South China Sea Institute of Oceanology",
@@ -264,6 +644,16 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "State of Hawai'i",
     19.708546749900975,
     -155.59210907543473
+  ],
+  [
+    "State of Hawai'i Division of Aquatic Resources",
+    21.3056212,
+    -157.8555183
+  ],
+  [
+    "State of Hawai'i Division of Aquatic Resources, United States",
+    21.3056212,
+    -157.8555183
   ],
   [
     "State of Hawai'i, United States",
@@ -296,6 +686,11 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     145.7470777750201
   ],
   [
+    "São Paulo State University, Brazil",
+    -22.64941,
+    -50.43751
+  ],
+  [
     "the University of Western Australia",
     -31.9507,
     115.7979
@@ -319,6 +714,16 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "Universidade Federal Fluminense",
     -22.807947428159128,
     -43.12501206622452
+  ],
+  [
+    "Universite de la Polynesie Francaise",
+    -17.57639,
+    -149.6087
+  ],
+  [
+    "Universite de la Polynesie Francaise, French Polynesia",
+    -17.57639,
+    -149.6087
   ],
   [
     "Universite Laval",
@@ -352,8 +757,8 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
   ],
   [
     "University of California - Berkeley, India",
-    37.8712141,
-    -122.255463
+    28.6139,
+    77.209
   ],
   [
     "University of California - Irvine",
@@ -401,6 +806,26 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     -1.1246117
   ],
   [
+    "University of Maine - Presque Isle",
+    46.6700959,
+    -68.0158878
+  ],
+  [
+    "University of Maine - Presque Isle, United States",
+    46.6700959,
+    -68.0158878
+  ],
+  [
+    "University Of Maine, Presque Isle; University of Southern California, Los Angeles",
+    46.6700959,
+    -68.0158878
+  ],
+  [
+    "University Of Maine, Presque Isle; University of Southern California, Los Angeles, United States",
+    46.6700959,
+    -68.0158878
+  ],
+  [
     "University of Maryland Center for Environmental Sciences- Institute of Marine and Environmental Technology",
     38.9869183,
     -76.9425543
@@ -409,6 +834,16 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "University of Maryland Center for Environmental Sciences- Institute of Marine and Environmental Technology, United States",
     38.9869183,
     -76.9425543
+  ],
+  [
+    "University Of Miami, CIMAS",
+    25.7321908,
+    -80.1637945
+  ],
+  [
+    "University Of Miami, CIMAS, United States",
+    25.7321908,
+    -80.1637945
   ],
   [
     "University of Miyazaki",
@@ -429,6 +864,51 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "University of New South Wales - Sydney",
     -33.91720498116743,
     151.23126909990444
+  ],
+  [
+    "University of North Carolina - Chapel Hill, United States",
+    35.90491,
+    -79.04691
+  ],
+  [
+    "University of Puerto Rico - Mayaguez",
+    18.2108895,
+    -67.1409025
+  ],
+  [
+    "University of Puerto Rico - Mayagüez",
+    18.2108895,
+    -67.1409025
+  ],
+  [
+    "University of Puerto Rico - Mayagüez, Puerto Rico",
+    18.2108895,
+    -67.1409025
+  ],
+  [
+    "University of Puerto Rico at Mayaguez",
+    18.2108895,
+    -67.1409025
+  ],
+  [
+    "University of Puerto Rico at Mayaguez, United States",
+    18.2108895,
+    -67.1409025
+  ],
+  [
+    "University of Puerto Rico at Mayagüez",
+    18.2108895,
+    -67.1409025
+  ],
+  [
+    "University of Rhode Island",
+    41.48623,
+    -71.53068
+  ],
+  [
+    "University of Rhode Island, United States",
+    41.48623,
+    -71.53068
   ],
   [
     "University of Salento",
@@ -491,9 +971,29 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     115.8180721
   ],
   [
+    "Université de la Polynésie Française",
+    -17.57639,
+    -149.6087
+  ],
+  [
+    "Université de la Polynésie Française, French Polynesia",
+    -17.57639,
+    -149.6087
+  ],
+  [
     "Université Laval",
     46.78192270161853,
     -71.27475313351863
+  ],
+  [
+    "UP Marine Science Institute, Philippines",
+    14.65064,
+    121.06906
+  ],
+  [
+    "V-Corals, Israel",
+    29.55365,
+    34.96949
   ],
   [
     "Victoria University of Wellington",
@@ -539,5 +1039,10 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "World Wildlife Fund - Indonesia",
     -6.225,
     106.809
+  ],
+  [
+    "Zoological Survey of India, India",
+    22.5098611,
+    88.3341182
   ]
 ];

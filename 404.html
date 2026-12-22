@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ICRS 2026</title>
+    <script>
+      // GitHub Pages serves this file for /explore-icrs-2026/<tab> deep links.
+      // Keep the slug list in sync with js/router.js and the script in index.html.
+      // Hand the tab to the app as ?route=<tab>; js/app.js restores the clean path.
+      (function () {
+        var match = location.pathname.match(
+          /^(.*\/)(map|network|emissions|methods|more|share)\/?$/i
+        );
+        if (!match) return;
+        var search = location.search ? location.search + "&" : "?";
+        location.replace(
+          match[1] + search + "route=" + match[2].toLowerCase() + location.hash
+        );
+      })();
+    </script>
+  </head>
+  <body>
+    <p>
+      Page not found.
+      <a href="https://orlando-codes.com/explore-icrs-2026/">Go to the ICRS 2026 explorer</a>.
+    </p>
+  </body>
+</html>

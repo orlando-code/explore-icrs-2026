@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import pandas as pd
 import pytest
 
 from src.sources.delegates import (
@@ -122,7 +121,7 @@ class TestEmissionsOriginOverrides:
             "full_name,origin_country,origin_city,notes\n"
             "Alice Example,New Zealand,Auckland,manual\n"
             "Bob Example,Australia,,country only\n"
-            ",Should Skip,Fiji,Auckland,missing name\n",
+            ",Fiji,Suva,missing name\n",
             encoding="utf-8",
         )
         overrides = load_emissions_origin_overrides(csv_path)

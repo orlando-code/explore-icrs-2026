@@ -64,6 +64,8 @@ class PipelineConfig:
     emissions_js: Path = field(default_factory=lambda: PROJECT_ROOT / "js" / "emissions-data.js")
 
     def artifact(self, name: str) -> Path:
+        # pipeline/artifacts/ is gitignored, so create it on first use (fresh clones).
+        self.artifacts_dir.mkdir(parents=True, exist_ok=True)
         return self.artifacts_dir / name
 
     def report(self, stage: str) -> Path:

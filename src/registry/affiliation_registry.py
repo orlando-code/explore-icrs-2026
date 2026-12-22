@@ -32,6 +32,7 @@ from src.geocoding.geocode import (
     resolve_affiliation_alias,
 )
 from src.sources.delegates import (
+    COUNTRY_ALIASES,
     country_to_iso2,
     load_delegates,
     normalize_person_name,
@@ -225,6 +226,8 @@ def group_key(organisation: str, country: str) -> str:
     org = resolve_affiliation_alias(str(organisation or "").strip())
     canonical_org = re.sub(r"\s+", " ", canonical_affiliation_key(org)).strip()
     country_norm = str(country or "").strip().casefold()
+    # Spelling variants ("Nederland", "USA") must not split one institution into groups.
+    country_norm = COUNTRY_ALIASES.get(country_norm, country_norm).casefold()
     return f"{canonical_org.casefold()}|{country_norm}"
 
 
@@ -825,6 +828,26 @@ def build_affiliation_registry() -> AffiliationBuildResult:
             canonical_overrides[group_key(right_org, right_country)] = canonical
 
     merge_map = {left: right for left, right in merge_map.items() if left != right}
+
+    # Programme-only variants often carry no country ("org|"), which used to give them
+    # their own registry row (and a duplicate map pin) beside "org|<country>". Attach them
+    # to the organisation's group, or, when there are several, the country group with the most attendees.
+    rows_per_key = variants["group_key"].value_counts()
+    countries_by_org: dict[str, list[str]] = {}
+    for key in variants["group_key"].unique():
+        org_part, _, country_part = str(key).rpartition("|")
+        if country_part:
+            countries_by_org.setdefault(org_part, []).append(key)
+    for key in variants["group_key"].unique():
+        org_part, _, country_part = str(key).rpartition("|")
+        if country_part or key in merge_map:
+            continue
+        with_country = countries_by_org.get(org_part)
+        if with_country:
+            merge_map[key] = max(
+                sorted(with_country),
+                key=lambda k: (int(attendee_counts.get(k, 0)), int(rows_per_key.get(k, 0))),
+            )
 
     def resolve_group_key(key: str) -> str:
         while key in merge_map:

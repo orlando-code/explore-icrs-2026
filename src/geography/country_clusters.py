@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 from src.util.geo_math import haversine_km
-from src.geography.country_continents import continent_for_country, load_country_continents, same_continent
+from src.geography.country_continents import load_country_continents, same_continent
 from src.geography.country_neighbours import load_country_neighbours, neighbours_for_country
 
 MIN_OFFSET_CLUSTER_SIZE = 3

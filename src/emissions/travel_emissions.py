@@ -16,6 +16,7 @@ import requests
 
 from src.data_paths import (
     COUNTRY_BOUNDARIES_REL,
+    EMISSIONS_ORIGIN_LOCATIONS_CSV,
     GEOCODE_OVERRIDES_JSON,
     NATIONAL_PER_CAPITA_JSON,
     REVERSE_GEOCODE_CACHE_JSON,
@@ -24,6 +25,7 @@ from src.data_paths import (
 from src.emissions.offset_palette import OFFSET_CHOROPLETH_META
 from src.geocoding.geocode import _extract_country_hints
 from src.util.console import CONSOLE
+from src.util.geo_math import haversine_km
 from src.util.json_io import load_json, save_json
 
 _MISSING_AFFILIATION_TOKENS = frozenset({"nan", "none", "<na>", "nat"})
@@ -85,7 +87,7 @@ EMISSIONS_SOURCES = [
         "id": "travel",
         "label": "Return-trip travel estimates",
         "url": "https://emissions.dev/docs/api/travel",
-        "note": "emissions.dev Travel API (economy flights; Auckland shared car)",
+        "note": "emissions.dev Travel API (economy flights; shared car within 400 km of Auckland)",
     },
     {
         "id": "national_per_capita",
@@ -106,9 +108,55 @@ EMISSIONS_SOURCES = [
         ),
     },
 ]
-NZ_CAR_PASSENGERS_CENTRAL = 2
-NZ_CAR_PASSENGERS_LOW = 4
-NZ_CAR_PASSENGERS_HIGH = 1
+# emissions.dev returns car `co2e` for the whole vehicle; `passengers` only sets its
+# per_passenger split. Per-person car emissions = vehicle co2e / occupancy.
+NZ_CAR_API_PASSENGERS = 2  # kept so cached car queries still match
+NZ_CAR_OCCUPANCY_CENTRAL = 1.54  # NZTA research report 399 average occupancy
+NZ_CAR_OCCUPANCY_LOW = 4  # full car: lowest per-person emissions
+NZ_CAR_OCCUPANCY_HIGH = 1  # driving alone: highest
+# NZ origins further than this (great-circle) from Auckland fly; closer ones drive.
+NZ_CAR_MAX_DISTANCE_KM = 400.0
+AUCKLAND_LAT = -36.8485
+AUCKLAND_LON = 174.7633
+# Flight origins for NZ attendees beyond NZ_CAR_MAX_DISTANCE_KM: nearest city with
+# scheduled flights to Auckland. Named by city so emissions.dev resolves the airport
+# (institution names such as "Victoria University of Wellington" were placed near Auckland).
+NZ_FLIGHT_ORIGIN_CITIES: dict[str, tuple[float, float]] = {
+    "Wellington": (-41.2865, 174.7762),
+    "Christchurch": (-43.5321, 172.6362),
+    "Dunedin": (-45.8788, 170.5028),
+    "Queenstown": (-45.0312, 168.6626),
+    "Invercargill": (-46.4132, 168.3538),
+    "Nelson": (-41.2706, 173.2840),
+    "Blenheim": (-41.5134, 173.9612),
+    "Hokitika": (-42.7167, 170.9667),
+    "Timaru": (-44.3970, 171.2550),
+    "Palmerston North": (-40.3523, 175.6082),
+    "Napier": (-39.4928, 176.9120),
+}
+# Car origins (within NZ_CAR_MAX_DISTANCE_KM): nearest town, so emissions.dev routes from
+# a place it can resolve. Institution names were resolved hundreds of km off (or to Auckland).
+NZ_CAR_ORIGIN_TOWNS: dict[str, tuple[float, float]] = {
+    "Auckland": (AUCKLAND_LAT, AUCKLAND_LON),
+    "Whangarei": (-35.7251, 174.3237),
+    "Kerikeri": (-35.2268, 173.9474),
+    "Hamilton": (-37.7870, 175.2793),
+    "Tauranga": (-37.6878, 176.1651),
+    "Rotorua": (-38.1368, 176.2497),
+    "Taupo": (-38.6857, 176.0702),
+    "Thames": (-37.1386, 175.5401),
+    "Whitianga": (-36.8324, 175.7051),
+    "New Plymouth": (-39.0556, 174.0752),
+    "Whakatane": (-37.9530, 176.9906),
+    "Gisborne": (-38.6623, 178.0176),
+    "Napier": (-39.4928, 176.9120),
+}
+_NZ_KNOWN_CITY_COORDS = {**NZ_CAR_ORIGIN_TOWNS, **NZ_FLIGHT_ORIGIN_CITIES}
+# Rough NZ bounding box (incl. Stewart Island, excl. Chathams): coordinates outside it
+# belong to an overseas affiliation, so the person's NZ location is unknown.
+_NZ_LAT_RANGE = (-47.5, -34.0)
+_NZ_LON_RANGE = (166.0, 179.0)
+NZ_UNKNOWN_LOCATION_CITY = "Wellington"  # capital, as for other country-level fallbacks
 FLIGHT_BUSINESS_MULTIPLIER = 2.9
 _query_count = 0
 
@@ -244,6 +292,24 @@ def _origin_geo_from_row(row: Any) -> dict[str, str]:
     return {"country_code": country_code, "location_name": location_name or "Unknown"}
 
 
+def load_origin_location_fixes(
+    path: Path = EMISSIONS_ORIGIN_LOCATIONS_CSV,
+) -> dict[tuple[str, str], str]:
+    """(origin_country, origin_location) -> place name emissions.dev resolves correctly.
+
+    Written by scripts/pipeline/fix_emissions_origins.py (status fixed/improved) or by hand (manual).
+    """
+    if not path.exists():
+        return {}
+    frame = pd.read_csv(path, dtype=str, keep_default_na=False)
+    fixes: dict[tuple[str, str], str] = {}
+    for row in frame.itertuples(index=False):
+        query = str(getattr(row, "query_location", "") or "").strip()
+        if str(getattr(row, "status", "")).strip() in {"fixed", "improved", "manual"} and query:
+            fixes[(str(row.origin_country).strip(), str(row.origin_location).strip())] = query
+    return fixes
+
+
 def load_attendee_legs(
     talks_geo: pd.DataFrame, *, show_progress: bool = False
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -304,6 +370,7 @@ def load_attendee_legs(
         .drop_duplicates(subset=dedupe_cols, keep="first")
         .copy()
     )
+    origin_location_fixes = load_origin_location_fixes()
     rows: list[dict[str, Any]] = []
     for _, row in attendees.iterrows():
         geo = _origin_geo_from_row(row)
@@ -378,9 +445,25 @@ def load_attendee_legs(
             and ("university" in str(origin_location or "").casefold())
         ):
             origin_location = "Sydney"
-        transport_mode = (
-            "car" if origin_country == DEFAULT_DESTINATION_COUNTRY else "flight"
+        if emissions_override:
+            # Distance from the override city, not the (possibly overseas) affiliation;
+            # an unlisted city has no coordinates and falls back like an unknown location.
+            origin_lat, origin_lon = _NZ_KNOWN_CITY_COORDS.get(
+                str(emissions_override[1] or "").strip(), (None, None)
+            )
+        else:
+            origin_lat, origin_lon = row.get("latitude"), row.get("longitude")
+        transport_mode, nz_origin_city = _transport_mode_for_origin(
+            str(origin_country or ""), origin_lat, origin_lon
         )
+        if nz_origin_city and not (
+            emissions_override and str(emissions_override[1] or "").strip() in _NZ_KNOWN_CITY_COORDS
+        ):
+            origin_location = nz_origin_city
+        if transport_mode == "flight":
+            origin_location = origin_location_fixes.get(
+                (str(origin_country or ""), str(origin_location or "")), origin_location
+            )
         row_data: dict[str, Any] = {
             "presenter": row["presenter"],
             "affiliation": affiliation_text,
@@ -558,6 +641,36 @@ def _query_travel_emissions(
     raise last_error
 
 
+def _nearest(places: dict[str, tuple[float, float]], lat: float, lon: float) -> str:
+    return min(places, key=lambda name: haversine_km(lat, lon, *places[name]))
+
+
+def _transport_mode_for_origin(
+    origin_country: str, latitude: Any, longitude: Any
+) -> tuple[str, str | None]:
+    """Return (transport_mode, NZ origin town/city or None).
+
+    NZ origins within NZ_CAR_MAX_DISTANCE_KM of Auckland drive from the nearest listed
+    town; further ones fly from the nearest listed city. NZ origins whose coordinates are
+    missing or overseas (an overseas affiliation) use NZ_UNKNOWN_LOCATION_CITY.
+    """
+    if origin_country != DEFAULT_DESTINATION_COUNTRY:
+        return "flight", None
+    try:
+        lat, lon = float(latitude), float(longitude)
+    except (TypeError, ValueError):
+        lat = lon = float("nan")
+    in_nz = (
+        _NZ_LAT_RANGE[0] <= lat <= _NZ_LAT_RANGE[1]
+        and _NZ_LON_RANGE[0] <= lon <= _NZ_LON_RANGE[1]
+    )  # False for NaN
+    if not in_nz:
+        lat, lon = NZ_FLIGHT_ORIGIN_CITIES[NZ_UNKNOWN_LOCATION_CITY]
+    if haversine_km(lat, lon, AUCKLAND_LAT, AUCKLAND_LON) <= NZ_CAR_MAX_DISTANCE_KM:
+        return "car", _nearest(NZ_CAR_ORIGIN_TOWNS, lat, lon)
+    return "flight", _nearest(NZ_FLIGHT_ORIGIN_CITIES, lat, lon)
+
+
 def _extract_co2e(payload: dict[str, Any]) -> tuple[float, float | None]:
     attrs = payload["data"]["attributes"]
     emissions = attrs["emissions"]
@@ -565,14 +678,20 @@ def _extract_co2e(payload: dict[str, Any]) -> tuple[float, float | None]:
     return (float(emissions["co2e"]), None if distance is None else float(distance))
 
 
-def _bounds_from_central(
-    central_co2e: float, transport_mode: str
-) -> tuple[float, float]:
+def _route_emissions(
+    payload: dict[str, Any], transport_mode: str
+) -> tuple[float, float, float, float | None]:
+    """Per-person (central, low, high) kg CO2e and distance for one cached API response."""
+    co2e, distance_km = _extract_co2e(payload)
     if transport_mode == "car":
-        low = central_co2e * (NZ_CAR_PASSENGERS_CENTRAL / NZ_CAR_PASSENGERS_LOW)
-        high = central_co2e * (NZ_CAR_PASSENGERS_CENTRAL / NZ_CAR_PASSENGERS_HIGH)
-        return (low, high)
-    return (central_co2e, central_co2e * FLIGHT_BUSINESS_MULTIPLIER)
+        # co2e is for the whole vehicle; share it between occupants.
+        return (
+            co2e / NZ_CAR_OCCUPANCY_CENTRAL,
+            co2e / NZ_CAR_OCCUPANCY_LOW,
+            co2e / NZ_CAR_OCCUPANCY_HIGH,
+            distance_km,
+        )
+    return (co2e, co2e, co2e * FLIGHT_BUSINESS_MULTIPLIER, distance_km)
 
 
 def _central_params_for_route(
@@ -590,7 +709,7 @@ def _central_params_for_route(
         return {
             **base,
             "transport_mode": "car",
-            "passengers": NZ_CAR_PASSENGERS_CENTRAL,
+            "passengers": NZ_CAR_API_PASSENGERS,
             "vehicle_type": "average",
         }
     return {**base, "transport_mode": "flight", "cabin_class": "economy"}
@@ -710,9 +829,8 @@ def routes_from_travel_cache(
         payload = cache.get(_cache_key(params))
         if not payload:
             continue
-        central_co2e, distance_km = _extract_co2e(payload)
-        low_co2e, high_co2e = _bounds_from_central(
-            central_co2e, str(route.transport_mode)
+        central_co2e, low_co2e, high_co2e, distance_km = _route_emissions(
+            payload, str(route.transport_mode)
         )
         rows.append(
             {
@@ -774,9 +892,8 @@ def _estimate_route_row(
         cache_path=cache_path,
         pause_seconds=pause_seconds,
     )
-    central_co2e, distance_km = _extract_co2e(payload)
-    low_co2e, high_co2e = _bounds_from_central(
-        central_co2e, str(route["transport_mode"])
+    central_co2e, low_co2e, high_co2e, distance_km = _route_emissions(
+        payload, str(route["transport_mode"])
     )
     return {
         "route_key": _route_key(
@@ -991,7 +1108,11 @@ def summarize_travel_emissions(
         },
         "assumptions": {
             "non_nz_transport": "return economy flight to Auckland",
-            "nz_transport": "Assumed shared car trip for attendees in Auckland.",
+            "nz_transport": (
+                f"New Zealand attendees within {NZ_CAR_MAX_DISTANCE_KM:.0f} km of Auckland: "
+                f"return shared car trip at {NZ_CAR_OCCUPANCY_CENTRAL} average occupancy. "
+                "Further away: return economy flight from the nearest city."
+            ),
             "flight_business_multiplier": FLIGHT_BUSINESS_MULTIPLIER,
             "return_trip": True,
             "api_strategy": "one emissions.dev query per unique origin route",

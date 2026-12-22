@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import functools
 import re
 import unicodedata
 from pathlib import Path
@@ -367,11 +368,23 @@ def _lookup_affiliation_alias(affiliation: str, aliases: dict[str, str]) -> str 
     base = affiliation_base_name(text)
     if base in aliases:
         return aliases[base]
-    fingerprint = _affiliation_fingerprint(text)
-    for key, value in aliases.items():
-        if _affiliation_fingerprint(key) == fingerprint:
-            return value
-    return None
+    return _alias_fingerprint_index(aliases).get(_affiliation_fingerprint(text))
+
+
+# (alias table, fingerprint -> value). Holding the table itself (not its id) means a
+# reloaded table, e.g. after tests reset _DISPLAY_ALIASES_CACHE, always rebuilds the index.
+_ALIAS_FINGERPRINT_INDEX: tuple[dict[str, str], dict[str, str]] | None = None
+
+
+def _alias_fingerprint_index(aliases: dict[str, str]) -> dict[str, str]:
+    """Fingerprint -> alias value; the first key in table order wins, as in a linear scan."""
+    global _ALIAS_FINGERPRINT_INDEX
+    if _ALIAS_FINGERPRINT_INDEX is None or _ALIAS_FINGERPRINT_INDEX[0] is not aliases:
+        index: dict[str, str] = {}
+        for key, value in aliases.items():
+            index.setdefault(_affiliation_fingerprint(key), value)
+        _ALIAS_FINGERPRINT_INDEX = (aliases, index)
+    return _ALIAS_FINGERPRINT_INDEX[1]
 
 
 def _affiliation_alias_candidates(affiliation: str) -> list[str]:
@@ -445,6 +458,7 @@ def _regionalized_canonical_name(
     return canonical
 
 
+@functools.lru_cache(maxsize=65536)
 def _affiliation_fingerprint(text: str) -> str:
     """Fold punctuation/Unicode variants for override and cache matching."""
     folded = unicodedata.normalize("NFKD", str(text or ""))

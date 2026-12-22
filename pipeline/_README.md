@@ -19,10 +19,20 @@ python scripts/pipeline/build_pipeline.py all --no-fetch-routes
 # Sign-off checklist
 python scripts/pipeline/check_pipeline_parity.py
 
+# Rerun from one stage onwards, quieter output
+python scripts/pipeline/build_pipeline.py --from export-site --quiet
+
+# Print the last verification reports without running anything
+python scripts/pipeline/build_pipeline.py --summary
+
 # Preview locally
 python3 -m http.server 8000
 # view on http://localhost:8000
 ```
+
+Tabs have their own URLs (`/map`, `/network`, `/emissions`, `/methods`, `/more`). GitHub Pages serves
+`404.html` for those paths, which hands them back to the app; `http.server` does not, so reloading a tab URL
+locally gives a 404. Open the root (`http://localhost:8000/`) instead.
 
 Fetch missing emissions estimates (requires `keys.yaml` in the repository root with valid API keys for [emissions.dev](https://emissions.dev); see `keys-example.yaml`): 
 
@@ -43,7 +53,7 @@ python scripts/pipeline/run_affiliation_geocoding.py
 ## Architecture
 
 ```
-data/sources/          -> programme.json, abstracts.json, delegates.json, delegate PDF
+data/sources/          -> programme.json, abstracts.json (+ local-only delegates.json, delegate PDF)
 data/registry/         -> person + affiliation registry CSVs
 data/geocodes/         -> affiliation_geocodes, geocode_overrides, display aliases
 data/overrides/        -> delegate organisation overrides, map exclusions, ID match review
@@ -51,7 +61,7 @@ data/geography/        -> country boundaries, neighbours, national per-capita
 data/cache/            -> travel_emissions_cache, google geocode cache (often gitignored)
 
 scripts/pipeline/      -> build_pipeline.py, export_attendee_site.py, …
-scripts/site/          -> bundle_static_site.mjs, patch_*.mjs
+scripts/site/          -> bundle_static_site.mjs
 scripts/deploy/        -> deploy_offset_api.sh, push_offsets_db.sh
 ```
 
@@ -119,7 +129,7 @@ Committed inputs for a full rebuild (caches may be local-only). **Regenerated** 
 
 | Path | Role | How to obtain |
 |------|------|----------------|
-| **sources/** `programme.json`, `abstracts.json`, `delegates.json` | Raw conference capture | **Captured** from EventsAir + delegate PDF (`--refresh-delegates` re-parses PDF only) |
+| **sources/** `programme.json`, `abstracts.json`, `delegates.json` | Raw conference capture | **Captured** from EventsAir + delegate PDF (`--refresh-delegates` re-parses PDF only). `delegates.json` and the PDF are local only (git-ignored): a fresh clone needs them copied in before a rebuild |
 | **registry/** `person_registry.csv`, `person_name_aliases.csv`, `affiliation_registry.csv`, `affiliation_aliases.csv` | Canonical keys | **Regenerated** – `build_pipeline.py registry affiliations` |
 | **registry/** `person_registry_unmatched.csv`, `affiliation_registry_unmatched.csv` | Review queues | **Regenerated output** – written by registry stages; **not** read back as inputs |
 | **registry/** `affiliation_registry_overrides.csv`, `affiliation_registry_unmatched_reviewed.csv` | Manual affiliation fixes | Hand-edited; affiliation overrides are inputs to rebuild |

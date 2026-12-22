@@ -1,7 +1,6 @@
 from src.sources.delegates import (
     canonical_person_name,
     delegate_person_key,
-    normalize_person_name,
 )
 
 

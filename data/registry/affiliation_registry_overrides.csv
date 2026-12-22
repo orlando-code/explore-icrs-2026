@@ -1,3 +1,6 @@
 action,left,right,canonical_affiliation,notes
 merge,"Rosenstiel School of Marine, Atmospheric and Earth Science","Rosenstiel School of Marine, Atmospheric, and Earth, United States","Rosenstiel School of Marine, Atmospheric, and Earth, United States",Programme-only variant without country
 merge,"University of Maryland Center for Environmental Sciences- Institute of Marine and Environmental Technology, United States","University of Maryland, United States","University of Maryland, United States",UMCES-IMET shares UMD College Park campus
+merge,"University of Puerto Rico at Mayaguez, United States","University of Puerto Rico - Mayagüez, Puerto Rico","University of Puerto Rico at Mayagüez, Puerto Rico",Campus is in Puerto Rico; some delegates listed the country as United States
+merge,"University of the Virgin Islands, United States","University of the Virgin Islands, United States Virgin Islands","University of the Virgin Islands, United States Virgin Islands",US-listed delegates at UVI: same campus (review D02)
+merge,"University of Guam, United States","University of Guam, Guam","University of Guam, Guam",US-listed delegates at UOG: same campus (review D03)

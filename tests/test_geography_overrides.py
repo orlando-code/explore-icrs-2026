@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import pytest
 
 from src.geography.country_clusters import _best_neighbour_host, build_country_clusters
 from src.geography.country_continents import continent_for_country, same_continent

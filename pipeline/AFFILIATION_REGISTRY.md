@@ -20,9 +20,9 @@ Coordinates are metadata on the registry row, resolved from existing geocode fil
 ## Build
 
 ```bash
-python scripts/build_pipeline.py affiliations
+python scripts/pipeline/build_pipeline.py affiliations
 # run after person registry:
-python scripts/build_pipeline.py registry affiliations
+python scripts/pipeline/build_pipeline.py registry affiliations
 ```
 
 Outputs:
@@ -66,7 +66,7 @@ Some affiliations need human judgement (missing country on programme-only string
 1. **Delegate list authority** – `organisation` + `country` (+ `country_code`) from `delegates.json` are the source of truth when present
 2. **Smart affiliation parsing** – trailing country segments detected via `country_to_iso2()` (handles organisationnames with commas)
 3. `data/geocodes/affiliation_display_aliases.json` – reviewed display aliases
-4. `src/geocode.py` – `canonical_affiliation_key()` institution rules
+4. `src/geocoding/geocode.py` – `canonical_affiliation_key()` institution rules
 5. `data/registry/affiliation_registry_overrides.csv` – manual merge/canonical overrides
 6. `data/registry/affiliation_registry_unmatched_reviewed.csv` – reviewed country fixes and primary/secondary splits (matched by organisation+country `group_key`, not `affiliation_key`)
 7. Geocode metadata from `data/geocodes/affiliation_geocodes.csv` + `data/geocodes/affiliation_geocodes_manual_01.csv` (rows with invalid countries after parsing are skipped)
@@ -105,10 +105,10 @@ row = index.resolve_row("University of Queensland", "Australia")
 
 ```bash
 # Missing rows from affiliation_registry → Google API → affiliation_geocodes.csv
-python scripts/run_affiliation_geocoding.py
+python scripts/pipeline/run_affiliation_geocoding.py
 
 # Or via pipeline (also rebuilds registry afterward)
-python scripts/build_pipeline.py affiliations geocode --refresh-geocodes
+python scripts/pipeline/build_pipeline.py affiliations geocode --refresh-geocodes
 ```
 
 Cache: `data/cache/google_geocode_cache.json`. New CSV rows include `affiliation_key` for traceability.

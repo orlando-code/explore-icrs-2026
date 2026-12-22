@@ -500,5 +500,233 @@
     "latitude": 40.13811734090203, 
     "longitude": 0.16554457551331586,
     "query_used": "override:Instituto de Acuicultura Torre de la Sal, Spanish National Research Council (CSIC)"
+  },
+  "Bernice Pauahi Bishop Museum": {
+    "geocode_level": "institute",
+    "latitude": 21.3329195,
+    "longitude": -157.8706127,
+    "query_used": "override:Bernice Pauahi Bishop Museum, 1525 Bernice St, Honolulu, HI 96817"
+  },
+  "Cooperative Institute for Marine and Atmospheric Studies, University of Miami": {
+    "geocode_level": "institute",
+    "latitude": 25.7321908,
+    "longitude": -80.1637945,
+    "query_used": "override:Cooperative Institute for Marine and Atmospheric Studies, University of Miami, 4600 Rickenbacker Causeway, Miami, FL 33149"
+  },
+  "Division of Aquatic Resources, State of Hawai'i": {
+    "geocode_level": "institute",
+    "latitude": 21.3056212,
+    "longitude": -157.8555183,
+    "query_used": "override:Division of Aquatic Resources, State of Hawai'i, 1151 Punchbowl St, Room 330, Honolulu, HI 96813"
+  },
+  "Maritime and Marine Science Center of Excellence, Pattimura University": {
+    "geocode_level": "institute",
+    "latitude": -3.6546,
+    "longitude": 128.1957,
+    "query_used": "override:Maritime and Marine Science Center of Excellence, Pattimura University, Pattimura University, Ambon"
+  },
+  "University of Maine - Presque Isle": {
+    "geocode_level": "institute",
+    "latitude": 46.6700959,
+    "longitude": -68.0158878,
+    "query_used": "override:University of Maine - Presque Isle, 181 Main St, Presque Isle, ME 04769"
+  },
+  "University of Puerto Rico at Mayagüez": {
+    "geocode_level": "institute",
+    "latitude": 18.2108895,
+    "longitude": -67.1409025,
+    "query_used": "override:University of Puerto Rico at Mayagüez, Mayagüez, Puerto Rico"
+  },
+  "Institut de Recherche pour le Développement, France": {
+    "geocode_level": "institute",
+    "latitude": 43.3095408,
+    "longitude": 5.368824,
+    "query_used": "override:IRD headquarters, 44 Bd de Dunkerque, 13002 Marseille (review D14)"
+  },
+  "Pacific Blue Foundation, Fiji": {
+    "geocode_level": "country",
+    "latitude": -18.1416,
+    "longitude": 178.4419,
+    "query_used": "override:Suva, Fiji (capital anchor; no Fiji street address)"
+  },
+  "Macquarie University, Netherlands": {
+    "geocode_level": "country",
+    "latitude": 52.3676,
+    "longitude": 4.9041,
+    "query_used": "override:Amsterdam, Netherlands (foreign-delegate capital anchor)"
+  },
+  "MIT-WHOI Joint Program in Oceanography": {
+    "geocode_level": "institute",
+    "latitude": 41.5264977,
+    "longitude": -70.6730857,
+    "query_used": "override:Woods Hole, MA 02543"
+  },
+  "University of California - Berkeley, India": {
+    "geocode_level": "country",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "query_used": "override:New Delhi, India (foreign-delegate capital anchor, review D09)"
+  },
+  "Institut de Recherche pour le Développement, New Caledonia": {
+    "geocode_level": "institute",
+    "latitude": -22.3009332,
+    "longitude": 166.4443782,
+    "query_used": "override:IRD Centre de Nouméa, 101 Promenade Roger Laroque, Nouméa 98848 (review D14)"
+  },
+  "Cooperative Institute for Marine and Atmospheric Research, United States": {
+    "geocode_level": "institute",
+    "latitude": 21.29745,
+    "longitude": -157.81642,
+    "query_used": "override:1000 Pope Rd, Honolulu, HI 96822, USA (review 2 suggestion)"
+  },
+  "University of Rhode Island, United States": {
+    "geocode_level": "institute",
+    "latitude": 41.48623,
+    "longitude": -71.53068,
+    "query_used": "override:45 Upper College Rd, Kingston, RI 02881, USA (review 2 suggestion)"
+  },
+  "Université de la Polynésie Française, French Polynesia": {
+    "geocode_level": "institute",
+    "latitude": -17.57639,
+    "longitude": -149.6087,
+    "query_used": "override:B.P. 6570, Fa'a'ā 98702, French Polynesia (review 2 suggestion)"
+  },
+  "Caraga State University, Philippines": {
+    "geocode_level": "institute",
+    "latitude": 8.95745,
+    "longitude": 125.59743,
+    "query_used": "override:KM 7 NH1, Butuan City, 8600 Agusan del Norte, Philippines (review 2 suggestion)"
+  },
+  "Konservasi Indonesia, Indonesia": {
+    "geocode_level": "institute",
+    "latitude": -6.27584,
+    "longitude": 106.82956,
+    "query_used": "override:Jl. Hj. Tutty Alawiyah No.22, RT.2/RW.7, Pejaten Bar., Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12510, Indonesia (review 2 suggestion)"
+  },
+  "Marine Institute at Maui Ocean Center, United States": {
+    "geocode_level": "institute",
+    "latitude": 20.79263,
+    "longitude": -156.51216,
+    "query_used": "override:192 Maalaea Rd, Wailuku, HI 96793, USA (review 2 suggestion)"
+  },
+  "National Center for Wildlife, Saudi Arabia": {
+    "geocode_level": "institute",
+    "latitude": 24.70226,
+    "longitude": 46.74138,
+    "query_used": "override:PP2R+WJH National Center for Wildlife, Makkah Al Mukarramah Br Rd, King Abdul Aziz, Riyadh 12411, Saudi Arabia (review 2 suggestion)"
+  },
+  "Alfred Wegener Institute For Marine And Polar Research (awi), Germany": {
+    "geocode_level": "institute",
+    "latitude": 53.53326,
+    "longitude": 8.58052,
+    "query_used": "override:Am Handelshafen 12, 27570 Bremerhaven, Germany (review 2 suggestion)"
+  },
+  "Cal Poly Humboldt, United States": {
+    "geocode_level": "institute",
+    "latitude": 40.87473,
+    "longitude": -124.07893,
+    "query_used": "override:1 Harpst St, Arcata, CA 95521, USA (review 2 suggestion)"
+  },
+  "California State University, United States": {
+    "geocode_level": "institute",
+    "latitude": 33.78382,
+    "longitude": -118.11409,
+    "query_used": "override:1250 Bellflower Blvd, Long Beach, CA 90840, USA (review 2 suggestion)"
+  },
+  "California State University, Monterey Bay And Moss Landing Marine Laboratories, United States": {
+    "geocode_level": "institute",
+    "latitude": 36.79385,
+    "longitude": -121.78736,
+    "query_used": "override:8272 Moss Landing Rd, Moss Landing, CA 95039, USA (review 2 suggestion)"
+  },
+  "Center For Research And Advanced Studies Ipn-mérida Unit, Mexico": {
+    "geocode_level": "institute",
+    "latitude": 20.9673702,
+    "longitude": -89.5925857,
+    "query_used": "override:Cinvestav Unidad Mérida, Mérida, Yucatán (city-level; Google placed the name in Mexico City)"
+  },
+  "Gunggandji-Mandingalbay Yidinji Peoples Prescribed Body Corporate Aboriginal Corporation, Australia": {
+    "geocode_level": "institute",
+    "latitude": -17.09098,
+    "longitude": 145.7867,
+    "query_used": "override:35A Norman St, Gordonvale QLD 4865, Australia (review 2 suggestion)"
+  },
+  "Gunggandji-mandingalbay Yidinji Peoples Prescribed Body Corporate Aboriginal Corporation, Australia": {
+    "geocode_level": "institute",
+    "latitude": -17.09098,
+    "longitude": 145.7867,
+    "query_used": "override:35A Norman St, Gordonvale QLD 4865, Australia (review 2 suggestion)"
+  },
+  "Korea Institute of Ocean Science and Technology, Korea, Republic of": {
+    "geocode_level": "institute",
+    "latitude": 35.07577,
+    "longitude": 129.07871,
+    "query_used": "override:385 Haeyang-ro, Yeongdo-gu, Busan, South Korea (review 2 suggestion)"
+  },
+  "Mindanao State University-Iligan Institute of Technology, Philippines": {
+    "geocode_level": "institute",
+    "latitude": 8.24097,
+    "longitude": 124.24336,
+    "query_used": "override:Andres Bonifacio Ave, Iligan City, 9200 Lanao del Norte, Philippines (review 2 suggestion)"
+  },
+  "National Marine Sanctuary of American Samoa, American Samoa": {
+    "geocode_level": "institute",
+    "latitude": -14.35868,
+    "longitude": -170.75898,
+    "query_used": "override:J6RR+GCC Fagatele Marine Sanctuary, Fagatele Bay Trl, Taputimu, Western District, American Samoa (review 2 suggestion)"
+  },
+  "National University of Colombia - Caribbean Campus, Colombia": {
+    "geocode_level": "institute",
+    "latitude": 12.5362943,
+    "longitude": -81.7079094,
+    "query_used": "override:Universidad Nacional de Colombia Sede Caribe, San Andrés (Google placed the name in Bogotá)"
+  },
+  "Nortek Instruments Australia Pty Ltd, Australia": {
+    "geocode_level": "institute",
+    "latitude": -42.88661,
+    "longitude": 147.33477,
+    "query_used": "override:2/1 Castray Esplanade, Battery Point TAS 7004, Australia (review 2 suggestion)"
+  },
+  "Secretariat of the Pacific Regional Environment Programme, Samoa": {
+    "geocode_level": "institute",
+    "latitude": -13.86956,
+    "longitude": -171.76581,
+    "query_used": "override:46JM+5MG, Avele Rd, Apia, Samoa (review 2 suggestion)"
+  },
+  "São Paulo State University, Brazil": {
+    "geocode_level": "institute",
+    "latitude": -22.64941,
+    "longitude": -50.43751,
+    "query_used": "override:Av. Dom Antônio, 2100 - Parque Universitario, Assis - SP, 19806-900, Brazil (review 2 suggestion)"
+  },
+  "UP Marine Science Institute, Philippines": {
+    "geocode_level": "institute",
+    "latitude": 14.65064,
+    "longitude": 121.06906,
+    "query_used": "override:M329+7J3 Marine Science Institute, P. Velasquez Street, Diliman, Quezon City, 1101 Metro Manila, Philippines (review 2 suggestion)"
+  },
+  "University of North Carolina - Chapel Hill, United States": {
+    "geocode_level": "institute",
+    "latitude": 35.90491,
+    "longitude": -79.04691,
+    "query_used": "override:Chapel Hill, NC, USA (review 2 suggestion)"
+  },
+  "V-Corals, Israel": {
+    "geocode_level": "institute",
+    "latitude": 29.55365,
+    "longitude": 34.96949,
+    "query_used": "override:Kampen St 12, Eilat, 8851300, Israel (review 2 suggestion)"
+  },
+  "Zoological Survey of India, India": {
+    "geocode_level": "institute",
+    "latitude": 22.5098611,
+    "longitude": 88.3341182,
+    "query_used": "override:ZSI headquarters, Prani Vigyan Bhawan, New Alipore, Kolkata (Google placed the name in Solan)"
+  },
+  "Pacific Islands Fisheries Science Center": {
+    "geocode_level": "institute",
+    "latitude": 21.3659297,
+    "longitude": -157.9628553,
+    "query_used": "override:Pacific Islands Fisheries Science Center, 1845 Wasp Blvd, Building 176, Honolulu, HI 96818"
   }
 }
