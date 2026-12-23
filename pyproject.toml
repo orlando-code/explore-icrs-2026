@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "explore-icrs-2026"
-version = "0.1.0"
+version = "1.1.0"
 description = "Data pipeline for the ICRS 2026 explorer: delegate map, co-authorship network and travel-emissions estimates."
 readme = "README.md"
 # datetime.UTC and zip(strict=True) need 3.11+.

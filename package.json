@@ -1,6 +1,6 @@
 {
   "name": "explore-icrs-2026",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Interactive (emissions) map and co-authorship network for ICRS 2026 speakers.",
   "directories": {
     "test": "tests"
