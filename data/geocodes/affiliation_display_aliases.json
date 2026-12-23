@@ -1,5 +1,5 @@
 {
-  "alias_count": 460,
+  "alias_count": 470,
   "aliases": {
     "Academia Sinica": "Academia Sinica, Taiwan",
     "Arizona State University": "Arizona State University, United States",
@@ -460,7 +460,17 @@
     "Vava'u Environmental Protection Association": "Vavaʻu Environmental Protection Association",
     "Vava'u Environmental Protection Association, Tonga": "Vavaʻu Environmental Protection Association",
     "Vavau Environmental Protection Association": "Vavaʻu Environmental Protection Association",
-    "Yayasan Konservasi Alam Nusantara": "Yayasan Konservasi Alam Nusantara, Indonesia"
+    "Yayasan Konservasi Alam Nusantara": "Yayasan Konservasi Alam Nusantara, Indonesia",
+    "National Geographic Society Pristine Seas": "National Geographic Pristine Seas, United States",
+    "National Geographic Society Pristine Seas, United States": "National Geographic Pristine Seas, United States",
+    "Darla White - Marine Ecological Consulting, LLC": "Marine Ecological Consulting, LLC, United States",
+    "Darla White - Marine Ecological Consulting, LLC, United States": "Marine Ecological Consulting, LLC, United States",
+    "Wholome": "Wholome Arks, United States",
+    "Wholome, United States": "Wholome Arks, United States",
+    "Turks and Caicos Reef Fund": "Turks & Caicos Reef Fund, Turks and Caicos Islands",
+    "Turks and Caicos Reef Fund, United Kingdom": "Turks & Caicos Reef Fund, Turks and Caicos Islands",
+    "Turks and Caicos Reef Foundation": "Turks & Caicos Reef Fund, Turks and Caicos Islands",
+    "Turks and Caicos Reef Foundation, United States": "Turks & Caicos Reef Fund, Turks and Caicos Islands"
   },
   "source": "data/affiliation_duplicate_summary_150corrected.csv",
   "split_clusters": [

@@ -346,6 +346,11 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     -155.9206778
   ],
   [
+    "Hopkins Marine Station of Stanford University",
+    36.6202482,
+    -121.9041438
+  ],
+  [
     "Hoʻāla Kealakekua Nui, Inc.",
     19.5181493,
     -155.9206778
@@ -474,6 +479,21 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "Korea Institute of Ocean Science and Technology, Korea, Republic of",
     35.07577,
     129.07871
+  ],
+  [
+    "Kua??ina Ulu ?Auamo",
+    21.4576956,
+    -157.8433325
+  ],
+  [
+    "Kuaaina Ulu Auamo",
+    21.4576956,
+    -157.8433325
+  ],
+  [
+    "Kuaʻāina Ulu ʻAuamo",
+    21.4576956,
+    -157.8433325
   ],
   [
     "Macquarie University",
@@ -694,6 +714,31 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "the University of Western Australia",
     -31.9507,
     115.7979
+  ],
+  [
+    "Turks & Caicos Reef Fund",
+    21.777378,
+    -72.1675972
+  ],
+  [
+    "Turks and Caicos Reef Foundation",
+    21.777378,
+    -72.1675972
+  ],
+  [
+    "Turks and Caicos Reef Foundation, United States",
+    21.777378,
+    -72.1675972
+  ],
+  [
+    "Turks and Caicos Reef Fund",
+    21.777378,
+    -72.1675972
+  ],
+  [
+    "Turks and Caicos Reef Fund, United Kingdom",
+    21.777378,
+    -72.1675972
   ],
   [
     "Universidad Central de Venezuela",
@@ -999,6 +1044,11 @@ export const AFFILIATION_GEOCODE_OVERRIDE_ENTRIES = [
     "Victoria University of Wellington",
     -41.2901075,
     174.7678789
+  ],
+  [
+    "Waitt Institute",
+    32.8328112,
+    -117.2712717
   ],
   [
     "Western Australian Museum",

@@ -2,7 +2,7 @@
 export const SITE_DATA = {
   "meta": {
     "title": "ICRS 2026",
-    "generated_at": "2026-12-22T09:56:01+00:00",
+    "generated_at": "2026-12-22T19:12:08+00:00",
     "central_lon": 174.7633,
     "auckland": {
       "label": "Auckland, New Zealand",
@@ -10,15 +10,15 @@ export const SITE_DATA = {
       "lon": 174.7633
     },
     "stats": {
-      "location_count": 589,
-      "mapped_speakers": 1836,
-      "missing_speakers": -93,
+      "location_count": 588,
+      "mapped_speakers": 1837,
+      "missing_speakers": -94,
       "mapped_talks": 1967,
       "missing_talks": 92,
       "total_speakers": 1743,
       "total_talks": 2059,
-      "non_speaker_location_count": 115,
-      "country_count": 82
+      "non_speaker_location_count": 113,
+      "country_count": 83
     }
   },
   "locations": [
@@ -657,53 +657,6 @@ export const SITE_DATA = {
     },
     {
       "id": "loc-0016",
-      "affiliation": "Turks and Caicos Reef Fund",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "speakers": [
-        "Mary Kathryn Grace Mann"
-      ],
-      "speaker_details": [
-        {
-          "name": "Mary Kathryn Grace Mann",
-          "search_text": "mary mann beyond gene banking: digital photographs reveal multi-species growth performance in living coral biobanks from natural laboratory to a protected future: multi-year monitoring in east caicos, turks and caicos islands nowhere is truly safe: tracking stony coral tissue loss disease spread to remote reefs in the turks and caicos islands rumpowered research®: integrating citizen science tourism with community outreach to create self-sustaining conservation funding living coral biobanks function as critical genetic repositories, yet their value extends beyond preservation. the turks and caicos reef fund's (tcrf) living coral biobank is the first in the uk overseas territories, and currently maintains 205 colonies representing 11 reef-building species. rather than static archives, these controlled ex-situ mesocosms offer unprecedented opportunities to systematically monitor coral performance using standardized digital methodologies. using scaled photographs and imagej software to measure tissue changes over time on all biobank colonies from june 2024 to october 2025, this non-invasive approach captured four growth periods. preliminary analysis shows that the majority of colonies have increased their tissue area. in two species, 100% of colonies increased in size, and in six additional species 95-100% of the colonies increased in size. growth rates remained consistent across periods (median 20-30% increase), with mostly species-specific patterns. critically, growth rate was independent of initial colony size, demonstrating that fragmented colonies and whole colonies exhibited the same consistent growth rates over time in optimal conditions. performance varied by source location, with fragments from certain reefs consistently outperforming others across and within species, suggesting potential for identifying geographic areas with higher resilience. by systematically tracking growth across environmental and genetic axes, biobanks can identify high-performing genotypes, help to predict out planting success and even inform assisted evolution programs. through the cordap coral rescue & restoration roadmaps grant headed by the atlantic and gulf rapid reef assessment (agrra), tcrf acts as a mentor to others in the region looking to set up biobanks of their own. as tcrf partners regionally to establish additional biobanks, this monitoring approach provides cost-effective methodology for transforming ex-situ facilities into powerful tools for understanding resilience and informing restoration trajectories at scale. east caicos is one of the largest uninhabited islands in the caribbean. its isolation positions it as an ideal natural laboratory and marine protected area candidate. however, establishing evidence-based management requires long-term monitoring data, which is challenging to secure in resource-limited small island developing states. in 2018 the turks and caicos reef fund (tcrf) led the first research trip to east caicos with funding from a best 2.0 grant with an aim to identify key biodiversity areas. during this expedition the first full reef assessments were done using gcrmn caribbean and agrra protocols. collaborative workshops with the department of environment and coastal resources and stakeholders utilized these data for management recommendations, with standardized monitoring intervals planned. however, due to covid-19, resampling was not possible in 2020 and with the arrival of stony coral tissue loss disease (sctld) in the turks & caicos in 2019, the need to return to east caicos was more important than ever. in 2021, tcrf launched rumpowered research®, securing funding through partnerships with rum producers to establish annual monitoring expeditions, earlier that year sctld was confirmed in east caicos. since 2021, annual expeditions have collected baseline data across east caicos, west caicos, and french cay. the 2024 expedition documented six sites using standardized methodologies: 60 fish transects, 30 benthic transects, 900 benthic quadrat photographs, and large-scale 3d photomosaic surveys (three 10×10m, one 25×25m). over the years rumpowered research® has evolved to integrate citizen science, training participants in coral & fish identification, disease assessment, and nursery maintenance. this model addresses critical gaps in small island states: sustainable funding and local capacity for long-term ecological monitoring. using a combination of innovative funding, standardized protocols, stakeholder engagement, and publicly accessible data, a new framework for evidence-based  and long term monitoring in the turks & caicos has been established. stony coral tissue loss disease (sctld) represents one of the most devastating coral disease outbreaks in recorded history. after being first documented in florida in 2014, sctld arrived in the turks and caicos islands in january 2019, spreading systematically eastward across the archipelago. by february 2021, the disease had affected over 30 coral species–predominantly slow-growing, reef-building species including brain corals (diploria, pseudodiploria, colpophyllia), pillar corals (dendrogyra cylindrus), and maze corals (meandrina meandrites). on affected reefs, mortality reached 72% for highly susceptible species within six months. it was initially hoped that east caicos, one of the region’s largest uninhabited islands, and home to historically robust reefs, would be protected by geographic isolation. however, 255 roving diver surveys across 47 sites documented systematic disease progression: west caicos (april 2019), northwest point (august 2019), grace bay (september 2019), pine cay (september 2020), and north/middle caicos (january 2021). preliminary data observations highlighted that healthy highly susceptible coral counts declined 79% at northwest point and 67% at pine cay between january-june and july-december 2020. through 2020-2021, tcrf established 11 treatment transects across 6 sites, treating 241 coral colonies with the pharmaceutically designed base2b mixed with amoxicillin. a single 30-meter transect demands 25-30 volunteer hours across setup, treatment, and monthly monitoring. efficacy averaged 60% success with only 10% failure across 2.5-8 months, with turks bank sites achieving 71% success; 42% of colonies recovered from one-time treatments over five months. the 2024-2025 rumpowered research® expeditions integrated disease monitoring into standardized gcrmn and agrra surveys while training citizen scientists in disease identification. without intervention, large boulder corals may functionally disappear. the east caicos case demonstrates even remote reefs remain vulnerable to waterborne pathogens. our multi-island surveillance framework shows disease monitoring must encompass entire reef systems, as isolation provides no protection in an interconnected ocean. coral conservation in small island developing states faces persistent challenges. the turks and caicos reef fund (tcrf) works with the tourism sector, positioning conservation as an economic asset, using community participation to create self-sustaining mechanisms. one model is citizen science tourism, which helps fund research while engaging visitors directly. rumpowered research®, launched in 2021 through partnerships with rum producers, has generated more than $24,000 per annual research expedition. it has since evolved to integrate paying citizen scientists aboard the turks & caicos explorer ii. more than 40 volunteers have been trained in coral identification and disease recognition, and eight monitoring sites off east caicos have been revisited three times in five years. the 2025 expedition trained six visitors with no prior experience in basic coral and fish identification, photomosaic surveys, disease treatment, and coral nursery maintenance. sustainable tourism operator engagement is equally important. in 2025, tcrf secured £49,434 through darwin plus local round 5 for conservation connections, installing six large educational signs at strategic marinas, producing videos on mooring practices and wildlife interactions, and embedding conservation messaging into required tourism certifications (tides, stcw). the reef keeper program in participating hotels further empowers visitors to donate and get involved. partnerships with dive operators, government agencies, and the water sports and hotel association ensure messaging reaches 100,000–300,000 annual visitors. biodiversity enhancement is central to current conservation needs. tcrf’s living coral biobank is the first kind in the ukots and open to the public allowing for visitors and volunteers. tcrf also partners with the reef institute and agrra and through the cordap coral rescue & restoration roadmaps grant headed by agrra, serves as a mentor to others in the region establishing biobanks. having a public-facing facility where visitors can see, learn, and interact with corals has proven highly effective and rewarding.",
-          "talk_titles": [
-            {
-              "title": "Beyond Gene Banking: Digital Photographs reveal Multi-Species Growth Performance in Living Coral Biobanks",
-              "primary": true,
-              "talk_id": "18fc7ce5-04c7-4b23-aae8-296dc0d95588"
-            },
-            {
-              "title": "From Natural Laboratory to a Protected Future: Multi-Year Monitoring in East Caicos, Turks and Caicos Islands",
-              "primary": true,
-              "talk_id": "24744c4d-bc4e-4acf-b43d-bb0d47a53bb4"
-            },
-            {
-              "title": "Nowhere is Truly Safe: Tracking Stony Coral Tissue Loss Disease Spread to Remote Reefs in the Turks and Caicos Islands",
-              "primary": true,
-              "talk_id": "c8c23516-0519-494c-9099-fbcf26ec64d7"
-            },
-            {
-              "title": "RumPowered Research®: Integrating Citizen Science Tourism with Community Outreach to Create Self-Sustaining Conservation Funding",
-              "primary": true,
-              "talk_id": "af4687f2-dc30-4442-a6e5-66bdf382d057"
-            }
-          ],
-          "person_key": "icrs-p-01085",
-          "attended": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 4,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
-      "search_text": "turks and caicos reef fund mary kathryn grace mann mary mann beyond gene banking: digital photographs reveal multi-species growth performance in living coral biobanks from natural laboratory to a protected future: multi-year monitoring in east caicos, turks and caicos islands nowhere is truly safe: tracking stony coral tissue loss disease spread to remote reefs in the turks and caicos islands rumpowered research®: integrating citizen science tourism with community outreach to create self-sustaining conservation funding living coral biobanks function as critical genetic repositories, yet their value extends beyond preservation. the turks and caicos reef fund's (tcrf) living coral biobank is the first in the uk overseas territories, and currently maintains 205 colonies representing 11 reef-building species. rather than static archives, these controlled ex-situ mesocosms offer unprecedented opportunities to systematically monitor coral performance using standardized digital methodologies. using scaled photographs and imagej software to measure tissue changes over time on all biobank colonies from june 2024 to october 2025, this non-invasive approach captured four growth periods. preliminary analysis shows that the majority of colonies have increased their tissue area. in two species, 100% of colonies increased in size, and in six additional species 95-100% of the colonies increased in size. growth rates remained consistent across periods (median 20-30% increase), with mostly species-specific patterns. critically, growth rate was independent of initial colony size, demonstrating that fragmented colonies and whole colonies exhibited the same consistent growth rates over time in optimal conditions. performance varied by source location, with fragments from certain reefs consistently outperforming others across and within species, suggesting potential for identifying geographic areas with higher resilience. by systematically tracking growth across environmental and genetic axes, biobanks can identify high-performing genotypes, help to predict out planting success and even inform assisted evolution programs. through the cordap coral rescue & restoration roadmaps grant headed by the atlantic and gulf rapid reef assessment (agrra), tcrf acts as a mentor to others in the region looking to set up biobanks of their own. as tcrf partners regionally to establish additional biobanks, this monitoring approach provides cost-effective methodology for transforming ex-situ facilities into powerful tools for understanding resilience and informing restoration trajectories at scale. east caicos is one of the largest uninhabited islands in the caribbean. its isolation positions it as an ideal natural laboratory and marine protected area candidate. however, establishing evidence-based management requires long-term monitoring data, which is challenging to secure in resource-limited small island developing states. in 2018 the turks and caicos reef fund (tcrf) led the first research trip to east caicos with funding from a best 2.0 grant with an aim to identify key biodiversity areas. during this expedition the first full reef assessments were done using gcrmn caribbean and agrra protocols. collaborative workshops with the department of environment and coastal resources and stakeholders utilized these data for management recommendations, with standardized monitoring intervals planned. however, due to covid-19, resampling was not possible in 2020 and with the arrival of stony coral tissue loss disease (sctld) in the turks & caicos in 2019, the need to return to east caicos was more important than ever. in 2021, tcrf launched rumpowered research®, securing funding through partnerships with rum producers to establish annual monitoring expeditions, earlier that year sctld was confirmed in east caicos. since 2021, annual expeditions have collected baseline data across east caicos, west caicos, and french cay. the 2024 expedition documented six sites using standardized methodologies: 60 fish transects, 30 benthic transects, 900 benthic quadrat photographs, and large-scale 3d photomosaic surveys (three 10×10m, one 25×25m). over the years rumpowered research® has evolved to integrate citizen science, training participants in coral & fish identification, disease assessment, and nursery maintenance. this model addresses critical gaps in small island states: sustainable funding and local capacity for long-term ecological monitoring. using a combination of innovative funding, standardized protocols, stakeholder engagement, and publicly accessible data, a new framework for evidence-based  and long term monitoring in the turks & caicos has been established. stony coral tissue loss disease (sctld) represents one of the most devastating coral disease outbreaks in recorded history. after being first documented in florida in 2014, sctld arrived in the turks and caicos islands in january 2019, spreading systematically eastward across the archipelago. by february 2021, the disease had affected over 30 coral species–predominantly slow-growing, reef-building species including brain corals (diploria, pseudodiploria, colpophyllia), pillar corals (dendrogyra cylindrus), and maze corals (meandrina meandrites). on affected reefs, mortality reached 72% for highly susceptible species within six months. it was initially hoped that east caicos, one of the region’s largest uninhabited islands, and home to historically robust reefs, would be protected by geographic isolation. however, 255 roving diver surveys across 47 sites documented systematic disease progression: west caicos (april 2019), northwest point (august 2019), grace bay (september 2019), pine cay (september 2020), and north/middle caicos (january 2021). preliminary data observations highlighted that healthy highly susceptible coral counts declined 79% at northwest point and 67% at pine cay between january-june and july-december 2020. through 2020-2021, tcrf established 11 treatment transects across 6 sites, treating 241 coral colonies with the pharmaceutically designed base2b mixed with amoxicillin. a single 30-meter transect demands 25-30 volunteer hours across setup, treatment, and monthly monitoring. efficacy averaged 60% success with only 10% failure across 2.5-8 months, with turks bank sites achieving 71% success; 42% of colonies recovered from one-time treatments over five months. the 2024-2025 rumpowered research® expeditions integrated disease monitoring into standardized gcrmn and agrra surveys while training citizen scientists in disease identification. without intervention, large boulder corals may functionally disappear. the east caicos case demonstrates even remote reefs remain vulnerable to waterborne pathogens. our multi-island surveillance framework shows disease monitoring must encompass entire reef systems, as isolation provides no protection in an interconnected ocean. coral conservation in small island developing states faces persistent challenges. the turks and caicos reef fund (tcrf) works with the tourism sector, positioning conservation as an economic asset, using community participation to create self-sustaining mechanisms. one model is citizen science tourism, which helps fund research while engaging visitors directly. rumpowered research®, launched in 2021 through partnerships with rum producers, has generated more than $24,000 per annual research expedition. it has since evolved to integrate paying citizen scientists aboard the turks & caicos explorer ii. more than 40 volunteers have been trained in coral identification and disease recognition, and eight monitoring sites off east caicos have been revisited three times in five years. the 2025 expedition trained six visitors with no prior experience in basic coral and fish identification, photomosaic surveys, disease treatment, and coral nursery maintenance. sustainable tourism operator engagement is equally important. in 2025, tcrf secured £49,434 through darwin plus local round 5 for conservation connections, installing six large educational signs at strategic marinas, producing videos on mooring practices and wildlife interactions, and embedding conservation messaging into required tourism certifications (tides, stcw). the reef keeper program in participating hotels further empowers visitors to donate and get involved. partnerships with dive operators, government agencies, and the water sports and hotel association ensure messaging reaches 100,000–300,000 annual visitors. biodiversity enhancement is central to current conservation needs. tcrf’s living coral biobank is the first kind in the ukots and open to the public allowing for visitors and volunteers. tcrf also partners with the reef institute and agrra and through the cordap coral rescue & restoration roadmaps grant headed by agrra, serves as a mentor to others in the region establishing biobanks. having a public-facing facility where visitors can see, learn, and interact with corals has proven highly effective and rewarding.",
-      "country_code": "US",
-      "country": "United States",
-      "connection_count": 6
-    },
-    {
-      "id": "loc-0017",
       "affiliation": "UP Marine Science Institute",
       "lat": 14.65064,
       "lon": 121.06906,
@@ -745,7 +698,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0018",
+      "id": "loc-0017",
       "affiliation": "University of North Carolina - Chapel Hill",
       "lat": 35.90491,
       "lon": -79.04691,
@@ -782,7 +735,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0019",
+      "id": "loc-0018",
       "affiliation": "V-Corals",
       "lat": 29.55365,
       "lon": 34.96949,
@@ -814,7 +767,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0020",
+      "id": "loc-0019",
       "affiliation": "Visualizing Coastal Climates, Global Futures",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -846,7 +799,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0021",
+      "id": "loc-0020",
       "affiliation": "A*STAR Institute of High Performance Computing",
       "lat": 1.2984608,
       "lon": 103.787255,
@@ -878,7 +831,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0022",
+      "id": "loc-0021",
       "affiliation": "Academia Sinica",
       "lat": 25.0422388,
       "lon": 121.6161527,
@@ -1000,7 +953,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0023",
+      "id": "loc-0022",
       "affiliation": "Adelaide University",
       "lat": -34.920603,
       "lon": 138.6062277,
@@ -1032,7 +985,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0024",
+      "id": "loc-0023",
       "affiliation": "Adelphi University",
       "lat": 40.7200034,
       "lon": -73.6521126,
@@ -1069,7 +1022,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0025",
+      "id": "loc-0024",
       "affiliation": "Alfred Wegener Institute For Marine And Polar Research (awi)",
       "lat": 53.53326,
       "lon": 8.58052,
@@ -1136,7 +1089,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0026",
+      "id": "loc-0025",
       "affiliation": "Alligator Head Foundation",
       "lat": 18.175723,
       "lon": -76.4232605,
@@ -1203,7 +1156,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0027",
+      "id": "loc-0026",
       "affiliation": "Arizona State University",
       "lat": 33.4229975,
       "lon": -111.9278306,
@@ -1450,7 +1403,7 @@ export const SITE_DATA = {
       "connection_count": 14
     },
     {
-      "id": "loc-0028",
+      "id": "loc-0027",
       "affiliation": "Atlantic Oceanographic and Meteorological Laboratory",
       "lat": 25.7346912,
       "lon": -80.1621813,
@@ -1552,7 +1505,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0029",
+      "id": "loc-0028",
       "affiliation": "Auckland University of Technology",
       "lat": -36.8536098,
       "lon": 174.7664805,
@@ -1706,7 +1659,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0030",
+      "id": "loc-0029",
       "affiliation": "Australian Institute of Marine Science",
       "lat": -19.266508785523758,
       "lon": 147.05558077860096,
@@ -2925,7 +2878,7 @@ export const SITE_DATA = {
       "connection_count": 43
     },
     {
-      "id": "loc-0031",
+      "id": "loc-0030",
       "affiliation": "Australian Museum Research Institute",
       "lat": -33.873917,
       "lon": 151.212702,
@@ -2967,7 +2920,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0032",
+      "id": "loc-0031",
       "affiliation": "Bangor University",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -2999,7 +2952,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0033",
+      "id": "loc-0032",
       "affiliation": "Bar-Ilan University",
       "lat": 32.0691989,
       "lon": 34.8430876,
@@ -3162,7 +3115,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0034",
+      "id": "loc-0033",
       "affiliation": "Ben Gurion University of the Negev",
       "lat": 31.261426,
       "lon": 34.7995546,
@@ -3194,7 +3147,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0035",
+      "id": "loc-0034",
       "affiliation": "Bergische Universität Wuppertal",
       "lat": 51.2445542,
       "lon": 7.1501244,
@@ -3240,7 +3193,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0036",
+      "id": "loc-0035",
       "affiliation": "Bermuda Institute of Ocean Sciences",
       "lat": 32.3708572,
       "lon": -64.6961517,
@@ -3297,7 +3250,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0037",
+      "id": "loc-0036",
       "affiliation": "Bermuda Institute of Ocean Sciences",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -3349,7 +3302,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0038",
+      "id": "loc-0037",
       "affiliation": "Bigelow Laboratory for Ocean Sciences",
       "lat": 43.8597347,
       "lon": -69.5800368,
@@ -3396,7 +3349,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0039",
+      "id": "loc-0038",
       "affiliation": "Biodiversity Research Center, Academia Sinica",
       "lat": 25.0450536,
       "lon": 121.6139221,
@@ -3433,7 +3386,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0040",
+      "id": "loc-0039",
       "affiliation": "Blue Alliance",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -3495,7 +3448,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0041",
+      "id": "loc-0040",
       "affiliation": "Blue Alliance",
       "lat": -6.163,
       "lon": 35.7516,
@@ -3537,7 +3490,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0042",
+      "id": "loc-0041",
       "affiliation": "Blue Corner Marine Research",
       "lat": -8.666393,
       "lon": 115.4488612,
@@ -3579,7 +3532,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0043",
+      "id": "loc-0042",
       "affiliation": "Boston College",
       "lat": 42.3355488,
       "lon": -71.1684945,
@@ -3626,7 +3579,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0044",
+      "id": "loc-0043",
       "affiliation": "Boston University",
       "lat": 42.3504997,
       "lon": -71.1053991,
@@ -3965,7 +3918,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0045",
+      "id": "loc-0044",
       "affiliation": "Brin",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -3997,7 +3950,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0046",
+      "id": "loc-0045",
       "affiliation": "Bureau of Meteorology",
       "lat": -35.2809,
       "lon": 149.13,
@@ -4034,7 +3987,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0047",
+      "id": "loc-0046",
       "affiliation": "California Academy of Sciences, Auckland",
       "lat": -36.8521,
       "lon": 174.76318,
@@ -4101,7 +4054,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0048",
+      "id": "loc-0047",
       "affiliation": "California Academy of Sciences",
       "lat": 37.7698646,
       "lon": -122.4660947,
@@ -4276,7 +4229,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0049",
+      "id": "loc-0048",
       "affiliation": "California State University Monterey Bay",
       "lat": 36.653712,
       "lon": -121.7989787,
@@ -4352,7 +4305,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0050",
+      "id": "loc-0049",
       "affiliation": "California State University Northridge",
       "lat": 34.2425448,
       "lon": -118.5290922,
@@ -4389,7 +4342,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0051",
+      "id": "loc-0050",
       "affiliation": "California State University",
       "lat": 33.78382,
       "lon": -118.11409,
@@ -4426,7 +4379,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0052",
+      "id": "loc-0051",
       "affiliation": "Cape Eleuthera Institute",
       "lat": 24.8294798,
       "lon": -76.3281061,
@@ -4476,7 +4429,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0053",
+      "id": "loc-0052",
       "affiliation": "Caraga State University",
       "lat": 8.95745,
       "lon": 125.59743,
@@ -4532,7 +4485,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0054",
+      "id": "loc-0053",
       "affiliation": "Carl Von Ossietzky University of Oldenburg",
       "lat": 53.1467333,
       "lon": 8.183124,
@@ -4680,7 +4633,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0055",
+      "id": "loc-0054",
       "affiliation": "Cawthron Institute",
       "lat": -41.271457,
       "lon": 173.2933615,
@@ -4717,7 +4670,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0056",
+      "id": "loc-0055",
       "affiliation": "Cefas",
       "lat": 51.5074,
       "lon": -0.1278,
@@ -4783,7 +4736,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0057",
+      "id": "loc-0056",
       "affiliation": "Center for Marine and Environmental Studies",
       "lat": 18.3419,
       "lon": -64.9307,
@@ -4820,7 +4773,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0058",
+      "id": "loc-0057",
       "affiliation": "Center For Research And Advanced Studies Ipn-mérida Unit",
       "lat": 20.9673702,
       "lon": -89.5925857,
@@ -4852,7 +4805,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0059",
+      "id": "loc-0058",
       "affiliation": "Central Queensland University",
       "lat": -23.3242441,
       "lon": 150.5189056,
@@ -4889,7 +4842,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0060",
+      "id": "loc-0059",
       "affiliation": "Centre de Recherches Insulaires et Observatoire de l'Environnement de Moorea",
       "lat": -17.5388435,
       "lon": -149.8295234,
@@ -4926,7 +4879,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0061",
+      "id": "loc-0060",
       "affiliation": "Centre for Scientific Research and Higher Education of Ensenada",
       "lat": 31.8675086,
       "lon": -116.6652197,
@@ -4972,7 +4925,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0062",
+      "id": "loc-0061",
       "affiliation": "Centre Scientifique de Monaco",
       "lat": 43.7328381,
       "lon": 7.4252867,
@@ -5004,7 +4957,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0063",
+      "id": "loc-0062",
       "affiliation": "Centre Scientifique de Monaco",
       "lat": 43.7328381,
       "lon": 7.4252867,
@@ -5131,7 +5084,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0064",
+      "id": "loc-0063",
       "affiliation": "Centro de Ciências do Mar do Algarve",
       "lat": 37.0435555,
       "lon": -7.9697642,
@@ -5163,7 +5116,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0065",
+      "id": "loc-0064",
       "affiliation": "Centro de Investigaciones Biológicas del Noroeste",
       "lat": 24.1357979,
       "lon": -110.4262387,
@@ -5205,7 +5158,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0066",
+      "id": "loc-0065",
       "affiliation": "Centro Interdisciplinario de Ciencias marinas",
       "lat": 24.140896,
       "lon": -110.3509768,
@@ -5242,7 +5195,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0067",
+      "id": "loc-0066",
       "affiliation": "Charles Darwin Foundation",
       "lat": -0.7424663,
       "lon": -90.3041677,
@@ -5279,7 +5232,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0068",
+      "id": "loc-0067",
       "affiliation": "Chinese University of Hong Kong",
       "lat": 22.419625,
       "lon": 114.2067606,
@@ -5418,7 +5371,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0069",
+      "id": "loc-0068",
       "affiliation": "Chulalongkorn University",
       "lat": 13.7385647,
       "lon": 100.5321342,
@@ -5508,7 +5461,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0070",
+      "id": "loc-0069",
       "affiliation": "Chungnam National University",
       "lat": 36.3669174,
       "lon": 127.346504,
@@ -5540,7 +5493,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0071",
+      "id": "loc-0070",
       "affiliation": "Cinvestav Mérida",
       "lat": 21.0215277,
       "lon": -89.6263545,
@@ -5572,7 +5525,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0072",
+      "id": "loc-0071",
       "affiliation": "Citizens of the Reef",
       "lat": -35.2809,
       "lon": 149.13,
@@ -5614,7 +5567,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0073",
+      "id": "loc-0072",
       "affiliation": "Clemson University",
       "lat": 34.6749926,
       "lon": -82.8406184,
@@ -5646,7 +5599,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0074",
+      "id": "loc-0073",
       "affiliation": "CMOANA Consulting",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -5688,7 +5641,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0075",
+      "id": "loc-0074",
       "affiliation": "CNRS",
       "lat": 42.6820471,
       "lon": 2.8988581,
@@ -5753,7 +5706,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0076",
+      "id": "loc-0075",
       "affiliation": "CNRS",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -5825,7 +5778,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0077",
+      "id": "loc-0076",
       "affiliation": "College of Charleston",
       "lat": 32.7834441,
       "lon": -79.9370018,
@@ -5876,7 +5829,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0078",
+      "id": "loc-0077",
       "affiliation": "Colorado State University",
       "lat": 40.5729432,
       "lon": -105.0848391,
@@ -5918,7 +5871,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0079",
+      "id": "loc-0078",
       "affiliation": "Columbia University",
       "lat": 40.8075355,
       "lon": -73.9625727,
@@ -5955,7 +5908,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0080",
+      "id": "loc-0079",
       "affiliation": "Connecticut College",
       "lat": 41.3797568,
       "lon": -72.1043429,
@@ -5987,7 +5940,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0081",
+      "id": "loc-0080",
       "affiliation": "Conservation International",
       "lat": -22.2658388,
       "lon": 166.4607968,
@@ -6024,7 +5977,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0082",
+      "id": "loc-0081",
       "affiliation": "Conservation International",
       "lat": -13.8381329,
       "lon": -171.7680701,
@@ -6076,7 +6029,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0083",
+      "id": "loc-0082",
       "affiliation": "Conservation Metrics",
       "lat": 36.9530536,
       "lon": -122.0654221,
@@ -6108,7 +6061,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0084",
+      "id": "loc-0083",
       "affiliation": "Conservation Society of Pohnpei",
       "lat": 6.9662854,
       "lon": 158.2147525,
@@ -6164,7 +6117,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0085",
+      "id": "loc-0084",
       "affiliation": "Cooperative Institute for Marine and Atmospheric Research",
       "lat": 21.29745,
       "lon": -157.81642,
@@ -6346,7 +6299,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0086",
+      "id": "loc-0085",
       "affiliation": "Cooperative Institute for Marine and Atmospheric Studies, University of Miami",
       "lat": 25.7321908,
       "lon": -80.1637945,
@@ -6461,7 +6414,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0087",
+      "id": "loc-0086",
       "affiliation": "Coral Guardian",
       "lat": 45.7572412,
       "lon": 4.8470396,
@@ -6498,7 +6451,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0088",
+      "id": "loc-0087",
       "affiliation": "Coral Reef Advisory Group",
       "lat": -14.2756,
       "lon": -170.702,
@@ -6530,7 +6483,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0089",
+      "id": "loc-0088",
       "affiliation": "Coral Reef Alliance",
       "lat": 14.0723,
       "lon": -87.1921,
@@ -6562,7 +6515,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0090",
+      "id": "loc-0089",
       "affiliation": "Coral Reef Alliance",
       "lat": 37.7899574,
       "lon": -122.400884,
@@ -6649,7 +6602,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0091",
+      "id": "loc-0090",
       "affiliation": "Coral Reef Consulting",
       "lat": -14.2756,
       "lon": -170.702,
@@ -6691,7 +6644,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0092",
+      "id": "loc-0091",
       "affiliation": "Coral Reef Watch",
       "lat": -35.2809,
       "lon": 149.13,
@@ -6763,7 +6716,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0093",
+      "id": "loc-0092",
       "affiliation": "Coral Reef Watch",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -6879,7 +6832,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0094",
+      "id": "loc-0093",
       "affiliation": "Coral Restoration Consortium",
       "lat": 18.04248,
       "lon": -63.05483,
@@ -6956,7 +6909,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0095",
+      "id": "loc-0094",
       "affiliation": "Coral Restoration Foundation",
       "lat": 25.088014,
       "lon": -80.441046,
@@ -7076,7 +7029,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0096",
+      "id": "loc-0095",
       "affiliation": "Coral Restoration Foundation",
       "lat": 18.3419,
       "lon": -64.9307,
@@ -7108,7 +7061,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0097",
+      "id": "loc-0096",
       "affiliation": "Coral soul",
       "lat": 36.7395595,
       "lon": -3.7532893,
@@ -7140,7 +7093,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0098",
+      "id": "loc-0097",
       "affiliation": "Coral Triangle Center",
       "lat": -8.7029974,
       "lon": 115.2591332,
@@ -7250,7 +7203,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0099",
+      "id": "loc-0098",
       "affiliation": "Coral Vivo Institute",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -7297,7 +7250,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0100",
+      "id": "loc-0099",
       "affiliation": "Corales De Paz",
       "lat": 3.4331807,
       "lon": -76.5463659,
@@ -7329,7 +7282,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0101",
+      "id": "loc-0100",
       "affiliation": "Coralku Solutions",
       "lat": 5.7944933,
       "lon": 102.9000729,
@@ -7361,7 +7314,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0102",
+      "id": "loc-0101",
       "affiliation": "Corals For Conservation",
       "lat": -18.1416,
       "lon": 178.4419,
@@ -7426,7 +7379,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0103",
+      "id": "loc-0102",
       "affiliation": "Coralwatch",
       "lat": -35.2809,
       "lon": 149.13,
@@ -7492,7 +7445,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0104",
+      "id": "loc-0103",
       "affiliation": "CORDIO East Africa",
       "lat": -4.0026058,
       "lon": 39.7277679,
@@ -7543,7 +7496,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0105",
+      "id": "loc-0104",
       "affiliation": "CRIOBE",
       "lat": 42.6807731,
       "lon": 2.9013047,
@@ -7624,7 +7577,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0106",
+      "id": "loc-0105",
       "affiliation": "CRIOBE",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -7825,7 +7778,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0107",
+      "id": "loc-0106",
       "affiliation": "CRIOBE",
       "lat": -20.8823,
       "lon": 55.4504,
@@ -7862,7 +7815,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0108",
+      "id": "loc-0107",
       "affiliation": "CSIR National Institute of Oceanography",
       "lat": 17.7723114,
       "lon": 83.3751484,
@@ -7922,7 +7875,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0109",
+      "id": "loc-0108",
       "affiliation": "CSS-INC., Under Contract to NOAA-NCCOS",
       "lat": 40.8967819,
       "lon": -74.7143554,
@@ -8004,7 +7957,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0110",
+      "id": "loc-0109",
       "affiliation": "Curtin University",
       "lat": -32.0054649,
       "lon": 115.8919818,
@@ -8123,39 +8076,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0111",
-      "affiliation": "Darla White - Marine Ecological Consulting, LLC",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "speakers": [
-        "Darla White"
-      ],
-      "speaker_details": [
-        {
-          "name": "Darla White",
-          "search_text": "darla white pathogenesis of acropora growth anomalies in american samoa managers in american samoa have prioritized coral bleaching and disease for research and management but effective strategies requires understanding disease processes.  in american samoa, acroporid corals are especially vulnerable to diseases including acropora growth anomalies (agas).  although the cause of agas are unknown, they are associated with reduced colony growth and reproduction and can lower population fitness.  we surveyed fagatele bay national marine sanctuary in 2011 and 2012 to: (1) quantify aga prevalence and incidence, (2) assess impacts on colony growth, mortality, and reproduction, (3) measure disease progression, and (4) test whether lesion removal is a viable management tool.  aga prevalence was 0.55% (se+0.21) in 2011 and 0.79% (se+0.17) in 2012.  between 2011 and 2012, aga-affected a. hyacinthus colonies decreased in size and most loss appeared due to breakage rather than tissue death. ga colonies developed partial mortality on prior healthy sections as well as within growth anomalies, and the aga case fatality rate was 8.3%.  reproductive output (eggs per polyp) did not differ between healthy control colonies and healthy tissue on affected colonies but egg numbers were sharply reduced within growth anomalies. aga is a progressive disease; 10 of 12 tagged colonies (83%) developed between 1 to 8 new growth anomalies between 2011 and 2012. in 2011, we removed gas from five a. hyacinthus colonies to test removal as a treatment.  all removal lesions healed well; however, agas regrew in 4 of 5 colonies, both at the removal margins and at new sites elsewhere. treated colonies appeared more resilient, showing less breakage and partial mortality than untreated colonies.  the small sample size warrants further study.",
-          "talk_titles": [
-            {
-              "title": "Pathogenesis of Acropora Growth Anomalies in American Samoa",
-              "primary": true,
-              "talk_id": "f7025eaa-616e-4e2e-a8ee-759918098899"
-            }
-          ],
-          "person_key": "icrs-p-01879",
-          "attended": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
-      "search_text": "darla white - marine ecological consulting, llc darla white darla white pathogenesis of acropora growth anomalies in american samoa managers in american samoa have prioritized coral bleaching and disease for research and management but effective strategies requires understanding disease processes.  in american samoa, acroporid corals are especially vulnerable to diseases including acropora growth anomalies (agas).  although the cause of agas are unknown, they are associated with reduced colony growth and reproduction and can lower population fitness.  we surveyed fagatele bay national marine sanctuary in 2011 and 2012 to: (1) quantify aga prevalence and incidence, (2) assess impacts on colony growth, mortality, and reproduction, (3) measure disease progression, and (4) test whether lesion removal is a viable management tool.  aga prevalence was 0.55% (se+0.21) in 2011 and 0.79% (se+0.17) in 2012.  between 2011 and 2012, aga-affected a. hyacinthus colonies decreased in size and most loss appeared due to breakage rather than tissue death. ga colonies developed partial mortality on prior healthy sections as well as within growth anomalies, and the aga case fatality rate was 8.3%.  reproductive output (eggs per polyp) did not differ between healthy control colonies and healthy tissue on affected colonies but egg numbers were sharply reduced within growth anomalies. aga is a progressive disease; 10 of 12 tagged colonies (83%) developed between 1 to 8 new growth anomalies between 2011 and 2012. in 2011, we removed gas from five a. hyacinthus colonies to test removal as a treatment.  all removal lesions healed well; however, agas regrew in 4 of 5 colonies, both at the removal margins and at new sites elsewhere. treated colonies appeared more resilient, showing less breakage and partial mortality than untreated colonies.  the small sample size warrants further study.",
-      "country_code": "US",
-      "country": "United States",
-      "connection_count": 1
-    },
-    {
-      "id": "loc-0112",
+      "id": "loc-0110",
       "affiliation": "Department of Biodiversity, Conservation and Attractions - Western Australia",
       "lat": -31.9961196,
       "lon": 115.8837242,
@@ -8192,7 +8113,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0113",
+      "id": "loc-0111",
       "affiliation": "Department of Conservation - New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -8244,7 +8165,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0114",
+      "id": "loc-0112",
       "affiliation": "Department of Planning and Natural Resources - Virgin Islands",
       "lat": 18.336764,
       "lon": -64.8900747,
@@ -8281,7 +8202,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0115",
+      "id": "loc-0113",
       "affiliation": "DHI Water and Environment",
       "lat": 1.3122028,
       "lon": 103.7525406,
@@ -8313,7 +8234,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0116",
+      "id": "loc-0114",
       "affiliation": "Division of Aquatic and Wildlife Resources - Guam",
       "lat": 13.476,
       "lon": 144.7502,
@@ -8360,7 +8281,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0117",
+      "id": "loc-0115",
       "affiliation": "Division of Aquatic Resources, State of Hawai'i",
       "lat": 21.3056212,
       "lon": -157.8555183,
@@ -8557,7 +8478,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0118",
+      "id": "loc-0116",
       "affiliation": "Duke University",
       "lat": 36.0014258,
       "lon": -78.9382286,
@@ -8594,7 +8515,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0119",
+      "id": "loc-0117",
       "affiliation": "Durrell Institute of Conservation and Ecology",
       "lat": 51.2972507,
       "lon": 1.0674462,
@@ -8626,7 +8547,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0120",
+      "id": "loc-0118",
       "affiliation": "Earth and Life Institute",
       "lat": 50.6666064,
       "lon": 4.6211687,
@@ -8663,7 +8584,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0121",
+      "id": "loc-0119",
       "affiliation": "Earth Observatory of Singapore",
       "lat": 1.3466116,
       "lon": 103.6804897,
@@ -8710,7 +8631,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0122",
+      "id": "loc-0120",
       "affiliation": "Earth Sciences New Zealand",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -8800,7 +8721,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0123",
+      "id": "loc-0121",
       "affiliation": "East Carolina University",
       "lat": 35.6068806,
       "lon": -77.3665364,
@@ -8837,7 +8758,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0124",
+      "id": "loc-0122",
       "affiliation": "Eco Marine Consultants Ltd",
       "lat": -20.1609,
       "lon": 57.5012,
@@ -8874,7 +8795,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0125",
+      "id": "loc-0123",
       "affiliation": "Eco-Sud",
       "lat": -20.4403208,
       "lon": 57.719198,
@@ -8911,7 +8832,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0126",
+      "id": "loc-0124",
       "affiliation": "Edith Cowan University",
       "lat": -31.7522505,
       "lon": 115.7728829,
@@ -8992,7 +8913,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0127",
+      "id": "loc-0125",
       "affiliation": "Ehime University",
       "lat": 33.8526386,
       "lon": 132.7743413,
@@ -9029,7 +8950,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0128",
+      "id": "loc-0126",
       "affiliation": "ENTROPIE",
       "lat": -20.8823,
       "lon": 55.4504,
@@ -9071,7 +8992,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0129",
+      "id": "loc-0127",
       "affiliation": "EPHE-Paris PSL-CRIOBE",
       "lat": 48.8575475,
       "lon": 2.3513765,
@@ -9108,7 +9029,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0130",
+      "id": "loc-0128",
       "affiliation": "Eveline Kolijn Studio",
       "lat": 45.4215,
       "lon": -75.6972,
@@ -9140,7 +9061,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0131",
+      "id": "loc-0129",
       "affiliation": "Experience Co",
       "lat": -35.2809,
       "lon": 149.13,
@@ -9187,7 +9108,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0132",
+      "id": "loc-0130",
       "affiliation": "Experimental Marine Ecology Lab",
       "lat": 1.3521,
       "lon": 103.8198,
@@ -9219,7 +9140,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0133",
+      "id": "loc-0131",
       "affiliation": "Federal University of Paraná",
       "lat": -25.4268323,
       "lon": -49.2619041,
@@ -9256,7 +9177,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0134",
+      "id": "loc-0132",
       "affiliation": "Federal University of Pernambuco",
       "lat": -8.0507245,
       "lon": -34.9508812,
@@ -9298,7 +9219,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0135",
+      "id": "loc-0133",
       "affiliation": "Federal University of Santa Maria",
       "lat": -29.7208878,
       "lon": -53.7147551,
@@ -9359,7 +9280,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0136",
+      "id": "loc-0134",
       "affiliation": "Fish-i Inc",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -9396,7 +9317,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0137",
+      "id": "loc-0135",
       "affiliation": "Fisheries Infrastructure Development Center",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -9443,7 +9364,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0138",
+      "id": "loc-0136",
       "affiliation": "Fisheries Research Institute",
       "lat": 25.154645,
       "lon": 121.7631776,
@@ -9475,7 +9396,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0139",
+      "id": "loc-0137",
       "affiliation": "Fisheries Technology Institute",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -9527,7 +9448,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0140",
+      "id": "loc-0138",
       "affiliation": "Florida Atlantic University",
       "lat": 26.3737473,
       "lon": -80.1019023,
@@ -9724,7 +9645,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0141",
+      "id": "loc-0139",
       "affiliation": "Florida Fish and Wildlife Conservation Commission",
       "lat": 30.4383,
       "lon": -84.2807,
@@ -9790,7 +9711,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0142",
+      "id": "loc-0140",
       "affiliation": "Florida Fish and Wildlife Research Institute",
       "lat": 27.7615125,
       "lon": -82.6335279,
@@ -9851,7 +9772,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0143",
+      "id": "loc-0141",
       "affiliation": "Florida International University",
       "lat": 25.7562465,
       "lon": -80.3755401,
@@ -10496,7 +10417,7 @@ export const SITE_DATA = {
       "connection_count": 28
     },
     {
-      "id": "loc-0144",
+      "id": "loc-0142",
       "affiliation": "Florida Keys National Marine Sanctuary",
       "lat": 24.4269857,
       "lon": -83.1112798,
@@ -10562,7 +10483,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0145",
+      "id": "loc-0143",
       "affiliation": "Florida State University",
       "lat": 30.442087,
       "lon": -84.2979579,
@@ -10608,7 +10529,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0146",
+      "id": "loc-0144",
       "affiliation": "Fluoresci Research",
       "lat": -35.2809,
       "lon": 149.13,
@@ -10645,7 +10566,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0147",
+      "id": "loc-0145",
       "affiliation": "Fundacion Puntacana",
       "lat": 18.2855138,
       "lon": -71.1842119,
@@ -10692,7 +10613,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0148",
+      "id": "loc-0146",
       "affiliation": "Fundación Dominicana de Estudios Marinos",
       "lat": 18.3678788,
       "lon": -68.8390587,
@@ -10809,7 +10730,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0149",
+      "id": "loc-0147",
       "affiliation": "General Organization for Conservation of Coral Reef in the Red Sea",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -10875,7 +10796,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0150",
+      "id": "loc-0148",
       "affiliation": "Georgia Institute of Technology",
       "lat": 33.7783046,
       "lon": -84.3991657,
@@ -11003,7 +10924,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0151",
+      "id": "loc-0149",
       "affiliation": "Georgia Southern University",
       "lat": 32.4206845,
       "lon": -81.7869734,
@@ -11093,7 +11014,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0152",
+      "id": "loc-0150",
       "affiliation": "GG Biotech Design",
       "lat": 52.52,
       "lon": 13.405,
@@ -11130,7 +11051,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0153",
+      "id": "loc-0151",
       "affiliation": "Global Discovery and Conservation Science",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -11207,7 +11128,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0154",
+      "id": "loc-0152",
       "affiliation": "Global Island Partnership",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -11239,7 +11160,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0155",
+      "id": "loc-0153",
       "affiliation": "Global Reef",
       "lat": 10.0672089,
       "lon": 99.8258651,
@@ -11281,7 +11202,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0156",
+      "id": "loc-0154",
       "affiliation": "Global Science and Technology, LLC",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -11387,7 +11308,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0157",
+      "id": "loc-0155",
       "affiliation": "Goethe-Universität",
       "lat": 50.1270675,
       "lon": 8.6677635,
@@ -11419,7 +11340,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0158",
+      "id": "loc-0156",
       "affiliation": "Great Barrier Reef Foundation",
       "lat": -27.481881,
       "lon": 153.0208454,
@@ -11497,7 +11418,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0159",
+      "id": "loc-0157",
       "affiliation": "Great Barrier Reef Marine Park Authority",
       "lat": -19.2589635,
       "lon": 146.8169483,
@@ -11582,7 +11503,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0160",
+      "id": "loc-0158",
       "affiliation": "Great Barrier Reef Safaris",
       "lat": -17.8646479,
       "lon": 146.1083744,
@@ -11629,7 +11550,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0161",
+      "id": "loc-0159",
       "affiliation": "Griffith University",
       "lat": -27.5530181,
       "lon": 153.0510796,
@@ -11734,7 +11655,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0162",
+      "id": "loc-0160",
       "affiliation": "Guam Coral Reef Initiative",
       "lat": 13.476,
       "lon": 144.7502,
@@ -11790,7 +11711,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0163",
+      "id": "loc-0161",
       "affiliation": "Hamburg University",
       "lat": 53.5659703,
       "lon": 9.9849977,
@@ -11822,7 +11743,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0164",
+      "id": "loc-0162",
       "affiliation": "Hampton University",
       "lat": 37.0298687,
       "lon": -76.3452218,
@@ -11854,7 +11775,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0165",
+      "id": "loc-0163",
       "affiliation": "Harbor Branch Oceanographic Institute",
       "lat": 27.534486,
       "lon": -80.3578591,
@@ -11943,7 +11864,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0166",
+      "id": "loc-0164",
       "affiliation": "Harvey Mudd College",
       "lat": 34.1060906,
       "lon": -117.7086431,
@@ -12000,7 +11921,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0167",
+      "id": "loc-0165",
       "affiliation": "Hawai'i Pacific University",
       "lat": 21.3066648,
       "lon": -157.8653303,
@@ -12066,7 +11987,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0168",
+      "id": "loc-0166",
       "affiliation": "Hawaiʻi Institute of Marine Biology",
       "lat": 21.4325581,
       "lon": -157.7880442,
@@ -12575,7 +12496,7 @@ export const SITE_DATA = {
       "connection_count": 15
     },
     {
-      "id": "loc-0169",
+      "id": "loc-0167",
       "affiliation": "Healthy Reefs for Healthy People",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -12627,7 +12548,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0170",
+      "id": "loc-0168",
       "affiliation": "Helmholtz Institute for Functional Marine Biodiversity",
       "lat": 53.1539129,
       "lon": 8.1753942,
@@ -12938,7 +12859,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0171",
+      "id": "loc-0169",
       "affiliation": "HI-LEX CORPORATION",
       "lat": 34.9295845,
       "lon": 135.1634461,
@@ -12975,7 +12896,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0172",
+      "id": "loc-0170",
       "affiliation": "Hiroshima University",
       "lat": 34.3991292,
       "lon": 132.7140406,
@@ -13007,7 +12928,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0173",
+      "id": "loc-0171",
       "affiliation": "Hong Kong Polytechnic University",
       "lat": 22.3045633,
       "lon": 114.1795767,
@@ -13039,7 +12960,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0174",
+      "id": "loc-0172",
       "affiliation": "Hong Kong University of Science and Technology",
       "lat": 22.3374847,
       "lon": 114.2633989,
@@ -13322,10 +13243,10 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0175",
+      "id": "loc-0173",
       "affiliation": "Hopkins Marine Station of Stanford University",
-      "lat": 38.9072,
-      "lon": -77.0369,
+      "lat": 36.6202482,
+      "lon": -121.9041438,
       "speakers": [
         "Brendan Cornwell"
       ],
@@ -13351,15 +13272,15 @@ export const SITE_DATA = {
       ],
       "speaker_count": 1,
       "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
+      "geocode_level": "institute",
+      "distance_km": 10450.5,
       "search_text": "hopkins marine station of stanford university brendan cornwell brendan cornwell measuring local adaptation and acclimation to improve restoration success using a large reciprocal transplant experiment in palau conservation practitioners are contemplating ambitious restoration projects to restore reef ecosystems, including by futureproofing for larger heatwaves using corals that are more bleaching resistant. bleaching resistance arises from the underlying genetics of the host, its symbiont, and their interactions, and they can acclimate to local conditions. thus, infusing a reef with currently heat-resistant colonies might not have a durable effect if those colonies switch partners upon transplantation or the successful interaction between partners is environmentally dependent. when transplanting corals across reefs, local adaptation on the native reef may in fact lead to reduced success. here we present the results of a large reciprocal transplant experiment using three species of acropora to measure how local adaptation and acclimation in hosts and symbionts contribute to bleaching resistance. we collected nubbins from 240 individuals on three environmentally divergent reefs across the palauan archipelago (total n=720) and reciprocally deployed them to transplant racks after measuring their bleaching resistance in acute heat stress tests. after one year, we re-assessed transplanted colonies for survival and growth. overall we found little evidence for local adaptation for these three species on these three reefs. however, we found clear site-level effects. for example, growth was highest on the most wave exposed, shallow reef, where transplant success also trended higher.  across all species and locations, higher symbiont density in heated nubbins of our experimental stress test was associated with higher transplant survival: the probability of survival increased if a colony exhibited a larger symbiont density in heated nubbins at the end of our heat stress experiment. in ongoing work, we will combine these phenotypic results with population-genomic datasets for both the hosts and their symbionts to begin isolating the role that host and symbiont genetic identity plays in determining phenotypic responses to warming conditions.",
       "country_code": "US",
       "country": "United States",
       "connection_count": 1
     },
     {
-      "id": "loc-0176",
+      "id": "loc-0174",
       "affiliation": "Horniman Museum and Gardens",
       "lat": 51.4419283,
       "lon": -0.0619967,
@@ -13421,7 +13342,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0177",
+      "id": "loc-0175",
       "affiliation": "Hoʻāla Kealakekua Nui, Inc.",
       "lat": 19.5181493,
       "lon": -155.9206778,
@@ -13468,7 +13389,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0178",
+      "id": "loc-0176",
       "affiliation": "I.CARE",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -13519,7 +13440,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0179",
+      "id": "loc-0177",
       "affiliation": "Ifremer",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -13551,7 +13472,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0180",
+      "id": "loc-0178",
       "affiliation": "IHPE",
       "lat": 43.63158,
       "lon": 3.867746,
@@ -13704,7 +13625,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0181",
+      "id": "loc-0179",
       "affiliation": "Imperial College London",
       "lat": 51.4988222,
       "lon": -0.1748735,
@@ -13760,7 +13681,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0182",
+      "id": "loc-0180",
       "affiliation": "Independent Consultant/Researcher",
       "lat": 4.711,
       "lon": -74.0721,
@@ -13792,7 +13713,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0183",
+      "id": "loc-0181",
       "affiliation": "Independent Scientist",
       "lat": -35.2809,
       "lon": 149.13,
@@ -13829,7 +13750,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0184",
+      "id": "loc-0182",
       "affiliation": "Indo Ocean Foundation",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -13861,7 +13782,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0185",
+      "id": "loc-0183",
       "affiliation": "Indonesian Librarian Association of South Sulawesi",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -13893,7 +13814,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0186",
+      "id": "loc-0184",
       "affiliation": "Institut de Recherche pour le Développement",
       "lat": 43.3095408,
       "lon": 5.368824,
@@ -13925,7 +13846,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0187",
+      "id": "loc-0185",
       "affiliation": "Institut de Recherche pour le Développement",
       "lat": -22.3009332,
       "lon": 166.4443782,
@@ -13986,7 +13907,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0188",
+      "id": "loc-0186",
       "affiliation": "Institut Halieutique et des Sciences Marines",
       "lat": -23.3681539,
       "lon": 43.6733576,
@@ -14018,7 +13939,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0189",
+      "id": "loc-0187",
       "affiliation": "Institut Teknologi Bandung",
       "lat": -6.8903617,
       "lon": 107.6101912,
@@ -14050,7 +13971,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0190",
+      "id": "loc-0188",
       "affiliation": "Institute for Research and Development",
       "lat": -12.7806,
       "lon": 45.2278,
@@ -14122,7 +14043,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0191",
+      "id": "loc-0189",
       "affiliation": "Institute for Systems Biology",
       "lat": 47.6226441,
       "lon": -122.337512,
@@ -14159,7 +14080,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0192",
+      "id": "loc-0190",
       "affiliation": "Institute of Marine and Antarctic Studies",
       "lat": -42.8861888,
       "lon": 147.3353521,
@@ -14191,7 +14112,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0193",
+      "id": "loc-0191",
       "affiliation": "Institute of Science - Tokyo",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -14233,7 +14154,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0194",
+      "id": "loc-0192",
       "affiliation": "Institute of Science - Tokyo",
       "lat": 35.6059021,
       "lon": 139.6835601,
@@ -14299,7 +14220,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0195",
+      "id": "loc-0193",
       "affiliation": "Institute of Zoology",
       "lat": 51.5351446,
       "lon": -0.1580143,
@@ -14336,7 +14257,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0196",
+      "id": "loc-0194",
       "affiliation": "Instituto de Acuicultura Torre de la Sal",
       "lat": 40.13811734090203,
       "lon": 0.16554457551331586,
@@ -14373,7 +14294,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0197",
+      "id": "loc-0195",
       "affiliation": "Instituto de Ciencias del Mar y Limnología",
       "lat": 19.3289134,
       "lon": -99.1788894,
@@ -14419,7 +14340,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0198",
+      "id": "loc-0196",
       "affiliation": "Instituto de Estudos do Mar Almirante Paulo Moreira",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -14470,7 +14391,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0199",
+      "id": "loc-0197",
       "affiliation": "Instituto de Zoología y Ecología Tropical",
       "lat": 10.4806,
       "lon": -66.9036,
@@ -14507,7 +14428,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0200",
+      "id": "loc-0198",
       "affiliation": "Instituto Politecnico Nacional",
       "lat": 19.501738,
       "lon": -99.1401352,
@@ -14544,7 +14465,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0201",
+      "id": "loc-0199",
       "affiliation": "Instituto Recifes Costeiros",
       "lat": -8.7601598,
       "lon": -35.1012707,
@@ -14581,7 +14502,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0202",
+      "id": "loc-0200",
       "affiliation": "Instituto Superior Técnico",
       "lat": 38.7368192,
       "lon": -9.138705,
@@ -14633,7 +14554,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0203",
+      "id": "loc-0201",
       "affiliation": "Instituto Tecnológico de Bahía de Banderas",
       "lat": 20.7645779,
       "lon": -105.3711023,
@@ -14689,7 +14610,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0204",
+      "id": "loc-0202",
       "affiliation": "International Islamic University Malaysia",
       "lat": 3.2503254,
       "lon": 101.7345347,
@@ -14735,7 +14656,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0205",
+      "id": "loc-0203",
       "affiliation": "Iranian National Institute for Oceanography and Atmospheric Science",
       "lat": 35.7137763,
       "lon": 51.3847796,
@@ -14767,7 +14688,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0206",
+      "id": "loc-0204",
       "affiliation": "Island Conservation",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -14814,7 +14735,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0207",
+      "id": "loc-0205",
       "affiliation": "Istituto Italiano Di Tecnologia",
       "lat": 44.4749312,
       "lon": 8.9064299,
@@ -14846,7 +14767,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0208",
+      "id": "loc-0206",
       "affiliation": "James Cook University",
       "lat": -19.3254243,
       "lon": 146.7597646,
@@ -15982,7 +15903,7 @@ export const SITE_DATA = {
       "connection_count": 57
     },
     {
-      "id": "loc-0209",
+      "id": "loc-0207",
       "affiliation": "James Cook University",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -16024,7 +15945,7 @@ export const SITE_DATA = {
       "connection_count": 57
     },
     {
-      "id": "loc-0210",
+      "id": "loc-0208",
       "affiliation": "James Cook University",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -16056,7 +15977,7 @@ export const SITE_DATA = {
       "connection_count": 57
     },
     {
-      "id": "loc-0211",
+      "id": "loc-0209",
       "affiliation": "John G. Shedd Aquarium",
       "lat": 41.8675726,
       "lon": -87.614038,
@@ -16118,7 +16039,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0212",
+      "id": "loc-0210",
       "affiliation": "Johnston Applied Marine Sciences",
       "lat": 15.2227121,
       "lon": 145.7461056,
@@ -16206,7 +16127,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0213",
+      "id": "loc-0211",
       "affiliation": "Justus Liebig University Giessen",
       "lat": 50.5804674,
       "lon": 8.6771403,
@@ -16247,7 +16168,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0214",
+      "id": "loc-0212",
       "affiliation": "Kagoshima University",
       "lat": 31.5699425,
       "lon": 130.5442848,
@@ -16279,7 +16200,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0215",
+      "id": "loc-0213",
       "affiliation": "Kalanihale",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -16326,7 +16247,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0216",
+      "id": "loc-0214",
       "affiliation": "Kansai University",
       "lat": 34.7732731,
       "lon": 135.5107369,
@@ -16363,7 +16284,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0217",
+      "id": "loc-0215",
       "affiliation": "Karolinska Institute",
       "lat": 59.3485413,
       "lon": 18.0275982,
@@ -16400,7 +16321,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0218",
+      "id": "loc-0216",
       "affiliation": "KAUST",
       "lat": 22.41333480784168,
       "lon": 39.10943754819546,
@@ -18466,7 +18387,7 @@ export const SITE_DATA = {
       "connection_count": 70
     },
     {
-      "id": "loc-0219",
+      "id": "loc-0217",
       "affiliation": "Kikai Institute for Coral Reef Science",
       "lat": 13.7563,
       "lon": 100.5018,
@@ -18513,7 +18434,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0220",
+      "id": "loc-0218",
       "affiliation": "KIOST",
       "lat": 35.075769,
       "lon": 129.07871,
@@ -18770,7 +18691,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0221",
+      "id": "loc-0219",
       "affiliation": "Kipuka Olowalu",
       "lat": 20.811411,
       "lon": -156.6225893,
@@ -18802,7 +18723,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0222",
+      "id": "loc-0220",
       "affiliation": "Kitasato University",
       "lat": 35.6447768,
       "lon": 139.7256298,
@@ -18853,7 +18774,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0223",
+      "id": "loc-0221",
       "affiliation": "Kochi University",
       "lat": 33.5490378,
       "lon": 133.4867352,
@@ -18885,7 +18806,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0224",
+      "id": "loc-0222",
       "affiliation": "Kokusai Kogyo Co., Ltd.",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -18932,7 +18853,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0225",
+      "id": "loc-0223",
       "affiliation": "Konservasi Indonesia",
       "lat": -6.27584,
       "lon": 106.82956,
@@ -18993,7 +18914,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0226",
+      "id": "loc-0224",
       "affiliation": "Koraï",
       "lat": -18.8792,
       "lon": 47.5079,
@@ -19025,10 +18946,10 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0227",
+      "id": "loc-0225",
       "affiliation": "Kuaʻāina Ulu ʻAuamo",
-      "lat": 38.9072,
-      "lon": -77.0369,
+      "lat": 21.4576956,
+      "lon": -157.8433325,
       "speakers": [
         "Alex Connelly",
         "Kahaku Poepoe"
@@ -19064,15 +18985,15 @@ export const SITE_DATA = {
       ],
       "speaker_count": 2,
       "talk_count": 1,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
+      "geocode_level": "institute",
+      "distance_km": 7091.7,
       "search_text": "kuaʻāina ulu ʻauamo alex connelly alex connelly co-creating intergenerational knowledge about hawaiian moi (polydactylus sexfilis) reproductive cycles in a changing climate moi (polydactylus sexfilis) is a highly valued resource species in hawaiʻi, traditionally monitored by lawaiʻa (fishers) and konohiki (managers of ahupuaʻa land divisions ). moi experienced significant declines in the mid 20th century, prompting a seasonal fishing ban aligned with then-recorded spawning periods. master lawaiʻa (fisherman) uncle mac poepoe, recently observed spawning season changes, likely due to habitat and environmental stressors, indicating that the ban is not effective for protecting moi during extended spawning periods. in response, uncle mac formed nā kai ʻewalu, a collective of lawaiʻa, to study these changes across islands. this presentation details the research process, priorities and methodologies rooted in indigenous knowledge and driven by kanaka ʻōiwi (native hawaiians). here we showcase our approach: a synchronized lawaiʻa monitoring network and trans-disciplinary collaboration to inform effective fishing regulations and adaptive management in the face of an uncertain climate and human coastal impact. our research integrates traditional knowledge and conventional biology to steward biocultural resources, offering a model for fisheries management globally. current research will estimate the spawning dates for juvenile moi by triangulating spawning estimates from kanaka ʻōiwi traditional practices alongside conventional scientific methods including otolith analysis and epigenetic markers.",
       "country_code": "US",
       "country": "United States",
       "connection_count": 1
     },
     {
-      "id": "loc-0228",
+      "id": "loc-0226",
       "affiliation": "Kyushu University",
       "lat": 33.6227811,
       "lon": 130.4253262,
@@ -19119,7 +19040,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0229",
+      "id": "loc-0227",
       "affiliation": "Lancaster University",
       "lat": 54.0104286,
       "lon": -2.7864467,
@@ -19316,7 +19237,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0230",
+      "id": "loc-0228",
       "affiliation": "Leibniz Centre for Tropical Marine Research",
       "lat": 53.1078275,
       "lon": 8.84592,
@@ -19454,7 +19375,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0231",
+      "id": "loc-0229",
       "affiliation": "Leibniz Institute of Plant Biochemistry",
       "lat": 51.4958874,
       "lon": 11.9438817,
@@ -19491,7 +19412,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0232",
+      "id": "loc-0230",
       "affiliation": "Lingnan University",
       "lat": 22.4109705,
       "lon": 113.9830974,
@@ -19561,7 +19482,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0233",
+      "id": "loc-0231",
       "affiliation": "Louisiana State University",
       "lat": 30.4102406,
       "lon": -91.1857059,
@@ -19734,7 +19655,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0234",
+      "id": "loc-0232",
       "affiliation": "LSCE",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -19776,7 +19697,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0235",
+      "id": "loc-0233",
       "affiliation": "Luminocean",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -19886,7 +19807,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0236",
+      "id": "loc-0234",
       "affiliation": "M.M. Bridge Co., Ltd.",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -19923,7 +19844,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0237",
+      "id": "loc-0235",
       "affiliation": "Macquarie University",
       "lat": -33.7736047769375,
       "lon": 151.11264344166628,
@@ -20144,7 +20065,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0238",
+      "id": "loc-0236",
       "affiliation": "Macquarie University",
       "lat": -33.7736047769375,
       "lon": 151.11264344166628,
@@ -20176,7 +20097,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0239",
+      "id": "loc-0237",
       "affiliation": "Mahonia Na Dari",
       "lat": -9.4438,
       "lon": 147.1803,
@@ -20217,7 +20138,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0240",
+      "id": "loc-0238",
       "affiliation": "Malama Maunalua",
       "lat": 21.2822026,
       "lon": -157.7973886,
@@ -20274,7 +20195,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0241",
+      "id": "loc-0239",
       "affiliation": "MARE",
       "lat": 38.7223,
       "lon": -9.1393,
@@ -20321,7 +20242,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0242",
+      "id": "loc-0240",
       "affiliation": "Marine Biological Association",
       "lat": 50.3641851,
       "lon": -4.1391682,
@@ -20353,7 +20274,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0243",
+      "id": "loc-0241",
       "affiliation": "Marine Conservation International",
       "lat": 51.5074,
       "lon": -0.1278,
@@ -20390,7 +20311,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0244",
+      "id": "loc-0242",
       "affiliation": "Marine Conservation Society Seychelles",
       "lat": -4.6210967,
       "lon": 55.4277802,
@@ -20422,7 +20343,39 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0245",
+      "id": "loc-0243",
+      "affiliation": "Marine Ecological Consulting, LLC",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "speakers": [
+        "Darla White"
+      ],
+      "speaker_details": [
+        {
+          "name": "Darla White",
+          "search_text": "darla white pathogenesis of acropora growth anomalies in american samoa managers in american samoa have prioritized coral bleaching and disease for research and management but effective strategies requires understanding disease processes.  in american samoa, acroporid corals are especially vulnerable to diseases including acropora growth anomalies (agas).  although the cause of agas are unknown, they are associated with reduced colony growth and reproduction and can lower population fitness.  we surveyed fagatele bay national marine sanctuary in 2011 and 2012 to: (1) quantify aga prevalence and incidence, (2) assess impacts on colony growth, mortality, and reproduction, (3) measure disease progression, and (4) test whether lesion removal is a viable management tool.  aga prevalence was 0.55% (se+0.21) in 2011 and 0.79% (se+0.17) in 2012.  between 2011 and 2012, aga-affected a. hyacinthus colonies decreased in size and most loss appeared due to breakage rather than tissue death. ga colonies developed partial mortality on prior healthy sections as well as within growth anomalies, and the aga case fatality rate was 8.3%.  reproductive output (eggs per polyp) did not differ between healthy control colonies and healthy tissue on affected colonies but egg numbers were sharply reduced within growth anomalies. aga is a progressive disease; 10 of 12 tagged colonies (83%) developed between 1 to 8 new growth anomalies between 2011 and 2012. in 2011, we removed gas from five a. hyacinthus colonies to test removal as a treatment.  all removal lesions healed well; however, agas regrew in 4 of 5 colonies, both at the removal margins and at new sites elsewhere. treated colonies appeared more resilient, showing less breakage and partial mortality than untreated colonies.  the small sample size warrants further study.",
+          "talk_titles": [
+            {
+              "title": "Pathogenesis of Acropora Growth Anomalies in American Samoa",
+              "primary": true,
+              "talk_id": "f7025eaa-616e-4e2e-a8ee-759918098899"
+            }
+          ],
+          "person_key": "icrs-p-01879",
+          "attended": true
+        }
+      ],
+      "speaker_count": 1,
+      "talk_count": 1,
+      "geocode_level": "country",
+      "distance_km": 13880.4,
+      "search_text": "marine ecological consulting, llc darla white darla white pathogenesis of acropora growth anomalies in american samoa managers in american samoa have prioritized coral bleaching and disease for research and management but effective strategies requires understanding disease processes.  in american samoa, acroporid corals are especially vulnerable to diseases including acropora growth anomalies (agas).  although the cause of agas are unknown, they are associated with reduced colony growth and reproduction and can lower population fitness.  we surveyed fagatele bay national marine sanctuary in 2011 and 2012 to: (1) quantify aga prevalence and incidence, (2) assess impacts on colony growth, mortality, and reproduction, (3) measure disease progression, and (4) test whether lesion removal is a viable management tool.  aga prevalence was 0.55% (se+0.21) in 2011 and 0.79% (se+0.17) in 2012.  between 2011 and 2012, aga-affected a. hyacinthus colonies decreased in size and most loss appeared due to breakage rather than tissue death. ga colonies developed partial mortality on prior healthy sections as well as within growth anomalies, and the aga case fatality rate was 8.3%.  reproductive output (eggs per polyp) did not differ between healthy control colonies and healthy tissue on affected colonies but egg numbers were sharply reduced within growth anomalies. aga is a progressive disease; 10 of 12 tagged colonies (83%) developed between 1 to 8 new growth anomalies between 2011 and 2012. in 2011, we removed gas from five a. hyacinthus colonies to test removal as a treatment.  all removal lesions healed well; however, agas regrew in 4 of 5 colonies, both at the removal margins and at new sites elsewhere. treated colonies appeared more resilient, showing less breakage and partial mortality than untreated colonies.  the small sample size warrants further study.",
+      "country_code": "US",
+      "country": "United States",
+      "connection_count": 1
+    },
+    {
+      "id": "loc-0244",
       "affiliation": "Marine Environment and Resources Foundation",
       "lat": 14.650675,
       "lon": 121.06904,
@@ -20493,7 +20446,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0246",
+      "id": "loc-0245",
       "affiliation": "Marine Institute at Maui Ocean Center",
       "lat": 20.79263,
       "lon": -156.51216,
@@ -20554,7 +20507,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0247",
+      "id": "loc-0246",
       "affiliation": "MarineGEO",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -20601,7 +20554,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0248",
+      "id": "loc-0247",
       "affiliation": "Max Planck Institute for Chemistry",
       "lat": 49.9909856,
       "lon": 8.2290347,
@@ -20691,7 +20644,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0249",
+      "id": "loc-0248",
       "affiliation": "McGill University",
       "lat": 45.5060184,
       "lon": -73.5783235,
@@ -20728,7 +20681,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0250",
+      "id": "loc-0249",
       "affiliation": "Meio University",
       "lat": 26.6244518,
       "lon": 127.9738733,
@@ -20760,7 +20713,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0251",
+      "id": "loc-0250",
       "affiliation": "Memorial University of Newfoundland and Labrador",
       "lat": 47.5741117,
       "lon": -52.7352094,
@@ -20806,7 +20759,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0252",
+      "id": "loc-0251",
       "affiliation": "Michigan State University",
       "lat": 42.7250725,
       "lon": -84.4790827,
@@ -20838,7 +20791,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0253",
+      "id": "loc-0252",
       "affiliation": "Micronesian Conservation Coalition",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -20870,7 +20823,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0254",
+      "id": "loc-0253",
       "affiliation": "Mindanao State University - Naawan",
       "lat": 8.4291313,
       "lon": 124.2880035,
@@ -20940,7 +20893,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0255",
+      "id": "loc-0254",
       "affiliation": "Minderoo Foundation",
       "lat": -31.9757379,
       "lon": 115.8219527,
@@ -21021,7 +20974,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0256",
+      "id": "loc-0255",
       "affiliation": "Ministry of Fisheries, Oceans and Maritime Affairs - Vanuatu",
       "lat": -17.7333,
       "lon": 168.3273,
@@ -21053,7 +21006,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0257",
+      "id": "loc-0256",
       "affiliation": "MIT-WHOI Joint Program in Oceanography",
       "lat": 41.5264977,
       "lon": -70.6730857,
@@ -21104,7 +21057,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0258",
+      "id": "loc-0257",
       "affiliation": "Montana State University",
       "lat": 45.6673524,
       "lon": -111.0546211,
@@ -21136,7 +21089,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0259",
+      "id": "loc-0258",
       "affiliation": "Mote Marine Laboratory",
       "lat": 27.3331533,
       "lon": -82.5773352,
@@ -21539,7 +21492,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0260",
+      "id": "loc-0259",
       "affiliation": "MP Tropical Marine Consultant",
       "lat": -35.2809,
       "lon": 149.13,
@@ -21591,7 +21544,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0261",
+      "id": "loc-0260",
       "affiliation": "Murdoch University",
       "lat": -35.2809,
       "lon": 149.13,
@@ -21623,7 +21576,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0262",
+      "id": "loc-0261",
       "affiliation": "Nagoya University",
       "lat": 35.1538553,
       "lon": 136.9682402,
@@ -21694,7 +21647,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0263",
+      "id": "loc-0262",
       "affiliation": "Nanyang Technological University",
       "lat": 1.3483099,
       "lon": 103.6831347,
@@ -21920,7 +21873,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0264",
+      "id": "loc-0263",
       "affiliation": "National Center for Scientific Research - Rāhui Center",
       "lat": -17.679742,
       "lon": -149.406843,
@@ -21952,7 +21905,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0265",
+      "id": "loc-0264",
       "affiliation": "National Center for Wildlife",
       "lat": 24.70226,
       "lon": 46.74138,
@@ -21993,7 +21946,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0266",
+      "id": "loc-0265",
       "affiliation": "National Centre for Biological Sciences",
       "lat": 13.0714323,
       "lon": 77.5802103,
@@ -22030,7 +21983,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0267",
+      "id": "loc-0266",
       "affiliation": "National Coral Reef Institute",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -22117,12 +22070,13 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0268",
-      "affiliation": "National Geographic Society Pristine Seas",
+      "id": "loc-0267",
+      "affiliation": "National Geographic Pristine Seas",
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Mollie Asbury"
+        "Mollie Asbury",
+        "Dr Tye Kindinger"
       ],
       "speaker_details": [
         {
@@ -22152,19 +22106,33 @@ export const SITE_DATA = {
           ],
           "person_key": "icrs-p-00069",
           "attended": true
+        },
+        {
+          "name": "Dr Tye Kindinger",
+          "search_text": "dr tye kindinger",
+          "talk_titles": [
+            {
+              "title": "Cross-basin assessment of bioerosion and accretion reveals widespread carbonate loss and key drivers of reef persistence",
+              "primary": false,
+              "talk_id": "61b21aec-0b3c-451d-9c54-4eabfcf0dc5c"
+            }
+          ],
+          "person_key": "icrs-p-00918",
+          "attended": true,
+          "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 1,
       "geocode_level": "country",
       "distance_km": 13880.4,
-      "search_text": "national geographic society pristine seas mollie asbury mollie asbury from settlement to survival: disentangling the roles of reef structure and adult coral cover on juvenile corals coral reef recovery is underpinned by successful coral recruitment, yet the earliest life stages experience significant bottlenecks to reaching adulthood. while broad scale drivers of larval supply, such as exposure and currents, are well studied, the finer site-scale processes that determine whether newly settled corals survive, grow, and persist are less clear. given sufficient larval input, identifying the local conditions that promote post-settlement success is essential for understanding recovery potential and managing reef ecosystems. adult coral cover and reef structural complexity are the local drivers primarily proposed to shape juvenile coral success, yet their influence and potential interactions remain unresolved. the goal of our study was to assess how local habitat features influence juvenile corals, using size-based juvenile classes as proxies to infer both early post-settlement survival and longer-term persistence. specifically, we isolated fine-scale microhabitat structure from broader structural extent using in situ coral demographic surveys and high-resolution photogrammetry. we quantified juvenile coral (0.1-5 cm) abundance, adult coral cover, and reef structural complexity at 405 reef patches across the main hawaiian archipelago and estimated reef structural complexity using two complementary metrics, rugosity and fractal dimension. our results reveal that reef structural complexity is most influential on juveniles where coral cover is low and settlement space is available. we also find size-dependent patterns, with recently settled juveniles closely associated with microhabitat structure, while larger, established juveniles are primarily influenced by adult coral cover, presumably as competition and space limitation increase with growth. together, these patterns highlight a paradox in early demographic processes: while adults create the structure that encourages settlement, juveniles survive best in habitats where adults are sparse. by clarifying the mechanisms that shape early coral demographics, our study identifies actionable local features that can be targeted to enhance reef recovery and set the foundation for broader reef resilience.",
+      "search_text": "national geographic pristine seas mollie asbury mollie asbury from settlement to survival: disentangling the roles of reef structure and adult coral cover on juvenile corals coral reef recovery is underpinned by successful coral recruitment, yet the earliest life stages experience significant bottlenecks to reaching adulthood. while broad scale drivers of larval supply, such as exposure and currents, are well studied, the finer site-scale processes that determine whether newly settled corals survive, grow, and persist are less clear. given sufficient larval input, identifying the local conditions that promote post-settlement success is essential for understanding recovery potential and managing reef ecosystems. adult coral cover and reef structural complexity are the local drivers primarily proposed to shape juvenile coral success, yet their influence and potential interactions remain unresolved. the goal of our study was to assess how local habitat features influence juvenile corals, using size-based juvenile classes as proxies to infer both early post-settlement survival and longer-term persistence. specifically, we isolated fine-scale microhabitat structure from broader structural extent using in situ coral demographic surveys and high-resolution photogrammetry. we quantified juvenile coral (0.1-5 cm) abundance, adult coral cover, and reef structural complexity at 405 reef patches across the main hawaiian archipelago and estimated reef structural complexity using two complementary metrics, rugosity and fractal dimension. our results reveal that reef structural complexity is most influential on juveniles where coral cover is low and settlement space is available. we also find size-dependent patterns, with recently settled juveniles closely associated with microhabitat structure, while larger, established juveniles are primarily influenced by adult coral cover, presumably as competition and space limitation increase with growth. together, these patterns highlight a paradox in early demographic processes: while adults create the structure that encourages settlement, juveniles survive best in habitats where adults are sparse. by clarifying the mechanisms that shape early coral demographics, our study identifies actionable local features that can be targeted to enhance reef recovery and set the foundation for broader reef resilience.",
       "country_code": "US",
       "country": "United States",
       "connection_count": 1
     },
     {
-      "id": "loc-0269",
+      "id": "loc-0268",
       "affiliation": "National Institute of Advanced Industrial Science and Technology",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -22298,7 +22266,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0270",
+      "id": "loc-0269",
       "affiliation": "National Marine Biodiversity Institute of Korea",
       "lat": 36.0172458,
       "lon": 126.6699838,
@@ -22330,7 +22298,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0271",
+      "id": "loc-0270",
       "affiliation": "National Marine Sanctuary Foundation",
       "lat": 38.9952752,
       "lon": -77.0296757,
@@ -22362,7 +22330,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0272",
+      "id": "loc-0271",
       "affiliation": "National Museum of Marine Biology and Aquarium",
       "lat": 22.0460159,
       "lon": 120.6989058,
@@ -22424,7 +22392,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0273",
+      "id": "loc-0272",
       "affiliation": "National Museum",
       "lat": -23.5448646,
       "lon": -46.7853803,
@@ -22481,7 +22449,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0274",
+      "id": "loc-0273",
       "affiliation": "National Natural Parks of Colombia. Utria National Natural Park",
       "lat": 6.0208234,
       "lon": -77.234003,
@@ -22513,7 +22481,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0275",
+      "id": "loc-0274",
       "affiliation": "National Oceanic and Atmospheric Administration - Fisheries",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -22550,7 +22518,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0276",
+      "id": "loc-0275",
       "affiliation": "National Oceanic and Atmospheric Administration - Pacific Islands",
       "lat": -8.783195,
       "lon": -124.508523,
@@ -22602,7 +22570,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0277",
+      "id": "loc-0276",
       "affiliation": "National Oceanic and Atmospheric Administration",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -23024,7 +22992,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0278",
+      "id": "loc-0277",
       "affiliation": "National Pingtung University of Science and Technology",
       "lat": 22.6433454,
       "lon": 120.6098266,
@@ -23056,7 +23024,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0279",
+      "id": "loc-0278",
       "affiliation": "National Research and Innovation Agency",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -23137,7 +23105,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0280",
+      "id": "loc-0279",
       "affiliation": "National Sun Yat-sen University",
       "lat": 22.6283384,
       "lon": 120.2647299,
@@ -23217,7 +23185,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0281",
+      "id": "loc-0280",
       "affiliation": "National Taiwan Ocean University",
       "lat": 3.139,
       "lon": 101.6869,
@@ -23254,7 +23222,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0282",
+      "id": "loc-0281",
       "affiliation": "National Taiwan Ocean University",
       "lat": 25.1505447,
       "lon": 121.7757756,
@@ -23310,7 +23278,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0283",
+      "id": "loc-0282",
       "affiliation": "National Technological Institute of Mexico",
       "lat": 19.4326,
       "lon": -99.1332,
@@ -23342,7 +23310,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0284",
+      "id": "loc-0283",
       "affiliation": "National University of Colombia - Caribbean Campus",
       "lat": 12.5362943,
       "lon": -81.7079094,
@@ -23374,7 +23342,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0285",
+      "id": "loc-0284",
       "affiliation": "National University of Singapore",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -23411,7 +23379,7 @@ export const SITE_DATA = {
       "connection_count": 25
     },
     {
-      "id": "loc-0286",
+      "id": "loc-0285",
       "affiliation": "National University of Singapore",
       "lat": 1.2976493,
       "lon": 103.7766916,
@@ -23988,7 +23956,7 @@ export const SITE_DATA = {
       "connection_count": 25
     },
     {
-      "id": "loc-0287",
+      "id": "loc-0286",
       "affiliation": "National Yang Ming Chiao Tung University",
       "lat": 24.7868862,
       "lon": 120.9974969,
@@ -24020,7 +23988,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0288",
+      "id": "loc-0287",
       "affiliation": "Naturalis Biodiversity Center",
       "lat": 52.164895,
       "lon": 4.47336,
@@ -24062,7 +24030,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0289",
+      "id": "loc-0288",
       "affiliation": "Nature Conservation Foundation",
       "lat": 28.6139,
       "lon": 77.209,
@@ -24099,7 +24067,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0290",
+      "id": "loc-0289",
       "affiliation": "Nature Seychelles",
       "lat": -4.6191,
       "lon": 55.4513,
@@ -24131,7 +24099,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0291",
+      "id": "loc-0290",
       "affiliation": "NEOM Nature Reserve",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -24163,7 +24131,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0292",
+      "id": "loc-0291",
       "affiliation": "New York University - Abu Dhabi",
       "lat": 24.5263311,
       "lon": 54.4364913,
@@ -24308,7 +24276,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0293",
+      "id": "loc-0292",
       "affiliation": "Newcastle University",
       "lat": 54.9791871,
       "lon": -1.6146608,
@@ -24688,7 +24656,7 @@ export const SITE_DATA = {
       "connection_count": 14
     },
     {
-      "id": "loc-0294",
+      "id": "loc-0293",
       "affiliation": "North Carolina State University",
       "lat": 35.7850744,
       "lon": -78.6812824,
@@ -24762,7 +24730,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0295",
+      "id": "loc-0294",
       "affiliation": "Northeastern University Marine Science Center",
       "lat": 42.4185262,
       "lon": -70.9073684,
@@ -24804,7 +24772,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0296",
+      "id": "loc-0295",
       "affiliation": "Northeastern University",
       "lat": 42.3398067,
       "lon": -71.0891717,
@@ -24836,7 +24804,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0297",
+      "id": "loc-0296",
       "affiliation": "Northwestern University - Marcelino Lab",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -24868,7 +24836,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0298",
+      "id": "loc-0297",
       "affiliation": "Northwestern University",
       "lat": 42.0564594,
       "lon": -87.67526699999999,
@@ -24940,7 +24908,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0299",
+      "id": "loc-0298",
       "affiliation": "Nova Southeastern University",
       "lat": 26.0791417,
       "lon": -80.2465466,
@@ -25755,7 +25723,7 @@ export const SITE_DATA = {
       "connection_count": 41
     },
     {
-      "id": "loc-0300",
+      "id": "loc-0299",
       "affiliation": "Nā Kai ʻEwalu",
       "lat": 20.8923243,
       "lon": -156.4687726,
@@ -25811,7 +25779,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0301",
+      "id": "loc-0300",
       "affiliation": "Observatoire Océanologique De Banyuls-sur-mer",
       "lat": 42.4802804,
       "lon": 3.1366067,
@@ -25848,7 +25816,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0302",
+      "id": "loc-0301",
       "affiliation": "Ocean Rescue Alliance International",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -25880,7 +25848,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0303",
+      "id": "loc-0302",
       "affiliation": "Ocean University of Sri Lanka",
       "lat": 6.9749431,
       "lon": 79.8721717,
@@ -25917,7 +25885,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0304",
+      "id": "loc-0303",
       "affiliation": "Oceanographic Institute",
       "lat": -23.5609893,
       "lon": -46.7320137,
@@ -25959,7 +25927,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0305",
+      "id": "loc-0304",
       "affiliation": "Ochanomizu University",
       "lat": 35.7188353,
       "lon": 139.7315093,
@@ -25991,7 +25959,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0306",
+      "id": "loc-0305",
       "affiliation": "Ohio State University",
       "lat": 40.0060889,
       "lon": -83.0282624,
@@ -26150,7 +26118,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0307",
+      "id": "loc-0306",
       "affiliation": "Okinawa Institute of Science and Technology",
       "lat": 26.4649533,
       "lon": 127.8301187,
@@ -26206,7 +26174,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0308",
+      "id": "loc-0307",
       "affiliation": "Old Dominion University",
       "lat": 36.8853217,
       "lon": -76.3058786,
@@ -26385,7 +26353,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0309",
+      "id": "loc-0308",
       "affiliation": "One People One Reef",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -26441,7 +26409,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0310",
+      "id": "loc-0309",
       "affiliation": "OneReef Worldwide Stewardship",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -26473,7 +26441,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0311",
+      "id": "loc-0310",
       "affiliation": "Oregon State University",
       "lat": 44.5618097,
       "lon": -123.2822671,
@@ -26572,7 +26540,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0312",
+      "id": "loc-0311",
       "affiliation": "Oswaldo Cruz Foundation",
       "lat": -22.8772312,
       "lon": -43.243633,
@@ -26604,7 +26572,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0313",
+      "id": "loc-0312",
       "affiliation": "Pacific Blue Foundation",
       "lat": -18.1416,
       "lon": 178.4419,
@@ -26676,7 +26644,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0314",
+      "id": "loc-0313",
       "affiliation": "Pacific Community",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -26708,7 +26676,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0315",
+      "id": "loc-0314",
       "affiliation": "Pacific Islands Fisheries Science Center",
       "lat": 21.3659297,
       "lon": -157.9628553,
@@ -26799,7 +26767,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0316",
+      "id": "loc-0315",
       "affiliation": "Palau International Coral Reef Center",
       "lat": 7.3385949,
       "lon": 134.4663622,
@@ -27094,7 +27062,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0317",
+      "id": "loc-0316",
       "affiliation": "Pelita Bangsa University",
       "lat": -6.3241085,
       "lon": 107.1696207,
@@ -27136,7 +27104,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0318",
+      "id": "loc-0317",
       "affiliation": "Pennsylvania State University",
       "lat": 40.7982133,
       "lon": -77.8599084,
@@ -27245,7 +27213,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0319",
+      "id": "loc-0318",
       "affiliation": "Perry Institute for Marine Science",
       "lat": 4.711,
       "lon": -74.0721,
@@ -27316,7 +27284,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0320",
+      "id": "loc-0319",
       "affiliation": "Perry Institute for Marine Science",
       "lat": 26.9584999,
       "lon": -80.0876701,
@@ -27378,7 +27346,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0321",
+      "id": "loc-0320",
       "affiliation": "Pondicherry University",
       "lat": 12.0182619,
       "lon": 79.8568461,
@@ -27410,7 +27378,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0322",
+      "id": "loc-0321",
       "affiliation": "Positive Ripple Consulting",
       "lat": 48.8566,
       "lon": 2.3522,
@@ -27442,7 +27410,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0323",
+      "id": "loc-0322",
       "affiliation": "Princeton University",
       "lat": 40.3430942,
       "lon": -74.6550739,
@@ -27474,7 +27442,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0324",
+      "id": "loc-0323",
       "affiliation": "Projeto Costão Rochoso",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -27521,7 +27489,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0325",
+      "id": "loc-0324",
       "affiliation": "PT Pupuk Kalimantan Timur",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -27598,7 +27566,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0326",
+      "id": "loc-0325",
       "affiliation": "Qatar University",
       "lat": 25.376139,
       "lon": 51.4830739,
@@ -27635,7 +27603,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0327",
+      "id": "loc-0326",
       "affiliation": "Queensland Museum",
       "lat": -27.473109,
       "lon": 153.0181887,
@@ -27692,7 +27660,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0328",
+      "id": "loc-0327",
       "affiliation": "Queensland University of Technology",
       "lat": -27.4778241,
       "lon": 153.0274859,
@@ -27820,7 +27788,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0329",
+      "id": "loc-0328",
       "affiliation": "Raising Coral Costa Rica",
       "lat": 8.5388525,
       "lon": -83.3067291,
@@ -27862,7 +27830,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0330",
+      "id": "loc-0329",
       "affiliation": "Ramkhamhaeng University",
       "lat": 13.7587013,
       "lon": 100.6181488,
@@ -28267,7 +28235,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0331",
+      "id": "loc-0330",
       "affiliation": "Randolph-Macon College",
       "lat": 37.7631796,
       "lon": -77.4773666,
@@ -28299,7 +28267,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0332",
+      "id": "loc-0331",
       "affiliation": "Rare - Indonesia",
       "lat": -6.5853769,
       "lon": 106.8010277,
@@ -28336,7 +28304,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0333",
+      "id": "loc-0332",
       "affiliation": "Rebuilding with Nature",
       "lat": 35.6762,
       "lon": 139.6503,
@@ -28368,7 +28336,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0334",
+      "id": "loc-0333",
       "affiliation": "Red Sea Global",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -28400,7 +28368,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0335",
+      "id": "loc-0334",
       "affiliation": "Reef and Rainforest Research Centre",
       "lat": -16.9246983,
       "lon": 145.7789583,
@@ -28476,7 +28444,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0336",
+      "id": "loc-0335",
       "affiliation": "Reef Check Indonesia",
       "lat": -8.6848473,
       "lon": 115.2425564,
@@ -28543,7 +28511,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0337",
+      "id": "loc-0336",
       "affiliation": "Reef Conservation",
       "lat": -19.9902655,
       "lon": 57.5991267,
@@ -28684,7 +28652,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0338",
+      "id": "loc-0337",
       "affiliation": "Reef Explorer - Fiji",
       "lat": -18.1416,
       "lon": 178.4419,
@@ -28776,7 +28744,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0339",
+      "id": "loc-0338",
       "affiliation": "Reef Support",
       "lat": 4.711,
       "lon": -74.0721,
@@ -28808,7 +28776,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0340",
+      "id": "loc-0339",
       "affiliation": "Rekam Nusantara Foundation",
       "lat": -6.5888352,
       "lon": 106.7982128,
@@ -28864,7 +28832,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0341",
+      "id": "loc-0340",
       "affiliation": "Research Center for Biota System",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -28906,7 +28874,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0342",
+      "id": "loc-0341",
       "affiliation": "Resiliensea Immersive",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -28938,7 +28906,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0343",
+      "id": "loc-0342",
       "affiliation": "Resource and Ecosystem Management",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -28975,7 +28943,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0344",
+      "id": "loc-0343",
       "affiliation": "Rethinking, Rebuilding, Regenerating Coral Reefs",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -29007,7 +28975,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0345",
+      "id": "loc-0344",
       "affiliation": "Reva Atea",
       "lat": -17.5516,
       "lon": -149.5585,
@@ -29054,7 +29022,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0346",
+      "id": "loc-0345",
       "affiliation": "Rosenstiel School of Marine, Atmospheric, and Earth",
       "lat": 25.7324169,
       "lon": -80.1636566,
@@ -29198,7 +29166,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0347",
+      "id": "loc-0346",
       "affiliation": "Royal Netherlands Institute for Sea Research",
       "lat": 51.4887209,
       "lon": 4.0568124,
@@ -29245,7 +29213,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0348",
+      "id": "loc-0347",
       "affiliation": "RPI under contract to NOAA National Ocean Service",
       "lat": 42.7297628,
       "lon": -73.6788884,
@@ -29302,7 +29270,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0349",
+      "id": "loc-0348",
       "affiliation": "Ruhr University - Bochum",
       "lat": 51.444419,
       "lon": 7.2613027,
@@ -29359,7 +29327,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0350",
+      "id": "loc-0349",
       "affiliation": "Ruhuna University",
       "lat": 5.9383232,
       "lon": 80.5764962,
@@ -29396,7 +29364,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0351",
+      "id": "loc-0350",
       "affiliation": "Sail for Reefs",
       "lat": 18.4655,
       "lon": -66.1057,
@@ -29433,7 +29401,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0352",
+      "id": "loc-0351",
       "affiliation": "San Diego State University",
       "lat": 32.7754647,
       "lon": -117.0711887,
@@ -29489,7 +29457,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0353",
+      "id": "loc-0352",
       "affiliation": "Saudi Aramco",
       "lat": 24.7136,
       "lon": 46.6753,
@@ -29521,7 +29489,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0354",
+      "id": "loc-0353",
       "affiliation": "Scripps Institution of Oceanography",
       "lat": 32.8681401,
       "lon": -117.2503233,
@@ -29918,7 +29886,7 @@ export const SITE_DATA = {
       "connection_count": 15
     },
     {
-      "id": "loc-0355",
+      "id": "loc-0354",
       "affiliation": "Sea Education Association",
       "lat": 41.5486144,
       "lon": -70.6453534,
@@ -29950,7 +29918,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0356",
+      "id": "loc-0355",
       "affiliation": "Sea Ventures Marine Response Unit",
       "lat": 18.3401286,
       "lon": -65.6401996,
@@ -29987,7 +29955,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0357",
+      "id": "loc-0356",
       "affiliation": "Sea Women of Melanesia Inc",
       "lat": -9.4438,
       "lon": 147.1803,
@@ -30019,7 +29987,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0358",
+      "id": "loc-0357",
       "affiliation": "Seatrees",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -30086,7 +30054,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0359",
+      "id": "loc-0358",
       "affiliation": "SECORE International",
       "lat": -20.1609,
       "lon": 57.5012,
@@ -30143,7 +30111,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0360",
+      "id": "loc-0359",
       "affiliation": "SECORE International",
       "lat": 19.4326,
       "lon": -99.1332,
@@ -30185,7 +30153,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0361",
+      "id": "loc-0360",
       "affiliation": "SECORE International",
       "lat": 40.037692,
       "lon": -83.142082,
@@ -30276,7 +30244,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0362",
+      "id": "loc-0361",
       "affiliation": "Senckenberg Nature Museum - Frankfurt",
       "lat": 50.1175579,
       "lon": 8.6522363,
@@ -30333,7 +30301,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0363",
+      "id": "loc-0362",
       "affiliation": "Senckenberg Research Institute",
       "lat": 50.9837258,
       "lon": 11.3278793,
@@ -30365,7 +30333,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0364",
+      "id": "loc-0363",
       "affiliation": "Settide, LLC",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -30412,7 +30380,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0365",
+      "id": "loc-0364",
       "affiliation": "Seychelles Islands Foundation",
       "lat": -4.5833333,
       "lon": 55.6666667,
@@ -30469,7 +30437,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0366",
+      "id": "loc-0365",
       "affiliation": "Shahid Beheshti University Of Tehran",
       "lat": 35.7999202,
       "lon": 51.3938048,
@@ -30501,7 +30469,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0367",
+      "id": "loc-0366",
       "affiliation": "Shantou University",
       "lat": 23.409312,
       "lon": 116.63429,
@@ -30533,7 +30501,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0368",
+      "id": "loc-0367",
       "affiliation": "Shenzhen MSU-BIT University",
       "lat": 22.6826092,
       "lon": 114.2056483,
@@ -30570,7 +30538,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0369",
+      "id": "loc-0368",
       "affiliation": "Shoals Rodrigues",
       "lat": -19.6827533,
       "lon": 63.4176398,
@@ -30602,7 +30570,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0370",
+      "id": "loc-0369",
       "affiliation": "Silliman University",
       "lat": 9.311631,
       "lon": 123.3073105,
@@ -30744,7 +30712,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0371",
+      "id": "loc-0370",
       "affiliation": "Smithsonian Environmental Research Center",
       "lat": 38.9015623,
       "lon": -76.5564251,
@@ -30814,7 +30782,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0372",
+      "id": "loc-0371",
       "affiliation": "Smithsonian Institution",
       "lat": 38.8860146,
       "lon": -77.0213921,
@@ -30905,7 +30873,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0373",
+      "id": "loc-0372",
       "affiliation": "Smithsonian Marine Station",
       "lat": 27.4600815,
       "lon": -80.311461,
@@ -30947,7 +30915,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0374",
+      "id": "loc-0373",
       "affiliation": "Smithsonian Tropical Research Center",
       "lat": 8.9621166,
       "lon": -79.5445144,
@@ -30979,7 +30947,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0375",
+      "id": "loc-0374",
       "affiliation": "Smithsonian Tropical Research Institute - Panama",
       "lat": 8.9824,
       "lon": -79.5199,
@@ -31016,7 +30984,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0376",
+      "id": "loc-0375",
       "affiliation": "Smithsonian Tropical Research Institute",
       "lat": 60.1699,
       "lon": 24.9384,
@@ -31048,7 +31016,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0377",
+      "id": "loc-0376",
       "affiliation": "Smithsonian Tropical Research Institute",
       "lat": 8.9824,
       "lon": -79.5199,
@@ -31226,7 +31194,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0378",
+      "id": "loc-0377",
       "affiliation": "Smithsonian Tropical Research Institute",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -31258,7 +31226,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0379",
+      "id": "loc-0378",
       "affiliation": "Soneva Conservation and Sustainability Maldives",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -31290,7 +31258,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0380",
+      "id": "loc-0379",
       "affiliation": "South China Sea Institute of Oceanology, Chinese Academy of Sciences",
       "lat": 22.82555745769912,
       "lon": 113.54118700836342,
@@ -31445,7 +31413,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0381",
+      "id": "loc-0380",
       "affiliation": "Southeast Fisheries Science Center",
       "lat": 25.7337025,
       "lon": -80.1605119,
@@ -31522,7 +31490,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0382",
+      "id": "loc-0381",
       "affiliation": "Southern Cross University",
       "lat": -28.8193845,
       "lon": 153.2994738,
@@ -31902,7 +31870,7 @@ export const SITE_DATA = {
       "connection_count": 17
     },
     {
-      "id": "loc-0383",
+      "id": "loc-0382",
       "affiliation": "Southern Cross University",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -31934,7 +31902,7 @@ export const SITE_DATA = {
       "connection_count": 17
     },
     {
-      "id": "loc-0384",
+      "id": "loc-0383",
       "affiliation": "Southern Cross University",
       "lat": -22.2558,
       "lon": 166.4505,
@@ -31986,7 +31954,7 @@ export const SITE_DATA = {
       "connection_count": 17
     },
     {
-      "id": "loc-0385",
+      "id": "loc-0384",
       "affiliation": "Southern Cross University",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -32033,7 +32001,7 @@ export const SITE_DATA = {
       "connection_count": 17
     },
     {
-      "id": "loc-0386",
+      "id": "loc-0385",
       "affiliation": "Southern Marine Science and Engineering Guangdong Laboratory",
       "lat": 39.9042,
       "lon": 116.4074,
@@ -32065,7 +32033,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0387",
+      "id": "loc-0386",
       "affiliation": "Spanish National Research Council",
       "lat": 40.4168,
       "lon": -3.7038,
@@ -32102,7 +32070,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0388",
+      "id": "loc-0387",
       "affiliation": "Stanford University",
       "lat": 37.42766,
       "lon": -122.17006,
@@ -32239,7 +32207,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0389",
+      "id": "loc-0388",
       "affiliation": "Stantec GS",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -32301,7 +32269,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0390",
+      "id": "loc-0389",
       "affiliation": "State of Hawaiʻi",
       "lat": 19.708546749900975,
       "lon": -155.59210907543473,
@@ -32403,7 +32371,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0391",
+      "id": "loc-0390",
       "affiliation": "State University of New York",
       "lat": 40.7127753,
       "lon": -74.0059728,
@@ -32440,7 +32408,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0392",
+      "id": "loc-0391",
       "affiliation": "Stazione Zoologica Anton Dohrn",
       "lat": 40.8327613,
       "lon": 14.2352737,
@@ -32472,7 +32440,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0393",
+      "id": "loc-0392",
       "affiliation": "Stony Brook University",
       "lat": 40.9132244,
       "lon": -73.1261091,
@@ -32572,7 +32540,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0394",
+      "id": "loc-0393",
       "affiliation": "Suganthi Devadason Marine Research Institute",
       "lat": 8.8000266,
       "lon": 78.1571198,
@@ -32657,7 +32625,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0395",
+      "id": "loc-0394",
       "affiliation": "Sultan Qaboos University",
       "lat": 23.5912214,
       "lon": 58.1721266,
@@ -32689,7 +32657,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0396",
+      "id": "loc-0395",
       "affiliation": "Sulubaai Environmental Foundation",
       "lat": 11.0870065,
       "lon": 119.5630652,
@@ -32721,7 +32689,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0397",
+      "id": "loc-0396",
       "affiliation": "Sustainable Environment and Livelihood Solutions",
       "lat": -8.52,
       "lon": 179.1981,
@@ -32758,7 +32726,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0398",
+      "id": "loc-0397",
       "affiliation": "Swedish University of Agricultural Sciences",
       "lat": 59.8163458,
       "lon": 17.6594849,
@@ -32795,7 +32763,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0399",
+      "id": "loc-0398",
       "affiliation": "Talanoa Consulting Fiji",
       "lat": -18.1441605,
       "lon": 178.4306091,
@@ -32856,7 +32824,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0400",
+      "id": "loc-0399",
       "affiliation": "Tamil Nadu Coastal Restoration Mission",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -32898,7 +32866,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0401",
+      "id": "loc-0400",
       "affiliation": "Tanzania Marine Parks and Reserves Unit",
       "lat": -6.163,
       "lon": 35.7516,
@@ -32930,7 +32898,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0402",
+      "id": "loc-0401",
       "affiliation": "Technical University of Denmark",
       "lat": 55.7860512,
       "lon": 12.5233698,
@@ -32962,7 +32930,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0403",
+      "id": "loc-0402",
       "affiliation": "Technion",
       "lat": 32.7767783,
       "lon": 35.0231271,
@@ -33019,7 +32987,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0404",
+      "id": "loc-0403",
       "affiliation": "Tel Aviv University",
       "lat": 32.113496,
       "lon": 34.803609,
@@ -33240,7 +33208,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0405",
+      "id": "loc-0404",
       "affiliation": "Texas A&M University - Corpus Christi",
       "lat": 27.7123121,
       "lon": -97.3245739,
@@ -33291,7 +33259,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0406",
+      "id": "loc-0405",
       "affiliation": "Texas A&M University - Galveston",
       "lat": 29.3154967,
       "lon": -94.8182868,
@@ -33333,7 +33301,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0407",
+      "id": "loc-0406",
       "affiliation": "Texas A&M University",
       "lat": 30.6186625,
       "lon": -96.3364251,
@@ -33393,7 +33361,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0408",
+      "id": "loc-0407",
       "affiliation": "Texas State University",
       "lat": 29.888411,
       "lon": -97.938351,
@@ -33498,7 +33466,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0409",
+      "id": "loc-0408",
       "affiliation": "The Florida Aquarium",
       "lat": 27.943972,
       "lon": -82.4448747,
@@ -33599,7 +33567,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0410",
+      "id": "loc-0409",
       "affiliation": "The International Seakeepers Society",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -33631,7 +33599,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0411",
+      "id": "loc-0410",
       "affiliation": "The Nature Conservancy - Jamaica",
       "lat": 18.0179,
       "lon": -76.8099,
@@ -33698,7 +33666,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0412",
+      "id": "loc-0411",
       "affiliation": "The Nature Conservancy - Micronesia & Polynesia",
       "lat": 7.5004,
       "lon": 134.6242,
@@ -33780,7 +33748,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0413",
+      "id": "loc-0412",
       "affiliation": "The Nature Conservancy - Guam",
       "lat": 13.476,
       "lon": 144.7502,
@@ -33812,7 +33780,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0414",
+      "id": "loc-0413",
       "affiliation": "The Nature Conservancy - United States",
       "lat": 37.2933496,
       "lon": -75.9315222,
@@ -33958,7 +33926,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0415",
+      "id": "loc-0414",
       "affiliation": "The Nature Conservancy - US Virgin Islands",
       "lat": 17.7571918,
       "lon": -64.7256192,
@@ -33995,7 +33963,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0416",
+      "id": "loc-0415",
       "affiliation": "The Nature Conservancy - Venezuela",
       "lat": 10.4806,
       "lon": -66.9036,
@@ -34077,7 +34045,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0417",
+      "id": "loc-0416",
       "affiliation": "The Two Frontiers Project",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -34124,7 +34092,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0418",
+      "id": "loc-0417",
       "affiliation": "Tohoku University",
       "lat": 38.253834,
       "lon": 140.874074,
@@ -34181,7 +34149,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0419",
+      "id": "loc-0418",
       "affiliation": "Tokyo Metropolitan University",
       "lat": 35.6172487,
       "lon": 139.3771559,
@@ -34246,7 +34214,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0420",
+      "id": "loc-0419",
       "affiliation": "Transformations Community",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -34283,7 +34251,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0421",
+      "id": "loc-0420",
       "affiliation": "Trent University",
       "lat": 45.4215,
       "lon": -75.6972,
@@ -34315,7 +34283,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0422",
+      "id": "loc-0421",
       "affiliation": "Tulane University",
       "lat": 29.9407282,
       "lon": -90.1203167,
@@ -34347,14 +34315,43 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0423",
-      "affiliation": "Turks and Caicos Reef Fund",
-      "lat": 51.5074,
-      "lon": -0.1278,
+      "id": "loc-0422",
+      "affiliation": "Turks & Caicos Reef Fund",
+      "lat": 21.777378,
+      "lon": -72.1675972,
       "speakers": [
+        "Mary Kathryn Grace Mann",
         "Michelle Taylor"
       ],
       "speaker_details": [
+        {
+          "name": "Mary Kathryn Grace Mann",
+          "search_text": "mary mann beyond gene banking: digital photographs reveal multi-species growth performance in living coral biobanks from natural laboratory to a protected future: multi-year monitoring in east caicos, turks and caicos islands nowhere is truly safe: tracking stony coral tissue loss disease spread to remote reefs in the turks and caicos islands rumpowered research®: integrating citizen science tourism with community outreach to create self-sustaining conservation funding living coral biobanks function as critical genetic repositories, yet their value extends beyond preservation. the turks and caicos reef fund's (tcrf) living coral biobank is the first in the uk overseas territories, and currently maintains 205 colonies representing 11 reef-building species. rather than static archives, these controlled ex-situ mesocosms offer unprecedented opportunities to systematically monitor coral performance using standardized digital methodologies. using scaled photographs and imagej software to measure tissue changes over time on all biobank colonies from june 2024 to october 2025, this non-invasive approach captured four growth periods. preliminary analysis shows that the majority of colonies have increased their tissue area. in two species, 100% of colonies increased in size, and in six additional species 95-100% of the colonies increased in size. growth rates remained consistent across periods (median 20-30% increase), with mostly species-specific patterns. critically, growth rate was independent of initial colony size, demonstrating that fragmented colonies and whole colonies exhibited the same consistent growth rates over time in optimal conditions. performance varied by source location, with fragments from certain reefs consistently outperforming others across and within species, suggesting potential for identifying geographic areas with higher resilience. by systematically tracking growth across environmental and genetic axes, biobanks can identify high-performing genotypes, help to predict out planting success and even inform assisted evolution programs. through the cordap coral rescue & restoration roadmaps grant headed by the atlantic and gulf rapid reef assessment (agrra), tcrf acts as a mentor to others in the region looking to set up biobanks of their own. as tcrf partners regionally to establish additional biobanks, this monitoring approach provides cost-effective methodology for transforming ex-situ facilities into powerful tools for understanding resilience and informing restoration trajectories at scale. east caicos is one of the largest uninhabited islands in the caribbean. its isolation positions it as an ideal natural laboratory and marine protected area candidate. however, establishing evidence-based management requires long-term monitoring data, which is challenging to secure in resource-limited small island developing states. in 2018 the turks and caicos reef fund (tcrf) led the first research trip to east caicos with funding from a best 2.0 grant with an aim to identify key biodiversity areas. during this expedition the first full reef assessments were done using gcrmn caribbean and agrra protocols. collaborative workshops with the department of environment and coastal resources and stakeholders utilized these data for management recommendations, with standardized monitoring intervals planned. however, due to covid-19, resampling was not possible in 2020 and with the arrival of stony coral tissue loss disease (sctld) in the turks & caicos in 2019, the need to return to east caicos was more important than ever. in 2021, tcrf launched rumpowered research®, securing funding through partnerships with rum producers to establish annual monitoring expeditions, earlier that year sctld was confirmed in east caicos. since 2021, annual expeditions have collected baseline data across east caicos, west caicos, and french cay. the 2024 expedition documented six sites using standardized methodologies: 60 fish transects, 30 benthic transects, 900 benthic quadrat photographs, and large-scale 3d photomosaic surveys (three 10×10m, one 25×25m). over the years rumpowered research® has evolved to integrate citizen science, training participants in coral & fish identification, disease assessment, and nursery maintenance. this model addresses critical gaps in small island states: sustainable funding and local capacity for long-term ecological monitoring. using a combination of innovative funding, standardized protocols, stakeholder engagement, and publicly accessible data, a new framework for evidence-based  and long term monitoring in the turks & caicos has been established. stony coral tissue loss disease (sctld) represents one of the most devastating coral disease outbreaks in recorded history. after being first documented in florida in 2014, sctld arrived in the turks and caicos islands in january 2019, spreading systematically eastward across the archipelago. by february 2021, the disease had affected over 30 coral species–predominantly slow-growing, reef-building species including brain corals (diploria, pseudodiploria, colpophyllia), pillar corals (dendrogyra cylindrus), and maze corals (meandrina meandrites). on affected reefs, mortality reached 72% for highly susceptible species within six months. it was initially hoped that east caicos, one of the region’s largest uninhabited islands, and home to historically robust reefs, would be protected by geographic isolation. however, 255 roving diver surveys across 47 sites documented systematic disease progression: west caicos (april 2019), northwest point (august 2019), grace bay (september 2019), pine cay (september 2020), and north/middle caicos (january 2021). preliminary data observations highlighted that healthy highly susceptible coral counts declined 79% at northwest point and 67% at pine cay between january-june and july-december 2020. through 2020-2021, tcrf established 11 treatment transects across 6 sites, treating 241 coral colonies with the pharmaceutically designed base2b mixed with amoxicillin. a single 30-meter transect demands 25-30 volunteer hours across setup, treatment, and monthly monitoring. efficacy averaged 60% success with only 10% failure across 2.5-8 months, with turks bank sites achieving 71% success; 42% of colonies recovered from one-time treatments over five months. the 2024-2025 rumpowered research® expeditions integrated disease monitoring into standardized gcrmn and agrra surveys while training citizen scientists in disease identification. without intervention, large boulder corals may functionally disappear. the east caicos case demonstrates even remote reefs remain vulnerable to waterborne pathogens. our multi-island surveillance framework shows disease monitoring must encompass entire reef systems, as isolation provides no protection in an interconnected ocean. coral conservation in small island developing states faces persistent challenges. the turks and caicos reef fund (tcrf) works with the tourism sector, positioning conservation as an economic asset, using community participation to create self-sustaining mechanisms. one model is citizen science tourism, which helps fund research while engaging visitors directly. rumpowered research®, launched in 2021 through partnerships with rum producers, has generated more than $24,000 per annual research expedition. it has since evolved to integrate paying citizen scientists aboard the turks & caicos explorer ii. more than 40 volunteers have been trained in coral identification and disease recognition, and eight monitoring sites off east caicos have been revisited three times in five years. the 2025 expedition trained six visitors with no prior experience in basic coral and fish identification, photomosaic surveys, disease treatment, and coral nursery maintenance. sustainable tourism operator engagement is equally important. in 2025, tcrf secured £49,434 through darwin plus local round 5 for conservation connections, installing six large educational signs at strategic marinas, producing videos on mooring practices and wildlife interactions, and embedding conservation messaging into required tourism certifications (tides, stcw). the reef keeper program in participating hotels further empowers visitors to donate and get involved. partnerships with dive operators, government agencies, and the water sports and hotel association ensure messaging reaches 100,000–300,000 annual visitors. biodiversity enhancement is central to current conservation needs. tcrf’s living coral biobank is the first kind in the ukots and open to the public allowing for visitors and volunteers. tcrf also partners with the reef institute and agrra and through the cordap coral rescue & restoration roadmaps grant headed by agrra, serves as a mentor to others in the region establishing biobanks. having a public-facing facility where visitors can see, learn, and interact with corals has proven highly effective and rewarding.",
+          "talk_titles": [
+            {
+              "title": "Beyond Gene Banking: Digital Photographs reveal Multi-Species Growth Performance in Living Coral Biobanks",
+              "primary": true,
+              "talk_id": "18fc7ce5-04c7-4b23-aae8-296dc0d95588"
+            },
+            {
+              "title": "From Natural Laboratory to a Protected Future: Multi-Year Monitoring in East Caicos, Turks and Caicos Islands",
+              "primary": true,
+              "talk_id": "24744c4d-bc4e-4acf-b43d-bb0d47a53bb4"
+            },
+            {
+              "title": "Nowhere is Truly Safe: Tracking Stony Coral Tissue Loss Disease Spread to Remote Reefs in the Turks and Caicos Islands",
+              "primary": true,
+              "talk_id": "c8c23516-0519-494c-9099-fbcf26ec64d7"
+            },
+            {
+              "title": "RumPowered Research®: Integrating Citizen Science Tourism with Community Outreach to Create Self-Sustaining Conservation Funding",
+              "primary": true,
+              "talk_id": "af4687f2-dc30-4442-a6e5-66bdf382d057"
+            }
+          ],
+          "person_key": "icrs-p-01085",
+          "attended": true
+        },
         {
           "name": "Michelle Taylor",
           "search_text": "michelle taylor both small-scale microhabitat preference and large-scale spatial complexity influence differences of coral rubble bed infauna juvenile reef fishes utilise the dead coral framework of coral rubble beds globally, coral rubble beds are becoming more prevalent and abundant due to increasing anthropogenic impacts. despite this, our understanding of the biodiversity and community composition differences of coral rubble organisms is lacking. here, we aim to determine the factors influencing infaunal differences in coral rubble beds in the turks and caicos islands. we collected coral rubble and its associated infauna from 53 sites across the archipelago. following identification of the specimens, we used logistical regressions models, principal component analyses, and two-way anova to determine if differences in coral rubble biodiversity is influenced by abiotic factors, such as rubble patch size, volume of space within the matrix, and type of rubble present, and biotic factors, such as adjacent habitat. analysis of the almost 2,800 specimens shows that a higher total specimen abundance is found in smaller rubble patches, and in those with live coral as the closest adjacent habitat. the likelihood of individual phyla presence was influenced by different factors, with very few driving differences in more than one phylum. these results highlight the complexity of community composition within coral rubble beds and demonstrate that additional knowledge is still needed so we can fully understand the function of these reef microhabitats. increased anthropogenic impacts are degrading global coral reef ecosystems. following disturbances, the skeleton of scleractinian coral can fragment into coral rubble, which can then accumulate to form coral rubble beds. despite being comprised of dead stony corals, the interstitial space in the matrix of the coral rubble can provide a habitat for a variety of marine organisms, yet their functional role for juvenile reef fishes is not currently considered. this study examines how juvenile reef fishes exploit the structural complexity of coral rubble and evaluates the extent to which dead coral frameworks support early life-stage assemblages. using replicated stationary video analysis from the turks and caicos islands, we quantified juvenile fish abundance, species richness, and diversity in coral rubble beds and live coral habitats. small-bodied labridae, acanthuridae, and scaridae were the most abundant in the coral rubble beds, whilst pomacentridae, small-bodied labridae, and scaridae were the most prevalent on live coral reefs. over 70% of species that have distinguishable juveniles had more juvenile individuals observed than adults in coral rubble beds. this result demonstrates that juvenile reef fishes utilise interstitial spaces within the dead coral matrix as shelter and highlights the importance of rubble as a physical refuge. our findings demonstrate that coral rubble beds provide critical structural habitat for juvenile fishes and can temporarily maintain recruitment functions following disturbance. recognising the ecological value of rubble frameworks is essential for post-disturbance reef management, restoration planning, and assessments of habitat resilience.",
@@ -34389,17 +34386,17 @@ export const SITE_DATA = {
           "attended": true
         }
       ],
-      "speaker_count": 1,
-      "talk_count": 2,
-      "geocode_level": "country",
-      "distance_km": 18336.0,
-      "search_text": "turks and caicos reef fund michelle taylor michelle taylor both small-scale microhabitat preference and large-scale spatial complexity influence differences of coral rubble bed infauna juvenile reef fishes utilise the dead coral framework of coral rubble beds globally, coral rubble beds are becoming more prevalent and abundant due to increasing anthropogenic impacts. despite this, our understanding of the biodiversity and community composition differences of coral rubble organisms is lacking. here, we aim to determine the factors influencing infaunal differences in coral rubble beds in the turks and caicos islands. we collected coral rubble and its associated infauna from 53 sites across the archipelago. following identification of the specimens, we used logistical regressions models, principal component analyses, and two-way anova to determine if differences in coral rubble biodiversity is influenced by abiotic factors, such as rubble patch size, volume of space within the matrix, and type of rubble present, and biotic factors, such as adjacent habitat. analysis of the almost 2,800 specimens shows that a higher total specimen abundance is found in smaller rubble patches, and in those with live coral as the closest adjacent habitat. the likelihood of individual phyla presence was influenced by different factors, with very few driving differences in more than one phylum. these results highlight the complexity of community composition within coral rubble beds and demonstrate that additional knowledge is still needed so we can fully understand the function of these reef microhabitats. increased anthropogenic impacts are degrading global coral reef ecosystems. following disturbances, the skeleton of scleractinian coral can fragment into coral rubble, which can then accumulate to form coral rubble beds. despite being comprised of dead stony corals, the interstitial space in the matrix of the coral rubble can provide a habitat for a variety of marine organisms, yet their functional role for juvenile reef fishes is not currently considered. this study examines how juvenile reef fishes exploit the structural complexity of coral rubble and evaluates the extent to which dead coral frameworks support early life-stage assemblages. using replicated stationary video analysis from the turks and caicos islands, we quantified juvenile fish abundance, species richness, and diversity in coral rubble beds and live coral habitats. small-bodied labridae, acanthuridae, and scaridae were the most abundant in the coral rubble beds, whilst pomacentridae, small-bodied labridae, and scaridae were the most prevalent on live coral reefs. over 70% of species that have distinguishable juveniles had more juvenile individuals observed than adults in coral rubble beds. this result demonstrates that juvenile reef fishes utilise interstitial spaces within the dead coral matrix as shelter and highlights the importance of rubble as a physical refuge. our findings demonstrate that coral rubble beds provide critical structural habitat for juvenile fishes and can temporarily maintain recruitment functions following disturbance. recognising the ecological value of rubble frameworks is essential for post-disturbance reef management, restoration planning, and assessments of habitat resilience.",
-      "country_code": "GB",
-      "country": "United Kingdom",
+      "speaker_count": 2,
+      "talk_count": 6,
+      "geocode_level": "institute",
+      "distance_km": 13444.4,
+      "search_text": "turks & caicos reef fund mary kathryn grace mann michelle taylor mary mann beyond gene banking: digital photographs reveal multi-species growth performance in living coral biobanks from natural laboratory to a protected future: multi-year monitoring in east caicos, turks and caicos islands nowhere is truly safe: tracking stony coral tissue loss disease spread to remote reefs in the turks and caicos islands rumpowered research®: integrating citizen science tourism with community outreach to create self-sustaining conservation funding living coral biobanks function as critical genetic repositories, yet their value extends beyond preservation. the turks and caicos reef fund's (tcrf) living coral biobank is the first in the uk overseas territories, and currently maintains 205 colonies representing 11 reef-building species. rather than static archives, these controlled ex-situ mesocosms offer unprecedented opportunities to systematically monitor coral performance using standardized digital methodologies. using scaled photographs and imagej software to measure tissue changes over time on all biobank colonies from june 2024 to october 2025, this non-invasive approach captured four growth periods. preliminary analysis shows that the majority of colonies have increased their tissue area. in two species, 100% of colonies increased in size, and in six additional species 95-100% of the colonies increased in size. growth rates remained consistent across periods (median 20-30% increase), with mostly species-specific patterns. critically, growth rate was independent of initial colony size, demonstrating that fragmented colonies and whole colonies exhibited the same consistent growth rates over time in optimal conditions. performance varied by source location, with fragments from certain reefs consistently outperforming others across and within species, suggesting potential for identifying geographic areas with higher resilience. by systematically tracking growth across environmental and genetic axes, biobanks can identify high-performing genotypes, help to predict out planting success and even inform assisted evolution programs. through the cordap coral rescue & restoration roadmaps grant headed by the atlantic and gulf rapid reef assessment (agrra), tcrf acts as a mentor to others in the region looking to set up biobanks of their own. as tcrf partners regionally to establish additional biobanks, this monitoring approach provides cost-effective methodology for transforming ex-situ facilities into powerful tools for understanding resilience and informing restoration trajectories at scale. east caicos is one of the largest uninhabited islands in the caribbean. its isolation positions it as an ideal natural laboratory and marine protected area candidate. however, establishing evidence-based management requires long-term monitoring data, which is challenging to secure in resource-limited small island developing states. in 2018 the turks and caicos reef fund (tcrf) led the first research trip to east caicos with funding from a best 2.0 grant with an aim to identify key biodiversity areas. during this expedition the first full reef assessments were done using gcrmn caribbean and agrra protocols. collaborative workshops with the department of environment and coastal resources and stakeholders utilized these data for management recommendations, with standardized monitoring intervals planned. however, due to covid-19, resampling was not possible in 2020 and with the arrival of stony coral tissue loss disease (sctld) in the turks & caicos in 2019, the need to return to east caicos was more important than ever. in 2021, tcrf launched rumpowered research®, securing funding through partnerships with rum producers to establish annual monitoring expeditions, earlier that year sctld was confirmed in east caicos. since 2021, annual expeditions have collected baseline data across east caicos, west caicos, and french cay. the 2024 expedition documented six sites using standardized methodologies: 60 fish transects, 30 benthic transects, 900 benthic quadrat photographs, and large-scale 3d photomosaic surveys (three 10×10m, one 25×25m). over the years rumpowered research® has evolved to integrate citizen science, training participants in coral & fish identification, disease assessment, and nursery maintenance. this model addresses critical gaps in small island states: sustainable funding and local capacity for long-term ecological monitoring. using a combination of innovative funding, standardized protocols, stakeholder engagement, and publicly accessible data, a new framework for evidence-based  and long term monitoring in the turks & caicos has been established. stony coral tissue loss disease (sctld) represents one of the most devastating coral disease outbreaks in recorded history. after being first documented in florida in 2014, sctld arrived in the turks and caicos islands in january 2019, spreading systematically eastward across the archipelago. by february 2021, the disease had affected over 30 coral species–predominantly slow-growing, reef-building species including brain corals (diploria, pseudodiploria, colpophyllia), pillar corals (dendrogyra cylindrus), and maze corals (meandrina meandrites). on affected reefs, mortality reached 72% for highly susceptible species within six months. it was initially hoped that east caicos, one of the region’s largest uninhabited islands, and home to historically robust reefs, would be protected by geographic isolation. however, 255 roving diver surveys across 47 sites documented systematic disease progression: west caicos (april 2019), northwest point (august 2019), grace bay (september 2019), pine cay (september 2020), and north/middle caicos (january 2021). preliminary data observations highlighted that healthy highly susceptible coral counts declined 79% at northwest point and 67% at pine cay between january-june and july-december 2020. through 2020-2021, tcrf established 11 treatment transects across 6 sites, treating 241 coral colonies with the pharmaceutically designed base2b mixed with amoxicillin. a single 30-meter transect demands 25-30 volunteer hours across setup, treatment, and monthly monitoring. efficacy averaged 60% success with only 10% failure across 2.5-8 months, with turks bank sites achieving 71% success; 42% of colonies recovered from one-time treatments over five months. the 2024-2025 rumpowered research® expeditions integrated disease monitoring into standardized gcrmn and agrra surveys while training citizen scientists in disease identification. without intervention, large boulder corals may functionally disappear. the east caicos case demonstrates even remote reefs remain vulnerable to waterborne pathogens. our multi-island surveillance framework shows disease monitoring must encompass entire reef systems, as isolation provides no protection in an interconnected ocean. coral conservation in small island developing states faces persistent challenges. the turks and caicos reef fund (tcrf) works with the tourism sector, positioning conservation as an economic asset, using community participation to create self-sustaining mechanisms. one model is citizen science tourism, which helps fund research while engaging visitors directly. rumpowered research®, launched in 2021 through partnerships with rum producers, has generated more than $24,000 per annual research expedition. it has since evolved to integrate paying citizen scientists aboard the turks & caicos explorer ii. more than 40 volunteers have been trained in coral identification and disease recognition, and eight monitoring sites off east caicos have been revisited three times in five years. the 2025 expedition trained six visitors with no prior experience in basic coral and fish identification, photomosaic surveys, disease treatment, and coral nursery maintenance. sustainable tourism operator engagement is equally important. in 2025, tcrf secured £49,434 through darwin plus local round 5 for conservation connections, installing six large educational signs at strategic marinas, producing videos on mooring practices and wildlife interactions, and embedding conservation messaging into required tourism certifications (tides, stcw). the reef keeper program in participating hotels further empowers visitors to donate and get involved. partnerships with dive operators, government agencies, and the water sports and hotel association ensure messaging reaches 100,000–300,000 annual visitors. biodiversity enhancement is central to current conservation needs. tcrf’s living coral biobank is the first kind in the ukots and open to the public allowing for visitors and volunteers. tcrf also partners with the reef institute and agrra and through the cordap coral rescue & restoration roadmaps grant headed by agrra, serves as a mentor to others in the region establishing biobanks. having a public-facing facility where visitors can see, learn, and interact with corals has proven highly effective and rewarding. michelle taylor both small-scale microhabitat preference and large-scale spatial complexity influence differences of coral rubble bed infauna juvenile reef fishes utilise the dead coral framework of coral rubble beds globally, coral rubble beds are becoming more prevalent and abundant due to increasing anthropogenic impacts. despite this, our understanding of the biodiversity and community composition differences of coral rubble organisms is lacking. here, we aim to determine the factors influencing infaunal differences in coral rubble beds in the turks and caicos islands. we collected coral rubble and its associated infauna from 53 sites across the archipelago. following identification of the specimens, we used logistical regressions models, principal component analyses, and two-way anova to determine if differences in coral rubble biodiversity is influenced by abiotic factors, such as rubble patch size, volume of space within the matrix, and type of rubble present, and biotic factors, such as adjacent habitat. analysis of the almost 2,800 specimens shows that a higher total specimen abundance is found in smaller rubble patches, and in those with live coral as the closest adjacent habitat. the likelihood of individual phyla presence was influenced by different factors, with very few driving differences in more than one phylum. these results highlight the complexity of community composition within coral rubble beds and demonstrate that additional knowledge is still needed so we can fully understand the function of these reef microhabitats. increased anthropogenic impacts are degrading global coral reef ecosystems. following disturbances, the skeleton of scleractinian coral can fragment into coral rubble, which can then accumulate to form coral rubble beds. despite being comprised of dead stony corals, the interstitial space in the matrix of the coral rubble can provide a habitat for a variety of marine organisms, yet their functional role for juvenile reef fishes is not currently considered. this study examines how juvenile reef fishes exploit the structural complexity of coral rubble and evaluates the extent to which dead coral frameworks support early life-stage assemblages. using replicated stationary video analysis from the turks and caicos islands, we quantified juvenile fish abundance, species richness, and diversity in coral rubble beds and live coral habitats. small-bodied labridae, acanthuridae, and scaridae were the most abundant in the coral rubble beds, whilst pomacentridae, small-bodied labridae, and scaridae were the most prevalent on live coral reefs. over 70% of species that have distinguishable juveniles had more juvenile individuals observed than adults in coral rubble beds. this result demonstrates that juvenile reef fishes utilise interstitial spaces within the dead coral matrix as shelter and highlights the importance of rubble as a physical refuge. our findings demonstrate that coral rubble beds provide critical structural habitat for juvenile fishes and can temporarily maintain recruitment functions following disturbance. recognising the ecological value of rubble frameworks is essential for post-disturbance reef management, restoration planning, and assessments of habitat resilience.",
+      "country_code": "TC",
+      "country": "Turks and Caicos Islands",
       "connection_count": 6
     },
     {
-      "id": "loc-0424",
+      "id": "loc-0423",
       "affiliation": "Tuvalu Meteorological Service",
       "lat": -8.52,
       "lon": 179.1981,
@@ -34431,7 +34428,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0425",
+      "id": "loc-0424",
       "affiliation": "UCLouvain",
       "lat": 50.6696767,
       "lon": 4.615875,
@@ -34483,7 +34480,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0426",
+      "id": "loc-0425",
       "affiliation": "Umeå University",
       "lat": 63.8201671,
       "lon": 20.3006649,
@@ -34549,7 +34546,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0427",
+      "id": "loc-0426",
       "affiliation": "United Nations Development Programme - Mauritius & Seychelles",
       "lat": -20.1609,
       "lon": 57.5012,
@@ -34581,7 +34578,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0428",
+      "id": "loc-0427",
       "affiliation": "United States Geological Survey",
       "lat": 38.9072,
       "lon": -77.0369,
@@ -34633,7 +34630,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0429",
+      "id": "loc-0428",
       "affiliation": "Universidad Autónoma de Baja California Sur",
       "lat": 24.105262,
       "lon": -110.3077959,
@@ -34703,7 +34700,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0430",
+      "id": "loc-0429",
       "affiliation": "Universidad Autónoma Del Estado de Quintana Roo",
       "lat": 18.5230649,
       "lon": -88.2709592,
@@ -34735,7 +34732,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0431",
+      "id": "loc-0430",
       "affiliation": "Universidad Central de Venezuela",
       "lat": 10.48801,
       "lon": -66.87919,
@@ -34777,7 +34774,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0432",
+      "id": "loc-0431",
       "affiliation": "Universidad Del Magdalena",
       "lat": 11.2262461,
       "lon": -74.1873608,
@@ -34809,7 +34806,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0433",
+      "id": "loc-0432",
       "affiliation": "Universidad del Valle",
       "lat": 3.3767679,
       "lon": -76.5343197,
@@ -34841,7 +34838,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0434",
+      "id": "loc-0433",
       "affiliation": "Universidad Nacional Autónoma De México",
       "lat": 19.3188895,
       "lon": -99.1843676,
@@ -35002,7 +34999,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0435",
+      "id": "loc-0434",
       "affiliation": "Universidad San Francisco de Quito",
       "lat": -0.895563,
       "lon": -89.608881,
@@ -35054,7 +35051,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0436",
+      "id": "loc-0435",
       "affiliation": "Universidade do Estado do Rio de Janeiro",
       "lat": -22.9111739,
       "lon": -43.2361323,
@@ -35135,7 +35132,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0437",
+      "id": "loc-0436",
       "affiliation": "Universidade Estadual Do Norte Fluminense",
       "lat": -15.7939,
       "lon": -47.8828,
@@ -35172,7 +35169,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0438",
+      "id": "loc-0437",
       "affiliation": "Universidade Federal de Santa Catarina",
       "lat": -27.5999578,
       "lon": -48.5194134,
@@ -35219,7 +35216,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0439",
+      "id": "loc-0438",
       "affiliation": "Universidade Federal do Rio de Janeiro",
       "lat": -22.8674532,
       "lon": -43.2151914,
@@ -35284,7 +35281,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0440",
+      "id": "loc-0439",
       "affiliation": "Universidade Federal do Rio Grande do Norte",
       "lat": -5.839721,
       "lon": -35.2016966,
@@ -35377,7 +35374,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0441",
+      "id": "loc-0440",
       "affiliation": "Universidade Federal Fluminense",
       "lat": -22.807947428159128,
       "lon": -43.12501206622452,
@@ -35438,7 +35435,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0442",
+      "id": "loc-0441",
       "affiliation": "Universidade Lúrio",
       "lat": -15.1187942,
       "lon": 39.1992777,
@@ -35475,7 +35472,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0443",
+      "id": "loc-0442",
       "affiliation": "Universitat de Barcelona",
       "lat": 41.3866724,
       "lon": 2.1638661,
@@ -35512,7 +35509,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0444",
+      "id": "loc-0443",
       "affiliation": "Universiti Kebangsaan Malaysia",
       "lat": 2.9289681,
       "lon": 101.7800927,
@@ -35544,7 +35541,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0445",
+      "id": "loc-0444",
       "affiliation": "Universiti Malaysia Terengganu",
       "lat": 5.4053119,
       "lon": 103.087693,
@@ -35600,7 +35597,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0446",
+      "id": "loc-0445",
       "affiliation": "Universiti Sains Malaysia",
       "lat": 5.3555943,
       "lon": 100.3025455,
@@ -35632,7 +35629,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0447",
+      "id": "loc-0446",
       "affiliation": "University College London",
       "lat": 51.5245592,
       "lon": -0.1340401,
@@ -35693,7 +35690,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0448",
+      "id": "loc-0447",
       "affiliation": "University Heidelberg",
       "lat": 49.3987524,
       "lon": 8.6724335,
@@ -35730,7 +35727,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0449",
+      "id": "loc-0448",
       "affiliation": "University of Alabama at Birmingham",
       "lat": 33.502086,
       "lon": -86.8051588,
@@ -35787,7 +35784,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0450",
+      "id": "loc-0449",
       "affiliation": "University of Alabama",
       "lat": 33.2114385,
       "lon": -87.5401002,
@@ -35985,7 +35982,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0451",
+      "id": "loc-0450",
       "affiliation": "University of Alberta",
       "lat": 53.5232189,
       "lon": -113.5263186,
@@ -36089,7 +36086,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0452",
+      "id": "loc-0451",
       "affiliation": "University of Amsterdam",
       "lat": 52.3558182,
       "lon": 4.9557263,
@@ -36185,7 +36182,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0453",
+      "id": "loc-0452",
       "affiliation": "University of Antsiranana",
       "lat": -12.2819627,
       "lon": 49.3064147,
@@ -36217,7 +36214,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0454",
+      "id": "loc-0453",
       "affiliation": "University of Arizona",
       "lat": 32.2338693,
       "lon": -110.9481326,
@@ -36341,7 +36338,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0455",
+      "id": "loc-0454",
       "affiliation": "University of Auckland",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -36373,7 +36370,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0456",
+      "id": "loc-0455",
       "affiliation": "University of Auckland",
       "lat": -36.85088270000001,
       "lon": 174.7644881,
@@ -36518,7 +36515,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0457",
+      "id": "loc-0456",
       "affiliation": "University of Basel",
       "lat": 47.5585281,
       "lon": 7.5838692,
@@ -36550,7 +36547,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0458",
+      "id": "loc-0457",
       "affiliation": "University of Belize",
       "lat": 17.243049,
       "lon": -88.7605919,
@@ -36592,7 +36589,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0459",
+      "id": "loc-0458",
       "affiliation": "University of Bologna",
       "lat": 4.711,
       "lon": -74.0721,
@@ -36639,7 +36636,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0460",
+      "id": "loc-0459",
       "affiliation": "University of Bremen",
       "lat": 53.1065412,
       "lon": 8.8553306,
@@ -36671,7 +36668,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0461",
+      "id": "loc-0460",
       "affiliation": "University of Bristol",
       "lat": 51.4585376,
       "lon": -2.6021758,
@@ -36769,7 +36766,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0462",
+      "id": "loc-0461",
       "affiliation": "University of British Columbia",
       "lat": 49.2593121,
       "lon": -123.2474966,
@@ -36820,7 +36817,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0463",
+      "id": "loc-0462",
       "affiliation": "University of California - Berkeley",
       "lat": 28.6139,
       "lon": 77.209,
@@ -36857,7 +36854,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0464",
+      "id": "loc-0463",
       "affiliation": "University of California - Berkeley",
       "lat": 37.8712141,
       "lon": -122.255463,
@@ -36998,7 +36995,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0465",
+      "id": "loc-0464",
       "affiliation": "University of California - Davis",
       "lat": 38.539095,
       "lon": -121.7608193,
@@ -37083,7 +37080,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0466",
+      "id": "loc-0465",
       "affiliation": "University of California - Los Angeles",
       "lat": 34.0699182,
       "lon": -118.4438495,
@@ -37294,7 +37291,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0467",
+      "id": "loc-0466",
       "affiliation": "University of California - Merced",
       "lat": 37.3647584,
       "lon": -120.4260375,
@@ -37345,7 +37342,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0468",
+      "id": "loc-0467",
       "affiliation": "University of California - Riverside",
       "lat": 33.9737055,
       "lon": -117.3280644,
@@ -37377,7 +37374,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0469",
+      "id": "loc-0468",
       "affiliation": "University of California - San Diego",
       "lat": 32.881168,
       "lon": -117.2343605,
@@ -37630,7 +37627,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0470",
+      "id": "loc-0469",
       "affiliation": "University of California - Santa Barbara",
       "lat": 34.4153601,
       "lon": -119.8514162,
@@ -37982,7 +37979,7 @@ export const SITE_DATA = {
       "connection_count": 17
     },
     {
-      "id": "loc-0471",
+      "id": "loc-0470",
       "affiliation": "University of California - Santa Cruz",
       "lat": 36.9905322,
       "lon": -122.0584354,
@@ -38057,7 +38054,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0472",
+      "id": "loc-0471",
       "affiliation": "University of Cambridge",
       "lat": 52.205356,
       "lon": 0.113168,
@@ -38151,7 +38148,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0473",
+      "id": "loc-0472",
       "affiliation": "University of Chicago",
       "lat": 41.7904484,
       "lon": -87.6003953,
@@ -38188,7 +38185,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0474",
+      "id": "loc-0473",
       "affiliation": "University of Copenhagen",
       "lat": 55.6801409,
       "lon": 12.5715182,
@@ -38220,7 +38217,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0475",
+      "id": "loc-0474",
       "affiliation": "University of Dar Es Salaam",
       "lat": -6.7791817,
       "lon": 39.204323,
@@ -38252,7 +38249,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0476",
+      "id": "loc-0475",
       "affiliation": "University of Delaware",
       "lat": 39.6809151,
       "lon": -75.7523313,
@@ -38417,7 +38414,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0477",
+      "id": "loc-0476",
       "affiliation": "University of Derby",
       "lat": 52.9379632,
       "lon": -1.497392,
@@ -38536,7 +38533,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0478",
+      "id": "loc-0477",
       "affiliation": "University of Exeter",
       "lat": 50.7371369,
       "lon": -3.5351475,
@@ -38582,7 +38579,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0479",
+      "id": "loc-0478",
       "affiliation": "University of Florida",
       "lat": 29.6465428,
       "lon": -82.3533266,
@@ -38668,7 +38665,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0480",
+      "id": "loc-0479",
       "affiliation": "University of Georgia",
       "lat": 33.9423394,
       "lon": -83.3724242,
@@ -38719,7 +38716,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0481",
+      "id": "loc-0480",
       "affiliation": "University of Guam",
       "lat": 13.4322112,
       "lon": 144.8033219,
@@ -39266,7 +39263,7 @@ export const SITE_DATA = {
       "connection_count": 19
     },
     {
-      "id": "loc-0482",
+      "id": "loc-0481",
       "affiliation": "University of Haifa",
       "lat": 32.7614296,
       "lon": 35.0195184,
@@ -39322,7 +39319,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0483",
+      "id": "loc-0482",
       "affiliation": "University of Hawaiʻi - Hilo",
       "lat": 19.6997798,
       "lon": -155.0848929,
@@ -39451,7 +39448,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0484",
+      "id": "loc-0483",
       "affiliation": "University of Hawaiʻi - Mānoa",
       "lat": 7.5004,
       "lon": 134.6242,
@@ -39483,7 +39480,7 @@ export const SITE_DATA = {
       "connection_count": 47
     },
     {
-      "id": "loc-0485",
+      "id": "loc-0484",
       "affiliation": "University of Hawaiʻi - Mānoa",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -39515,7 +39512,7 @@ export const SITE_DATA = {
       "connection_count": 47
     },
     {
-      "id": "loc-0486",
+      "id": "loc-0485",
       "affiliation": "University of Hawaiʻi - Mānoa",
       "lat": 21.2968676,
       "lon": -157.8174491,
@@ -40537,7 +40534,7 @@ export const SITE_DATA = {
       "connection_count": 47
     },
     {
-      "id": "loc-0487",
+      "id": "loc-0486",
       "affiliation": "University of Hong Kong",
       "lat": 22.2830891,
       "lon": 114.1365621,
@@ -40796,7 +40793,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0488",
+      "id": "loc-0487",
       "affiliation": "University of Konstanz",
       "lat": 23.1136,
       "lon": -82.3666,
@@ -40828,7 +40825,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0489",
+      "id": "loc-0488",
       "affiliation": "University of Konstanz",
       "lat": 47.6898803,
       "lon": 9.1879442,
@@ -41055,7 +41052,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0490",
+      "id": "loc-0489",
       "affiliation": "University of Leeds",
       "lat": 53.8079743,
       "lon": -1.5533339,
@@ -41493,7 +41490,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0491",
+      "id": "loc-0490",
       "affiliation": "University of Leicester",
       "lat": 52.6219231,
       "lon": -1.1246117,
@@ -41545,7 +41542,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0492",
+      "id": "loc-0491",
       "affiliation": "University of Lisbon",
       "lat": 38.7526578,
       "lon": -9.158245,
@@ -41781,7 +41778,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0493",
+      "id": "loc-0492",
       "affiliation": "University of Liège",
       "lat": 50.6408274,
       "lon": 5.5760585,
@@ -41827,7 +41824,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0494",
+      "id": "loc-0493",
       "affiliation": "University of Maine - Presque Isle",
       "lat": 46.6700959,
       "lon": -68.0158878,
@@ -41869,7 +41866,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0495",
+      "id": "loc-0494",
       "affiliation": "University of Maryland",
       "lat": 38.9869183,
       "lon": -76.9425543,
@@ -41993,7 +41990,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0496",
+      "id": "loc-0495",
       "affiliation": "University of Massachusetts - Boston",
       "lat": 42.3141992,
       "lon": -71.0419953,
@@ -42095,7 +42092,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0497",
+      "id": "loc-0496",
       "affiliation": "University of Massachusetts Lowell",
       "lat": 42.6552587,
       "lon": -71.3247164,
@@ -42127,7 +42124,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0498",
+      "id": "loc-0497",
       "affiliation": "University of Mataram",
       "lat": -8.5872326,
       "lon": 116.092239,
@@ -42159,7 +42156,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0499",
+      "id": "loc-0498",
       "affiliation": "University Of Mauritius",
       "lat": -20.2349416,
       "lon": 57.4962994,
@@ -42504,7 +42501,7 @@ export const SITE_DATA = {
       "connection_count": 11
     },
     {
-      "id": "loc-0500",
+      "id": "loc-0499",
       "affiliation": "University of Melbourne",
       "lat": -37.7983459,
       "lon": 144.960974,
@@ -42739,7 +42736,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0501",
+      "id": "loc-0500",
       "affiliation": "University Of Miami",
       "lat": 25.7216374,
       "lon": -80.2792805,
@@ -43547,7 +43544,7 @@ export const SITE_DATA = {
       "connection_count": 31
     },
     {
-      "id": "loc-0502",
+      "id": "loc-0501",
       "affiliation": "University Of Michigan",
       "lat": 42.277145,
       "lon": -83.7382071,
@@ -43656,7 +43653,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0503",
+      "id": "loc-0502",
       "affiliation": "University of Milano - Bicocca",
       "lat": 45.5182898,
       "lon": 9.2137614,
@@ -44050,7 +44047,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0504",
+      "id": "loc-0503",
       "affiliation": "University of Mississippi",
       "lat": 34.3662492,
       "lon": -89.5379687,
@@ -44097,7 +44094,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0505",
+      "id": "loc-0504",
       "affiliation": "University of Miyazaki",
       "lat": 31.8295664,
       "lon": 131.4141929,
@@ -44129,7 +44126,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0506",
+      "id": "loc-0505",
       "affiliation": "University Of Mons",
       "lat": 50.4516865,
       "lon": 3.9589928,
@@ -44166,7 +44163,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0507",
+      "id": "loc-0506",
       "affiliation": "University of Moratuwa",
       "lat": 6.7951276,
       "lon": 79.900867,
@@ -44198,7 +44195,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0508",
+      "id": "loc-0507",
       "affiliation": "University of New Caledonia",
       "lat": -22.2628981,
       "lon": 166.4032454,
@@ -44244,7 +44241,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0509",
+      "id": "loc-0508",
       "affiliation": "University of New Hampshire",
       "lat": 43.138948,
       "lon": -70.9370252,
@@ -44276,7 +44273,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0510",
+      "id": "loc-0509",
       "affiliation": "University of New South Wales",
       "lat": -33.917347,
       "lon": 151.2312675,
@@ -44438,7 +44435,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0511",
+      "id": "loc-0510",
       "affiliation": "University of Newcastle",
       "lat": -32.8927718,
       "lon": 151.7041775,
@@ -44538,7 +44535,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0512",
+      "id": "loc-0511",
       "affiliation": "University of North Carolina - Wilmington",
       "lat": 34.224675,
       "lon": -77.8678426,
@@ -44899,7 +44896,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0513",
+      "id": "loc-0512",
       "affiliation": "University of Otago",
       "lat": -45.8646835,
       "lon": 170.5144227,
@@ -44978,7 +44975,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0514",
+      "id": "loc-0513",
       "affiliation": "University of Oxford",
       "lat": 51.7570429,
       "lon": -1.2545179,
@@ -45034,7 +45031,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0515",
+      "id": "loc-0514",
       "affiliation": "University of Pattimura",
       "lat": -3.6546187,
       "lon": 128.1956754,
@@ -45414,7 +45411,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0516",
+      "id": "loc-0515",
       "affiliation": "University of Pennsylvania",
       "lat": 39.9515013,
       "lon": -75.1910161,
@@ -45509,7 +45506,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0517",
+      "id": "loc-0516",
       "affiliation": "University of Perpignan - Domitia",
       "lat": 42.6820471,
       "lon": 2.8988581,
@@ -45595,7 +45592,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0518",
+      "id": "loc-0517",
       "affiliation": "University of Plymouth",
       "lat": 50.3758892,
       "lon": -4.1395842,
@@ -45723,7 +45720,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0519",
+      "id": "loc-0518",
       "affiliation": "University of Porto",
       "lat": 41.1465479,
       "lon": -8.6156998,
@@ -45785,7 +45782,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0520",
+      "id": "loc-0519",
       "affiliation": "University of Puerto Rico at Mayagüez",
       "lat": 18.2108895,
       "lon": -67.1409025,
@@ -45850,7 +45847,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0521",
+      "id": "loc-0520",
       "affiliation": "University of Queensland",
       "lat": -27.4976696,
       "lon": 153.0128661,
@@ -46895,7 +46892,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0522",
+      "id": "loc-0521",
       "affiliation": "University of Queensland",
       "lat": 4.711,
       "lon": -74.0721,
@@ -46947,7 +46944,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0523",
+      "id": "loc-0522",
       "affiliation": "University of Queensland",
       "lat": 3.139,
       "lon": 101.6869,
@@ -46979,7 +46976,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0524",
+      "id": "loc-0523",
       "affiliation": "University of Queensland",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -47016,7 +47013,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0525",
+      "id": "loc-0524",
       "affiliation": "University of Rhode Island",
       "lat": 41.48623,
       "lon": -71.53068,
@@ -47199,7 +47196,7 @@ export const SITE_DATA = {
       "connection_count": 7
     },
     {
-      "id": "loc-0526",
+      "id": "loc-0525",
       "affiliation": "University of Salento",
       "lat": 40.34956,
       "lon": 18.1672671,
@@ -47255,7 +47252,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0527",
+      "id": "loc-0526",
       "affiliation": "University of San Diego",
       "lat": 32.7721681,
       "lon": -117.1888625,
@@ -47335,7 +47332,7 @@ export const SITE_DATA = {
       "connection_count": 6
     },
     {
-      "id": "loc-0528",
+      "id": "loc-0527",
       "affiliation": "University of South Florida",
       "lat": 28.0622334,
       "lon": -82.4135057,
@@ -47420,7 +47417,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0529",
+      "id": "loc-0528",
       "affiliation": "University of Southampton",
       "lat": 50.935742,
       "lon": -1.3966381,
@@ -47466,7 +47463,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0530",
+      "id": "loc-0529",
       "affiliation": "University of Southern California",
       "lat": 34.0223519,
       "lon": -118.285117,
@@ -47630,7 +47627,7 @@ export const SITE_DATA = {
       "connection_count": 8
     },
     {
-      "id": "loc-0531",
+      "id": "loc-0530",
       "affiliation": "University of St Andrews",
       "lat": 52.3676,
       "lon": 4.9041,
@@ -47677,7 +47674,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0532",
+      "id": "loc-0531",
       "affiliation": "University of Sydney",
       "lat": -33.884413480513594,
       "lon": 151.18748619056922,
@@ -48318,7 +48315,7 @@ export const SITE_DATA = {
       "connection_count": 27
     },
     {
-      "id": "loc-0533",
+      "id": "loc-0532",
       "affiliation": "University of São Paulo",
       "lat": -23.5613991,
       "lon": -46.7307891,
@@ -48706,7 +48703,7 @@ export const SITE_DATA = {
       "connection_count": 19
     },
     {
-      "id": "loc-0534",
+      "id": "loc-0533",
       "affiliation": "University of Tasmania",
       "lat": -42.9041118,
       "lon": 147.3247503,
@@ -48777,7 +48774,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0535",
+      "id": "loc-0534",
       "affiliation": "University of Technology Sydney",
       "lat": -33.8836537,
       "lon": 151.2006119,
@@ -49381,7 +49378,7 @@ export const SITE_DATA = {
       "connection_count": 22
     },
     {
-      "id": "loc-0536",
+      "id": "loc-0535",
       "affiliation": "University of Texas - Arlington",
       "lat": 32.7292117,
       "lon": -97.1151971,
@@ -49550,7 +49547,7 @@ export const SITE_DATA = {
       "connection_count": 5
     },
     {
-      "id": "loc-0537",
+      "id": "loc-0536",
       "affiliation": "University of Texas - Austin",
       "lat": 30.2850284,
       "lon": -97.7335226,
@@ -49794,7 +49791,7 @@ export const SITE_DATA = {
       "connection_count": 13
     },
     {
-      "id": "loc-0538",
+      "id": "loc-0537",
       "affiliation": "University of Texas - Tyler",
       "lat": 32.3150044,
       "lon": -95.2519974,
@@ -49826,7 +49823,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0539",
+      "id": "loc-0538",
       "affiliation": "University of the Philippines - Cebu",
       "lat": 10.3222907,
       "lon": 123.8981953,
@@ -49858,7 +49855,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0540",
+      "id": "loc-0539",
       "affiliation": "University of the Philippines Diliman",
       "lat": 14.6538783,
       "lon": 121.0684573,
@@ -50918,7 +50915,7 @@ export const SITE_DATA = {
       "connection_count": 32
     },
     {
-      "id": "loc-0541",
+      "id": "loc-0540",
       "affiliation": "University of the Ryukyus",
       "lat": 26.2516868,
       "lon": 127.7684078,
@@ -51436,7 +51433,7 @@ export const SITE_DATA = {
       "connection_count": 19
     },
     {
-      "id": "loc-0542",
+      "id": "loc-0541",
       "affiliation": "University of the Ryukyus",
       "lat": 4.1755,
       "lon": 73.5093,
@@ -51473,7 +51470,7 @@ export const SITE_DATA = {
       "connection_count": 19
     },
     {
-      "id": "loc-0543",
+      "id": "loc-0542",
       "affiliation": "University of the Ryukyus",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -51505,7 +51502,7 @@ export const SITE_DATA = {
       "connection_count": 19
     },
     {
-      "id": "loc-0544",
+      "id": "loc-0543",
       "affiliation": "University Of The South Pacific",
       "lat": -18.1480462,
       "lon": 178.4476007,
@@ -51766,7 +51763,7 @@ export const SITE_DATA = {
       "connection_count": 10
     },
     {
-      "id": "loc-0545",
+      "id": "loc-0544",
       "affiliation": "University of the Virgin Islands",
       "lat": 18.3398655,
       "lon": -64.9762924,
@@ -52562,7 +52559,7 @@ export const SITE_DATA = {
       "connection_count": 25
     },
     {
-      "id": "loc-0546",
+      "id": "loc-0545",
       "affiliation": "University of the West Indies",
       "lat": 17.1185361,
       "lon": -61.8320473,
@@ -52594,7 +52591,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0547",
+      "id": "loc-0546",
       "affiliation": "University of Tokyo",
       "lat": 35.7147555,
       "lon": 139.761332,
@@ -52814,7 +52811,7 @@ export const SITE_DATA = {
       "connection_count": 9
     },
     {
-      "id": "loc-0548",
+      "id": "loc-0547",
       "affiliation": "University of Toronto",
       "lat": 43.663487,
       "lon": -79.3958273,
@@ -52846,7 +52843,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0549",
+      "id": "loc-0548",
       "affiliation": "University of Victoria",
       "lat": 48.4631345,
       "lon": -123.3121763,
@@ -52950,7 +52947,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0550",
+      "id": "loc-0549",
       "affiliation": "University of Waikato",
       "lat": -37.7866707,
       "lon": 175.3182658,
@@ -53034,7 +53031,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0551",
+      "id": "loc-0550",
       "affiliation": "University of Warsaw",
       "lat": 52.2403463,
       "lon": 21.0186012,
@@ -53076,7 +53073,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0552",
+      "id": "loc-0551",
       "affiliation": "University of Warwick",
       "lat": 52.3792525,
       "lon": -1.5614704,
@@ -53122,7 +53119,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0553",
+      "id": "loc-0552",
       "affiliation": "University of Washington",
       "lat": 47.6516448,
       "lon": -122.3081762,
@@ -53178,7 +53175,7 @@ export const SITE_DATA = {
       "connection_count": 3
     },
     {
-      "id": "loc-0554",
+      "id": "loc-0553",
       "affiliation": "University of Western Australia",
       "lat": -31.9789061,
       "lon": 115.8180721,
@@ -53413,7 +53410,7 @@ export const SITE_DATA = {
       "connection_count": 15
     },
     {
-      "id": "loc-0555",
+      "id": "loc-0554",
       "affiliation": "University of Western Australia",
       "lat": -41.2865,
       "lon": 174.7762,
@@ -53455,7 +53452,7 @@ export const SITE_DATA = {
       "connection_count": 15
     },
     {
-      "id": "loc-0556",
+      "id": "loc-0555",
       "affiliation": "University of Wisconsin - Green Bay",
       "lat": 44.5313196,
       "lon": -87.9210482,
@@ -53487,7 +53484,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0557",
+      "id": "loc-0556",
       "affiliation": "University of Wisconsin - Madison",
       "lat": 43.0755143,
       "lon": -89.4154526,
@@ -53529,7 +53526,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0558",
+      "id": "loc-0557",
       "affiliation": "University of Wollongong",
       "lat": -34.4053396,
       "lon": 150.8778394,
@@ -53643,7 +53640,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0559",
+      "id": "loc-0558",
       "affiliation": "University of York",
       "lat": 53.9461089,
       "lon": -1.0517718,
@@ -53675,7 +53672,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0560",
+      "id": "loc-0559",
       "affiliation": "Université Côte d'azur",
       "lat": 43.7168559,
       "lon": 7.2679621,
@@ -53712,7 +53709,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0561",
+      "id": "loc-0560",
       "affiliation": "Université de la Polynésie Française",
       "lat": -17.57639,
       "lon": -149.6087,
@@ -53788,7 +53785,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0562",
+      "id": "loc-0561",
       "affiliation": "Université De Mayotte",
       "lat": -12.8454787,
       "lon": 45.1874796,
@@ -53825,7 +53822,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0563",
+      "id": "loc-0562",
       "affiliation": "Université Libre de Bruxelles",
       "lat": 50.8132068,
       "lon": 4.3822222,
@@ -53867,7 +53864,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0564",
+      "id": "loc-0563",
       "affiliation": "Ursinus College",
       "lat": 40.1939677,
       "lon": -75.4563232,
@@ -53904,7 +53901,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0565",
+      "id": "loc-0564",
       "affiliation": "Vavaʻu Environmental Protection Association",
       "lat": -18.622756,
       "lon": -173.9902982,
@@ -53941,7 +53938,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0566",
+      "id": "loc-0565",
       "affiliation": "Victoria University of Wellington",
       "lat": -41.2901075,
       "lon": 174.7678789,
@@ -54459,7 +54456,7 @@ export const SITE_DATA = {
       "connection_count": 20
     },
     {
-      "id": "loc-0567",
+      "id": "loc-0566",
       "affiliation": "Villanova University",
       "lat": 40.0368926,
       "lon": -75.3425785,
@@ -54491,7 +54488,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0568",
+      "id": "loc-0567",
       "affiliation": "Wageningen University",
       "lat": 51.9863475,
       "lon": 5.6680189,
@@ -54575,7 +54572,7 @@ export const SITE_DATA = {
       "connection_count": 4
     },
     {
-      "id": "loc-0569",
+      "id": "loc-0568",
       "affiliation": "Washington and Lee University",
       "lat": 37.7898776,
       "lon": -79.4458935,
@@ -54612,7 +54609,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0570",
+      "id": "loc-0569",
       "affiliation": "Wayamba University of Sri Lanka",
       "lat": 7.4645435,
       "lon": 80.0216286,
@@ -54649,7 +54646,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0571",
+      "id": "loc-0570",
       "affiliation": "Western Australian Museum",
       "lat": -31.9495403,
       "lon": 115.8618542,
@@ -54695,7 +54692,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0572",
+      "id": "loc-0571",
       "affiliation": "Wildflow",
       "lat": 51.51153458861203,
       "lon": -0.12643724066723255,
@@ -54727,7 +54724,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0573",
+      "id": "loc-0572",
       "affiliation": "Wildlife Conservation Society - Malaysia",
       "lat": 1.5277613,
       "lon": 110.3490123,
@@ -54764,7 +54761,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0574",
+      "id": "loc-0573",
       "affiliation": "Wildlife Conservation Society - Philippines",
       "lat": 14.5995,
       "lon": 120.9842,
@@ -54801,7 +54798,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0575",
+      "id": "loc-0574",
       "affiliation": "Wildlife Conservation Society",
       "lat": 40.8509,
       "lon": -73.877469,
@@ -54877,7 +54874,7 @@ export const SITE_DATA = {
       "connection_count": 20
     },
     {
-      "id": "loc-0576",
+      "id": "loc-0575",
       "affiliation": "Wildlife Conservation Society",
       "lat": 40.8509,
       "lon": -73.877469,
@@ -54955,7 +54952,7 @@ export const SITE_DATA = {
       "connection_count": 20
     },
     {
-      "id": "loc-0577",
+      "id": "loc-0576",
       "affiliation": "Wildlife Conservation Society",
       "lat": 40.8509,
       "lon": -73.877469,
@@ -55001,7 +54998,7 @@ export const SITE_DATA = {
       "connection_count": 20
     },
     {
-      "id": "loc-0578",
+      "id": "loc-0577",
       "affiliation": "Wildlife Conservation Society",
       "lat": 40.8509,
       "lon": -73.877469,
@@ -55058,7 +55055,7 @@ export const SITE_DATA = {
       "connection_count": 20
     },
     {
-      "id": "loc-0579",
+      "id": "loc-0578",
       "affiliation": "Woods Hole Oceanographic Institution",
       "lat": 41.5245291,
       "lon": -70.6683781,
@@ -55193,7 +55190,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0580",
+      "id": "loc-0579",
       "affiliation": "World Conservation Monitoring Centre",
       "lat": 52.2211821,
       "lon": 0.0955676,
@@ -55230,7 +55227,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0581",
+      "id": "loc-0580",
       "affiliation": "World Wide Fund for Nature - Indonesia",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -55291,7 +55288,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0582",
+      "id": "loc-0581",
       "affiliation": "World Wide Fund for Nature - Malaysia",
       "lat": 3.139,
       "lon": 101.6869,
@@ -55342,7 +55339,7 @@ export const SITE_DATA = {
       "connection_count": 2
     },
     {
-      "id": "loc-0583",
+      "id": "loc-0582",
       "affiliation": "Wwf - Id",
       "lat": -6.2965706,
       "lon": 106.8301646,
@@ -55379,7 +55376,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0584",
+      "id": "loc-0583",
       "affiliation": "Yamaguchi University",
       "lat": 34.1488153,
       "lon": 131.4701034,
@@ -55416,7 +55413,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0585",
+      "id": "loc-0584",
       "affiliation": "Yas Seaworld Research and Rescue Center",
       "lat": 24.4871483,
       "lon": 54.6174899,
@@ -55453,7 +55450,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0586",
+      "id": "loc-0585",
       "affiliation": "Yayasan Konservasi Alam Nusantara",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -55730,7 +55727,7 @@ export const SITE_DATA = {
       "connection_count": 12
     },
     {
-      "id": "loc-0587",
+      "id": "loc-0586",
       "affiliation": "Yayasan WWF Indonesia",
       "lat": 2.1376851,
       "lon": 117.481067,
@@ -55762,7 +55759,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0588",
+      "id": "loc-0587",
       "affiliation": "Zhejiang University",
       "lat": 30.3086844,
       "lon": 120.0864995,
@@ -55799,7 +55796,7 @@ export const SITE_DATA = {
       "connection_count": 1
     },
     {
-      "id": "loc-0589",
+      "id": "loc-0588",
       "affiliation": "Zoological Survey of India",
       "lat": 22.5098611,
       "lon": 88.3341182,
@@ -57826,35 +57823,6 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0113",
-      "affiliation": "National Geographic Pristine Seas",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "speakers": [
-        "Dr Tye Kindinger"
-      ],
-      "speaker_details": [
-        {
-          "name": "Dr Tye Kindinger",
-          "search_text": "dr tye kindinger",
-          "talk_titles": [],
-          "person_key": "icrs-p-00918",
-          "attended": true,
-          "non_speaking_delegate": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 0,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
-      "search_text": "national geographic pristine seas dr tye kindinger dr tye kindinger",
-      "country_code": "US",
-      "country": "United States",
-      "connection_count": 0,
-      "delegate_only": true,
-      "non_speaking_delegate_count": 1
-    },
-    {
       "id": "delegate-export-0114",
       "affiliation": "National Marine Sanctuary of American Samoa",
       "lat": -14.35868,
@@ -58957,8 +58925,8 @@ export const SITE_DATA = {
     {
       "id": "delegate-export-0204",
       "affiliation": "Waitt Institute",
-      "lat": 38.9072,
-      "lon": -77.0369,
+      "lat": 32.8328112,
+      "lon": -117.2712717,
       "speakers": [
         "Jennifer Lemmons",
         "Matt Paufve"
@@ -58983,8 +58951,8 @@ export const SITE_DATA = {
       ],
       "speaker_count": 2,
       "talk_count": 0,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
+      "geocode_level": "institute",
+      "distance_km": 10472.4,
       "search_text": "waitt institute jennifer lemmons matt paufve jennifer lemmons matt paufve",
       "country_code": "US",
       "country": "United States",
@@ -59027,7 +58995,8 @@ export const SITE_DATA = {
       "lat": 38.9072,
       "lon": -77.0369,
       "speakers": [
-        "Mr Nils Gungor"
+        "Mr Nils Gungor",
+        "Ms Lilianna Gross"
       ],
       "speaker_details": [
         {
@@ -59037,28 +59006,7 @@ export const SITE_DATA = {
           "person_key": "icrs-p-00704",
           "attended": true,
           "non_speaking_delegate": true
-        }
-      ],
-      "speaker_count": 1,
-      "talk_count": 0,
-      "geocode_level": "country",
-      "distance_km": 13880.4,
-      "search_text": "wholome arks mr nils gungor mr nils gungor",
-      "country_code": "US",
-      "country": "United States",
-      "connection_count": 0,
-      "delegate_only": true,
-      "non_speaking_delegate_count": 1
-    },
-    {
-      "id": "delegate-export-0208",
-      "affiliation": "Wholome",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "speakers": [
-        "Ms Lilianna Gross"
-      ],
-      "speaker_details": [
+        },
         {
           "name": "Ms Lilianna Gross",
           "search_text": "ms lilianna gross",
@@ -59068,19 +59016,19 @@ export const SITE_DATA = {
           "non_speaking_delegate": true
         }
       ],
-      "speaker_count": 1,
+      "speaker_count": 2,
       "talk_count": 0,
       "geocode_level": "country",
       "distance_km": 13880.4,
-      "search_text": "wholome ms lilianna gross ms lilianna gross",
+      "search_text": "wholome arks mr nils gungor ms lilianna gross mr nils gungor ms lilianna gross",
       "country_code": "US",
       "country": "United States",
       "connection_count": 0,
       "delegate_only": true,
-      "non_speaking_delegate_count": 1
+      "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0209",
+      "id": "delegate-export-0208",
       "affiliation": "Wilderlab",
       "lat": -33.8913574,
       "lon": 151.2506962,
@@ -59118,7 +59066,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0215",
+      "id": "delegate-export-0214",
       "affiliation": "Windward Community College",
       "lat": 21.413360134617406,
       "lon": -157.8134462543146,
@@ -59147,7 +59095,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0216",
+      "id": "delegate-export-0215",
       "affiliation": "Wofford College",
       "lat": 34.9595796397247,
       "lon": -81.9350682445119,
@@ -59176,7 +59124,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0218",
+      "id": "delegate-export-0217",
       "affiliation": "World Wildlife Fund - Australia",
       "lat": -33.8396,
       "lon": 151.2054,
@@ -59205,7 +59153,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0219",
+      "id": "delegate-export-0218",
       "affiliation": "World Wildlife Fund - Indonesia",
       "lat": -6.225,
       "lon": 106.809,
@@ -59243,7 +59191,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 2
     },
     {
-      "id": "delegate-export-0220",
+      "id": "delegate-export-0219",
       "affiliation": "World Wildlife Fund - Australia",
       "lat": -33.8396,
       "lon": 151.2054,
@@ -59272,7 +59220,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0221",
+      "id": "delegate-export-0220",
       "affiliation": "Yayasan Almanustra",
       "lat": -6.2088,
       "lon": 106.8456,
@@ -59301,7 +59249,7 @@ export const SITE_DATA = {
       "non_speaking_delegate_count": 1
     },
     {
-      "id": "delegate-export-0222",
+      "id": "delegate-export-0221",
       "affiliation": "Yirrganydji Gurabana Aboriginal Corporation",
       "lat": -35.2809,
       "lon": 149.13,
@@ -66716,7 +66664,7 @@ export const SITE_DATA = {
           "label": "Michelle Taylor",
           "person_key": "icrs-p-01718",
           "kind": "individual",
-          "affiliation": "Turks and Caicos Reef Fund",
+          "affiliation": "Turks & Caicos Reef Fund",
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
@@ -66724,9 +66672,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 5,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 21.777378,
+          "lon": -72.1675972,
+          "distance_km": 13444.4
         },
         {
           "id": "person:icrs-p-01759",
@@ -67821,7 +67769,7 @@ export const SITE_DATA = {
           "label": "Mollie Asbury",
           "person_key": "icrs-p-00069",
           "kind": "individual",
-          "affiliation": "National Geographic Society Pristine Seas",
+          "affiliation": "National Geographic Pristine Seas",
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
@@ -69215,7 +69163,7 @@ export const SITE_DATA = {
           "label": "Mary Kathryn Grace Mann",
           "person_key": "icrs-p-01085",
           "kind": "individual",
-          "affiliation": "Turks and Caicos Reef Fund",
+          "affiliation": "Turks & Caicos Reef Fund",
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
@@ -69223,9 +69171,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 4,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 21.777378,
+          "lon": -72.1675972,
+          "distance_km": 13444.4
         },
         {
           "id": "person:icrs-p-01150",
@@ -81939,9 +81887,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 2,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 36.6202482,
+          "lon": -121.9041438,
+          "distance_km": 10450.5
         },
         {
           "id": "person:icrs-p-00376",
@@ -101064,9 +101012,9 @@ export const SITE_DATA = {
           "on_programme": true,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 21.4576956,
+          "lon": -157.8433325,
+          "distance_km": 7091.7
         },
         {
           "id": "person:icrs-p-00361",
@@ -104226,9 +104174,9 @@ export const SITE_DATA = {
           "on_programme": false,
           "external_coauthor": false,
           "connections": 1,
-          "lat": null,
-          "lon": null,
-          "distance_km": null
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "person:icrs-p-00921",
@@ -106708,9 +106656,9 @@ export const SITE_DATA = {
           "on_programme": false,
           "external_coauthor": false,
           "connections": 1,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 21.4576956,
+          "lon": -157.8433325,
+          "distance_km": 7091.7
         },
         {
           "id": "person:icrs-p-01376",
@@ -109097,7 +109045,7 @@ export const SITE_DATA = {
           "label": "Darla White",
           "person_key": "icrs-p-01879",
           "kind": "individual",
-          "affiliation": "Darla White - Marine Ecological Consulting, LLC",
+          "affiliation": "Marine Ecological Consulting, LLC",
           "author_role": "presenter",
           "affiliation_explicit": true,
           "affiliation_mapped": true,
@@ -361189,13 +361137,13 @@ export const SITE_DATA = {
           "distance_km": 7420.3
         },
         {
-          "id": "aff:Turks and Caicos Reef Fund",
-          "label": "Turks and Caicos Reef Fund",
+          "id": "aff:Turks & Caicos Reef Fund",
+          "label": "Turks & Caicos Reef Fund",
           "kind": "affiliation",
           "connections": 6,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 21.777378,
+          "lon": -72.1675972,
+          "distance_km": 13444.4
         },
         {
           "id": "aff:University of Alabama",
@@ -363502,15 +363450,6 @@ export const SITE_DATA = {
           "distance_km": 8807.3
         },
         {
-          "id": "aff:Darla White - Marine Ecological Consulting, LLC",
-          "label": "Darla White - Marine Ecological Consulting, LLC",
-          "kind": "affiliation",
-          "connections": 1,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
-        },
-        {
           "id": "aff:De La Salle University",
           "label": "De La Salle University",
           "kind": "affiliation",
@@ -363857,9 +363796,9 @@ export const SITE_DATA = {
           "label": "Hopkins Marine Station of Stanford University",
           "kind": "affiliation",
           "connections": 1,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 36.6202482,
+          "lon": -121.9041438,
+          "distance_km": 10450.5
         },
         {
           "id": "aff:Hoʻāla Kealakekua Nui, Inc.",
@@ -364172,9 +364111,9 @@ export const SITE_DATA = {
           "label": "Kuaʻāina Ulu ʻAuamo",
           "kind": "affiliation",
           "connections": 1,
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "distance_km": 13880.4
+          "lat": 21.4576956,
+          "lon": -157.8433325,
+          "distance_km": 7091.7
         },
         {
           "id": "aff:Kyushu University",
@@ -364256,6 +364195,15 @@ export const SITE_DATA = {
           "lat": -4.6210967,
           "lon": 55.4277802,
           "distance_km": 12234.4
+        },
+        {
+          "id": "aff:Marine Ecological Consulting, LLC",
+          "label": "Marine Ecological Consulting, LLC",
+          "kind": "affiliation",
+          "connections": 1,
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "distance_km": 13880.4
         },
         {
           "id": "aff:MarineGEO",
@@ -364420,8 +364368,8 @@ export const SITE_DATA = {
           "distance_km": 13880.4
         },
         {
-          "id": "aff:National Geographic Society Pristine Seas",
-          "label": "National Geographic Society Pristine Seas",
+          "id": "aff:National Geographic Pristine Seas",
+          "label": "National Geographic Pristine Seas",
           "kind": "affiliation",
           "connections": 1,
           "lat": 38.9072,
@@ -365739,12 +365687,12 @@ export const SITE_DATA = {
           "weight": 2
         },
         {
-          "source": "aff:National Geographic Society Pristine Seas",
+          "source": "aff:National Geographic Pristine Seas",
           "target": "aff:National Oceanic and Atmospheric Administration",
           "weight": 1
         },
         {
-          "source": "aff:National Geographic Society Pristine Seas",
+          "source": "aff:National Geographic Pristine Seas",
           "target": "aff:University of Lisbon",
           "weight": 3
         },
@@ -365814,7 +365762,7 @@ export const SITE_DATA = {
           "weight": 3
         },
         {
-          "source": "aff:National Geographic Society Pristine Seas",
+          "source": "aff:National Geographic Pristine Seas",
           "target": "aff:University of St Andrews",
           "weight": 2
         },
@@ -365879,7 +365827,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "aff:Turks and Caicos Reef Fund",
+          "source": "aff:Turks & Caicos Reef Fund",
           "target": "aff:University of Leeds",
           "weight": 3
         },
@@ -367795,7 +367743,7 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:Memorial University of Newfoundland and Labrador",
-          "target": "aff:Turks and Caicos Reef Fund",
+          "target": "aff:Turks & Caicos Reef Fund",
           "weight": 1
         },
         {
@@ -369804,7 +369752,7 @@ export const SITE_DATA = {
           "weight": 1
         },
         {
-          "source": "aff:Turks and Caicos Reef Fund",
+          "source": "aff:Turks & Caicos Reef Fund",
           "target": "aff:University of the Ryukyus",
           "weight": 1
         },
@@ -370350,7 +370298,7 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:Imperial College London",
-          "target": "aff:Turks and Caicos Reef Fund",
+          "target": "aff:Turks & Caicos Reef Fund",
           "weight": 1
         },
         {
@@ -370365,7 +370313,7 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:Institute of Zoology",
-          "target": "aff:Turks and Caicos Reef Fund",
+          "target": "aff:Turks & Caicos Reef Fund",
           "weight": 1
         },
         {
@@ -370375,12 +370323,12 @@ export const SITE_DATA = {
         },
         {
           "source": "aff:James Cook University",
-          "target": "aff:Turks and Caicos Reef Fund",
+          "target": "aff:Turks & Caicos Reef Fund",
           "weight": 1
         },
         {
           "source": "aff:Seychelles Islands Foundation",
-          "target": "aff:Turks and Caicos Reef Fund",
+          "target": "aff:Turks & Caicos Reef Fund",
           "weight": 1
         },
         {

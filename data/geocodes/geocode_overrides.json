@@ -728,5 +728,29 @@
     "latitude": 21.3659297,
     "longitude": -157.9628553,
     "query_used": "override:Pacific Islands Fisheries Science Center, 1845 Wasp Blvd, Building 176, Honolulu, HI 96818"
+  },
+  "Kuaʻāina Ulu ʻAuamo": {
+    "geocode_level": "institute",
+    "latitude": 21.4576956,
+    "longitude": -157.8433325,
+    "query_used": "override:Kuaʻāina Ulu ʻAuamo, c/o Key Project, 47-200 Waiheʻe Rd, Kāneʻohe, HI 96744"
+  },
+  "Hopkins Marine Station of Stanford University": {
+    "geocode_level": "institute",
+    "latitude": 36.6202482,
+    "longitude": -121.9041438,
+    "query_used": "override:DeNault Family Research Laboratory, Hopkins Marine Station, 120 Ocean View Blvd, Pacific Grove, CA 93950"
+  },
+  "Waitt Institute": {
+    "geocode_level": "institute",
+    "latitude": 32.8328112,
+    "longitude": -117.2712717,
+    "query_used": "override:Waitt Institute, La Jolla, CA (city-level)"
+  },
+  "Turks & Caicos Reef Fund": {
+    "geocode_level": "institute",
+    "latitude": 21.777378,
+    "longitude": -72.1675972,
+    "query_used": "override:Turks & Caicos Reef Fund, Long Bay Highway, Long Bay Hills, Providenciales, TKCA 1ZZ"
   }
 }
