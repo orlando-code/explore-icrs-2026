@@ -274,7 +274,6 @@ async function initOffsetTurnstile(onStateChange) {
   }
 }
 
-const STATIC_REGISTRATIONS_URL = "data/offset-registrations.json";
 const POLL_INTERVAL_MS = 5_000;
 const OFFSET_GREEN = "#5aa20d";
 function emptyAggregate() {
@@ -568,16 +567,7 @@ export function createOffsetTracker({
         console.warn("Offset API unavailable:", error);
       }
     }
-
-    try {
-      const { response, payload } = await fetchJsonWithTimeout(STATIC_REGISTRATIONS_URL, {
-        cache: "no-store",
-      });
-      if (!response.ok) return;
-      aggregate = normalizeAggregate(payload);
-    } catch {
-      aggregate = emptyAggregate();
-    }
+    // On failure keep the last totals shown rather than resetting them to zero.
   }
 
   function refreshAttendees() {
@@ -926,7 +916,7 @@ export function createOffsetTracker({
         return {
           created: false,
           error:
-            "This API is not checking delegate IDs. For local testing, use docker compose and point index.html at http://127.0.0.1:8080/api/offsets.",
+            "This API is not checking delegate IDs. For local testing, run backend/offset_api.py with REQUIRE_DELEGATE_ID=1 (see backend/README.md).",
           underDelegateField: true,
         };
       }

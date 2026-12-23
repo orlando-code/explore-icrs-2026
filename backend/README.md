@@ -51,19 +51,9 @@ Set in `index.html` while developing:
 <meta name="icrs-offset-api" content="http://127.0.0.1:8787/api/offsets" />
 ```
 
-## Run locally (Docker Compose)
+### Delegate ID verification
 
-From the **repo root**:
-
-```bash
-docker compose up --build
-```
-
-API at `http://localhost:8080/api/offsets`. Data persists in a Docker volume.
-
-### Delegate ID verification (feature branch)
-
-See [docs/DELEGATE-ID-TESTING.md](../docs/DELEGATE-ID-TESTING.md). Docker Compose enables `REQUIRE_DELEGATE_ID=1` and mounts `backend/data/delegate_ids.csv` (generate first).
+The live API runs with `REQUIRE_DELEGATE_ID=1`. To test it locally, generate `backend/data/delegate_ids.csv` and start the server with that variable set.
 
 Export the curated name → ID list (gitignored):
 
@@ -79,37 +69,6 @@ Environment variables:
 | `REQUIRE_DELEGATE_ID` | When `1`, POST `/api/offsets` requires a matching pair |
 | `SKIP_TURNSTILE_VERIFY` | Local dev only — skips Cloudflare Turnstile |
 
-## Deploy to Railway (recommended)
-
-No Fly.io CLI needed. Railway uses a different tool from Concourse’s `fly` command (which is what errors if you run `fly launch` on many university machines).
-
-1. Push this repo to GitHub.
-2. Open [railway.app](https://railway.app) → **New project** → **Deploy from GitHub repo**.
-3. Select this repository.
-4. In service **Settings** → **Root directory**, set `backend`.
-5. In **Variables**, add:
-   - `ALLOWED_ORIGINS` = `https://orlando-codes.com,https://www.orlando-codes.com,https://orlando-code.github.io,http://localhost:8000,http://127.0.0.1:8000`
-   - `OFFSET_DB_PATH` = `/data/offsets.db`
-6. In **Volumes**, add a volume mounted at `/data` (so SQLite survives redeploys).
-7. **Settings** → **Networking** → **Generate domain**.
-8. Copy the public URL and set `index.html`:
-
-```html
-<meta name="icrs-offset-api" content="https://YOUR-APP.up.railway.app/api/offsets" />
-```
-
-Redeploy GitHub Pages after updating the meta tag.
-
-## Deploy with Docker (any VPS)
-
-On a server with Docker installed, clone the repo and run from the repo root:
-
-```bash
-docker compose up -d --build
-```
-
-Put nginx/Caddy in front with HTTPS, or expose port 8080 behind your firewall. Point the `icrs-offset-api` meta tag at `https://your-server/api/offsets` (adjust reverse-proxy path if needed).
-
 ## Inspect, hold, and withdraw registrations
 
 Rows are never deleted. Each one has a status — `published`, `pending` (held for review), or `revoked` — and every change appends an audit event, so a suspect batch can be excluded from the totals without losing the record that it happened. Any command that changes the database snapshots it first, into `snapshots/` beside the database file.
@@ -122,7 +81,7 @@ python scripts/deploy/manage_offset_registrations.py approve offset-bdc15009
 python scripts/deploy/manage_offset_registrations.py revoke offset-bdc15009 --reason spam
 ```
 
-Point `OFFSET_DB_PATH` at the production volume (or run it inside the deployed container) to manage live rows.
+These work on a local copy (`OFFSET_DB_PATH`). For a single live row, `scripts/deploy/offsets_remote.sh` (`recent`, `show`, `revoke`, `approve`) runs the change on the Fly volume directly, snapshotting it first; bulk edits go through the download → edit → `push_offsets_db.sh` loop in `scripts/deploy/_README.md`.
 
 ### If registrations spike
 
@@ -261,7 +220,7 @@ The network tab shows a **Show verified email** button for profiles marked `veri
 | `BACKUP_WEBHOOK_URL` | *(unset)* | Optional URL that receives a POST of each pledge snapshot |
 | `BACKUP_WEBHOOK_TOKEN` | *(unset)* | Optional Bearer token for the backup webhook |
 | `ALLOWED_ORIGINS` | GitHub Pages + localhost | Comma-separated CORS origins |
-| `PORT` | `8080` | Listen port (Railway sets this automatically) |
+| `PORT` | `8080` | Listen port |
 | `TURNSTILE_SECRET` | *(required for POST)* | Cloudflare Turnstile secret key for `POST /api/offsets` siteverify |
 | `CONTACTS_PATH` | `data/contacts.json` | Verified email store for `POST /api/contact` |
 | `CLIENT_IP_HEADER` | `Fly-Client-IP` | Header the rate limiter reads the caller address from. **Must be one your proxy overwrites** |
@@ -290,15 +249,12 @@ The server handles at most 64 requests at once; further connections wait for a s
 
 Each endpoint has a per-caller hourly budget *and* a ceiling across all callers, so a pool of rotating addresses cannot turn the per-caller limits into an unlimited one. Rate-limit rejections and contact lookups are logged as JSON to stdout; addresses appear only as salted 16-character digests.
 
-`POST /api/offsets` requires a valid Turnstile token in `cf-turnstile-response` (or `turnstile_token`). The frontend offset registration form includes the widget; set `TURNSTILE_SECRET` on Fly/Railway before deploying. Without it, both `POST` endpoints return `503` rather than accepting anything.
+`POST /api/offsets` requires a valid Turnstile token in `cf-turnstile-response` (or `turnstile_token`). The frontend offset registration form includes the widget; set `TURNSTILE_SECRET` on Fly before deploying. Without it, both `POST` endpoints return `503` rather than accepting anything.
 
 ```bash
-# Fly.io
-fly secrets set TURNSTILE_SECRET=your-secret-here
-
-# Railway: add TURNSTILE_SECRET in service Variables
+flyctl secrets set TURNSTILE_SECRET=your-secret-here -a icrs-offset-api
 ```
 
 ## Note on `fly` vs Fly.io
 
-If `fly launch` prints errors about pipelines and workers, your shell has **Concourse CI’s** `fly` binary, not [Fly.io](https://fly.io). Either install Fly.io as `flyctl` (`brew install flyctl`) or use Railway / Docker Compose above instead.
+If `fly launch` prints errors about pipelines and workers, your shell has **Concourse CI’s** `fly` binary, not [Fly.io](https://fly.io). Either install Fly.io as `flyctl` (`brew install flyctl`) then use `flyctl` everywhere.

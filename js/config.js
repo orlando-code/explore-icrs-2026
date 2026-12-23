@@ -109,17 +109,10 @@ function uniqueUrls(urls) {
 
 const FLY_CONTACT_API = "https://icrs-offset-api.fly.dev/api/contact";
 const FLY_OFFSET_API = "https://icrs-offset-api.fly.dev/api/offsets";
-/** Cloudflare Worker proxy (cross-origin, but often allowed when *.fly.dev is not). */
-const WORKER_API_ORIGIN = "https://icrs-api-proxy.orlando-code.workers.dev";
-
-function workerApiUrl(endpoint) {
-  return `${WORKER_API_ORIGIN}/explore-icrs-2026/api/${String(endpoint || "").replace(/^\/+/, "")}`;
-}
 
 export function contactApiUrlCandidates() {
   return uniqueUrls([
     sameOriginApiUrl("contact"),
-    workerApiUrl("contact"),
     CONTACT_API_URL,
     FLY_CONTACT_API,
   ]);
@@ -128,7 +121,6 @@ export function contactApiUrlCandidates() {
 export function offsetApiUrlCandidates(configured = OFFSET_API_URL) {
   return uniqueUrls([
     sameOriginApiUrl("offsets"),
-    workerApiUrl("offsets"),
     resolveApiUrl(configured),
     FLY_OFFSET_API,
   ]);

@@ -9,6 +9,7 @@ Helpers for the offset-registration API on [Fly.io](https://fly.io/). Require `f
 | `backup_offsets.py` | Off-site copy: pull `/api/admin/export` (needs `ADMIN_TOKEN`) or snapshot a local `--db` into `--dir` (default `backups/`). Never overwrites; prunes only its own files to `--keep`; refuses to prune if the ledger shrank. Run it daily from cron/launchd. |
 | `import_offset_registrations.py` | Restore: top up a database (`--db`, default `OFFSET_DB_PATH`) from a JSON export or `.db` copy. Inserts only missing rows, snapshots the target first; `--dry-run` previews. |
 | `offsets_ledger.py` | `compare LIVE CANDIDATE` — does one ledger contain everything in another? `fingerprint DB` — row counts. Used by the push script. |
+| `offsets_remote.sh` | Quick look or single-row change on the live volume, no download/push: `recent [N]`, `show ID`, `revoke ID [reason]`, `approve ID [reason]`. Snapshots the live DB to `/data/manual-snapshots/` before a change. |
 | `manage_offset_registrations.py` | Inspect, approve, revoke, and audit offset registrations (`stats`, `list`, `history`, `revoke-matching`, …). See `backend/README.md` and `docs/OFFSETS-FLY-OPS.md`. |
 
 **Local-only inputs (never commit):** `backend/data/contacts.json`, `backend/data/delegate_ids.csv`, `backend/offsets-live.db`, anything under `backups/` (ledger copies contain names).

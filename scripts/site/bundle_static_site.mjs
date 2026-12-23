@@ -64,10 +64,6 @@ for (const entry of ["css", "js", "assets"]) {
 
 mkdirSync(path.join(resolvedTargetDir, "data"), { recursive: true });
 cpSync(
-  path.join(ROOT, "data", "offset-registrations.json"),
-  path.join(resolvedTargetDir, "data", "offset-registrations.json")
-);
-cpSync(
   path.join(ROOT, "data", "geography"),
   path.join(resolvedTargetDir, "data", "geography"),
   { recursive: true }
