@@ -13,7 +13,9 @@ import json
 import os
 import re
 import secrets
+import shutil
 import sqlite3
+import sys
 import threading
 import time
 import unicodedata
@@ -80,6 +82,25 @@ _emissions_excluded_loaded_path: str | None = None
 _ephemeral_hint_salt = secrets.token_hex(16)
 
 BACKUP_SNAPSHOT_RE = re.compile(r"^offsets-\d{8}T\d{6}Z(?:-\d+)?\.(json|db)$")
+BACKUP_STAMP_RE = re.compile(r"^offsets-(\d{8}T\d{6}Z)")
+
+# Schema version recorded in PRAGMA user_version once _init_db has run its
+# (idempotent) migrations. Bump with each new migration.
+SCHEMA_VERSION = 1
+
+# Concurrent requests handled at once; further connections wait in the accept
+# queue instead of each starting a thread on the 1 GB machine.
+MAX_CONCURRENT_REQUESTS = 64
+
+# Disk thresholds for the volume holding the ledger and its snapshots.
+DISK_WARN_FREE_MB = 100
+# Below this, pledge snapshots are skipped so the live database keeps room to grow.
+DISK_MIN_FREE_FOR_SNAPSHOT_MB = 25
+
+# Header the Cloudflare Worker uses to pass the visitor's address, trusted only
+# alongside the shared secret (otherwise every Worker request shares one address).
+PROXY_CLIENT_IP_HEADER = "X-ICRS-Client-IP"
+PROXY_AUTH_HEADER = "X-ICRS-Proxy-Auth"
 
 
 def _db_path() -> str:
@@ -100,6 +121,80 @@ def _backup_keep() -> int:
         return max(0, int(raw))
     except ValueError:
         return 500
+
+
+def _backup_recent_days() -> int:
+    """Snapshots younger than this are all kept; older ones thin to one per day."""
+    raw = os.environ.get("OFFSET_BACKUP_RECENT_DAYS", "14").strip()
+    try:
+        return max(0, int(raw))
+    except ValueError:
+        return 14
+
+
+def _disk_free_mb(path: Path | str) -> float | None:
+    """Free space on the filesystem holding ``path`` (nearest existing parent)."""
+    probe = Path(path)
+    while not probe.exists() and probe != probe.parent:
+        probe = probe.parent
+    try:
+        return shutil.disk_usage(probe).free / (1024 * 1024)
+    except OSError:
+        return None
+
+
+def _fsync_dir(directory: Path) -> None:
+    try:
+        fd = os.open(directory, os.O_RDONLY)
+    except OSError:
+        return
+    try:
+        os.fsync(fd)
+    except OSError:
+        pass
+    finally:
+        os.close(fd)
+
+
+def _atomic_write_text(path: Path, text: str) -> None:
+    """Write via a temp file + rename so a crash never leaves a half-written file."""
+    tmp = path.with_name(f".{path.name}.tmp-{os.getpid()}-{secrets.token_hex(4)}")
+    try:
+        with tmp.open("w", encoding="utf-8") as handle:
+            handle.write(text)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(tmp, path)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
+    _fsync_dir(path.parent)
+
+
+def _sqlite_backup_to(source: Path, target: Path, *, lock: threading.Lock | None = None) -> None:
+    """Consistent SQLite copy (online backup API) written atomically to ``target``."""
+    tmp = target.with_name(f".{target.name}.tmp-{os.getpid()}-{secrets.token_hex(4)}")
+    try:
+        src = sqlite3.connect(source)
+        try:
+            dest = sqlite3.connect(tmp)
+            try:
+                if lock is not None:
+                    with lock:
+                        src.backup(dest)
+                else:
+                    src.backup(dest)
+            finally:
+                dest.close()
+        finally:
+            src.close()
+        with tmp.open("rb") as handle:
+            os.fsync(handle.fileno())
+        os.replace(tmp, target)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
+    _fsync_dir(target.parent)
 
 
 def _contacts_path() -> str:
@@ -452,6 +547,10 @@ def _init_db() -> None:
                 )
                 """
             )
+            # The migrations above are idempotent; user_version records that
+            # they have run so future ones can be applied in order.
+            if int(conn.execute("PRAGMA user_version").fetchone()[0]) < SCHEMA_VERSION:
+                conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
             conn.commit()
         finally:
             conn.close()
@@ -484,9 +583,26 @@ def _export_ledger_payload() -> dict[str, Any]:
     }
 
 
-def _prune_backup_snapshots(directory: Path, keep: int) -> int:
-    if keep <= 0:
-        return 0
+def _snapshot_day(path: Path) -> str:
+    match = BACKUP_STAMP_RE.match(path.name)
+    return match.group(1)[:8] if match else ""
+
+
+def _prune_backup_snapshots(
+    directory: Path, keep: int, *, recent_days: int | None = None, now: float | None = None
+) -> int:
+    """Thin pledge snapshots; offsets-latest.* and the newest snapshot are never removed.
+
+    Snapshots from the last ``recent_days`` are all kept; older ones keep the last
+    snapshot of each day (each is a full ledger copy, and the ledger's own event
+    table records every change). ``keep`` then caps the total count, as before.
+    """
+    if recent_days is None:
+        recent_days = _backup_recent_days()
+    cutoff_day = ""
+    if recent_days > 0:
+        cutoff = datetime.fromtimestamp((now or time.time()) - recent_days * 86400, UTC)
+        cutoff_day = cutoff.strftime("%Y%m%d")
     removed = 0
     for suffix in ("json", "db"):
         snapshots = sorted(
@@ -494,8 +610,27 @@ def _prune_backup_snapshots(directory: Path, keep: int) -> int:
             for path in directory.glob(f"offsets-*.{suffix}")
             if BACKUP_SNAPSHOT_RE.match(path.name)
         )
-        stale = snapshots[:-keep] if len(snapshots) > keep else []
+        if len(snapshots) <= 1:
+            continue
+        newest = snapshots[-1]
+        stale: list[Path] = []
+        if cutoff_day:
+            last_of_day: dict[str, Path] = {}
+            for path in snapshots:
+                last_of_day[_snapshot_day(path)] = path
+            stale.extend(
+                path
+                for path in snapshots
+                if _snapshot_day(path)
+                and _snapshot_day(path) < cutoff_day
+                and last_of_day[_snapshot_day(path)] != path
+            )
+        survivors = [path for path in snapshots if path not in set(stale)]
+        if keep > 0 and len(survivors) > keep:
+            stale.extend(survivors[:-keep])
         for path in stale:
+            if path == newest:
+                continue
             try:
                 path.unlink()
                 removed += 1
@@ -527,6 +662,11 @@ def _write_registration_backup(*, reason: str, attendee_id: str = "") -> None:
         with _backup_lock:
             directory = _backup_dir()
             directory.mkdir(parents=True, exist_ok=True)
+            free_mb = _disk_free_mb(directory)
+            if free_mb is not None and free_mb < DISK_MIN_FREE_FOR_SNAPSHOT_MB:
+                # Keep the remaining space for the live database itself.
+                _log("registration_backup_skipped_low_disk", free_mb=round(free_mb, 1), reason=reason)
+                return
             payload = _export_ledger_payload()
             stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
             json_path = directory / f"offsets-{stamp}.json"
@@ -542,30 +682,20 @@ def _write_registration_backup(*, reason: str, attendee_id: str = "") -> None:
                 "backed_up_at": datetime.now(UTC).isoformat(timespec="seconds"),
                 **payload,
             }
-            json_path.write_text(
-                json.dumps(snapshot, ensure_ascii=True, indent=2) + "\n",
-                encoding="utf-8",
-            )
-            latest_json = directory / "offsets-latest.json"
-            latest_json.write_text(
-                json.dumps(snapshot, ensure_ascii=True, indent=2) + "\n",
-                encoding="utf-8",
-            )
+            text = json.dumps(snapshot, ensure_ascii=True, indent=2) + "\n"
+            _atomic_write_text(json_path, text)
+            _atomic_write_text(directory / "offsets-latest.json", text)
 
             db_path = Path(_db_path())
-            sqlite_path = json_path.with_suffix(".db")
             if db_path.exists():
-                with _db_lock and sqlite3.connect(db_path) as src, sqlite3.connect(
-                    sqlite_path
-                ) as dest:
-                    src.backup(dest)
-                latest_db = directory / "offsets-latest.db"
-                with sqlite3.connect(sqlite_path) as src, sqlite3.connect(
-                    latest_db
-                ) as dest:
-                    src.backup(dest)
+                sqlite_path = json_path.with_suffix(".db")
+                _sqlite_backup_to(db_path, sqlite_path, lock=_db_lock)
+                _sqlite_backup_to(sqlite_path, directory / "offsets-latest.db")
 
             pruned = _prune_backup_snapshots(directory, _backup_keep())
+            free_after = _disk_free_mb(directory)
+            if free_after is not None and free_after < DISK_WARN_FREE_MB:
+                _log("disk_space_low", free_mb=round(free_after, 1), path=str(directory))
             _log(
                 "registration_backup",
                 path=str(json_path),
@@ -965,6 +1095,99 @@ def _offsets_status_html(payload: dict[str, Any]) -> str:
 </html>"""
 
 
+def _health_payload() -> tuple[int, dict[str, Any]]:
+    """Liveness plus a real read of the ledger; never exposes names or counts."""
+    payload: dict[str, Any] = {"ok": True}
+    try:
+        with _db_lock:
+            conn = sqlite3.connect(f"file:{_db_path()}?mode=ro", uri=True, timeout=2)
+            try:
+                conn.execute("SELECT 1 FROM registrations LIMIT 1").fetchall()
+            finally:
+                conn.close()
+        payload["db"] = "ok"
+    except sqlite3.Error:
+        payload.update(ok=False, db="error")
+    free_mb = _disk_free_mb(Path(_db_path()).resolve().parent)
+    if free_mb is not None:
+        payload["disk_free_mb"] = int(free_mb)
+        if free_mb < DISK_WARN_FREE_MB:
+            payload["disk"] = "low"
+    return (200 if payload["ok"] else 503), payload
+
+
+def _existing_backups(db_path: Path) -> list[Path]:
+    found: list[Path] = []
+    directory = _backup_dir()
+    if directory.is_dir():
+        found.extend(sorted(directory.glob("offsets-*.db")))
+        found.extend(sorted(directory.glob("offsets-*.json")))
+    for sibling in (db_path.with_name(db_path.name + ".bak"),):
+        if sibling.exists():
+            found.append(sibling)
+    return found
+
+
+def _check_database_before_start() -> None:
+    """Refuse to start on a missing, empty or corrupt ledger when history exists.
+
+    Otherwise a lost /data/offsets.db is silently recreated empty: totals drop to
+    zero and new pledges land in a second, divergent ledger.
+    Set OFFSET_ALLOW_NEW_DB=1 to start a fresh ledger deliberately.
+    """
+    db_path = Path(_db_path())
+    if db_path.exists() and db_path.stat().st_size > 0:
+        try:
+            conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+            try:
+                result = conn.execute("PRAGMA quick_check").fetchone()
+            finally:
+                conn.close()
+        except sqlite3.Error as error:
+            result = (f"error: {error}",)
+        if not result or result[0] != "ok":
+            _log("startup_refused", reason="integrity_check_failed", detail=str(result)[:200])
+            sys.exit(
+                f"Refusing to start: {db_path} failed its integrity check ({result}). "
+                "Restore it from the backups directory (offsets-latest.db) first."
+            )
+        return
+    if _env_flag("OFFSET_ALLOW_NEW_DB"):
+        return
+    backups = _existing_backups(db_path)
+    if backups:
+        state = "empty" if db_path.exists() else "missing"
+        _log("startup_refused", reason=f"database_{state}", backups=len(backups))
+        sys.exit(
+            f"Refusing to start: {db_path} is {state} but {len(backups)} backup file(s) exist "
+            f"(newest copy: {_backup_dir() / 'offsets-latest.db'}). Restore it, e.g.\n"
+            f"  cp {_backup_dir() / 'offsets-latest.db'} {db_path}\n"
+            "or set OFFSET_ALLOW_NEW_DB=1 to start an empty ledger on purpose."
+        )
+
+
+class BoundedThreadingHTTPServer(ThreadingHTTPServer):
+    """ThreadingHTTPServer with a cap on simultaneous request threads."""
+
+    def __init__(self, *args: Any, max_concurrent: int = MAX_CONCURRENT_REQUESTS, **kwargs: Any) -> None:
+        self._slots = threading.BoundedSemaphore(max(1, max_concurrent))
+        super().__init__(*args, **kwargs)
+
+    def process_request(self, request: Any, client_address: Any) -> None:
+        self._slots.acquire()
+        try:
+            super().process_request(request, client_address)
+        except BaseException:
+            self._slots.release()
+            raise
+
+    def process_request_thread(self, request: Any, client_address: Any) -> None:
+        try:
+            super().process_request_thread(request, client_address)
+        finally:
+            self._slots.release()
+
+
 class OffsetHandler(BaseHTTPRequestHandler):
     server_version = "ICRSOffsetAPI/1.0"
     timeout = REQUEST_TIMEOUT_SECONDS
@@ -999,12 +1222,32 @@ class OffsetHandler(BaseHTTPRequestHandler):
         would let anyone pick their own rate-limit bucket. Set
         CLIENT_IP_HEADER to "" when running without a trusted proxy.
         """
+        proxied = self._proxied_client_ip()
+        if proxied:
+            return proxied
         header = os.environ.get("CLIENT_IP_HEADER", "Fly-Client-IP").strip()
         if header:
             value = self.headers.get(header, "").split(",")[0].strip()
             if value:
                 return value
         return self.client_address[0]
+
+    def _proxied_client_ip(self) -> str:
+        """Visitor address forwarded by our Cloudflare Worker.
+
+        Trusted only when the request also carries PROXY_SHARED_SECRET; without it
+        every Worker request would share the Worker's egress address.
+        """
+        secret = os.environ.get("PROXY_SHARED_SECRET", "").strip()
+        if not secret:
+            return ""
+        supplied = self.headers.get(PROXY_AUTH_HEADER, "").strip()
+        if not supplied or not hmac.compare_digest(supplied, secret):
+            return ""
+        value = self.headers.get(PROXY_CLIENT_IP_HEADER, "").split(",")[0].strip()
+        if not value or len(value) > 64 or not re.fullmatch(r"[0-9A-Fa-f:.]+", value):
+            return ""
+        return value
 
     def do_OPTIONS(self) -> None:
         if not self._cors_allowed():
@@ -1019,7 +1262,8 @@ class OffsetHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = urlparse(self.path).path.rstrip("/") or "/"
         if path == "/health":
-            _json_response(self, 200, {"ok": True})
+            status, payload = _health_payload()
+            _json_response(self, status, payload)
             return
         if path == "/api/admin/export":
             self._get_admin_export()
@@ -1316,9 +1560,10 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8080")))
     args = parser.parse_args()
 
+    _check_database_before_start()
     _init_db()
     contacts = _load_contacts()
-    server = ThreadingHTTPServer((args.host, args.port), OffsetHandler)
+    server = BoundedThreadingHTTPServer((args.host, args.port), OffsetHandler)
     print(f"Offset API listening on http://{args.host}:{args.port}")
     print(f"Database: {_db_path()}")
     print(f"Contacts: {_contacts_path()} ({len(contacts)} verified emails)")
@@ -1340,11 +1585,13 @@ def main() -> None:
         print("WARNING: SKIP_TURNSTILE_VERIFY is set — Turnstile is not checked.")
     elif not _turnstile_secret():
         print("WARNING: TURNSTILE_SECRET is unset — POST endpoints will return 503.")
+    if os.environ.get("PROXY_SHARED_SECRET", "").strip():
+        print(f"Proxy client IP: trusted from {PROXY_CLIENT_IP_HEADER} with shared secret")
     if not os.environ.get("ADMIN_TOKEN", "").strip():
         print("NOTE: ADMIN_TOKEN is unset — /api/admin/export is disabled (404).")
     print(
         f"Pledge backups: {_backup_dir()} "
-        f"(keep={_backup_keep() or 'all'}"
+        f"(keep={_backup_keep() or 'all'}, all from last {_backup_recent_days()} days then daily"
         f"{', webhook' if os.environ.get('BACKUP_WEBHOOK_URL', '').strip() else ''})"
     )
     server.serve_forever()

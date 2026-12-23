@@ -10,7 +10,7 @@ Small stdlib-only HTTP service that stores self-reported travel offsets for the 
 | `POST` | `/api/offsets` | Body `{ "id": "offset-…", "name": "…", "affiliation_key": "…", "pool": "speakers", "cf-turnstile-response": "…" }` — idempotent. If Turnstile cannot run in the browser but a valid `delegate_id` was supplied, send `"verification_fallback": true` instead of a Turnstile token; the row is stored as `pending` for manual review. |
 | `POST` | `/api/contact` | Body `{ "name": "…", "affiliation": "…", "cf-turnstile-response": "…" }` — verified email lookup |
 | `GET` | `/api/admin/export` | Full ledger + audit trail. Needs `Authorization: Bearer $ADMIN_TOKEN`; `404` when unset |
-| `GET` | `/health` | Liveness check |
+| `GET` | `/health` | `200 {"ok": true, "db": "ok", "disk_free_mb": N}` after a read-only query of the ledger (adds `"disk": "low"` under 100 MB free); `503` if the database cannot be read |
 
 Attendee ids must match `offset-[0-9a-f]{8}` (same format as the frontend).
 
@@ -27,14 +27,14 @@ A visitor's own registration is remembered in their browser's local storage, whi
 `backend/data/contacts.json` is gitignored (verified emails). The Docker build needs a file there, so use the deploy helper from the **repo root**:
 
 ```bash
-./scripts/deploy_offset_api.sh
+./scripts/deploy/deploy_offset_api.sh
 ```
 
 This copies `backend/data/contacts.template.json` when you have not exported contacts locally. To include verified emails in the image:
 
 ```bash
 python scripts/export_contact_api_data.py
-./scripts/deploy_offset_api.sh
+./scripts/deploy/deploy_offset_api.sh
 ```
 
 ## Run locally (Python)
@@ -142,7 +142,9 @@ Without `--yes` it only lists what it would touch.
 
 ## Back up the ledger
 
-Every successful pledge writes a timestamped snapshot of the full ledger (JSON + SQLite) to the Fly volume under `/data/backups/` (override with `OFFSET_BACKUP_DIR`). `offsets-latest.json` / `offsets-latest.db` always point at the newest copy. Snapshots prune to the last `OFFSET_BACKUP_KEEP` (default 500; `0` keeps all).
+Every successful pledge writes a timestamped snapshot of the full ledger (JSON + SQLite) to the Fly volume under `/data/backups/` (override with `OFFSET_BACKUP_DIR`). `offsets-latest.json` / `offsets-latest.db` always point at the newest copy. Each file is written to a temporary name and renamed into place, so a crash never leaves a half-written snapshot, and the SQLite copy is taken under the same lock as pledges.
+
+Pruning keeps every snapshot from the last `OFFSET_BACKUP_RECENT_DAYS` (default 14) and the last snapshot of each earlier day, then caps the total at `OFFSET_BACKUP_KEEP` (default 500; `0` keeps all). The newest snapshot and `offsets-latest.*` are never removed. If the volume has under 25 MB free the snapshot is skipped (the pledge itself is still stored) and `registration_backup_skipped_low_disk` is logged; `disk_space_low` is logged below 100 MB.
 
 That keeps a durable history on the same volume as the live DB. For a second copy elsewhere, either:
 
@@ -152,12 +154,18 @@ That keeps a durable history on the same volume as the live DB. For a second cop
 ```bash
 fly secrets set ADMIN_TOKEN="$(openssl rand -hex 32)"
 
-ADMIN_TOKEN=… python scripts/backup_offsets.py \
-    --url https://icrs-offset-api.fly.dev/api/admin/export \
-    --dir ~/OneDrive/icrs-offset-backups
+ADMIN_TOKEN=… python scripts/deploy/backup_offsets.py --dir ~/OneDrive/icrs-offset-backups
 ```
 
-Each pull writes a timestamped JSON snapshot, never overwriting an existing one, and prunes to the last `--keep` (default 30). Snapshots contain names and caller digests, so **the destination must be private** — the default `backups/` directory is gitignored. Schedule it (`crontab -e`, daily) if you are not using a webhook.
+Each pull writes a timestamped JSON snapshot (default URL `https://icrs-offset-api.fly.dev/api/admin/export`; `--url` overrides), never overwriting an existing one, and prunes to the last `--keep` (default 30) of its own `offsets-<stamp>.*` files — nothing else in the folder is touched. If a pull has fewer registrations than the previous snapshot it prunes nothing and exits `3`, since the API never deletes rows. Snapshots contain names and caller digests, so **the destination must be private** — the default `backups/` directory is gitignored.
+
+Schedule it daily, e.g. with cron (`crontab -e`; keep the token in a file only you can read):
+
+```cron
+30 6 * * * cd /path/to/explore-icrs-2026 && ADMIN_TOKEN="$(cat ~/.icrs-admin-token)" python3 scripts/deploy/backup_offsets.py --dir ~/OneDrive/icrs-offset-backups >> ~/Library/Logs/icrs-offset-backup.log 2>&1
+```
+
+On macOS cron needs Full Disk Access to reach OneDrive/Dropbox folders; a launchd agent with `StartCalendarInterval` running the same command also works.
 
 Fly's own daily volume snapshots are a third layer; `fly volumes snapshots list offset_data` lists them.
 
@@ -171,26 +179,43 @@ flyctl ssh sftp get /data/backups/offsets-latest.json ./backups/offsets-latest.j
 # Run manage/backup commands from the repo root with the downloaded copy:
 OFFSET_DB_PATH=./backend/offsets-live.db python scripts/deploy/manage_offset_registrations.py stats
 OFFSET_DB_PATH=./backend/offsets-live.db python scripts/deploy/manage_offset_registrations.py list --status all
-python scripts/backup_offsets.py --db ./backend/offsets-live.db
+python scripts/deploy/backup_offsets.py --db ./backend/offsets-live.db   # JSON + .db copy in backups/
 ```
 
 ### Restore
 
-`import_offset_registrations.py` reads a backup snapshot back in, preserving each row's original timestamp, status, and pool:
+`import_offset_registrations.py` reads a backup back in — a JSON export/snapshot or a SQLite copy (`*.db`) — preserving each row's original timestamp, status, and pool:
 
 ```bash
-python scripts/import_offset_registrations.py backups/offsets-20260801T030000Z.json
+python scripts/deploy/import_offset_registrations.py backups/offsets-20260801T030000Z.json --dry-run
+python scripts/deploy/import_offset_registrations.py backups/offsets-20260801T030000Z.json --db ./backend/offsets-live.db
+python scripts/deploy/import_offset_registrations.py backups/offsets-20260801T030000Z.json --db ./restored.db   # new file
 ```
 
-It only inserts ids that are missing, so running it against a live database is safe — it tops up rather than overwrites.
+It only inserts registrations and events that are missing, never changing or deleting an existing row, so running it against a live copy is safe — it tops up rather than overwrites. An existing target is snapshotted first (into `snapshots/` beside it) and the import is one transaction. `--db` defaults to `OFFSET_DB_PATH`. A registration that clashes with an active pledge for the same person is reported and left out (exit `1`).
+
+`scripts/deploy/offsets_ledger.py compare LIVE.db CANDIDATE.db` checks that one ledger contains every registration and event of another.
+
+### If the database file is missing or damaged at startup
+
+Before opening the ledger the server runs `PRAGMA quick_check` and refuses to start if it fails. It also refuses to start with a missing or empty database file when backups exist (`/data/backups/offsets-*` or `offsets.db.bak`), rather than silently creating an empty ledger that would show zero pledges — restore with the import script or copy `offsets-latest.db` into place. A genuinely fresh install (no backups) starts as before; `OFFSET_ALLOW_NEW_DB=1` overrides the guard deliberately.
 
 ### Push an edited database back to Fly
 
 After revoking rows locally with `manage_offset_registrations.py`, push the file back:
 
 ```bash
-./scripts/push_offsets_db.sh ./backend/offsets-live.db
+./scripts/deploy/push_offsets_db.sh ./backend/offsets-live.db
 ```
+
+Before uploading, the script snapshots the live database and downloads it to `backups/offsets-prepush-<stamp>.db`, and **refuses** if your file lacks any live registration or event (for example a pledge made after you downloaded your copy). To keep both, merge and rerun:
+
+```bash
+python scripts/deploy/import_offset_registrations.py backups/offsets-prepush-<stamp>.db --db ./backend/offsets-live.db
+./scripts/deploy/push_offsets_db.sh ./backend/offsets-live.db
+```
+
+`FORCE_PUSH=1` pushes anyway (for a deliberate rollback; the dropped rows stay in the prepush file). The swap itself is cancelled if a pledge arrives while the upload is in progress. The machine is looked up with `flyctl machine list` (set `FLY_MACHINE` if the app has more than one).
 
 **Why the naive approach fails:**
 
@@ -200,13 +225,7 @@ After revoking rows locally with `manage_offset_registrations.py`, push the file
 | `fly ssh sftp put …/offsets.db` (file exists) | SFTP **refuses to overwrite** existing paths |
 | `pkill -f offset_api.py` in the container | `python:3.12-slim` image has **no pkill** |
 
-The script uploads to `/data/offsets-replacement.db`, atomically swaps it over the live file (old copy kept as `offsets.db.bak`), then restarts the machine so the API opens the new inode.
-
-If you already uploaded a replacement file and only need the swap + restart:
-
-```bash
-./scripts/push_offsets_db.sh ./backend/offsets-live.db
-```
+The script uploads to `/data/offsets-replacement.db`, atomically swaps it over the live file (old copy kept as `offsets.db.bak`), then restarts the machine so the API opens the new inode, and warns if `/health` does not come back.
 
 **If a broken swap left the API at 0 totals:** the live file was moved to `offsets.db.bak` but the replacement upload was missing. Either restore the backup (`offsets.db.bak` on the volume has the pre-edit ledger) or push your local copy with the script above — it checks the upload exists before swapping.
 
@@ -214,7 +233,7 @@ Emergency restore from the volume backup only (reverts all local edits):
 
 ```bash
 flyctl ssh console -a icrs-offset-api -C 'python3 -c "import shutil; shutil.copy2(\"/data/offsets.db.bak\", \"/data/offsets.db\"); print(\"restored\")"'
-flyctl machine restart 857677db46d768 -a icrs-offset-api
+flyctl machine restart "$(flyctl machine list -a icrs-offset-api --json | python3 -c 'import json,sys; print(json.load(sys.stdin)[0]["id"])')" -a icrs-offset-api
 ```
 
 ## Verified email lookup
@@ -235,7 +254,10 @@ The network tab shows a **Show verified email** button for profiles marked `veri
 |----------|---------|---------|
 | `OFFSET_DB_PATH` | `data/offsets.db` | SQLite file path |
 | `OFFSET_BACKUP_DIR` | `<db-dir>/backups` | Where each pledge writes JSON + SQLite snapshots |
-| `OFFSET_BACKUP_KEEP` | `500` | Timestamped snapshots to retain (`0` = keep all) |
+| `OFFSET_BACKUP_KEEP` | `500` | Cap on timestamped snapshots after daily thinning (`0` = no cap). Fly sets `2000` |
+| `OFFSET_BACKUP_RECENT_DAYS` | `14` | Keep every snapshot this recent; older days keep their last one |
+| `OFFSET_ALLOW_NEW_DB` | *(unset)* | `1` lets the server create an empty ledger even though backups exist (see *missing or damaged at startup*) |
+| `PROXY_SHARED_SECRET` | *(unset)* | Shared with the Cloudflare Worker; when set, the caller address is read from the Worker's `X-ICRS-Client-IP` header on requests carrying the matching `X-ICRS-Proxy-Auth` |
 | `BACKUP_WEBHOOK_URL` | *(unset)* | Optional URL that receives a POST of each pledge snapshot |
 | `BACKUP_WEBHOOK_TOKEN` | *(unset)* | Optional Bearer token for the backup webhook |
 | `ALLOWED_ORIGINS` | GitHub Pages + localhost | Comma-separated CORS origins |
@@ -252,7 +274,19 @@ The network tab shows a **Show verified email** button for profiles marked `veri
 
 `X-Forwarded-For` is deliberately ignored, because any client can send it and would otherwise choose its own rate-limit bucket. The limiter reads `CLIENT_IP_HEADER` — a header the platform overwrites (`Fly-Client-IP` on Fly, `CF-Connecting-IP` behind Cloudflare) — and falls back to the socket peer address.
 
+**Through the Cloudflare Worker** (`cloudflare/icrs-api-proxy.js`), every request reaches Fly from a Cloudflare address, so all visitors would share one bucket. Set the same random value on both sides and the Worker passes the visitor's address in `X-ICRS-Client-IP`, which the server trusts only alongside a matching `X-ICRS-Proxy-Auth`:
+
+```bash
+SECRET="$(openssl rand -hex 32)"
+flyctl secrets set PROXY_SHARED_SECRET="$SECRET" -a icrs-offset-api
+echo "$SECRET" | npx wrangler secret put PROXY_SHARED_SECRET --config cloudflare/wrangler.toml
+```
+
+Without the secret (either side) behaviour is exactly as before. The Worker strips any client-supplied copies of both headers.
+
 **Behind your own nginx/Caddy**, set `CLIENT_IP_HEADER` to a header your proxy sets and strips from inbound requests, or set it to the empty string to use the socket peer.
+
+The server handles at most 64 requests at once; further connections wait for a slot instead of each spawning a thread.
 
 Each endpoint has a per-caller hourly budget *and* a ceiling across all callers, so a pool of rotating addresses cannot turn the per-caller limits into an unlimited one. Rate-limit rejections and contact lookups are logged as JSON to stdout; addresses appear only as salted 16-character digests.
 

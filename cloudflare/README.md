@@ -16,6 +16,25 @@ The static site already tries these same-origin URLs first (see `js/config.js`).
 npx wrangler deploy --config cloudflare/wrangler.toml
 ```
 
+## Settings
+
+- **Allowed origins** — only `https://orlando-codes.com`, `https://www.orlando-codes.com`
+  and `https://orlando-code.github.io` get CORS headers back (the same list as
+  `backend/fly.toml`). Override with a comma-separated `ALLOWED_ORIGINS` Worker variable.
+- **Visitor address for rate limiting** — Fly sees every proxied request as coming from
+  Cloudflare, so all visitors share one rate-limit bucket unless the Worker passes the
+  real address on. Set the same random secret here and on Fly:
+
+  ```bash
+  SECRET="$(openssl rand -hex 32)"
+  flyctl secrets set PROXY_SHARED_SECRET="$SECRET" -a icrs-offset-api
+  echo "$SECRET" | npx wrangler secret put PROXY_SHARED_SECRET --config cloudflare/wrangler.toml
+  ```
+
+  The Worker then sends `X-ICRS-Client-IP` (from `CF-Connecting-IP`) with
+  `X-ICRS-Proxy-Auth`, and strips any copies a client tried to send. Without the
+  secret nothing is added and the API behaves as before.
+
 ## Attach the route (required)
 
 `orlando-codes.com` must be a zone on the **same** Cloudflare account you deploy
